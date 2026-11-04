@@ -1,0 +1,5 @@
+"payload","rows","columns","column_names","model_id","source_rds"
+"model$X_mat",94,2,"k_cap;k_x_omega","M2.11b","C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S50_SECTION31_IMOLS/rds/s50_fitted_models.rds"
+"model$deter",94,5,"const;D1944;D1967;D1982;D2010","M2.11b","C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S50_SECTION31_IMOLS/rds/s50_fitted_models.rds"
+"model$X_mat",94,4,"k_NRC;kappa;inter_w;inter_p","M2.44b","C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S61_SECTION32_IMOLS/rds/s61_fitted_models.rds"
+"model$deter",94,4,"const;D1944;D1977;D2001","M2.44b","C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S61_SECTION32_IMOLS/rds/s61_fitted_models.rds"

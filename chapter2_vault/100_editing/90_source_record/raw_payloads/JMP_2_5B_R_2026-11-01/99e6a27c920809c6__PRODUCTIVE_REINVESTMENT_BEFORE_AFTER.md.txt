@@ -1,0 +1,33 @@
+# Productive investment, distribution and surplus: reader-facing proposal
+
+Prepared 2026-11-03. Documentation only. **Proposed; independent semantic verification and author adjudication pending.** Placement: micro-outline 3.1b, immediately after defining the distributive and investment measures. A short reference may return to the example in 4.1. Do not repeat the whole paragraph there.
+
+The “before” is the completed P5 accounting report, not human-authored manuscript prose. It supplies numerical evidence and a procedural register to improve; it supplies no voice authority. The author's own measurement passage and the bounded adopted firm-to-R1 example govern the proposed realization.
+
+## Before and after
+
+| Before: P5 accounting report | Proposed reader-facing wording |
+|---|---|
+| From 1959 to 1960, productive investment rises from $30.805 to $33.516 billion. NOS falls from $49.776 to $47.915 billion; GOS falls from $76.464 to $75.475 billion. Investment relative to NOS rises from 61.89% to 69.95%, and investment relative to GOS rises from 40.29% to 44.41%. Both a larger numerator and a smaller denominator contribute. | In 1960, equipment and structures received $84.6 of every $100 of nonfinancial corporations' nonresidential investment. Compensation accounted for 63.9% of their gross value added. I weight this compensation share by the share of investment going to equipment and structures, giving an investment-weighted wage-pressure index of 54.0%. The index combines distribution with the allocation of investment.<br><br>Between 1959 and 1960, the compensation share rose from 62.9% to 63.9%, while nominal productive investment increased from $30.805 billion to $33.516 billion. Net operating surplus fell from $49.776 billion to $47.915 billion. Investment relative to net surplus therefore rose from 61.9% to 69.9%. With consumption of fixed capital included in surplus, the corresponding ratio rose from 40.3% to 44.4%. The rise reflects both a larger investment flow and a smaller surplus. |
+
+## Definition to place immediately before the example
+
+“I define productive investment as expenditure on equipment and nonresidential structures. Its share of nonfinancial corporations' nonresidential investment is \(s_P=(I_{ME}+I_{NRC})/I_{total}\). The investment-weighted measure is \(C=\omega s_P\), where \(\omega\) is compensation divided by gross value added. Intellectual-property investment remains in the denominator.”
+
+Keep raw omega available alongside C. The index is expressed as 100*C in the prose. Its 54.0 value is not a wage share for an independently observed asset-using subsector. The asset classification does not assert that IP contributes nothing to production. These qualifications belong beside the definition or in the immediate table note, not in an unrelated appendix.
+
+## What the example adds to the backbone
+
+The passage gives the allocation of investment and investment relative to surplus distinct meanings. Distribution, investment and surplus move together in an observed annual configuration. The R1 discussion can then ask how technique choice and productive reinvestment enter capacity formation under normal operating conditions. The accounting example does not supply a value for normal chi or a capacity elasticity.
+
+All amounts are current-dollar annual flows, not real operating-stock growth. Compensation includes supplements. NOS and GOS retain their separate meanings; the gross ratio uses NOS plus consumption of fixed capital. The word “reinvestment” in surrounding theory must not silently make either historical ratio a tracing of internally financed expenditure. Credit, equity and other sources of finance are not separately measured by this example.
+
+The unrounded observations and ratios come from the saved R-produced `004_nfc_accounting_distribution_corrected_scope/output/selected_examples.csv`. The exact P5 before paragraph is copied above. The after adds other already checked observations from the same table; it is an explicit expansion of the descriptive example, not a same-meaning rewrite of that paragraph alone. Rounded values are recorded in `../output/prose_number_trace.csv`. No new result is calculated and no elasticity is borrowed from an older model.
+
+The old 0.34/0.36 exercise remains a pedagogical example, outside claims of validated NFC capacity magnitudes. This proposal provides the concrete order of magnitude the available data can sustain while the capacity-measurement and inference repairs remain open.
+
+## Comparison with ARS and review boundary
+
+ARS Examples 6 and 12 encourage a mechanism or economic implication attached to quantities. Here the quantity is drawn from the paper's checked NFC sources. The paragraph adds no historical explanation of why firms invested more in 1960; that would need its own evidence. Its reading flow follows the author's preference for quantitative evidence that clarifies a relation rather than introducing a new abstract label.
+
+This is a self-checked drafting proposal, not an independent fidelity certification. Preserve its source units, denominators, period and current-dollar status in any later revision. Independent review must assess the definition, added allocation facts, rounding and the distinction between observed annual investment and the constructed normal path before adoption.

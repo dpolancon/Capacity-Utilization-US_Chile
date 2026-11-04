@@ -1,0 +1,56 @@
+# D06 warm-up and D12 samples: authorial clarification
+
+Read-only reconciliation, updated 2026-11-01.
+
+## Governing decision
+
+The author clarified: “warm up should acknowledge limitations, but not discard candidates.”
+
+Warm-up exposure is therefore an initialization qualification, not an automatic exclusion criterion. All 34 existing gross-stock model candidates remain in consideration. The earlier recommendation to set 24 aside solely because their regressors reach before 1947 is withdrawn.
+
+The binding requirement to use physical capital in operation remains. This clarification concerns how initialization uncertainty affects the assessment of gross-stock candidates; it does not authorize substituting net current-cost stocks.
+
+## What remains established
+
+D06 builds ME stocks from 1925 and NRC stocks from 1931, with 1947 designated as the analysis start. D08 judged ME's 22-year warm-up likely adequate and flagged NRC's 16 years relative to its 30-year mean service life for review. The later reviews retained that concern as non-blocking for preliminary work.
+
+The D12 implementation often chooses the maximal available sample. Some effective 1947-start models still depend on 1945–1946 stocks through first differences and lags. The source trace correctly identified that exposure. The error was turning it into a mandatory reason to discard the model.
+
+No explicit prior waiver was located in the inspected stage records. The author's present clarification now governs the use of this finding in the JMP: disclose the initialization limitation and evaluate its importance alongside the evidence.
+
+## Current classification
+
+| Existing group | Count | Current role |
+|---|---:|---|
+| D12F-R no-trend objects | 17 | Conditional empirical candidates, including those using pre-1947 stock history |
+| D12C and D12F trend-included objects | 17 | Retained diagnostic comparators under the separate no-trend reconciliation |
+| Objects with pre-1947 regressor support, across both groups | 24 | Initialization exposure recorded; none excluded on that basis |
+| Objects using stock observations from 1947 onward, across both groups | 10 | Also retained; later support does not itself certify initialization adequacy |
+
+The trend/no-trend distinction comes from the existing D12F-R review, not from the warm-up screen. Both groups remain available for their stated roles. All retain their preliminary status; this does not select a preferred estimate or validate a capacity/utilization reconstruction.
+
+The [per-model table](model_warmup_roles.csv) records the exact effective sample, lead/lag orders, earliest required stock observation, degrees-of-freedom flag and initialization exposure for every object.
+
+## How the results can support the paper
+
+Full-history, early-period, bridge and post-1973 candidates may contribute to conditional discussion of distribution, composition and output. Their relative usefulness should be assessed through the substantive question, historical coverage, model specification, inference and sensitivity, with initialization exposure explicit.
+
+The three post-1973 LL00/LL11/LL22 no-trend results remain useful comparisons, but do not receive automatic precedence because their windows begin later. The LL33 and 1947–1973 alternatives retain their low-degrees-of-freedom warnings. Early candidates should not be reduced to irrelevant historical records merely because the warm-up concern applies to them.
+
+A suitable statement of the limitation is:
+
+> The gross capital stocks are constructed from investment histories beginning in 1925 for machinery and 1931 for structures, without an inherited stock for earlier vintages. This limits confidence in their early levels and may affect estimated relationships, particularly for long-lived structures. The estimates remain candidates for assessing the proposed relationships, with this initialization uncertainty explicit.
+
+The limitation's empirical magnitude and its effect on coefficients are not quantified by this audit. Post-1947 observations also inherit the construction's initial history; 1947 is not a proof that initialization effects disappear. The present decision neither requires a new sample nor establishes that all candidate estimates are equally persuasive.
+
+## Version history and preservation
+
+The [previous exclusion interpretation](prior_exclusion_interpretation/D06_D12_WARMUP_AND_PAPER_USE.md) and [old classification](prior_exclusion_interpretation/model_warmup_roles.csv) are preserved for traceability and superseded by this authorial decision.
+
+The [R inspection script](inspect_existing_warmup_samples.R) was changed only to remove the exclusion rule from its audit classification. It reads existing model/sample metadata and performs no fitting. The model files, estimates, plots and empirical source code remain untouched.
+
+- [Original source fingerprints](source_fingerprints_before.json)
+- [Preservation result](preservation.json)
+- [R stderr](R_inspection_stderr.txt)
+
+The updated metadata pass preserved all 654 fingerprinted source/artifact files. All new or changed files are audit records outside the empirical and manuscript repositories. No re-estimation, plot regeneration, commits or pushes occurred.

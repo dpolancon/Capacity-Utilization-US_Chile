@@ -1,0 +1,60 @@
+{
+  "status": "Inherited source verification; no new primary-source authentication.",
+  "displayed_citations": {
+    "S03P-P009": [
+      "(Hansen, in U.S. Senate 1965, pp.2082–2085)"
+    ],
+    "AR-031-04": [
+      "(1968, pp.95–97, especially pp.96–97 n.19)"
+    ],
+    "AR-044-01": [
+      "(Board of Governors 2017)",
+      "(1976, pp.894–895)"
+    ]
+  },
+  "original_binding_records": [
+    {
+      "paragraph_id": "S03P-P009",
+      "before": "(Hansen, in U.S. Senate 1965, pp.2082–2085)",
+      "after": "\\citetext{Hansen, in U.S. Senate \\citeyear{hansen1965reprint}, pp.2082–2085}",
+      "keys": [
+        "hansen1965reprint"
+      ],
+      "reason": "Preserve Hansen ownership, Senate reprint container and exact printed pages; no transfer to an original pamphlet edition."
+    },
+    {
+      "paragraph_id": "AR-031-04",
+      "before": "(1968, pp.95–97, especially pp.96–97 n.19)",
+      "after": "\\citeyearpar[pp.95–97, especially pp.96–97 n.19]{baransweezy1968}",
+      "keys": [
+        "baransweezy1968"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-044-01",
+      "before": "(Board of Governors 2017)",
+      "after": "\\citepalias{board2017}",
+      "keys": [
+        "board2017"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-044-01",
+      "before": "(1976, pp.894–895)",
+      "after": "\\citeyearpar[pp.894–895]{raddockforest1976}",
+      "keys": [
+        "raddockforest1976"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    }
+  ],
+  "binding_action": "No live bindings changed. If proposals are later integrated, review affected scope hashes and bindings in the authorized integration pass.",
+  "editions_and_ownership": {
+    "hansen1965reprint": "Alvin H. Hansen, After the War—Full Employment; 1943 pamphlet heading, reprinted in U.S. Senate 1965, Selected Readings in Employment and Manpower, vol. 6, pp.2081–2092. Selected locator pp.2082–2085. Recommendations attributed to Hansen; not asserted implementation.",
+    "baransweezy1968": "Paul A. Baran and Paul M. Sweezy, Monopoly Capital, first Modern Reader Paperback, Monthly Review Press, 1968 (original publication 1966). English pagination pp.95–97, especially pp.96–97 n.19. McGraw–Hill interpretation mediated through these authors; no independent McGraw–Hill primary verification claimed.",
+    "board2017": "Board of Governors, History of the Capacity and Capacity Utilization Index, updated June 30, 2017; unpaginated retrospective. Citation supports in-period 1973–1977 chronology, not expansion of article scope to 2017.",
+    "raddockforest1976": "Richard D. Raddock and Lawrence R. Forest, New Estimates of Capacity Utilization: Manufacturing and Materials, Federal Reserve Bulletin 62 (November 1976), pp.892–905. Selected locator pp.894–895; retained narrative ownership of estimation description."
+  }
+}

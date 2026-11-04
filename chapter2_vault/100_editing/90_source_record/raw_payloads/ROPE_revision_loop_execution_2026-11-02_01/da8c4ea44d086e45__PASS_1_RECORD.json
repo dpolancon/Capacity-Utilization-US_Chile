@@ -1,0 +1,24 @@
+{
+  "status": "complete_comparison_baseline_retained",
+  "parent_sha256_normalized": "e1cb6de022f68caab94382a0d02b6fade5cbb2ed75baedc022b73fe9aae3371a",
+  "unit_ids": [
+    "S03P-P008",
+    "S03P-P009",
+    "S03P-P010",
+    "S03P-P011",
+    "S03P-P012"
+  ],
+  "changed_alternative_ids": [
+    "S03P-P008"
+  ],
+  "retained_ids": [
+    "S03P-P009",
+    "S03P-P010",
+    "S03P-P011",
+    "S03P-P012"
+  ],
+  "selected_for_reading_copy": "baseline_A",
+  "author_preference": "unresolved",
+  "repairs": 0,
+  "reason": "Narrative versus thematic entry remains a preference; no essential defect. Alternative preserves all propositions and exact locators."
+}

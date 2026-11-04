@@ -1,0 +1,27 @@
+# Independent EIC precommitment: reconstructed audit record
+
+Date: 2026-10-30. Reviewer: editor_review. Mode: ARS methodology-focus.
+
+**Archival limitation:** This is an explicitly reconstructed record from the retained conversation summary, not a verbatim copy of the Phase 1 response. The reviewer completed Phase 1 without reading the manuscript or research data, after reading the methodology-focus contract and EIC Phase 1 instructions. The original response ended with `[CONTRACT-ACKNOWLEDGED]`. The reviewer and orchestrator subsequently underwent context compaction and no longer retain its exact wording. This limits retrospective verification of the original phrasing; the text below must not be presented as an exact transcript or a new paper-blind commitment. The completed Phase 2 findings and scores have not been revised for this record.
+
+## Retained contract commitments
+
+The frozen contract is `C:/ReposGitHub/academic-research-skills/shared/contracts/reviewer/methodology_focus.json`. The orchestrator reported Schema13.1 validation and recorded the baseline-lag warning. D1 is the mandatory methodology dimension; D2 assesses writing and structure. The retained failure conditions are F1: any D1 block yields `reject_or_major_revision` at severity 90; F2: any D1 warn yields `major_revision` at severity 70; and F0: all D1 pass yields `accept` at severity 10.
+
+## Reconstructed blind scoring triggers
+
+### D1: methodology_rigor
+
+- **dimension_id:** D1.
+- **what_to_look_for:** Alignment between theory, design, empirical objects and conclusions; respect for claim ceilings; adequate provenance, uncertainty treatment and reproducibility; a coherent connection between theoretical and empirical contributions.
+- **what_triggers_block:** A central claim unsupported by the design; a major disconnect between theory and empirical implementation; missing essentials that make a central result unevaluable; or a contradiction affecting the core argument.
+- **what_triggers_warn:** Substantial omissions or weaknesses that require revision while leaving the main claim assessable.
+
+### D2: writing_and_structure
+
+- **dimension_id:** D2.
+- **what_to_look_for:** A readable, coherent argument; an organization that makes the contribution assessable; and stable, consistently defined concepts.
+- **what_triggers_block:** Presentation or organization that makes the core argument unassessable.
+- **what_triggers_warn:** Material impediments to clarity or scholarly evaluation while the core argument remains assessable.
+
+No manuscript score was assigned during Phase 1. This reconstruction records the retained substantive commitments only. It does not restore the missing original paragraphs, certify verbatim preservation, or independently prove their time of formulation.

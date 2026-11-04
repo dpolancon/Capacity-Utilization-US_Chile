@@ -1,0 +1,52 @@
+Candidate construction complete. No regressions, inference, capacity, utilization or plots run.
+Successful asset candidates: 24 ; failed candidates: 0 
+                     candidate  price_1931 price_2017 price_2024
+       FIN__ME__C0_SOURCE_ONLY 3887.612760        100    98.7706
+      FIN__NRC__C0_SOURCE_ONLY    0.117835        100   249.3784
+       NFC__ME__C0_SOURCE_ONLY    0.186916        100   147.1769
+   NFC__ME__C1_FULL_NET_KERNEL    0.552472        100   136.9221
+      NFC__ME__C2_FULL_HISTORY    0.552472        100   136.9221
+   NFC__ME__C2_SEED_MINUS_2PCT    0.553168        100   136.9221
+    NFC__ME__C2_SEED_PLUS_2PCT    0.551723        100   136.9221
+      NFC__ME__C2_L_MINUS20PCT    0.103053        100   156.4530
+       NFC__ME__C2_L_PLUS20PCT    1.518549        100   126.3788
+     NFC__ME__C2_ALPHA_MINUS03    0.288274        100   144.8841
+      NFC__ME__C2_ALPHA_PLUS03    0.856589        100   131.7498
+  NFC__ME__C3_COHORT_GEOMETRIC   30.703555        100    99.6995
+   NFC__ME__C4_EARLIEST_ANCHOR    0.552472        100   136.9221
+      NFC__NRC__C0_SOURCE_ONLY    0.116764        100   174.7480
+  NFC__NRC__C1_FULL_NET_KERNEL    0.375890        100   158.3608
+     NFC__NRC__C2_FULL_HISTORY    0.375890        100   158.3608
+  NFC__NRC__C2_SEED_MINUS_2PCT    0.382624        100   158.3609
+   NFC__NRC__C2_SEED_PLUS_2PCT    0.368321        100   158.3607
+     NFC__NRC__C2_L_MINUS20PCT    0.148127        100   171.3596
+      NFC__NRC__C2_L_PLUS20PCT    0.666735        100   150.8394
+    NFC__NRC__C2_ALPHA_MINUS03    0.315140        100   160.0642
+     NFC__NRC__C2_ALPHA_PLUS03    0.422861        100   157.2293
+ NFC__NRC__C3_COHORT_GEOMETRIC    4.203326        100   128.8261
+  NFC__NRC__C4_EARLIEST_ANCHOR    0.359516        100   158.3605
+ benchmark_price_2024 median_model_to_BEA_CFC   K_2024
+              117.543                0.778465  1380856
+              156.489                2.393780  1610205
+              118.665                1.350141 10802178
+              118.665                1.277064 10565186
+              118.665                1.277064 10565186
+              118.665                1.277064 10565186
+              118.665                1.277064 10565186
+              118.665                1.435769  8725727
+              118.665                1.181379 11975652
+              118.665                1.347222 10690995
+              118.665                1.229558 10571718
+              118.665                0.902526 10214646
+              118.665                1.277064 10565186
+              135.504                2.147907 17594763
+              135.504                1.780456 13834880
+              135.504                1.780456 13899111
+              135.504                1.779901 13899077
+              135.504                1.782844 13899147
+              135.504                2.158904 12370097
+              135.504                1.554511 15026768
+              135.504                1.866404 14672907
+              135.504                1.725364 13505309
+              135.504                0.824954  9774548
+              135.504                1.780402 13899227

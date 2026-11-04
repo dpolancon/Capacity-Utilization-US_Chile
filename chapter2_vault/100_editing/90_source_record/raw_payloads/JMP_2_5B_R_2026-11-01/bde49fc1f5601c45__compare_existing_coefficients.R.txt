@@ -1,0 +1,45 @@
+# Inspect existing estimates and diagnostic records; no fitting or plotting.
+args<-commandArgs(trailingOnly=TRUE);b<-args[1];audit<-args[2]
+meta<-read.csv(file.path(audit,"model_warmup_roles.csv"),check.names=FALSE)
+panel<-read.csv(file.path(b,"output/US/D10_CLEAN_US_ECONOMETRIC_AND_ACCOUNTING_SOURCE_OF_TRUTH_DATASET/csv/D10_clean_us_source_of_truth_panel_wide.csv"),check.names=FALSE)
+rows<-list()
+for(stage in unique(meta$stage)) {
+ folder<-file.path(b,"output/US",stage)
+ ledger<-read.csv(list.files(file.path(folder,"csv"),pattern="RDOLS_COEFFICIENT_LEDGER.csv$",full.names=TRUE),check.names=FALSE)
+ diag<-read.csv(list.files(file.path(folder,"csv"),pattern="RDOLS_DIAGNOSTIC_LEDGER.csv$",full.names=TRUE),check.names=FALSE)
+ idcol<-if("model_id"%in%names(ledger))"model_id" else "candidate_model_id"
+ for(id in unique(ledger[[idcol]])) {
+  x<-ledger[ledger[[idcol]]==id,];m<-meta[meta$stage==stage & meta$model_id==id,]
+  stopifnot(nrow(m)==1)
+  est<-setNames(x$estimate,x$term)
+  obj<-readRDS(file.path(folder,"rds",paste0(id,".rds")))
+  co<-obj$coefficients
+  err<-max(abs(co$estimate[match(x$term,co$term)]-x$estimate),na.rm=TRUE)
+  get<-function(term)unname(est[term])
+  bm<-get("k_me_log");bn<-get("k_nrc_log")
+  dm<-get("k_me_log_x_omega");dn<-get("k_nrc_log_x_omega")
+  w<-panel$omega_NFC_productive_origin_GVA[panel$year>=m$effective_start & panel$year<=m$effective_end]
+  w<-w[is.finite(w)]
+  em<-bm+dm*w;en<-bn+dn*w
+  dncol<-if("diagnostic"%in%names(diag))"diagnostic" else "diagnostic_name"
+  dvcol<-if("value"%in%names(diag))"value" else "diagnostic_value"
+  dicol<-if("model_id"%in%names(diag))"model_id" else "candidate_model_id"
+  d<-diag[diag[[dicol]]==id,]
+  value<-function(n){z<-d[[dvcol]][d[[dncol]]==n];if(length(z))as.character(z[1]) else ""}
+  window<-if("window_id"%in%names(x))x$window_id[1] else "full_sample"
+  grid<-if("grid_id"%in%names(x))x$grid_id[1] else sub("^.*_(LL[0-9]+)$","\\1",id)
+  rows[[length(rows)+1L]]<-data.frame(stage=stage,model_id=id,window=window,grid=grid,
+    n=m$n_effective,effective_start=m$effective_start,effective_end=m$effective_end,
+    warmup_exposure=m$has_pre1947_support,
+    beta_ME=bm,beta_NRC=bn,delta_ME=dm,delta_NRC=dn,
+    ray_wage_slope=dm+dn,ray_base=bm+bn,
+    omega_min=min(w),omega_max=max(w),
+    output_ME_partial_min=min(em),output_ME_partial_max=max(em),
+    output_NRC_partial_min=min(en),output_NRC_partial_max=max(en),
+    output_ray_partial_min=min(em+en),output_ray_partial_max=max(em+en),
+    diagnostic_df=value("df residual"),condition_flag=value("condition number warning"),
+    rds_coefficient_max_difference=err,
+    interpretation="CONDITIONAL_OUTPUT_RELATION_NOT_R1_CAPACITY_ELASTICITY",stringsAsFactors=FALSE)
+ }
+}
+write.csv(do.call(rbind,rows),stdout(),row.names=FALSE,na="")

@@ -1,0 +1,226 @@
+{
+  "status": "PASS",
+  "scope": "Current external execution packet; all pre-existing repository and recovery/design files preserved.",
+  "inventories": {
+    "rope": {
+      "before_count": 1102,
+      "after_count": 1102,
+      "changed_or_missing": [],
+      "added": [],
+      "byte_preserved": true
+    },
+    "ars": {
+      "before_count": 3454,
+      "after_count": 3454,
+      "changed_or_missing": [],
+      "added": [],
+      "byte_preserved": true
+    },
+    "prior_recovery": {
+      "before_count": 287,
+      "after_count": 287,
+      "changed_or_missing": [],
+      "added": [],
+      "byte_preserved": true
+    },
+    "design": {
+      "before_count": 3,
+      "after_count": 3,
+      "changed_or_missing": [],
+      "added": [],
+      "byte_preserved": true
+    }
+  },
+  "baseline_byte_sha256": "e1cb6de022f68caab94382a0d02b6fade5cbb2ed75baedc022b73fe9aae3371a",
+  "final_byte_sha256": "04f01311aa3d5e6611087b0c9633226c328af991ad4c1c70400625f1ae9aa5bd",
+  "baseline_normalized_text_sha256": "e1cb6de022f68caab94382a0d02b6fade5cbb2ed75baedc022b73fe9aae3371a",
+  "final_normalized_text_sha256": "611281c17db36c751ecf352905a7a14f1e64441c3d6ecfbdceed1d953ce88652",
+  "paragraph_ids_and_order_preserved": true,
+  "tagged_blocks": 64,
+  "main_paragraphs_unchanged": 60,
+  "changed_prose_ids": [
+    "F00-P007"
+  ],
+  "protected_section_3_2_and_exhibit_text_exact": true,
+  "protected_region_normalized_text_sha256": "3741adaae57d735d73ff6738577479661e7ed3a3dda7f8622dbb69ca09ce6c3e",
+  "AR_05_04_exact": true,
+  "previous_six_repairs_exact": true,
+  "primary_voice_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+  "references_text_exact": true,
+  "footnotes_text_exact": true,
+  "figure_link_exact": true,
+  "source_overlay_records": 61,
+  "reference_identities": 19,
+  "source_support_records_exact": true,
+  "visible_parenthetical_locators_preserved": true,
+  "ars_scope_results": {
+    "ALTERNATIVE_SCOPE": "PASS",
+    "INTEGRATED_SCOPE": "PASS"
+  },
+  "native_freshness_limit": "Native freshness is not used as proof; file inventories provide independent preservation checks.",
+  "local_links_checked": 31,
+  "broken_local_links": [],
+  "link_details": [
+    {
+      "file": "00_BASELINE_WHOLE_PAPER.md",
+      "target": "#fig-automobile-capacity",
+      "valid": true
+    },
+    {
+      "file": "00_BASELINE_WHOLE_PAPER.md",
+      "target": "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/opening_alignment_01/assets/figure1.png",
+      "valid": true
+    },
+    {
+      "file": "00_BASELINE_WHOLE_PAPER.md",
+      "target": "#tab-mcgrawhill-acquisitions",
+      "valid": true
+    },
+    {
+      "file": "00_BASELINE_WHOLE_PAPER.md",
+      "target": "C:/ReposGitHub/ROPE_capacity_utilization/literature/Klein-TheMeasurementofCapacity-1958.pdf",
+      "valid": true
+    },
+    {
+      "file": "00_BASELINE_WHOLE_PAPER.md",
+      "target": "C:/ReposGitHub/ROPE_capacity_utilization/literature/McElhattan1978_Stable_Inflation_CU.pdf",
+      "valid": true
+    },
+    {
+      "file": "00_BASELINE_WHOLE_PAPER.md",
+      "target": "C:/ReposGitHub/ROPE_capacity_utilization/literature/RaddockForest1976_NewEstimates_CU.pdf",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "01_INTEGRATED_WHOLE_PAPER_REVIEW.md",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "03_AUTHORIAL_ALTERNATIVE.md",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "02_CHANGES_AND_RETENTIONS.md",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "01_INTEGRATED_WHOLE_PAPER_REVIEW.md",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "02_CHANGES_AND_RETENTIONS.md",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "03_AUTHORIAL_ALTERNATIVE.md",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "04_PASS_AND_INTEGRATION_LOG.md",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "REFERENCE_OVERLAY.json",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "ALTERNATIVE_REFERENCE_OVERLAY.json",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "CLAIM_AUDIT.json",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "00_BASELINE_WHOLE_PAPER.md",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "VALIDATION_AND_PRESERVATION.json",
+      "valid": true
+    },
+    {
+      "file": "00_READ_ME_AND_ASSESSMENT.md",
+      "target": "CURRENT_CHECKPOINT.json",
+      "valid": true
+    },
+    {
+      "file": "01_INTEGRATED_WHOLE_PAPER_REVIEW.md",
+      "target": "#fig-automobile-capacity",
+      "valid": true
+    },
+    {
+      "file": "01_INTEGRATED_WHOLE_PAPER_REVIEW.md",
+      "target": "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/opening_alignment_01/assets/figure1.png",
+      "valid": true
+    },
+    {
+      "file": "01_INTEGRATED_WHOLE_PAPER_REVIEW.md",
+      "target": "#tab-mcgrawhill-acquisitions",
+      "valid": true
+    },
+    {
+      "file": "01_INTEGRATED_WHOLE_PAPER_REVIEW.md",
+      "target": "C:/ReposGitHub/ROPE_capacity_utilization/literature/Klein-TheMeasurementofCapacity-1958.pdf",
+      "valid": true
+    },
+    {
+      "file": "01_INTEGRATED_WHOLE_PAPER_REVIEW.md",
+      "target": "C:/ReposGitHub/ROPE_capacity_utilization/literature/McElhattan1978_Stable_Inflation_CU.pdf",
+      "valid": true
+    },
+    {
+      "file": "01_INTEGRATED_WHOLE_PAPER_REVIEW.md",
+      "target": "C:/ReposGitHub/ROPE_capacity_utilization/literature/RaddockForest1976_NewEstimates_CU.pdf",
+      "valid": true
+    },
+    {
+      "file": "CUMULATIVE_CANDIDATE.md",
+      "target": "#fig-automobile-capacity",
+      "valid": true
+    },
+    {
+      "file": "CUMULATIVE_CANDIDATE.md",
+      "target": "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/opening_alignment_01/assets/figure1.png",
+      "valid": true
+    },
+    {
+      "file": "CUMULATIVE_CANDIDATE.md",
+      "target": "#tab-mcgrawhill-acquisitions",
+      "valid": true
+    },
+    {
+      "file": "CUMULATIVE_CANDIDATE.md",
+      "target": "C:/ReposGitHub/ROPE_capacity_utilization/literature/Klein-TheMeasurementofCapacity-1958.pdf",
+      "valid": true
+    },
+    {
+      "file": "CUMULATIVE_CANDIDATE.md",
+      "target": "C:/ReposGitHub/ROPE_capacity_utilization/literature/McElhattan1978_Stable_Inflation_CU.pdf",
+      "valid": true
+    },
+    {
+      "file": "CUMULATIVE_CANDIDATE.md",
+      "target": "C:/ReposGitHub/ROPE_capacity_utilization/literature/RaddockForest1976_NewEstimates_CU.pdf",
+      "valid": true
+    }
+  ],
+  "source_verification": "inherited_project_evidence_not_new_primary_authentication",
+  "git_status": "not_invoked; on-disk Git metadata included in file inventories",
+  "author_acceptance": false,
+  "promotion_authorized": false,
+  "compression_performed": false,
+  "latex_performed": false
+}

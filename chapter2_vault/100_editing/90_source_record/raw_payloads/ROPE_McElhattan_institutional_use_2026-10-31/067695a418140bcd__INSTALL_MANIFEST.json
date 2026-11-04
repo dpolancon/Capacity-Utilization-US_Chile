@@ -1,0 +1,98 @@
+{
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "execution": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\execution_05",
+  "scope": "Q4 institutional-use verification; source/argument notes and reconstruction brief revision5 only; no manuscript or Git mutations",
+  "operations": [
+    {
+      "path": "literature/Gittings1989_CapacityUtilization_Inflation.pdf",
+      "operation": "create-new",
+      "sha256": "7D25CFF55790FB6B1CB57455D218E4418C5508D9BFE9273658D4C527DCF807D8",
+      "bytes": 682615
+    },
+    {
+      "path": "literature/FOMC19950523_Transcript.pdf",
+      "operation": "create-new",
+      "sha256": "670DA236958E4FEE44A239A010A21DAD653920275B1329FBE2722C944C54AE40",
+      "bytes": 2936542
+    },
+    {
+      "path": "literature/FOMC19960820_Transcript.pdf",
+      "operation": "create-new",
+      "sha256": "4DDE4763E94D51D1C2246FFBAA3B7D47B14432D02F67719A39CB56D60679AB9E",
+      "bytes": 3708777
+    },
+    {
+      "path": "literature/notes/SRC_gittings1989_forecast_reception.md",
+      "operation": "create-new",
+      "sha256": "79EC4BFF79831AA39BACE40BC96BBC3DC99B368BB152DEFFBEA006BA2E50D1BF",
+      "bytes": 1548
+    },
+    {
+      "path": "literature/notes/SRC_fomc1995_1996_capacity_forecast_review.md",
+      "operation": "create-new",
+      "sha256": "6AC97F930EF32A27445F8065503FD825AE08497F53B0AA99456B950869176C67",
+      "bytes": 4094
+    },
+    {
+      "path": "literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md",
+      "operation": "create-new",
+      "sha256": "C62D9B4A673CF08AC9AF1C87E8420B95F5871EA9F8133548DB6174C4776FF3A9",
+      "bytes": 5142
+    },
+    {
+      "path": "literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading.md",
+      "operation": "update",
+      "sha256": "C2FD47C6FFCE197CF26182E837356446FD37AC88ACA7736F3570292B7B292F23",
+      "bytes": 7551,
+      "expectedOriginalSha256": "2354D47BB3E29A4F7C8D22B9535C6388EA37B75970F1A8AF9B26CEF7E367AD8E"
+    },
+    {
+      "path": "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+      "operation": "update",
+      "sha256": "07EF23A4FC6BBF267619B710FE2478C642BFF61A7EF694C16F82AF5C34FCE932",
+      "bytes": 5623,
+      "expectedOriginalSha256": "C6906F50EEADCDAD868F1D2262652711BCE94531934727AE368CC16CAA9DD15C"
+    },
+    {
+      "path": "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "operation": "update",
+      "sha256": "8C15D7BDEBE10E35604D3B6ED2CE92312A594FA74ABB7D5FBF40C60A09BFAC03",
+      "bytes": 9804,
+      "expectedOriginalSha256": "2AAFA10BB8F519C867F2997E177014F696D96141F04E8AD8D348E676C5CED472"
+    },
+    {
+      "path": "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "operation": "update",
+      "sha256": "2A05D7F05335A020D6C7BF69ED71B69CE25E035AA554B7B3E663275E55C867BC",
+      "bytes": 23308,
+      "expectedOriginalSha256": "16725A54D38D7D69F5ED0A9B65D29D94E7700E23FF2D0674C968ACD24663792F"
+    },
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "operation": "update",
+      "sha256": "E4485BA54400EBB04C252F017D953032668E4DDEE9F970451B6770695824691C",
+      "bytes": 10988,
+      "expectedOriginalSha256": "8CF13FD2BAA1787C12CBAB7957D21B6152910C382FF547BDE7A989C8AFEF2114",
+      "annotationMode": "prepend",
+      "annotationBytes": 920,
+      "originalBodyPreserved": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "operation": "update",
+      "sha256": "6E16D9833AE149ACF7ED271F5AA055F4AE8F8574CD62D28457E1F08B8D20E2BA",
+      "bytes": 6908,
+      "expectedOriginalSha256": "C92612423C244A12BFC5774F5C7EB2E9DD57C6690C8C293C425FD596C190AE78",
+      "annotationMode": "append",
+      "annotationBytes": 734,
+      "originalBodyPreserved": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+      "operation": "update",
+      "sha256": "C79C8476B47D9224A5FCCD53C5C4C8545EF9E244FFEDAB96F4826CA0A3853EE3",
+      "bytes": 25943,
+      "expectedOriginalSha256": "3A1A593B77ABC9866E409A3F563AB6EDECBC08EE9FB67A2D12D5951B32F81BA9"
+    }
+  ]
+}

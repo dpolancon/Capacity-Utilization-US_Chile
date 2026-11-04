@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-03",
+  "working_directory": "manuscripts/working",
+  "base_version": "2.0",
+  "base_capture": "manuscripts/versions/2.0-reconstruction/capture",
+  "working_initial_sha256": "fb98d32c0577bf3623bf0bc5ebafb4e1188504cb9b504bbe7bde708d73f3ffeb",
+  "bibliography": "manuscripts/working/references.bib",
+  "bindings": "manuscripts/working/citation_bindings.json",
+  "voice_reference": "archive/original-manuscripts/AK_workingpaper.tex",
+  "current_authorization": "Structural migration and reproducible representation of existing text only.",
+  "author_acceptance": false,
+  "promotion_authorized": false,
+  "compression_authorized": false,
+  "open_decisions": [
+    "Hansen thematic versus historical entry",
+    "Figure 1 original-page collation",
+    "Assistance disclosure review"
+  ],
+  "known_limits": [
+    "Original Fed selection motive unrecovered",
+    "Acquisition effects not established",
+    "McElhattan exact CU release unrecovered",
+    "Standing policy-rule adoption not established"
+  ],
+  "latest_build_index": "manuscripts/builds/INDEX.md"
+}

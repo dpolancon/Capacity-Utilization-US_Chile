@@ -1,0 +1,3 @@
+"asset","panel","comparison_source","matched_years","exact_equal_years","max_abs_difference","interpretation"
+"ME","output/gpim_specB_components_long.csv","NFC__ME__net_stock_current_cost",100,100,0,"Source equality for current retained panel, not proof of exact historical fit matrix"
+"NRC","output/gpim_specB_components_long.csv","NFC__NRC__net_stock_current_cost",100,100,0,"Source equality for current retained panel, not proof of exact historical fit matrix"

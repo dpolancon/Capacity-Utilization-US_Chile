@@ -1,0 +1,19 @@
+# Inspect retained legacy payload schemas, without fitting or recomputing inference.
+args<-commandArgs(trailingOnly=TRUE);stopifnot(length(args)==2L)
+repo<-normalizePath(args[1],winslash="/",mustWork=TRUE);dest<-normalizePath(args[2],winslash="/",mustWork=TRUE)
+spec<-data.frame(stage=c("S50_SECTION31_IMOLS","S61_SECTION32_IMOLS"),file=c("s50_fitted_models.rds","s61_fitted_models.rds"),id=c("M2.11b","M2.44b"))
+schema<-function(x,path="model",depth=0L){
+ if(is.matrix(x)||is.data.frame(x))return(data.frame(payload=path,rows=nrow(x),columns=ncol(x),column_names=paste(colnames(x),collapse=";")))
+ out<-list();if(is.list(x)&&depth<4L)for(nm in names(x)){z<-schema(x[[nm]],paste0(path,"$",nm),depth+1L);if(!is.null(z))out[[length(out)+1L]]<-z}
+ if(length(out))do.call(rbind,out) else NULL
+}
+out<-list();meta<-list()
+for(j in seq_len(nrow(spec))){
+ path<-file.path(repo,"output/US",spec$stage[j],"rds",spec$file[j]);models<-readRDS(path)
+ stopifnot(spec$id[j]%in%names(models));m<-models[[spec$id[j]]]
+ z<-schema(m);z$model_id<-spec$id[j];z$source_rds<-path;out[[j]]<-z
+ meta[[j]]<-data.frame(model_id=spec$id[j],source_rds=path,top_fields=paste(names(m),collapse=";"),fit_fields=paste(names(m$fit),collapse=";"),X_mat_retained=is.matrix(m$X_mat)||is.data.frame(m$X_mat),deterministic_retained=is.matrix(m$deter)||is.data.frame(m$deter),role="Historical legacy model, separate from D12 gross-stock objects")
+}
+write.csv(do.call(rbind,out),file.path(dest,"output/legacy_selected_payload_schema.csv"),row.names=FALSE)
+write.csv(do.call(rbind,meta),file.path(dest,"output/legacy_selected_payload_metadata.csv"),row.names=FALSE)
+cat("Inspected retained legacy M2.11b and M2.44b schemas; no estimates or inference recomputed.\n")

@@ -1,0 +1,105 @@
+{
+  "title": "Reporting, classification and investment judgments: §§4.2–4.3",
+  "ids": ["AR-042-01", "AR-042-02", "AR-043-01", "AR-043-02", "AR-043-03", "AR-043-04"],
+  "continuous_assessment": "The sequence moves from classification inside corporate reporting to public judgments about constraints, then to the location and realization of investment. Four local changes clarify the objects being connected or the speaker of a published comment. The industrial examples, chronology, expenditure conditions and distinction between an alternative and an official responsibility remain intact. The account still develops an economic problem rather than narrating a procession of Brookings speakers. No defect introduced by these changes required a repair round.",
+  "decisions": {
+    "AR-042-01": {
+      "diagnosis": "Retain: firm identity, industrial location, planned expenditure and producer testimony have explicit and distinct roles. The repeated classification vocabulary follows the historical operation.",
+      "voice_traits": ["V01", "V02", "V06"],
+      "citation_decision": "Retain the claim-adjacent Greenwald locator, in Klein 1973 pp.759–760; no block quote or wider citation scope is needed.",
+      "connective_assessment": "Firm assessments carry forward the end of §4.1 and §3.2. Classification prepares the move to public calculation in AR-042-02.",
+      "checks": {
+        "causal_direction": "Classification makes industrial use possible; no classification-to-investment causation is added.",
+        "scope": "The diversified rubber/chemicals example remains an example, not a general measured bias.",
+        "quantity": "1973 and the worksheet/published-aggregate distinction are unchanged; no quantities added.",
+        "qualification": "Producer account remains explicitly distinguished from independent validation.",
+        "agency": "Greenwald describes, McGraw–Hill gathers/classifies and the compiler locates activities.",
+        "attribution": "Greenwald remains the speaker within Klein's publication.",
+        "concept_ownership": "Investment implications remain this paper's reasoning, not an additional Greenwald result."
+      }
+    },
+    "AR-042-02": {
+      "diagnosis": "The closing 'Their connection' follows two analytical actors, purposes and periods. Naming the connection between purposes makes the scope of the no-common-vintage qualification explicit.",
+      "operation": "syntax",
+      "replacements": [["Their connection does not establish an unchanged construction or common release vintage across those settings.", "The connection between these analytical purposes does not establish an unchanged construction or common release vintage across those settings."]],
+      "voice_traits": ["V05", "V06"],
+      "citation_decision": "Retain Edmonson's pp.760–761 in place. Baran–Sweezy remains a backward reference to §3.1, with its English-edition pp.246–247 n.25 support preserved in the map.",
+      "connective_assessment": "The final qualification now names the comparison it limits. The transition to interindustry constraints remains unchanged.",
+      "checks": {
+        "causal_direction": "A relationship between analytical purposes still does not prove common construction or vintage.",
+        "scope": "The comparison remains Baran–Sweezy's earlier use and Edmonson's later rationale.",
+        "quantity": "High utilization and low dispersion are unchanged; no magnitude of product-mix bias is introduced.",
+        "qualification": "Both 'does not establish' qualifications and the conjectural status of product mix remain exact.",
+        "agency": "Edmonson explains/suggests; Baran and Sweezy draw on the movement of the estimates.",
+        "attribution": "Edmonson remains distinct from Klein and from Baran–Sweezy.",
+        "concept_ownership": "The connection between different uses remains the paper's synthesis, not agreement between the sources."
+      }
+    },
+    "AR-043-01": {
+      "diagnosis": "Greenspan's page-only parenthesis relies on the reader carrying Klein's publication identity across a change of speaker. An explicit narrative locator preserves both identities.",
+      "operation": "citation_placement",
+      "replacements": [["Greenspan emphasized shortages and delivery delays while acknowledging the difficulty of combining engineering constraints with substitution responsive to prices (pp.757–759).", "Greenspan (in Klein 1973, pp.757–759) emphasized shortages and delivery delays while acknowledging the difficulty of combining engineering constraints with substitution responsive to prices."]],
+      "voice_traits": ["V03", "V04"],
+      "citation_decision": "Move the same exact pp.757–759 to the named speaker and spell out the containing publication. Klein's own pp.744–749 remain where they support his research program. No locator is removed or broadened.",
+      "connective_assessment": "The two interventions retain parallel but different accounts of joint expansion. The unused facilities/input constraint distinction continues directly into Perry's example.",
+      "checks": {
+        "causal_direction": "Bottlenecks and substitution retain the same analytical roles.",
+        "scope": "The combined system remains a research prospect with intensive applications, not an implemented national system.",
+        "quantity": "1973 is repeated solely to identify the same container; page spans 744–749 and 757–759 are unchanged.",
+        "qualification": "Greenspan's acknowledged difficulty and Klein's research-prospect limitation remain exact.",
+        "agency": "Klein treats production relations; Greenspan emphasizes shortages and acknowledges difficulties.",
+        "attribution": "The added 'in Klein 1973' identifies the container without making Klein the speaker of Greenspan's comment.",
+        "concept_ownership": "The investment implication remains the paper's comparison of the two interventions."
+      }
+    },
+    "AR-043-02": {
+      "diagnosis": "'The difference' leaves the investment turn dependent on retrieving the precise contrast through Perry's recommendation. Repeat the two economic objects so the turn carries its own explanation.",
+      "operation": "syntax",
+      "replacements": [["The difference changes the investment question.", "The distinction between a constraint on steel supply and unused automobile facilities changes the investment question."]],
+      "voice_traits": ["V02", "V05"],
+      "citation_decision": "Retain Perry's pp.761–762 beside his recommendation. The subsequent conditional investment implications remain the paper's reasoning; they are not folded into the source account by extending the citation.",
+      "connective_assessment": "The additional nouns recall Perry's actual example. They do not replace the later distinction between useful investment location and expenditure conditions.",
+      "checks": {
+        "causal_direction": "Upstream relief remains conditional; useful investment still does not establish who will undertake it.",
+        "scope": "Steel supply and automobile facilities remain the example; no general investment policy is inferred.",
+        "quantity": "No new quantities, dates or rates.",
+        "qualification": "'Could require', 'for that purpose', demand/profitability conditions and the no-policy-program attribution remain exact.",
+        "agency": "Perry proposes examining operating rates with labour/materials conditions; the paper draws the conditional expenditure implication.",
+        "attribution": "Perry's source account and the paper's implications remain distinct.",
+        "concept_ownership": "The stronger explicit connective names existing objects without attributing a new theory to Perry."
+      }
+    },
+    "AR-043-03": {
+      "diagnosis": "The opening 'those questions' reaches past the preceding paragraph's attribution qualification. Name investment location and expenditure conditions to keep the cross-literature comparison anchored.",
+      "operation": "syntax",
+      "replacements": [["The relation between those questions brings the investment debate into contact with the critical inquiries developed above.", "The relation between the location of useful investment and the conditions generating expenditure brings the investment debate into contact with the critical inquiries developed above."]],
+      "voice_traits": ["V03", "V05", "V06"],
+      "citation_decision": "Retain the bounded backward references to Baran–Sweezy, Perry, Weisskopf and Hansen. Exact support remains in the map; a terminal citation cluster would obscure ownership of the comparison.",
+      "connective_assessment": "The transition names the two questions from Perry's paragraph and then distinguishes the three explanations. It does not claim theoretical consensus or historical influence.",
+      "checks": {
+        "causal_direction": "Weisskopf's profit-to-investment-to-utilization possibility remains intact, not reversed.",
+        "scope": "The joint comparison concerns expenditure/accumulation; it is not a unified theory or a matched-series exercise.",
+        "quantity": "1973 and the retrospective timing remain unchanged; no quantities added.",
+        "qualification": "Different relations, later explanation and no attribution to 1973 participants remain explicit.",
+        "agency": "All three analytical actors remain grammatical subjects; government expenditure stays alongside firm decisions.",
+        "attribution": "The paper owns 'Read together'; no new proposition is reassigned to a source.",
+        "concept_ownership": "Baran–Sweezy's critical inquiry is used without adopting their theory; Weisskopf's explanatory object remains distinct."
+      }
+    },
+    "AR-043-04": {
+      "diagnosis": "Retain: the passage already distinguishes disputed criteria, the Board's public responsibility and the evidentiary boundary on debate-to-revision causation.",
+      "voice_traits": ["V01", "V04", "V06"],
+      "citation_decision": "Retain pp.762–763 for the named Branson/Krause interventions and general discussion. The subsequent institutional comparison relies on the earlier Board construction account, not the discussion alone.",
+      "connective_assessment": "Continuing calculation/revision/publication leads to the dated operations in §4.4 without treating the exchange as their cause.",
+      "checks": {
+        "causal_direction": "The explicit prohibition on inferring revision causation from chronology remains unchanged.",
+        "scope": "Institutional standing differs from debate participation; the paragraph does not decide statistical superiority.",
+        "quantity": "No new dates, quantities or equations.",
+        "qualification": "Competing constructions do not thereby acquire equal institutional positions.",
+        "agency": "Branson and Krause dispute selection; Board staff maintain official estimates.",
+        "attribution": "General discussion remains identified as such within Klein 1973.",
+        "concept_ownership": "The relation between controversy and public knowledge remains the paper's historical interpretation; Jessop stays implicit."
+      }
+    }
+  }
+}

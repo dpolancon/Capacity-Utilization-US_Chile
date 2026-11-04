@@ -1,0 +1,334 @@
+{
+  "method": "Editorial sentence-by-sentence comparison with exact baseline and inherited paragraph/source overlay. No fresh source authentication and no invented L6/L7 ratification.",
+  "sentences": [
+    {
+      "variant": "integrated",
+      "paragraph_id": "F00-P007",
+      "sentence_number": 1,
+      "text": "Capacity-utilization measurement was reconstructed during the crisis of American Keynesianism, retaining survey inputs while changing coverage, estimation and publication",
+      "baseline_sentence_number": 1,
+      "baseline_sentence": "Capacity-utilization measurement was reconstructed during the crisis of American Keynesianism, retaining survey inputs while changing coverage, estimation and publication",
+      "classification": "supported_authorial_synthesis_against_inherited_record",
+      "changed": false,
+      "body_support_ids": [
+        "AR-044-01",
+        "AR-044-02",
+        "AR-044-03"
+      ],
+      "assessment": "Exact inherited sentence; no revision to scope, quantity, qualification or ownership.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "integrated",
+      "paragraph_id": "F00-P007",
+      "sentence_number": 2,
+      "text": "This article traces the formation of that statistical capability and its uses in judgments about expansion",
+      "baseline_sentence_number": 2,
+      "baseline_sentence": "This article traces the formation of that statistical capability and its uses in judgments about expansion",
+      "classification": "supported_authorial_synthesis_against_inherited_record",
+      "changed": false,
+      "body_support_ids": [
+        "S01-P019",
+        "S01-P023",
+        "AR-045-04"
+      ],
+      "assessment": "Exact inherited sentence; no revision to scope, quantity, qualification or ownership.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "integrated",
+      "paragraph_id": "F00-P007",
+      "sentence_number": 3,
+      "text": "Hansen advanced a program for public expenditure, employment and purchasing power; Samuelson developed methodological and pedagogical reformulations",
+      "baseline_sentence_number": 3,
+      "baseline_sentence": "Hansen's program for public expenditure, employment and purchasing power and Samuelson's methodological and pedagogical reformulations made productive possibilities a problem of economic knowledge within a commitment to stabilization and privately organized activity",
+      "classification": "supported_authorial_synthesis_against_inherited_record",
+      "changed": true,
+      "body_support_ids": [
+        "S03P-P008",
+        "S03P-P009",
+        "S03P-P010",
+        "S03P-P012",
+        "S03P-P013",
+        "S03P-P014"
+      ],
+      "assessment": "Named actors retain distinct contributions; the following sentence retains their joint interpretive consequence. No causal strengthening or exclusive attribution.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "integrated",
+      "paragraph_id": "F00-P007",
+      "sentence_number": 4,
+      "text": "These contributions made productive possibilities a problem of economic knowledge within a commitment to stabilization and privately organized activity",
+      "baseline_sentence_number": 3,
+      "baseline_sentence": "Hansen's program for public expenditure, employment and purchasing power and Samuelson's methodological and pedagogical reformulations made productive possibilities a problem of economic knowledge within a commitment to stabilization and privately organized activity",
+      "classification": "supported_authorial_synthesis_against_inherited_record",
+      "changed": true,
+      "body_support_ids": [
+        "S03P-P010",
+        "S03P-P015",
+        "S03P-P016"
+      ],
+      "assessment": "“These contributions” refers explicitly to the two preceding contributions. The economic-knowledge/stabilization/private-activity proposition is unchanged.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "integrated",
+      "paragraph_id": "F00-P007",
+      "sentence_number": 5,
+      "text": "McGraw–Hill collected corporate observations, which Federal Reserve staff transformed into recurring official estimates",
+      "baseline_sentence_number": 4,
+      "baseline_sentence": "McGraw–Hill collected corporate observations, which Federal Reserve staff transformed into recurring official estimates",
+      "classification": "supported_authorial_synthesis_against_inherited_record",
+      "changed": false,
+      "body_support_ids": [
+        "AR-032-02",
+        "AR-032-04"
+      ],
+      "assessment": "Exact inherited sentence; no revision to scope, quantity, qualification or ownership.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "integrated",
+      "paragraph_id": "F00-P007",
+      "sentence_number": 6,
+      "text": "Its corporate expansion locates the accumulation of informational ownership alongside this division of work",
+      "baseline_sentence_number": 5,
+      "baseline_sentence": "Its corporate expansion locates the accumulation of informational ownership alongside this division of work",
+      "classification": "supported_authorial_synthesis_against_inherited_record",
+      "changed": false,
+      "body_support_ids": [
+        "AR-032-03"
+      ],
+      "assessment": "Exact inherited sentence; no revision to scope, quantity, qualification or ownership.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "integrated",
+      "paragraph_id": "F00-P007",
+      "sentence_number": 7,
+      "text": "Recurrent reporting, calculation and revision gave the resulting estimates a continuing public presence, while researchers could contest their meaning without assuming responsibility for maintaining an official series",
+      "baseline_sentence_number": 6,
+      "baseline_sentence": "Recurrent reporting, calculation and revision gave the resulting estimates a continuing public presence, while researchers could contest their meaning without assuming responsibility for maintaining an official series",
+      "classification": "supported_authorial_synthesis_against_inherited_record",
+      "changed": false,
+      "body_support_ids": [
+        "AR-032-08",
+        "AR-043-04"
+      ],
+      "assessment": "Exact inherited sentence; no revision to scope, quantity, qualification or ownership.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "integrated",
+      "paragraph_id": "F00-P007",
+      "sentence_number": 8,
+      "text": "Baran and Sweezy's critical appropriation is central: their use of corporate and public information distinguished productive improvements from the investment through which they might be realized, without requiring endorsement of monopoly-capital theory",
+      "baseline_sentence_number": 7,
+      "baseline_sentence": "Baran and Sweezy's critical appropriation is central: their use of corporate and public information distinguished productive improvements from the investment through which they might be realized, without requiring endorsement of monopoly-capital theory",
+      "classification": "supported_authorial_synthesis_against_inherited_record",
+      "changed": false,
+      "body_support_ids": [
+        "AR-031-02",
+        "AR-031-04",
+        "AR-031-05",
+        "AR-031-07"
+      ],
+      "assessment": "Exact inherited sentence; no revision to scope, quantity, qualification or ownership.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "integrated",
+      "paragraph_id": "F00-P007",
+      "sentence_number": 9,
+      "text": "During the Fordist crisis, investment disputes exposed the limits of utilization judgments, while the reconstruction of 1973–1977 supplied observations for inflation analysis and critical profitability research",
+      "baseline_sentence_number": 8,
+      "baseline_sentence": "During the Fordist crisis, investment disputes exposed the limits of utilization judgments, while the reconstruction of 1973–1977 supplied observations for inflation analysis and critical profitability research",
+      "classification": "supported_authorial_synthesis_against_inherited_record",
+      "changed": false,
+      "body_support_ids": [
+        "AR-041-01",
+        "AR-041-02",
+        "AR-043-03",
+        "AR-044-01",
+        "AR-045-02",
+        "AR-045-03"
+      ],
+      "assessment": "Exact inherited sentence; no revision to scope, quantity, qualification or ownership.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "integrated",
+      "paragraph_id": "F00-P007",
+      "sentence_number": 10,
+      "text": "The historical result is a maintained capability to produce authoritative, revisable measurements whose implications for accumulation remained contested",
+      "baseline_sentence_number": 9,
+      "baseline_sentence": "The historical result is a maintained capability to produce authoritative, revisable measurements whose implications for accumulation remained contested",
+      "classification": "supported_authorial_synthesis_against_inherited_record",
+      "changed": false,
+      "body_support_ids": [
+        "AR-045-04",
+        "AR-05-04"
+      ],
+      "assessment": "Exact inherited sentence; no revision to scope, quantity, qualification or ownership.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "integrated",
+      "paragraph_id": "F00-P007",
+      "sentence_number": 11,
+      "text": "This distinction also qualifies the use of official ratios and inflation benchmarks in contemporary arguments about normal utilization.",
+      "baseline_sentence_number": 10,
+      "baseline_sentence": "This distinction also qualifies the use of official ratios and inflation benchmarks in contemporary arguments about normal utilization.",
+      "classification": "supported_authorial_synthesis_against_inherited_record",
+      "changed": false,
+      "body_support_ids": [
+        "AR-05-05"
+      ],
+      "assessment": "Exact inherited sentence; no revision to scope, quantity, qualification or ownership.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "authorial_alternative_not_integrated",
+      "paragraph_id": "S03P-P008",
+      "sentence_number": 1,
+      "text": "Alvin Hansen approached the prospect of demobilization through the problem of resources that might be left unused",
+      "baseline_sentence_number": 1,
+      "baseline_sentence": "Alvin Hansen's contribution to American Keynesianism was to give the problem of unused resources a sustained public purpose",
+      "classification": "supported_against_inherited_record",
+      "changed": true,
+      "source": "hansen1965reprint",
+      "exact_visible_locator": "Hansen, in U.S. Senate 1965, pp.2081–2082",
+      "assessment": "Reorders the existing wartime/post-demobilization problem. “Might” explicitly preserves its prospective risk; no additional timing or career fact.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "authorial_alternative_not_integrated",
+      "paragraph_id": "S03P-P008",
+      "sentence_number": 2,
+      "text": "His wartime pamphlet *After the War—Full Employment* asked how the productive capabilities mobilized for war could support civilian prosperity after demobilization",
+      "baseline_sentence_number": 2,
+      "baseline_sentence": "His wartime pamphlet *After the War—Full Employment* asked how the productive capabilities mobilized for war could support civilian prosperity after demobilization",
+      "classification": "supported_against_inherited_record",
+      "changed": false,
+      "source": "hansen1965reprint",
+      "exact_visible_locator": "Hansen, in U.S. Senate 1965, pp.2081–2082",
+      "assessment": "Exact sentence retained, including pamphlet, expenditure danger or preparation before the emergency ends.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "authorial_alternative_not_integrated",
+      "paragraph_id": "S03P-P008",
+      "sentence_number": 3,
+      "text": "The danger was that a fall in expenditure would leave available equipment and labor unused despite the continuing need for their products",
+      "baseline_sentence_number": 3,
+      "baseline_sentence": "The danger was that a fall in expenditure would leave available equipment and labor unused despite the continuing need for their products",
+      "classification": "supported_against_inherited_record",
+      "changed": false,
+      "source": "hansen1965reprint",
+      "exact_visible_locator": "Hansen, in U.S. Senate 1965, pp.2081–2082",
+      "assessment": "Exact sentence retained, including pamphlet, expenditure danger or preparation before the emergency ends.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "authorial_alternative_not_integrated",
+      "paragraph_id": "S03P-P008",
+      "sentence_number": 4,
+      "text": "He treated the prevention of another depression as a responsibility requiring preparation before the military emergency ended",
+      "baseline_sentence_number": 4,
+      "baseline_sentence": "He treated the prevention of another depression as a responsibility requiring preparation before the military emergency ended",
+      "classification": "supported_against_inherited_record",
+      "changed": false,
+      "source": "hansen1965reprint",
+      "exact_visible_locator": "Hansen, in U.S. Senate 1965, pp.2081–2082",
+      "assessment": "Exact sentence retained, including pamphlet, expenditure danger or preparation before the emergency ends.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    },
+    {
+      "variant": "authorial_alternative_not_integrated",
+      "paragraph_id": "S03P-P008",
+      "sentence_number": 5,
+      "text": "In giving this problem a sustained public purpose, Hansen connected full employment and the organization of production to a political commitment about the conditions of postwar life (Hansen, in U.S. Senate 1965, pp.2081–2082).",
+      "baseline_sentence_number": 5,
+      "baseline_sentence": "Full employment thus connected the organization of production to a political commitment about the conditions of postwar life (Hansen, in U.S. Senate 1965, pp.2081–2082).",
+      "classification": "supported_against_inherited_record",
+      "changed": true,
+      "source": "hansen1965reprint",
+      "exact_visible_locator": "Hansen, in U.S. Senate 1965, pp.2081–2082",
+      "assessment": "Restores the public-purpose proposition from baseline sentence 1 at the close, retaining full employment, production and the political commitment to postwar life.",
+      "causal_direction_preserved": true,
+      "quantifiers_preserved": true,
+      "qualifications_preserved": true,
+      "source_ownership_preserved": true
+    }
+  ],
+  "unchanged_alternative_paragraphs": [
+    {
+      "paragraph_id": "S03P-P009",
+      "exact": true,
+      "sha256": "ca082139dc47d65a5038ca85d97e52f75e4858934a1a587c03a541a35da20f60"
+    },
+    {
+      "paragraph_id": "S03P-P010",
+      "exact": true,
+      "sha256": "103a2e96f8a40ad78739150bd04b5cc1afbfe4a3304f99633051558274f7292e"
+    },
+    {
+      "paragraph_id": "S03P-P011",
+      "exact": true,
+      "sha256": "a7778cff4dcb2b069b87fcab0e8613941c28a1e18f108e646c0388a425d8603f"
+    },
+    {
+      "paragraph_id": "S03P-P012",
+      "exact": true,
+      "sha256": "9cb08aa29be3b5a8cb0401ae3a3888f8b0b687aea940e9e9414b8c153d6355e5"
+    }
+  ],
+  "unsupported_new_claims_identified": 0,
+  "source_reopening_required": false
+}

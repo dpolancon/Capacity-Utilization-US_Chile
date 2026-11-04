@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-31",
+  "question": "Verify1990 revision and continuity after McGraw-Hill/DRI survey cessation",
+  "original": {
+    "fullIssue": {
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/FRB/1990s/frb_061990.pdf",
+      "pages": 162,
+      "sha256": "8525BD102DFE2CAB2A41FB0653C18F55BF09906BB7139F70CFE5235E301C1BF9",
+      "bytes": 35881411
+    },
+    "article": {
+      "name": "Raddock1990_IndustrialCapacity_Continuity.pdf",
+      "printed": "411-435",
+      "fullIssuePdfPositions": [
+        4,
+        28
+      ],
+      "pages": 25,
+      "sha256": "3A3970FDC8C8A7E89293B910348DE069838009500F4AC3766C215C964A7CCB47",
+      "bytes": 27936464
+    },
+    "history": {
+      "url": "https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm",
+      "sha256": "AE10EC56016F03970C8AD2270E076AD59D87A5F9F8CF969947EF22E9EF56A281"
+    },
+    "localReadingCopy": {
+      "name": "Raddock1990_Revision_and_ReleaseNotice.pdf",
+      "pages": 26,
+      "content": "Article411-435, followed by separate Board release notice448 from same issue",
+      "articlePagesTextMatch": true,
+      "noticeTextMatchesIssue": true,
+      "sha256": "1945A0D54D3AB069A708E183B3DD8F394BB895AF544551B647383E66F5A99C6C",
+      "bytes": 28435459
+    }
+  },
+  "readingWindows": "Prose411-412,425-428; selected TableA.1 source rows429-431; technical note432-434; industrial-release notice448. Visual425-432,434,448. No table-array audit or numerical replication.",
+  "comparison": "Board capacity history updated2017-06-30,1990 revision passage and survey footnotes reread",
+  "findings": {
+    "implementation": "Effective April1990 release; explanatory article published June1990; notice448",
+    "lastSurveyObservations": "Year-end1988; contemporary426 reports survey discontinued and identifies declining response and unprofitability",
+    "publicDataConstraint": "Census funding inadequate for late1989 survey,426; no seamless handover assumed",
+    "retained": "Pre-1967 two-digit manufacturing levels retained aside from rebasing,428",
+    "alignment": "Census/capital-stock estimates aligned to McGraw-Hill history; usually level, some level and trend adjustments,427-428",
+    "changed": "Physical data prioritized; materials components integrated; manufacturing24to54; integrated G.17",
+    "separateLinkingAdjustment": "432-434 explains additional correction for aggregation distortions caused by independent output/capacity links; distinct from survey alignment",
+    "constructionVersusInflation": "426 states survey-based levels were not selected to mark accelerating inflation; not proof of political neutrality"
+  },
+  "limits": "No full coefficient reconstruction, counterfactual unadjusted series, proof of a particular policy or distributive effect, or causal attribution of survey closure to Fordism. McElhattan1978 vintage and author-specific adoption remain unresolved."
+}

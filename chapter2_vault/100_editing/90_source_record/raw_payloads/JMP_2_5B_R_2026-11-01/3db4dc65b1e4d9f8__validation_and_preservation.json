@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "protected_inputs_checked": 8,
+  "inputs_compared_with_phase_one_baseline": 8,
+  "changed_inputs": [],
+  "changed_since_phase_one": [],
+  "R_main_exit": 0,
+  "R_scope_exit": 0,
+  "main_checks": 9,
+  "separate_scope_checks": 6,
+  "failed_first_attempt_preserved": "runs/003_nfc_accounting_distribution",
+  "core_accounting_resolution": "Maximum one million dollars; derived retention identity exact",
+  "scope_correction": "Rows32-34 corporate addenda; NFC PBT/PAT from37/38; NFC unadjusted undistributed derived from38 minus30",
+  "new_estimations": 0,
+  "manuscript_edits": 0,
+  "existing_results_overwritten": 0,
+  "plots": 0,
+  "commits": 0,
+  "pushes": 0
+}

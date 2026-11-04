@@ -1,0 +1,81 @@
+Joined source support: 1929 2024 n= 96 
+1931-2024 support: n= 94 ; nonpositive NOS= 0 ; nonpositive GOS= 0 
+maximum wage-share difference versus estimator D10= 4.440892e-16 
+1932-2024; timing=same-year wage change; surplus=NOS; changes=93; wage_up=46; wage_up_I_up=34; wage_up_chi_up=37; wage_up_surplus_down=25; full_pattern=18; full_pattern_years=1944,1945,1946,1952,1956,1957,1960,1967,1969,1970,1974,1980,1990,1992,1998,2000,2007,2008
+1932-2024; timing=same-year wage change; surplus=GOS; changes=93; wage_up=46; wage_up_I_up=34; wage_up_chi_up=31; wage_up_surplus_down=11; full_pattern=5; full_pattern_years=1945,1946,1952,1960,1970
+1932-1973; timing=same-year wage change; surplus=NOS; changes=42; wage_up=21; wage_up_I_up=16; wage_up_chi_up=17; wage_up_surplus_down=13; full_pattern=10; full_pattern_years=1944,1945,1946,1952,1956,1957,1960,1967,1969,1970
+1932-1973; timing=same-year wage change; surplus=GOS; changes=42; wage_up=21; wage_up_I_up=16; wage_up_chi_up=15; wage_up_surplus_down=8; full_pattern=5; full_pattern_years=1945,1946,1952,1960,1970
+1974-2024; timing=same-year wage change; surplus=NOS; changes=51; wage_up=25; wage_up_I_up=18; wage_up_chi_up=20; wage_up_surplus_down=12; full_pattern=8; full_pattern_years=1974,1980,1990,1992,1998,2000,2007,2008
+1974-2024; timing=same-year wage change; surplus=GOS; changes=51; wage_up=25; wage_up_I_up=18; wage_up_chi_up=16; wage_up_surplus_down=3; full_pattern=0; full_pattern_years=
+1948-2024; timing=same-year wage change; surplus=NOS; changes=77; wage_up=38; wage_up_I_up=30; wage_up_chi_up=31; wage_up_surplus_down=20; full_pattern=15; full_pattern_years=1952,1956,1957,1960,1967,1969,1970,1974,1980,1990,1992,1998,2000,2007,2008
+1948-2024; timing=same-year wage change; surplus=GOS; changes=77; wage_up=38; wage_up_I_up=30; wage_up_chi_up=27; wage_up_surplus_down=7; full_pattern=3; full_pattern_years=1952,1960,1970
+1933-2024; timing=lagged wage change; surplus=NOS; changes=92; wage_up=45; wage_up_I_up=29; wage_up_chi_up=26; wage_up_surplus_down=22; full_pattern=13; full_pattern_years=1944,1945,1946,1952,1957,1967,1970,1974,1980,1990,1998,2000,2008
+1933-2024; timing=lagged wage change; surplus=GOS; changes=92; wage_up=45; wage_up_I_up=29; wage_up_chi_up=21; wage_up_surplus_down=12; full_pattern=4; full_pattern_years=1945,1946,1952,1970
+
+All same-year matching NOS cases:
+ year    dw_pp    dNOS_pct   dI_pct dchi_NOS_pp       sI
+ 1944 0.605893  -0.6749111 31.23269     5.62411 0.857207
+ 1945 1.048118 -18.2813199 39.84169    16.45237 0.882451
+ 1946 2.497488 -17.1429994 44.77987    29.58277 0.891005
+ 1952 1.543195  -5.5452767  5.18219     6.24448 0.899006
+ 1956 1.267668  -2.4527720 21.82906    13.83172 0.872945
+ 1957 0.342204  -1.3520224  8.71333     7.08087 0.875550
+ 1960 0.993553  -3.7387496  8.80052     8.06161 0.846065
+ 1967 0.838554  -1.6508188  1.35568     1.99774 0.831445
+ 1969 1.399803  -1.6091573 11.48254     9.04220 0.830632
+ 1970 1.168644 -10.5378520  2.46616    11.19240 0.829182
+ 1974 1.014582  -3.3390977 13.13614    14.18053 0.844406
+ 1980 0.481799  -1.4484508  8.23364    10.00400 0.845837
+ 1990 0.401922  -0.0115955  7.84808     6.23954 0.755112
+ 1992 0.724002  -0.3906120  3.11857     2.93999 0.731627
+ 1998 1.357832  -2.4821464  5.96456     6.99718 0.720059
+ 2000 1.233951  -3.7712845  9.26177    12.46325 0.701397
+ 2007 0.564837  -2.0085743  8.52122     7.21091 0.693112
+ 2008 0.210475  -4.2871813  2.77146     5.48070 0.689797
+
+All same-year matching GOS cases:
+ year    dw_pp  dGOS_pct   dI_pct dchi_GOS_pp       sI
+ 1945 1.048118 -13.68712 39.84169    11.34643 0.882451
+ 1946 2.497488  -9.04922 44.77987    17.54361 0.891005
+ 1952 1.543195  -2.19935  5.18219     2.99226 0.899006
+ 1960 0.993553  -1.29342  8.80052     4.11982 0.846065
+ 1970 1.168644  -2.84674  2.46616     2.69298 0.829182
+
+Recent plus historical selected levels (millions current dollars):
+ year     omega     I_P I_total     NOS     GOS   chi_NOS   chi_GOS        sI
+ 1931 0.6638819    3791    4146    4553    9113 0.8326378 0.4159991 0.9143753
+ 1947 0.6444837   15193   16759   22780   32256 0.6669447 0.4710131 0.9065577
+ 1973 0.6439588  104399  123906  125483  203663 0.8319772 0.5126066 0.8425661
+ 1974 0.6541046  118113  139877  121293  212677 0.9737825 0.5553633 0.8444062
+ 1975 0.6334562  119404  142741  141341  249065 0.8447938 0.4794090 0.8365081
+ 1980 0.6546029  249879  295422  223441  422301 1.1183221 0.5917083 0.8458375
+ 2000 0.6527794  758705 1081705  726139 1463591 1.0448482 0.5183859 0.7013973
+ 2007 0.5934798  945133 1363607 1271768 2318987 0.7431646 0.4075629 0.6931125
+ 2008 0.5955846  971327 1408135 1217245 2325995 0.7979716 0.4175963 0.6897968
+ 2009 0.5931148  759072 1177209 1086020 2200646 0.6989485 0.3449314 0.6448065
+ 2019 0.5874420 1274747 2058073 1861862 3526558 0.6846625 0.3614706 0.6193886
+ 2020 0.6048479 1141571 1976194 1912578 3640693 0.5968755 0.3135587 0.5776614
+ 2021 0.5797145 1237284 2171153 2555943 4371397 0.4840812 0.2830409 0.5698742
+ 2024 0.5691288 1658131 2835233 2957761 5232117 0.5606034 0.3169140 0.5848306
+      dw_pp      dI_pct   dNOS_pct
+  2.7743243 -37.0579445 -47.088902
+ -1.8931349  31.9982624  36.890812
+  0.2622496  18.6527555  11.866598
+  1.0145816  13.1361412  -3.339098
+ -2.0648461   1.0930211  16.528571
+  0.4817993   8.2336380  -1.448451
+  1.2339514   9.2617714  -3.771285
+  0.5648368   8.5212189  -2.008574
+  0.2104753   2.7714618  -4.287181
+ -0.2469841 -21.8520642 -10.780492
+  0.2498026  -0.2873078   1.456073
+  1.7405947 -10.4472495   2.723940
+ -2.5133445   8.3843230  33.638628
+  0.3187724   3.4903708   2.780832
+
+Distribution-change groups, descriptive medians:
+wage rises: n=46; median nominal productive investment growth=7.443399; median NOS change=-0.5327615; median chi_NOS pp change=4.428828; median chi_GOS pp change=1.878615
+wage falls: n=47; median nominal productive investment growth=8.90255; median NOS change=15.03369; median chi_NOS pp change=-4.411956; median chi_GOS pp change=-1.421177
+
+Audit tables written outside repository. No estimation, tests, capacity reconstruction, or plotting performed.
+All R audit-integrity checks passed.

@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "sample_count": 3,
+  "variants_per_sample": 3,
+  "samples": [
+    {
+      "paragraph": "S032-P009",
+      "current_text_matches_live_note": true,
+      "words": {
+        "current": 199,
+        "fuller": 229,
+        "light": 171
+      }
+    },
+    {
+      "paragraph": "S032-P010",
+      "current_text_matches_live_note": true,
+      "words": {
+        "current": 165,
+        "fuller": 201,
+        "light": 141
+      }
+    },
+    {
+      "paragraph": "S06-P010",
+      "current_text_matches_live_note": true,
+      "words": {
+        "current": 103,
+        "fuller": 151,
+        "light": 113
+      }
+    }
+  ],
+  "pilot_local_links_checked": 5,
+  "exhibit": "verbatim copy appended to resolve original paragraph anchors",
+  "scope_review": "Parent read all three deliverables and checked \u00a73.2 commitments and conclusion limits; no new sources or installed edits."
+}

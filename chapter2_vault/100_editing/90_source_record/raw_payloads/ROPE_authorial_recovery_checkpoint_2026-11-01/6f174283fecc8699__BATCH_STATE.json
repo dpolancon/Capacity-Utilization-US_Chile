@@ -1,0 +1,35 @@
+{
+  "status": "complete_external_review_package",
+  "completed_tasks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "current_candidate": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\01_CONNECTED_REVIEW.md",
+  "current_candidate_sha256": "ab97fcbeeb517060501129fb38c44e4da338f6dbb60da1d8c36ae87f8618c61c",
+  "author_acceptance": "not_inferred",
+  "promotion_authorized": false,
+  "parent_checkpoint": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\CURRENT_CHECKPOINT.json",
+  "coverage": "37-paragraph partial-paper reading copy; opening inventoried but not assembled",
+  "changed_ids": [
+    "AR-031-05",
+    "AR-041-03",
+    "AR-042-02",
+    "AR-043-01",
+    "AR-043-02",
+    "AR-043-03"
+  ],
+  "section32_protected": true,
+  "source_overlay": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\06_REFERENCE_RECONCILIATION.json",
+  "issue_register": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\09_ISSUE_REGISTER.json",
+  "compression_authorized": false,
+  "latex_authorized": false,
+  "next_prose_pass_authorized": false
+}

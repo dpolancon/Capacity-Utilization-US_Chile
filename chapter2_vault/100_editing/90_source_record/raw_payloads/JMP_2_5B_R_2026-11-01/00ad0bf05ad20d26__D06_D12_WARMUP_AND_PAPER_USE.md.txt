@@ -1,0 +1,75 @@
+# D06 warm-up and D12 sample reconciliation
+
+Read-only audit, 2026-11-01. No estimation, plot regeneration, producer execution, source edit, commit or push.
+
+## Decision supported by the evidence
+
+Keep D06's pre-1947 stock warm-up restriction for the purpose of this audit. Later stages allowed preliminary modeling and carried the NRC initialization concern forward as non-blocking; the inspected records do not explicitly revoke the pre-1947 restriction.
+
+Among 34 stored gross-stock D12 models, 24 use pre-1947 stock observations directly or through differences/lags. Set these aside from main empirical support pending explicit measurement/sample reconciliation. Ten avoid that support: five no-trend candidates and five trend comparators. These are recommendations for the paper's use of existing evidence, not a new authorization or selection of a preferred coefficient.
+
+## What was and was not reconciled upstream
+
+| Stage | Recorded treatment | Implication |
+|---|---|---|
+| D06 | [D06_initialization_warmup_ledger.csv](C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/D06_GPIM_REFREEZE_WITH_GPIM_GUARDED_pKN/csv/D06_initialization_warmup_ledger.csv) and code declare ME construction from 1925, NRC from 1931, analysis from 1947; earlier years are warm-up, not modeled observations | Availability of stock values before 1947 is not permission to estimate with them |
+| D08 | [D08_decision_report.md](C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/D08_SOURCE_OF_TRUTH_REVIEW_WITH_GPIM_REPAIR_REGRESSION_AUDIT/reports/D08_decision_report.md:99) retains1947. ME's 22-year warm-up is called likely adequate; NRC's 16 years relative to L=30 is review-required, non-blocking for subsequent planning | Arithmetic, scale and price checks pass, but those checks do not prove complete representation of inherited structures |
+| D09-R | [D09_R_decision_report.md](C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/D09_R_VISUAL_VALIDATION_REPORT_REPAIR_AND_NRC_SERVICE_LIFE_INTERPRETATION/reports/D09_R_decision_report.md:28) carries NRC service-life/short-warm-up concerns as MEDIUM / REVIEW_REQUIRED | The concern was retained, not resolved |
+| D10 / D11-R | Clean dataset provision and exclusion of total-capital variables permit estimation design; D11-R retains ME/NRC baseline | Boundary authorization does not itself amend the initialization/sample rule |
+| D12-B/C | [D12B_TERMINAL_DECISION.md](C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/D12B_BASELINE_ESTIMATION_DESIGN/D12B_TERMINAL_DECISION.md:32) authorizes controlled preliminary restricted DOLS only; D12C nevertheless records full 1931–2024 samples | A preliminary estimation permission is not explicit adjudication of the pre-1947 physical-stock issue |
+| D12F-R | [D12F_R_TERMINAL_DECISION.md](C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/D12F_R_NO_TREND_RDOLS_ROBUSTNESS_RECONCILIATION/D12F_R_TERMINAL_DECISION.md:12) prefers no-trend preliminary review and reclassifies trend-included results as diagnostic comparators | No final manuscript estimation, elasticity/capacity recovery or utilization reconstruction was authorized |
+
+This reconciles the records as two distinct tests: the D12 sample gate finds the maximal numerically available sample, whereas D06's rule concerns the acceptability of the underlying stock history. A PASS on sample survival does not settle the measurement restriction.
+
+No explicit waiver was located in the inspected D08–D12 decision/design/implementation chain. This is a bounded source review, not a claim that no unprovided authorial decision could exist in the missing 2.5A package.
+
+## Check regressor support, not only effective sample dates
+
+[US_D12F_controlled_rdols_robustness_execution.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_D12F_controlled_rdols_robustness_execution.R:163) constructs current and lead/lag first differences inside the nominal window; lines330–331 pass that window to the fitting routine. The no-trend counterpart does the same at [US_D12F_R_no_trend_rdols_robustness_reconciliation.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_D12F_R_no_trend_rdols_robustness_reconciliation.R:203) and lines374–375.
+
+For these recorded annual contiguous windows, the earliest stock observation required is effective_start minus n_lag minus1. This accounts for the first difference as well as its lag. It equals the recorded complete-case start for all 34 objects in this audit.
+
+For example, both Fordist-core LL11 models have an effective dependent-variable sample starting 1947, but their differenced regressors require stock observations back to 1945. They therefore fail the pre-1947-support screen. The alternative1947–1973 LL00 model starts its effective sample in 1948 and first uses 1947 stocks; it passes this screen.
+
+Removing early rows from a published table or utilization path would not repair coefficients estimated using those observations. A changed estimation sample would require a separately authorized R re-estimation.
+
+## Existing results that can contribute to the paper
+
+The candidates below can inform D1's conditional empirical discussion, after their specification, inference and interpretation receive the required review. Eligibility here is limited to the warm-up/sample and stored-status checks.
+
+| Existing no-trend model suffix | Effective sample | N | Earliest stock used | Recorded DF gate | Recommended role |
+|---|---|---:|---:|---|---|
+| POST_1973_FULL_NO_TREND_LL00 | 1975–2024 | 50 | 1974 | PASS_DF | Core candidate for conditional post-1973 evidence |
+| POST_1973_FULL_NO_TREND_LL11 | 1976–2023 | 48 | 1974 | PASS_DF | Core candidate; assess alongside LL00/LL22 |
+| POST_1973_FULL_NO_TREND_LL22 | 1977–2022 | 46 | 1974 | PASS_DF | Core candidate; assess specification sensitivity |
+| POST_1973_FULL_NO_TREND_LL33 | 1978–2021 | 44 | 1974 | WARN_LOW_DF | Supporting sensitivity only, with warning explicit |
+| PRE_1974_ALT_1947_1973_NO_TREND_LL00 | 1948–1973 | 26 | 1947 | WARN_LOW_DF | Tentative pre-1974 comparison, with the NRC warm-up concern and small-sample limitations explicit |
+
+Full IDs begin RDOLS_ME_NRC_OMEGA_INT_. All are stored under D12F_R_NO_TREND_RDOLS_ROBUSTNESS_RECONCILIATION.
+
+The corresponding five trend-included D12F models also avoid pre-1947 support, but the no-trend reconciliation assigns them a diagnostic role. They can support a transparent sensitivity discussion rather than substitute automatically for the no-trend candidates.
+
+Set aside the 24 remaining models as evidence for a main result under the unchanged warm-up rule: the two D12C full-sample objects and the D12F/D12F-R full-sample, early pre-1974, 1940-start bridge, and 1945-start Fordist-core windows. They remain historical diagnostics and records of the previous design.
+
+No lead/lag choice or coefficient is selected as preferred here. Differences across these windows cannot by themselves establish a causal institutional-period effect.
+
+## What these results cannot yet establish
+
+- A final 1931–2024 gross-stock estimate consistent with the unchanged 1947 restriction.
+- A validated transformation elasticity, capacity law or utilization series. D12 results remain conditional output-equation evidence.
+- Complete physical-stock validation after 1947. The cutoff is an analysis rule, not a proof that missing inherited vintages have vanished; Weibull survival does not impose a terminal service-life cliff.
+- Resolution of the NRC service-life and initialization choices, the missing 2.5A provenance package, or the full R1 empirical correspondence.
+
+The best path using existing results is therefore to examine the three post-1973 no-trend candidates together, retain LL33 as warned sensitivity, and use the 1948–1973 result cautiously as a comparison. A broad Fordist or full-history claim needs further measurement/sample adjudication.
+
+## Reproducibility and preservation
+
+- [R read-only inspection](inspect_existing_warmup_samples.R)
+- [Per-model classification of all 34 objects](model_warmup_roles.csv)
+- [Before fingerprints](source_fingerprints_before.json)
+- [Preservation result](preservation.json)
+- [R stderr](R_inspection_stderr.txt)
+
+The R inspector reads existing RDS sample/run metadata and records the support-year calculation. It does not fit a model, call a producer, recover capacity or make a plot. Python only orchestrates the read-only R process and hashes files. All 654 selected source/artifact files have unchanged before/after SHA-256 fingerprints. The R process completed successfully; stderr contains startup locale warnings.
+
+All new files are audit artifacts outside the empirical and manuscript repositories. Their source files and canonical JMP documentation remain unchanged.

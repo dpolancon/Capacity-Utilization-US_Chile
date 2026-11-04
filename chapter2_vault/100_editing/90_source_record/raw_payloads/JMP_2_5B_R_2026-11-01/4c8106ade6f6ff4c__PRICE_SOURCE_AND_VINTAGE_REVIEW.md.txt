@@ -1,0 +1,33 @@
+# P1 — Independent NFC investment-price evidence
+
+Disposition: **held; independent packages continue**. Reviewed 2026-11-01. No new investment observations or price series were acquired. The phase-one reconstructed prices remain candidates, not independently validated investment deflators.
+
+## Evidence routes and actual outcome
+
+1. Local source inventory: FAAt408 appears in discovery metadata, but no usable staged investment-quantity panel was found. FAAt402 concerns net-stock quantities and cannot fill this gap.
+2. Public official interface and historical-data route: the [BEA fixed-assets page](https://www.bea.gov/itable/fixed-assets), interactive application and [historical archive](https://apps.bea.gov/histdata/) were inspected. The browser tool did not expose downloadable historical table observations from the application. This is an access/retrieval limitation, not evidence that BEA lacks the series. An unverified guessed spreadsheet address is not an established source.
+3. Saved R retrieval of FAAt407 and FAAt408: the initial local attempt had a DNS failure; a network-enabled attempt subsequently reached BEA. Both retained XML envelopes report API error 1, **Invalid API UserId**. Thus the final obstacle is the configured API credential, not a demonstrated continued network failure. The JSON route also lacked a local parser; the saved base-R XML route avoids that dependency. No further unchanged request is warranted.
+
+The raw API error envelopes, request metadata, logs and R scripts are preserved in this run. A nonempty credential setting was insufficient to establish validity. No password or verification code was requested or written to a report. Any later credential setup belongs in the secure local environment, not chat.
+
+## Source and vintage contract
+
+The [official update page](https://www.bea.gov/itable/fixed-assets) records a September 30, 2026 release revising 2021–2025 and a September 26, 2025 release revising 2020–2024. The frozen panel was retrieved on June 11, 2026 and ends in 2024. That date is consistent with the older release window but does not independently identify an archived release file. A current table must not silently become the frozen panel's price companion.
+
+Required pair: NFC equipment and structures investment in FAAt407 and investment quantity indexes in FAAt408, with verified sector hierarchy, asset rows, units, reference year, coverage, release vintage and notes. The frozen NFC selectors are equipment row 38 and structures row 39 beneath the nonfinancial-corporate parent; verify rather than assume unchanged current row numbering.
+
+For a verified pair, an implied investment-price index normalized in year b is
+
+\[
+P^I_{it}/P^I_{ib}=(I^{nom}_{it}/I^{nom}_{ib})/(Q^I_{it}/Q^I_{ib}).
+\]
+
+Real investment in reference-year dollars is \(I^{nom}_{ib}Q^I_{it}/Q^I_{ib}\). These are definitions awaiting valid source observations, not new numerical results. Asset-specific chained quantities require care in aggregation; do not assume chained-dollar additivity across asset types. Current-vintage evidence can support a separately labeled diagnostic if matched internally. It cannot replace frozen-vintage inputs without an explicit reconciliation.
+
+## Reactivation and downstream consequences
+
+Reactivate only when a usable official table export/archive or a securely configured valid API credential supplies new evidence. Use a fresh run folder; retain these error responses. Verify a current pair first, compare its nominal observations against the frozen panel, and identify the release before labeling a frozen-vintage match. A current pair alone does not validate all historical reconstructed prices or the survival parameters.
+
+P3–P4 may reproduce unchanged phase-one candidates and validate arithmetic/sensitivity with disclosed price holds. P2, P5–P7 remain independent. P8 must preserve the unresolved price gate and cannot promote a validated baseline through numerical fit or favorable estimates.
+
+Artifacts: `../codes/acquire_bea_price_evidence.R`, `../codes/acquire_bea_price_evidence_xml.R`, `../raw/BEA_FAAt407_current_API_redacted.xml`, `../raw/BEA_FAAt408_current_API_redacted.xml`, `../output/raw_download_manifest.csv`, and acquisition logs in this directory. File hashes are recorded in `run_artifact_manifest.json` after package completion.

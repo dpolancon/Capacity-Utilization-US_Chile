@@ -1,0 +1,26 @@
+---
+type: vault-home
+updated: 2026-11-03
+current_review_version: "2.0"
+---
+# ROPE research and editing vault
+
+Open **C:\ReposGitHub\ROPE_capacity_utilization** as the Obsidian vault. Its existing .obsidian configuration is preserved. This home page organizes all repository Markdown notes in place; original paths and links are retained. The folder named vault contains navigation and governance notes inside that root vault, not a second nested vault.
+
+- [[vault/01_CURRENT_STATE|Current version and authority]]
+- [[vault/02_ARGUMENT_MAP|Argument and section map]]
+- [[vault/03_PASS_REGISTER|Pass register]]
+- [[vault/04_WORKFLOW|Revision loop and versioning]]
+- [[vault/05_SOURCE_MAP|Evidence and locator records]]
+- [[versions/2.0/manuscript|Read 2.0]]
+- [[renderings/2.0-latex/README|LaTeX 2.0 companion]]
+
+## Complete repository note catalogue
+
+- [[vault/indexes/01_Current_versions|Current versions (9)]]
+- [[vault/indexes/02_Editorial_controls|Editorial controls (12)]]
+- [[vault/indexes/03_Staging_notes|Staging notes (16)]]
+- [[vault/indexes/04_Historical_output_records|Historical output records (112)]]
+- [[vault/indexes/05_Other_notes|Other notes (51)]]
+
+All 200 pre-existing Markdown notes are indexed. New vault notes are governed through the pages above; catalogues are generated from NOTE_CATALOG.json. Historical output records are not a live instruction queue.

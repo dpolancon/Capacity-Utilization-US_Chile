@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "checkpoint": "AR-SYNTAX-REF-PILOT-01",
+  "date": "2026-11-01",
+  "status": "externally_applied_and_semantically_checked; author_review_pending",
+  "scope": "Three alternatives only. No installation into the connected draft, active Markdown notes or LaTeX.",
+  "parent_checkpoint": "AR-CONCLUSION-REF-01",
+  "parent_draft": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\conclusion_and_reference_checkpoint_01\\02_CONNECTED_SECTIONS3_5_REVIEW.md",
+  "parent_draft_sha256": "09d6cc47fa8f32bc5857f29b8f0a26eb80c85f8312f401794d8c6a728658a9fc",
+  "style_reference": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+  "style_reference_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+  "source_register": "W5_CITATION_LEDGER_REFERENCE.json",
+  "verification_boundary": "Editorial comparison against the inherited claim map and locators; no new primary-source verification or whole-draft citation reconciliation.",
+  "provenance": "Current editing agent revised the Astra-derived external draft; no fresh Astra run is claimed.",
+  "records": [
+    {
+      "id": "R01",
+      "paragraph": "AR-031-04",
+      "parent_records": [
+        "R01"
+      ],
+      "before": "The dispute became explicit in their treatment of obsolete equipment. Baran and Sweezy accepted McGraw–Hill's observation that firms retained facilities which newer techniques could improve upon. They challenged the passage from this replacement requirement to effective demand for investment. With demand unchanged, they argued, a monopolist could continue using existing equipment, normally introducing the new technique when replacement became necessary and weighing the prospective gain against other investment opportunities (1968, pp.95–97, especially pp.96–97 n.19). Technical obsolescence therefore did not establish when a firm would spend, or how much expenditure the economy would receive. Their criticism addressed an interpretation they attributed to the survey's authors; that original argument remains mediated here through Baran and Sweezy. What the example makes explicit is the economic decision separating an improvable facility from an investment outlet.",
+      "after": "The dispute became explicit in their treatment of obsolete equipment. Although Baran and Sweezy (1968, pp.95–97, especially pp.96–97 n.19) accepted McGraw–Hill's observation that firms retained facilities which newer techniques could improve upon, they challenged the passage from this replacement requirement to effective demand for investment. With demand unchanged, they argued, a monopolist could continue using existing equipment, normally introducing the new technique when replacement became necessary and weighing the prospective gain against other investment opportunities. Technical obsolescence therefore did not establish when a firm would spend, or how much expenditure the economy would receive. Their criticism addressed an interpretation they attributed to the survey's authors; that original argument remains mediated here through Baran and Sweezy. What the example makes explicit is the economic decision separating an improvable facility from an investment outlet.",
+      "before_sha256": "687a25b8aa3d6cf4771c4478ae8a1fc76d9470fcaff777849c098b8af33dc128",
+      "after_sha256": "6caa85b5a66e563ca3263fa2e64c10a9f0e905d7b26e15ca99f22fd62e2543b9",
+      "before_mode": "Author named in prose; locator appears at the specific monopolist example.",
+      "after_mode_and_reason": "Move the unchanged year, page range and note locator next to Baran and Sweezy. The citation introduces their bounded acceptance/challenge account and the following example; it is not a citation for the entire paragraph.",
+      "syntax_decision": "Join acceptance and disagreement in an Although clause; retain the sustained conditional sentence and the subsequent economic interpretation.",
+      "visible_citations_before": [
+        "(1968, pp.95–97, especially pp.96–97 n.19)"
+      ],
+      "visible_citations_after": [
+        "(1968, pp.95–97, especially pp.96–97 n.19)"
+      ],
+      "visible_locator_decision": "retain_all_exactly",
+      "support": [
+        {
+          "source_id": "baransweezy1968",
+          "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+          "claim_locator": "Printed pp.95–97, especially pp.96–97 n.19",
+          "preserved_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+          "source_limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        }
+      ],
+      "additional_inherited_record": null,
+      "claim_map": [
+        {
+          "claim": "acceptance and challenge; monopolist example",
+          "source_id": "baransweezy1968",
+          "exact_locator": "Printed pp.95–97, especially pp.96–97 n.19",
+          "scope": "narrative citation at the beginning of a bounded account"
+        },
+        {
+          "claim": "investment implication and final connective sentence",
+          "source_id": null,
+          "exact_locator": null,
+          "scope": "article interpretation, not an additional finding attributed to the book"
+        }
+      ],
+      "semantic_checks": [
+        "Acceptance of the reported improvability of equipment and disagreement over effective investment demand remain distinct.",
+        "Unchanged demand, continued use, normal replacement timing and competing investment opportunities all remain explicit.",
+        "Neither timing nor aggregate expenditure follows from technical obsolescence alone.",
+        "The underlying survey-author interpretation remains mediated through Baran and Sweezy.",
+        "The final connective object remains the economic decision between an improvable facility and an investment outlet."
+      ],
+      "voice_assessment": "The concessive sentence makes the relationship between observation and disagreement audible within one sustained sentence. The conditional reasoning and concluding interpretation retain the cadence of the fuller proposal.",
+      "tradeoff": "The locator interrupts the longer concessive sentence earlier than before. This is acceptable while Baran and Sweezy are the historical subjects; do not generalize this placement to every paragraph.",
+      "word_counts_whitespace_descriptive_only": {
+        "before": 131,
+        "after": 132
+      },
+      "status": "external_candidate_semantically_checked_not_installed",
+      "rollback": "Original draft and copied before text are unchanged; do not install this alternative unless subsequently directed."
+    },
+    {
+      "id": "R02",
+      "paragraph": "AR-044-03",
+      "parent_records": [
+        "R02"
+      ],
+      "before": "Revision also changed the past against which current conditions were judged. The new manufacturing rate for the third quarter of 1976 was about seven percentage points above the previously published estimate, while early postwar rates were revised downward (Raddock and Forest 1976, pp.892, 897). The seven-percentage-point difference was a revision of the estimated utilization rate, not a measure of additional physical capacity. The revision altered the comparison between production and estimated capacity, and therefore the historical representation of unused capacity and cyclical peaks. McGraw–Hill inputs and the Board's responsibilities for transformation and publication carried forward, while revised observations and estimation changed the resulting history. The accumulated procedures sustained an ability to reconstruct the series as well as to produce another observation. This was a persistence of institutional work through altered statistical results, with the materials construction retaining its distinct sources and adjustments. Survey information remained inside the reconstructed manufacturing estimates; the operations do not establish its completed displacement or the causes of the Board's particular revision decisions. The revised history nevertheless became available for renewed judgments about the conditions of expansion, including further transformations by its users.",
+      "after": "Revision also changed the past against which current conditions were judged. For the third quarter of 1976, the new manufacturing rate was about seven percentage points above the previously published estimate, while early postwar rates were revised downward (Raddock and Forest 1976, pp.892, 897). That difference of about seven percentage points was a revision of the estimated utilization rate, not a measure of additional physical capacity. By altering the comparison between production and estimated capacity, the revision changed the historical representation of unused capacity and cyclical peaks. McGraw–Hill inputs and the Board's responsibilities for transformation and publication carried forward, while revised observations and estimation changed the resulting history. The accumulated procedures sustained an ability to reconstruct the series as well as to produce another observation. This was a persistence of institutional work through altered statistical results, with the materials construction retaining its distinct sources and adjustments. Survey information remained inside the reconstructed manufacturing estimates; the operations do not establish its completed displacement or the causes of the Board's particular revision decisions. The revised history nevertheless became available for renewed judgments about the conditions of expansion, including further transformations by its users.",
+      "before_sha256": "1c21b65bbbdf3c84cec29039026b1aff9dd874e1b251bcee205767ee86e75488",
+      "after_sha256": "b550aa3fe6af3411fd760f8a7b245e6a49acb61b2ac35c7dae67fb201a025e32",
+      "before_mode": "Institution/event-led prose with parenthetical source and pages.",
+      "after_mode_and_reason": "Retain the parenthetical Raddock and Forest citation immediately after the numerical contrast. Naming these authors as the sentence subject would shift attention away from the historical operation.",
+      "syntax_decision": "Lead the quantitative sentence with its date, make the next sentence refer explicitly to that difference, and use By altering to state what the revision changed. Keep the remaining historical sequence intact.",
+      "visible_citations_before": [
+        "(Raddock and Forest 1976, pp.892, 897)"
+      ],
+      "visible_citations_after": [
+        "(Raddock and Forest 1976, pp.892, 897)"
+      ],
+      "visible_locator_decision": "retain_all_exactly",
+      "support": [
+        {
+          "source_id": "raddockforest1976",
+          "accessed_version": "Original Bulletin article, 14-page extract; signed authors in note on p.892.",
+          "claim_locator": "Printed pp.892, 897",
+          "preserved_source_locators": "Printed pp.892, 894–897; PDF page = printed page −891.",
+          "source_limits": "A source for reconstruction and history, not evidence of McElhattan’s exact input vintage.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        }
+      ],
+      "additional_inherited_record": null,
+      "claim_map": [
+        {
+          "claim": "1976Q3 increase and early postwar downward revision",
+          "source_id": "raddockforest1976",
+          "exact_locator": "Printed pp.892, 897",
+          "scope": "parenthetical citation immediately after the quantitative contrast"
+        },
+        {
+          "claim": "institutional continuity and limits of inference",
+          "source_id": null,
+          "exact_locator": null,
+          "scope": "article synthesis of the surrounding reconstruction; not a newly sourced claim of selection motives"
+        }
+      ],
+      "semantic_checks": [
+        "Third quarter of 1976; about seven percentage points higher; early postwar estimates revised downward.",
+        "The difference is in the estimated utilization rate, not additional physical capacity.",
+        "Revision changes the comparison between production and estimated capacity and its representation of unused capacity and cyclical peaks.",
+        "McGraw–Hill inputs, Board responsibilities, accumulated procedures and the distinct materials construction remain explicit.",
+        "Survey retention is not completed displacement; the operations alone do not identify why the Board made particular revision decisions.",
+        "The last sentence still connects revised history to subsequent judgments and user transformations."
+      ],
+      "voice_assessment": "Temporal placement and a process clause vary the openings without turning the history into short, disconnected propositions. Explicit repetition of revision and capacity protects their referents.",
+      "tradeoff": "The paragraph remains relatively long. That preserves the process and institutional distinctions; further shortening is outside this pass.",
+      "word_counts_whitespace_descriptive_only": {
+        "before": 187,
+        "after": 191
+      },
+      "status": "external_candidate_semantically_checked_not_installed",
+      "rollback": "Original draft and copied before text are unchanged; do not install this alternative unless subsequently directed."
+    },
+    {
+      "id": "R03",
+      "paragraph": "AR-05-04",
+      "parent_records": [
+        "R03",
+        "C04"
+      ],
+      "before": "The crisis strained these relations while statistical work continued through reconstruction. During 1973–1977, the Board changed coverage, revised historical estimates and extended publication; manufacturing retained McGraw–Hill inputs, while materials followed partly different sources and adjustments. Accumulated procedures and responsibilities sustained the ability to revise the representation of productive conditions. The consequences can be followed into analysis: Weisskopf transformed the November 1976 manufacturing estimates for his profitability inquiry (1979, pp.376–377), while McElhattan used Fed manufacturing utilization to judge the room for expansion under a specified inflation criterion (1978, pp.22–25, 27). These were different analytical uses, not evidence of a common release vintage or of a standing policy rule. The inflation sentinel formed one use of a statistical capability also available to critical reconstruction. Institutional continuity therefore involved changed measurements and contested judgments during the crisis, with survey inputs still present in public calculation.",
+      "after": "The crisis strained these relations while statistical work continued through reconstruction. During 1973–1977, the Board changed coverage, revised historical estimates and extended publication; manufacturing retained McGraw–Hill inputs, while materials followed partly different sources and adjustments. Accumulated procedures and responsibilities sustained the ability to revise the representation of productive conditions. The relation between statistical construction and economic judgment also took different forms in analysis. Weisskopf (1979, pp.376–377) transformed the November 1976 manufacturing estimates for his profitability inquiry; in McElhattan's analysis (1978, pp.22–25, 27), Fed manufacturing utilization served to judge the room for expansion under a specified inflation criterion. These were different analytical uses, not evidence of a common release vintage or of a standing policy rule. The inflation sentinel formed one use of a statistical capability also available to critical reconstruction. Institutional continuity therefore involved changed measurements and contested judgments during the crisis, with survey inputs still present in public calculation.",
+      "before_sha256": "dccd83c0c452c72dea9e4b6b9a23dffdfe0bcfe5db24daa98bb1a5f65613970a",
+      "after_sha256": "8a9145963d0f582539c4897abbde2fb6fa1b6f8809bbe0d0eac18baf60aa536c",
+      "before_mode": "Separate named-author citations with pinpoints inside a synthesis paragraph.",
+      "after_mode_and_reason": "Place Weisskopf’s unchanged locator after his name and McElhattan’s unchanged locator after the reference to her analysis. Keep the sources separate, with no terminal group and no claim of common vintage.",
+      "syntax_decision": "Replace the editorial lead-in with an explicit relation between statistical construction and economic judgment. Separate that relation from the examples, then use a semicolon and a change of grammatical subject to distinguish the two inquiries.",
+      "visible_citations_before": [
+        "(1979, pp.376–377)",
+        "(1978, pp.22–25, 27)"
+      ],
+      "visible_citations_after": [
+        "(1979, pp.376–377)",
+        "(1978, pp.22–25, 27)"
+      ],
+      "visible_locator_decision": "retain_all_exactly",
+      "support": [
+        {
+          "source_id": "board2017",
+          "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+          "claim_locator": "Unpaginated paragraphs on 1973–1977 revisions/releases",
+          "preserved_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+          "source_limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "raddockforest1976",
+          "accessed_version": "Original Bulletin article, 14-page extract; signed authors in note on p.892.",
+          "claim_locator": "Printed pp.894–897",
+          "preserved_source_locators": "Printed pp.892, 894–897; PDF page = printed page −891.",
+          "source_limits": "A source for reconstruction and history, not evidence of McElhattan’s exact input vintage.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "weisskopf1979",
+          "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+          "claim_locator": "Printed pp.376–377",
+          "preserved_source_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+          "source_limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "mcelhattan1978",
+          "accessed_version": "Fall 1978 article extract with cover sheet.",
+          "claim_locator": "Printed pp.22–25, 27",
+          "preserved_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+          "source_limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        }
+      ],
+      "additional_inherited_record": {
+        "id": "C04",
+        "paragraph": "AR-05-04",
+        "paragraph_sha256": "dccd83c0c452c72dea9e4b6b9a23dffdfe0bcfe5db24daa98bb1a5f65613970a",
+        "claim_span": "1973–1977 reconstruction and distinct analytical appropriations.",
+        "paragraph_before_future_edit": "The crisis strained these relations while statistical work continued through reconstruction. During 1973–1977, the Board changed coverage, revised historical estimates and extended publication; manufacturing retained McGraw–Hill inputs, while materials followed partly different sources and adjustments. Accumulated procedures and responsibilities sustained the ability to revise the representation of productive conditions. The consequences can be followed into analysis: Weisskopf transformed the November 1976 manufacturing estimates for his profitability inquiry (1979, pp.376–377), while McElhattan used Fed manufacturing utilization to judge the room for expansion under a specified inflation criterion (1978, pp.22–25, 27). These were different analytical uses, not evidence of a common release vintage or of a standing policy rule. The inflation sentinel formed one use of a statistical capability also available to critical reconstruction. Institutional continuity therefore involved changed measurements and contested judgments during the crisis, with survey inputs still present in public calculation.",
+        "current_display_mode": "Weisskopf (1979, pp.376–377) and McElhattan (1978, pp.22–25, 27) separately attached.",
+        "proposed_display_mode": "As drafted; preserve differentiated source responsibility.",
+        "visible_locator_decision": "retain",
+        "support": [
+          {
+            "source_id": "board2017",
+            "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+            "claim_locator": "Unpaginated 1973–1977 chronology",
+            "preserved_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+            "source_limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+            "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+          },
+          {
+            "source_id": "raddockforest1976",
+            "accessed_version": "Original Bulletin article, 14-page extract; signed authors in note on p.892.",
+            "claim_locator": "Printed pp.894–897",
+            "preserved_source_locators": "Printed pp.892, 894–897; PDF page = printed page −891.",
+            "source_limits": "A source for reconstruction and history, not evidence of McElhattan’s exact input vintage.",
+            "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+          },
+          {
+            "source_id": "weisskopf1979",
+            "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+            "claim_locator": "Printed pp.376–377",
+            "preserved_source_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+            "source_limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+            "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+          },
+          {
+            "source_id": "mcelhattan1978",
+            "accessed_version": "Fall 1978 article extract with cover sheet.",
+            "claim_locator": "Printed pp.22–25, 27",
+            "preserved_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+            "source_limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+            "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+          }
+        ],
+        "body_crosswalk": [
+          "AR-044-01–03",
+          "AR-045-02–04"
+        ],
+        "reason": "Reconstruction is synthesized from §4.4; named transformations/criterion retain precise pages. No matched-vintage or policy-rule claim.",
+        "status": "applied_new_conclusion_only",
+        "citation_change_applied_to_inherited_body": false,
+        "rollback": "Restore the paragraph text/hash captured in this record; retain earlier files."
+      },
+      "claim_map": [
+        {
+          "claim": "reconstruction chronology",
+          "source_id": "board2017",
+          "exact_locator": "Unpaginated paragraphs on 1973–1977 revisions/releases",
+          "scope": "inherited body synthesis; exact support in log"
+        },
+        {
+          "claim": "manufacturing/materials distinction",
+          "source_id": "raddockforest1976",
+          "exact_locator": "Printed pp.894–897",
+          "scope": "inherited body synthesis; exact support in log"
+        },
+        {
+          "claim": "November 1976 transformation for profitability inquiry",
+          "source_id": "weisskopf1979",
+          "exact_locator": "Printed pp.376–377",
+          "scope": "narrative citation attached to Weisskopf"
+        },
+        {
+          "claim": "specified inflation criterion using Fed manufacturing utilization",
+          "source_id": "mcelhattan1978",
+          "exact_locator": "Printed pp.22–25, 27",
+          "scope": "citation attached to McElhattan’s analysis"
+        },
+        {
+          "claim": "institutional continuity and differentiated uses",
+          "source_id": null,
+          "exact_locator": null,
+          "scope": "article synthesis; no new common-vintage or policy-adoption finding"
+        }
+      ],
+      "semantic_checks": [
+        "1973–1977 coverage, historical revision and publication; manufacturing survey inputs and partly distinct materials sources.",
+        "Accumulated procedures and responsibilities sustain reconstruction.",
+        "Weisskopf’s November 1976 manufacturing estimates and profitability inquiry remain explicit.",
+        "McElhattan’s Fed manufacturing utilization and specified inflation criterion remain explicit.",
+        "No common release vintage or standing policy rule is inferred.",
+        "The inflation sentinel remains one use alongside critical reconstruction; institutional continuity includes changed measurements and survey inputs."
+      ],
+      "voice_assessment": "The new bridge names the relation being developed rather than announcing where the reader can follow the consequences. Differentiated clauses preserve the comparative reasoning and sustained cadence.",
+      "tradeoff": "The bridge adds words. It does not add a causal link from the crisis to either use, claim that both used the same revision, or turn the conditional criterion into adopted policy.",
+      "word_counts_whitespace_descriptive_only": {
+        "before": 142,
+        "after": 150
+      },
+      "status": "external_candidate_semantically_checked_not_installed",
+      "rollback": "Original draft and copied before text are unchanged; do not install this alternative unless subsequently directed."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-31",
+  "scope": "Baran-Sweezy original verification, bounded structural-mechanism check, linked Obsidian notes and brief revision3",
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "beforeFiles": 485,
+  "afterFiles": 491,
+  "unchangedPreexistingFiles": 476,
+  "changed": [
+    "literature/SOURCE_REGISTRY.md",
+    "literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+    "literature/arguments/SHARED_DATA_AND_DIVERGENT_ECONOMIC_JUDGMENTS.md",
+    "literature/notes/SRC_baran_sweezy_monopoly_capital_targeted_reading.md",
+    "literature/notes/SRC_vidal2015_fordism_targeted_reading.md",
+    "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+    "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+    "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+    "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md"
+  ],
+  "new": [
+    "literature/BaranSweezy1968_MonopolyCapital.pdf",
+    "literature/Weisskopf1979_Marxian_Crisis_Theory.pdf",
+    "literature/arguments/FORDIST_CRISIS_PROFITABILITY_AND_ROUTINES.md",
+    "literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md",
+    "literature/notes/SRC_moos2021_social_reproduction_targeted_reading.md",
+    "literature/notes/SRC_weisskopf1979_profitability_targeted_reading.md"
+  ],
+  "missing": [],
+  "onlyAuthorizedChanges": true,
+  "onlyAuthorizedAdditions": true,
+  "hashChecks": [
+    {
+      "path": "literature/BaranSweezy1968_MonopolyCapital.pdf",
+      "matchesStaged": true,
+      "sha256": "83F51F31556D9669D5A8C9AD059457B2B95FDD2F0DBF38878C35A197E9213279"
+    },
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "matchesStaged": true,
+      "sha256": "5E6B1E38419E6EEE04827AE73E2FB4298DA2A576825700DA6063C248F73A984D"
+    },
+    {
+      "path": "literature/Weisskopf1979_Marxian_Crisis_Theory.pdf",
+      "matchesStaged": true,
+      "sha256": "FDA71366B3421CEE0E4C8D8B937EF546ADC5AFE293DE88848DAAFCA2C61E5283"
+    },
+    {
+      "path": "literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+      "matchesStaged": true,
+      "sha256": "8EB7215E05899A72C66564FD9F3129B3B92816DA527549E92DE84B5722E01334"
+    },
+    {
+      "path": "literature/arguments/FORDIST_CRISIS_PROFITABILITY_AND_ROUTINES.md",
+      "matchesStaged": true,
+      "sha256": "6168453EAF0CCAB802ABBBF2F945705030FCFEEE4EEE62DEB3D2AC2277B34E3C"
+    },
+    {
+      "path": "literature/arguments/SHARED_DATA_AND_DIVERGENT_ECONOMIC_JUDGMENTS.md",
+      "matchesStaged": true,
+      "sha256": "E33CE42878C132A48A0A770CC6F45846B2D75A62D46FA2EF21368196410A76C1"
+    },
+    {
+      "path": "literature/notes/SRC_baran_sweezy_monopoly_capital_targeted_reading.md",
+      "matchesStaged": true,
+      "sha256": "4F4BC26266FD85AD816457928054810AD1109BEEE428B79218310FEF1D1D28C5"
+    },
+    {
+      "path": "literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md",
+      "matchesStaged": true,
+      "sha256": "A73B573FFA425E1FB79B757F63A79681CE8D937F557184F1FDD4E82BBE8AA3AE"
+    },
+    {
+      "path": "literature/notes/SRC_moos2021_social_reproduction_targeted_reading.md",
+      "matchesStaged": true,
+      "sha256": "D90944635B82A4513FE7AF779C12D883C6F1A7DE8A7DE1DE875A2D2170877E18"
+    },
+    {
+      "path": "literature/notes/SRC_vidal2015_fordism_targeted_reading.md",
+      "matchesStaged": true,
+      "sha256": "09A1688ACDEDAEF33A1C657185B358F0D23F94282A0B89918981D18067E5FD6B"
+    },
+    {
+      "path": "literature/notes/SRC_weisskopf1979_profitability_targeted_reading.md",
+      "matchesStaged": true,
+      "sha256": "6F3B49E214B272451B45566CEC860F7FE07D963E7E8121CEA004E22423956E13"
+    },
+    {
+      "path": "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "matchesStaged": true,
+      "sha256": "4C2BEDCBD244689B581F44B09BD59CE3A7DA76E4CA67F489AD092A7ACCD2517B"
+    },
+    {
+      "path": "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "matchesStaged": true,
+      "sha256": "F8290FE52825AF72590C9D78F0B1FC7A3B93E43822B6597068684322DF8710AB"
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "matchesStaged": true,
+      "sha256": "E9A795E39458532896EAC0AE99C4FD3FA448AFB578E7B8784E78D80436AF70CF"
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+      "matchesStaged": true,
+      "sha256": "062049490AD58F3CF9275161BFB0015A9CACF05EE5356ADF20F569ACD90CF652"
+    }
+  ],
+  "historicalBodyChecks": [
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "originalBodyUnchanged": true
+    },
+    {
+      "path": "literature/notes/SRC_baran_sweezy_monopoly_capital_targeted_reading.md",
+      "originalBodyUnchanged": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "originalBodyUnchanged": true
+    }
+  ],
+  "git": {
+    "headUnchanged": true,
+    "branchUnchanged": true,
+    "indexUnchanged": true,
+    "stagedUnchanged": true,
+    "noPreexistingStatusRemoved": true,
+    "onlyExpectedUntrackedAdded": true,
+    "beforeStatusCount": 476,
+    "afterStatusCount": 482
+  },
+  "wikiLinksChecked": 131,
+  "brokenLinks": [],
+  "briefCopiesMatch": true,
+  "briefSha256": "062049490AD58F3CF9275161BFB0015A9CACF05EE5356ADF20F569ACD90CF652",
+  "oldBriefChecks": [
+    {
+      "version": "execution_01",
+      "unchanged": true
+    },
+    {
+      "version": "execution_02",
+      "unchanged": true
+    }
+  ],
+  "sourceChecks": {
+    "Q1": "Core original passages directly verified; English scan recovered, same intake hash; not a full-book rereading",
+    "Q2": "Bounded source-level check completed: Weisskopf distinguishes cyclical offensive and longer-run defensive relative-price/distribution mechanisms; Moos narrows the temporary-fix/collapse bridge",
+    "weisskopfScope": "Targeted original scan reading, with central findings visually checked; no replication",
+    "moosAccess": "Publisher and author-uploaded PDF requests HTTP403; targeted author-uploaded published-text transcription read; no visual figure/table verification",
+    "remaining": "Origins of relative-price deterioration; later data-vintage comparison Q3; institutional use Q4; detailed continuity Q5; conditional DRI connector"
+  },
+  "protected": {
+    "manuscriptUnchanged": true,
+    "acceptedSection32Unchanged": true,
+    "PerryM01Preserved": true,
+    "bibliographyUnchanged": true,
+    "editorialControlsUnchanged": true,
+    "obsidianSettingsUnchanged": true,
+    "gitIndexUnchanged": true,
+    "gateA": "Unchanged, unpassed",
+    "manuscriptEdits": "On hold"
+  },
+  "passed": true
+}

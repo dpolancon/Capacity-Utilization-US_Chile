@@ -1,0 +1,38 @@
+{
+  "status": "REVIEW",
+  "summary": {
+    "total_flags": 2,
+    "flag_counts": {
+      "contrast_template_repetition": 1,
+      "sentence_start_repetition": 1
+    },
+    "protected_terms_identified": 7
+  },
+  "flags": [
+    {
+      "family": "contrast_template_repetition",
+      "severity": "REVIEW",
+      "line": 60,
+      "matched_text": "rather than a completed national system (pp.15\u201322). Aggregation introduced further problems: constrained adjustment of sectoral estimates through input\u2013output relations differed from the sequential expansion procedure he credited to A. Manne,; rather than directly estimating a minimum of average cost (Klein 1973,",
+      "pattern_label": "contrast_formula_cluster",
+      "message": "Multiple contrast formulas (2 found in paragraph). Convert secondary contrasts into direct declarative assertions."
+    },
+    {
+      "family": "sentence_start_repetition",
+      "severity": "REVIEW",
+      "line": 1,
+      "matched_text": "'The' repeated 3 times",
+      "pattern_label": "mechanical_sentence_openings",
+      "message": "3 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+    }
+  ],
+  "protected_terms": [
+    "capacity utilization",
+    "effective demand",
+    "implied capacity",
+    "input\u2013output",
+    "normal utilization",
+    "overhead labour",
+    "surplus absorption"
+  ]
+}

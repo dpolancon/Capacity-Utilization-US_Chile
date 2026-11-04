@@ -1,0 +1,54 @@
+# JMP integrated intellectual audit — executive assessment and decision contract
+
+Diego Polanco · Diagnostic bundle · 30 October 2026
+
+**Assessment: preserve the integrated US–Chile research architecture; undertake technical adjudication before editorial compression.** The strongest prospective contribution connects distribution, capital composition, and external constraints to the accumulation–capacity relationship through three models, historical capital construction, and three empirical applications. The present manuscript does not yet establish a consistent mathematical and empirical chain supporting its strongest capacity and utilization claims. This is a repairable research agenda in principle, but the survival of the numerical findings after correction is unverified.
+
+The extraction is committed and intact: HEAD `6e382857f8cb7725dec0b6cdcdf6a06cebb5aca2`, branch `feat/jmp-extraction`; 75 substantive files/assets match the historical Chapter 2 baseline at the Git-blob level and the current Chapter 2 files bytewise. The existing standalone PDF has 101 pages. Neither this verification nor successful compilation establishes empirical reproduction.
+
+## Most consequential findings
+
+| Finding | Evidence status | Practical consequence |
+|---|---|---|
+| Preferred saved US model designs use **current-cost net stocks**, while the paper describes gross real GPIM stocks | **VERIFIED:** processed/source-variable matches and exact saved design-matrix comparisons; printed coefficients agree | The current results do not estimate the measurement object claimed. Corrected-data effects remain unknown. |
+| Chile's alleged structures input equals upstream **net ME+NRC**; recovery adds ME again | **VERIFIED:** all 68 years match upstream NR Kn within numerical precision; assembly/recovery code confirms mapping | Composition is machinery/total nonresidential capital; the recovery aggregate counts machinery twice. This requires substantive empirical correction, not a label edit. |
+| The formal capacity bridge contains objective-sign, integration, aggregation, and domain defects | **VERIFIED** from displayed equations and counterexamples | Agreeing first-order conditions do not resolve A089–A090/R01; a weighted theta index is not automatically the claimed aggregate derivative. |
+| Reported coefficients, observed states, and capacity constructions differ across tables, prose and saved scripts | **VERIFIED:** A's .65/.58 conflict; B's wage-state mismatch; Chile's parsimonious/full vector mismatch; three different capacity rules | No single reconciled coefficient→theta→capacity→utilization chain currently supports the headline paths. |
+| Statistical assumptions, simulation design and significance exports are not consistently matched | **VERIFIED** implementation/reporting discrepancies; replacement inference **UNVERIFIED** | Reconcile actual polynomial drivers, break/threshold selection and critical-value provenance before relying on stars or universal theta<1 claims. |
+| Theta<1 does not itself establish persistent excess capacity or identify latent capacity | **VERIFIED** logical non-implication; stronger mechanisms require further evidence | Bound the claim or supply the additional investment/realization and capacity-identification restrictions. |
+
+Exact paths, numerical comparisons, limitations and supporting equations are in the linked technical reports below. Artifact identity is distinguished from historical execution provenance; no estimate was rerun. The diagnoses concern research objects and their documentation, not motives.
+
+## Contribution and competitiveness
+
+**SUPPORTED strengths:** the question is consequential for heterodox macroeconomics and comparative political economy; the three-model progression is analytically useful; the capital-construction work is substantial; the empirical applications are distinguishable; and the center–periphery comparison has a shared mechanism with meaningful asymmetry. None of these strengths requires dropping Chile, suppressing data work, or converting the paper into a generic production-function study.
+
+**SUPPORTED risk assessment:** the principal seminar vulnerabilities are currently substantive: what capacity means and how it is identified; which stocks entered estimation; why an output interaction measures technique choice; and which coefficients generated the displayed paths. More concise prose alone cannot answer them. Both independent ARS methodology-focus reviews score methodology **block** and writing/structure **warn**. Their contract supports major revision; it is not an actual journal decision or a hiring prediction.
+
+**HYPOTHESIS — recommended direction:** organize the JMP around a conditional accumulation–capacity investigation, with an explicit hierarchy from mechanism to measurement, estimation, reconstruction and comparison. Preserve the stronger structural ambition where its missing links can be supplied. Treat data novelty as a bounded reconstruction/assembly contribution now; upgrade to two original datasets or a harmonized comparative dataset only after actual-use and comparability evidence supports it. Do not count IM-OLS as an invented estimator.
+
+## Decision summary required by the launcher
+
+1. **Findings that can be accepted without further substantive investigation.** The extraction and annotation provenance checks; all 39 advisor records and the superseded split status; the displayed algebraic inconsistencies and non-implications; the saved-input and coefficient mismatches; the different saved capacity rules; and the identified export inconsistencies. These establish problems, not the magnitude of corrected results. Accepting them need not await a new regression.
+2. **Problems requiring technical verification.** Correct measurement objects and their full source lineage; feasible model domains and corrected derivations; the capacity estimand and identification restrictions; FWL coefficient restoration; actual stochastic-driver/CMPR admissibility; break/threshold/weight selection and inference; uncertainty propagation; source/figure execution manifests; and the stability of findings under authorized corrections. No replacement estimates or p-values are supplied here.
+3. **Recommendations requiring authorial judgment.** Whether theta is a structural derivative or a conditional diagnostic index; whether persistence is a central demonstrated proposition; which intended data object governs the empirical repair; how much organizational mechanism/exact nesting is necessary; final contribution emphasis and title; and the proposed standalone architecture. Neither a reviewer profile nor an editorial rule can make these choices for Diego.
+4. **Dissertation-specific recommendations that do not govern the JMP.** The obsolete country split/Chile-only remedy in E05/E06, earlier suggestions to select another chapter for the market, and automatic placement of indispensable theory in Chapter 1. The underlying concerns about clarity, persistence and parsimony still transfer where substantively justified. Two-country retention, comparative architecture, and Chapter 2's JMP selection are already ratified.
+5. **Work deferred to later editorial stages.** Manuscript restructuring, equation repair, data replacement, re-estimation, figure regeneration, passage rewriting, authorial pilot validation and job-talk preparation. Optional extensions to a complete crisis model, additional countries/estimators, or a standalone data paper are not prerequisites unless chosen claims require them. No implementation begins automatically.
+
+## Bundle navigation: all requested components A–J
+
+| Component | Deliverable |
+|---|---|
+| A. Executive assessment and final decision contract | This document |
+| Preflight and evidence boundaries | [01 — Preflight and Evidence](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/01_Preflight_and_Evidence.md) |
+| B. Contribution architecture; D. Three-model audit | [02 — Contribution and Model Audit](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/02_Contribution_and_Model_Audit.md) |
+| C. Every A076–A107 and E03–E09 | [03 — Advisor Reconciliation](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/03_Advisor_Reconciliation.md), [CSV](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/03_Advisor_Reconciliation.csv), [JSON](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/03_Advisor_Reconciliation.json) |
+| E. Dataset contribution; F. Econometric applications | [04 — Data and Econometric Audit](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/04_Data_and_Econometric_Audit.md) |
+| G. Proposed structure; H. Prioritized queue | [05 — Architecture and Revision Queue](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/05_Architecture_and_Revision_Queue.md) |
+| I. Verified ARS capability map; J. Authorial integrity | [06 — ARS and Authorial Integrity](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/06_ARS_and_Authorial_Integrity.md) |
+| Independent supporting review | [Editorial/formal review](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/reviews/editor_review.md), [methodology review](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/reviews/methodology_review.md) |
+| Machine-readable empirical evidence | [Saved-artifact comparisons](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/evidence/methodology_evidence.json), [coordinator corroboration](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/evidence/coordinator_corroboration.json), [final integrity check](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/evidence/final_integrity.json) |
+
+The advisor matrix separates original wording, package interpretation, post-meeting agreements and this audit's recommendations; no required comment is omitted. The authorial protocol separates semantic **SAFE / REPAIR / BLOCK** from distance **CLOSE / DISTANT / DEGENERATED / UNCERTAIN**. It requires independent verification of later bounded edits and preserves already adequate prose.
+
+**Stopping boundary:** this bundle completes the diagnostic/design phase. Manuscript, equations, datasets, reported results, ARS and authorial documents remain unchanged; no commit, merge, push, estimation or manuscript revision was initiated.

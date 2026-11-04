@@ -1,0 +1,375 @@
+{
+  "status": "VERIFIED_SAVED_ARTIFACT_COMPARISON",
+  "operation": "CSV comparison and readRDS only; no estimates rerun",
+  "input_paths": {
+    "chile_panel": "C:/ReposGitHub/Capacity-Utilization-US_Chile/data/staged/ch2_panel_chile_with_prices.csv",
+    "chile_upstream": "C:/ReposGitHub/K-Stock-Harmonization/outputs/HARMONIZED_BCCH_2003CLP_v1/harmonized_series_2003CLP_1900_2024.csv",
+    "us_panel": "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/gpim_specB_components_long.csv",
+    "us_s20": "C:/ReposGitHub/Capacity-Utilization-US_Chile/data/processed/us_s20/us_s20_capital_distribution_frontier_panel.csv",
+    "us_s10": "C:/ReposGitHub/Capacity-Utilization-US_Chile/data/processed/us_s10/us_s10_source_panel_long.csv",
+    "us_a": "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S50_SECTION31_IMOLS/rds/s50_fitted_models.rds",
+    "us_b": "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S61_SECTION32_IMOLS/rds/s61_fitted_models.rds",
+    "chile_recovery": "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/chile_capacity_utilization_series.csv",
+    "us_b_recovery": "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S60_CAPACITY_RECOVERY/csv/us_mu_m244b.csv"
+  },
+  "input_md5": {
+    "C:/ReposGitHub/Capacity-Utilization-US_Chile/data/staged/ch2_panel_chile_with_prices.csv": "2259f15a1759f77a971bba041eef5aa3",
+    "C:/ReposGitHub/K-Stock-Harmonization/outputs/HARMONIZED_BCCH_2003CLP_v1/harmonized_series_2003CLP_1900_2024.csv": "53ae03ba555e5d2b73e01403e8304d38",
+    "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/gpim_specB_components_long.csv": "d02d6356ad5b0f4ef381a0858e617ba0",
+    "C:/ReposGitHub/Capacity-Utilization-US_Chile/data/processed/us_s20/us_s20_capital_distribution_frontier_panel.csv": "348c28048681b2075b34cab88715b1a0",
+    "C:/ReposGitHub/Capacity-Utilization-US_Chile/data/processed/us_s10/us_s10_source_panel_long.csv": "93ff07349eb7ab3f46de3a04defe3b08",
+    "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S50_SECTION31_IMOLS/rds/s50_fitted_models.rds": "90d2edc5b8102809784bf9490a0d4867",
+    "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S61_SECTION32_IMOLS/rds/s61_fitted_models.rds": "4fb458ba2e887e09cb8d4ecce5dfb2ce",
+    "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/chile_capacity_utilization_series.csv": "cbd8a81a0f34f449b4905a7a1e7f5fd3",
+    "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S60_CAPACITY_RECOVERY/csv/us_mu_m244b.csv": "2a38ca7e2b1f5de887e51c22e204fb2b"
+  },
+  "chile": {
+    "comparisons": [
+      {
+        "asset": "ME",
+        "n": 68,
+        "max_relative_difference": {
+          "staged_K_ME_vs_Kg": 1.158534996538241,
+          "staged_K_ME_vs_Kn": 2.693200574219429E-16,
+          "staged_K_NR_vs_Kg": 0.5843011172304505,
+          "staged_K_NR_vs_Kn": 0.7595134951909983
+        }
+      },
+      {
+        "asset": "NRC",
+        "n": 68,
+        "max_relative_difference": {
+          "staged_K_ME_vs_Kg": 4.140843903484731,
+          "staged_K_ME_vs_Kn": 2.158237489435077,
+          "staged_K_NR_vs_Kg": 0.3996914512913133,
+          "staged_K_NR_vs_Kn": 0.5629161459922374
+        }
+      },
+      {
+        "asset": "NR",
+        "n": 68,
+        "max_relative_difference": {
+          "staged_K_ME_vs_Kg": 5.869418582133349,
+          "staged_K_ME_vs_Kn": 3.158237489435077,
+          "staged_K_NR_vs_Kg": 0.8153827499493608,
+          "staged_K_NR_vs_Kn": 3.108941722852889E-16
+        }
+      }
+    ],
+    "staged_examples": [
+      {
+        "year": 1943,
+        "K_ME": 6093246.01308522,
+        "K_NR": 23650312.31750648
+      },
+      {
+        "year": 1994,
+        "K_ME": 47521010.81383643,
+        "K_NR": 139694762.6942484
+      },
+      {
+        "year": 1995,
+        "K_ME": 56526567.2212095,
+        "K_NR": 152548697.6940451
+      },
+      {
+        "year": 2010,
+        "K_ME": 261690399.4002329,
+        "K_NR": 464883448.9175261
+      }
+    ],
+    "upstream_examples": [
+      {
+        "year": 1943,
+        "asset": "ME",
+        "Kg": 10532630.76899576,
+        "Kn": 6093246.01308522
+      },
+      {
+        "year": 1994,
+        "asset": "ME",
+        "Kg": 82143615.9965848,
+        "Kn": 47521010.81383643
+      },
+      {
+        "year": 1995,
+        "asset": "ME",
+        "Kg": 96040210.34216161,
+        "Kn": 56526567.2212095
+      },
+      {
+        "year": 2010,
+        "asset": "ME",
+        "Kg": 564867885.3634727,
+        "Kn": 261690399.4002329
+      },
+      {
+        "year": 1943,
+        "asset": "NRC",
+        "Kg": 28578641.59237308,
+        "Kn": 17557066.30442126
+      },
+      {
+        "year": 1994,
+        "asset": "NRC",
+        "Kg": 150036490.9228183,
+        "Kn": 92173751.88041203
+      },
+      {
+        "year": 1995,
+        "asset": "NRC",
+        "Kg": 154456877.7428384,
+        "Kn": 96022130.47283559
+      },
+      {
+        "year": 2010,
+        "asset": "NRC",
+        "Kg": 279073508.5383689,
+        "Kn": 203193049.5172931
+      },
+      {
+        "year": 1943,
+        "asset": "NR",
+        "Kg": 39111272.36136883,
+        "Kn": 23650312.31750648
+      },
+      {
+        "year": 1994,
+        "asset": "NR",
+        "Kg": 232180106.9194031,
+        "Kn": 139694762.6942484
+      },
+      {
+        "year": 1995,
+        "asset": "NR",
+        "Kg": 250497088.085,
+        "Kn": 152548697.6940451
+      },
+      {
+        "year": 2010,
+        "asset": "NR",
+        "Kg": 843941393.9018416,
+        "Kn": 464883448.9175261
+      }
+    ],
+    "saved_recovery_examples": [
+      {
+        "year": 1943,
+        "omega_gross_lag": 0.5675648436860874,
+        "Z_t": -0.8748609224472226,
+        "D_gamma": 1,
+        "theta_t_agg": 0.8073946415961925,
+        "mu_t": 0.7594882471481998
+      },
+      {
+        "year": 1960,
+        "omega_gross_lag": 0.5750776192763191,
+        "Z_t": -0.5316850130670638,
+        "D_gamma": 1,
+        "theta_t_agg": 0.826284827586252,
+        "mu_t": 0.8693907460558963
+      },
+      {
+        "year": 1973,
+        "omega_gross_lag": 0.6903477385078481,
+        "Z_t": -0.8978515390318386,
+        "D_gamma": 1,
+        "theta_t_agg": 0.8269342263068475,
+        "mu_t": 0.8946457972289811
+      },
+      {
+        "year": 1981,
+        "omega_gross_lag": 0.4640163206762214,
+        "Z_t": 0.2565265091807206,
+        "D_gamma": 1,
+        "theta_t_agg": 0.8329817548924423,
+        "mu_t": 1
+      },
+      {
+        "year": 1982,
+        "omega_gross_lag": 0.5415162292349118,
+        "Z_t": -0.149863117416641,
+        "D_gamma": 1,
+        "theta_t_agg": 0.832714765053707,
+        "mu_t": 0.8512978352664483
+      },
+      {
+        "year": 1985,
+        "omega_gross_lag": 0.5647610479727213,
+        "Z_t": 0.7508388374218085,
+        "D_gamma": 0,
+        "theta_t_agg": 0.795792182179087,
+        "mu_t": 0.8633972717373862
+      },
+      {
+        "year": 1990,
+        "omega_gross_lag": 0.4162439907912032,
+        "Z_t": 1.429879099196816,
+        "D_gamma": 0,
+        "theta_t_agg": 0.7608420785469396,
+        "mu_t": 1.025364027735153
+      },
+      {
+        "year": 1997,
+        "omega_gross_lag": 0.4024880657943085,
+        "Z_t": 1.426074116919031,
+        "D_gamma": 0,
+        "theta_t_agg": 0.773423955272668,
+        "mu_t": 1.11312712076419
+      },
+      {
+        "year": 2005,
+        "omega_gross_lag": 0.401823594993902,
+        "Z_t": 0.4301623727439993,
+        "D_gamma": 0,
+        "theta_t_agg": 0.7803064497830342,
+        "mu_t": 0.9539750219920435
+      },
+      {
+        "year": 2006,
+        "omega_gross_lag": 0.3887470001595428,
+        "Z_t": 0.1911065347293751,
+        "D_gamma": 1,
+        "theta_t_agg": 0.8771902725748715,
+        "mu_t": 0.9081377448125064
+      },
+      {
+        "year": 2010,
+        "omega_gross_lag": 0.3918599767086992,
+        "Z_t": 0.2170835245435961,
+        "D_gamma": 1,
+        "theta_t_agg": 0.8906760202217384,
+        "mu_t": 0.7356610108876513
+      }
+    ],
+    "saved_regime_counts": {
+      "0": 21,
+      "1": 47
+    }
+  },
+  "us": {
+    "n_common_S20": 101,
+    "K_ME_max_absolute_difference": 0,
+    "K_NRC_max_absolute_difference": 0,
+    "source_metadata": [
+      {
+        "variable_id": "NFC__ME__net_stock_current_cost",
+        "bea_table": "FAAt401",
+        "bea_line": 38,
+        "series_code": "k1nnofi2eq00",
+        "sector_boundary": "NFC",
+        "unit": "Millions of current dollars",
+        "price_basis": "current_cost",
+        "stock_flow_type": "net_stock",
+        "source_observation_file": "C:/ReposGitHub/US-BEA-Income-FixedAssets-Dataset/data/raw/provider/2026-06-09/FixedAssets_FAAt401.csv"
+      },
+      {
+        "variable_id": "NFC__NRC__net_stock_current_cost",
+        "bea_table": "FAAt401",
+        "bea_line": 39,
+        "series_code": "k1nnofi2st00",
+        "sector_boundary": "NFC",
+        "unit": "Millions of current dollars",
+        "price_basis": "current_cost",
+        "stock_flow_type": "net_stock",
+        "source_observation_file": "C:/ReposGitHub/US-BEA-Income-FixedAssets-Dataset/data/raw/provider/2026-06-09/FixedAssets_FAAt401.csv"
+      }
+    ],
+    "A": {
+      "model_id": "M2.11b",
+      "n": 94,
+      "years": [
+        1931,
+        2024
+      ],
+      "breaks": "1944, 1967, 1982, 2010",
+      "coefficients": {
+        "const": 5.508149064661871,
+        "D1944": 0.24450493169798,
+        "D1967": -0.02766710665320447,
+        "D1982": -0.201400677143448,
+        "D2010": -0.101305973488389,
+        "k_cap": 0.6458809174192566,
+        "k_x_omega": -0.3013708419847547
+      },
+      "max_design_difference": 4.973799150320701E-14
+    },
+    "B": {
+      "model_id": "M2.44b",
+      "n": 94,
+      "years": [
+        1931,
+        2024
+      ],
+      "breaks": "1944, 1977, 2001",
+      "coefficients": {
+        "const": 12.778914773436,
+        "D1944": 0.1389721043071251,
+        "D1977": -0.1774745325927726,
+        "D2001": 0.1071851192208892,
+        "k_NRC": 0.5983132428390463,
+        "kappa": 0.3866113341314008,
+        "inter_w": -7.926425751929622,
+        "inter_p": 1.408689081510996
+      },
+      "max_NRC_design_difference": 7.638334409421077E-14,
+      "max_kappa_design_difference": 1.20792265079217E-13,
+      "saved_mu_examples": [
+        {
+          "year": 1944,
+          "mu_t": 112.052016986088
+        },
+        {
+          "year": 1973,
+          "mu_t": 100
+        },
+        {
+          "year": 1975,
+          "mu_t": 88.750317817801
+        },
+        {
+          "year": 1982,
+          "mu_t": 81.481001790288
+        },
+        {
+          "year": 2024,
+          "mu_t": 72.3278978448331
+        }
+      ]
+    }
+  },
+  "figure_sha256": [
+    {
+      "file": "fig_us_specA_dual_theta_mu.png",
+      "jmp_path": "C:\\ReposGitHub\\phd-dissertation\\jobmkt_paper\\figures\\fig_us_specA_dual_theta_mu.png",
+      "source_path": "C:\\ReposGitHub\\Capacity-Utilization-US_Chile\\chapter2_paper\\Chapter2_3.0\\figures\\fig_us_specA_dual_theta_mu.png",
+      "jmp_sha256": "ED94269333BEDB158216D2953A7442D6254D57B2E67A094106D51B43C0B31013",
+      "source_sha256": "ED94269333BEDB158216D2953A7442D6254D57B2E67A094106D51B43C0B31013",
+      "equal": true
+    },
+    {
+      "file": "fig_us_specB_aggregate_elasticity.png",
+      "jmp_path": "C:\\ReposGitHub\\phd-dissertation\\jobmkt_paper\\figures\\fig_us_specB_aggregate_elasticity.png",
+      "source_path": "C:\\ReposGitHub\\Capacity-Utilization-US_Chile\\chapter2_paper\\Chapter2_3.0\\figures\\fig_us_specB_aggregate_elasticity.png",
+      "jmp_sha256": "B3B90204E2383ED0A6B4716A53948E09F96572A75E34B742D0406AD994441F5D",
+      "source_sha256": "B3B90204E2383ED0A6B4716A53948E09F96572A75E34B742D0406AD994441F5D",
+      "equal": true
+    },
+    {
+      "file": "fig_us_specB_dual_theta_mu.png",
+      "jmp_path": "C:\\ReposGitHub\\phd-dissertation\\jobmkt_paper\\figures\\fig_us_specB_dual_theta_mu.png",
+      "source_path": "C:\\ReposGitHub\\Capacity-Utilization-US_Chile\\chapter2_paper\\Chapter2_3.0\\figures\\fig_us_specB_dual_theta_mu.png",
+      "jmp_sha256": "0D2FBF5FD0D766459DA772B5D0C1B70E48B250E478FA97DE264034FCCFEDB46D",
+      "source_sha256": "0D2FBF5FD0D766459DA772B5D0C1B70E48B250E478FA97DE264034FCCFEDB46D",
+      "equal": true
+    },
+    {
+      "file": "fig_cl_results_dual_theta_mu.png",
+      "jmp_path": "C:\\ReposGitHub\\phd-dissertation\\jobmkt_paper\\figures\\fig_cl_results_dual_theta_mu.png",
+      "source_path": "C:\\ReposGitHub\\Capacity-Utilization-US_Chile\\chapter2_paper\\Chapter2_3.0\\figures\\fig_cl_results_dual_theta_mu.png",
+      "jmp_sha256": "1C183134B79FE6CD328303104BA6356C313B45DB029CFA0B7AA2F4F9A550D7BF",
+      "source_sha256": "1C183134B79FE6CD328303104BA6356C313B45DB029CFA0B7AA2F4F9A550D7BF",
+      "equal": true
+    }
+  ]
+}

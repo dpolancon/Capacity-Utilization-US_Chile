@@ -1,0 +1,7 @@
+"item","status","consequence"
+"NFC sector selectors","CORRECTED_IN_ISOLATED_REPAIR","Use NFC parent sector and rows 38/39"
+"physical gross-survival kernel","MATHEMATICAL_VALIDATION_ONLY","Do not interpret L as terminal retirement age"
+"independent NFC investment-price series","MISSING_FROM_FROZEN_STAGED_INPUTS","Do not promote guardian series as independently validated investment deflator"
+"empirical validation of mean lives and shapes","MAINTAINED_PARAMETERS_WITH_SENSITIVITY","No parameter values chosen to fit results"
+"guardian anchor identity","IDENTITY_BY_CONSTRUCTION_NOT_INDEPENDENT_VALIDATION","Do not use exact anchor match as price proof"
+"model CFC comparison","DIAGNOSTIC_NOT_FITTED","Compare separate CFC source without choosing parameters by fit"

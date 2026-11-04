@@ -1,0 +1,31 @@
+{
+  "status": "VERIFIED_REUSE",
+  "checked_phase_one_artifacts": 29,
+  "checked_scientific_inputs": 5,
+  "changed_files": [],
+  "reconstruction_skipped": true,
+  "reason": "Same scientific inputs, producer code, candidate definitions and preserved output hashes; no new price evidence",
+  "scenario_count": 11,
+  "new_scenarios": 0,
+  "price_gate": "HELD",
+  "code_and_definition_hashes": [
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\JMP_2_5B_R_2026-11-01\\measurement_repair\\us_nfc_source_price_survival_2026-11-01\\codes\\repair_nfc_measurement.R",
+      "role": "immutable_phase_one_artifact",
+      "sha256": "268fb46ff87cf7a12987bcf1fbdd0d9b4c381400ab674470e0a98fa97d5ce3bf",
+      "baseline_match": "True"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\JMP_2_5B_R_2026-11-01\\measurement_repair\\us_nfc_source_price_survival_2026-11-01\\codes\\validate_measurement_assumptions.R",
+      "role": "immutable_phase_one_artifact",
+      "sha256": "9e00241fe8029b5a0ea4648d65ec93313741fdbdeedffd001bf4426a62717be6",
+      "baseline_match": "True"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\JMP_2_5B_R_2026-11-01\\measurement_repair\\us_nfc_source_price_survival_2026-11-01\\output\\candidate_definitions.csv",
+      "role": "immutable_phase_one_artifact",
+      "sha256": "32f7a90877ffb97f06e02055ffbc01f53d6d2af7cdad74ddf00c7e1c804229b6",
+      "baseline_match": "True"
+    }
+  ]
+}

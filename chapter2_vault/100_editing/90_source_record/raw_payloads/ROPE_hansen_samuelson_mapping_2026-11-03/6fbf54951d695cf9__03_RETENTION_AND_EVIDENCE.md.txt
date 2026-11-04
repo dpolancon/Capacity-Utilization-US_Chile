@@ -1,0 +1,47 @@
+# Retention and evidence ledger
+
+“Retain” identifies compatibility for a future external reconstruction; it does not apply an edit. “Hold” means the present retained record does not establish the full older claim. It does not mean the claim is false. Source findings are inherited, not newly authenticated.
+
+## A. AK expression and narrative movement
+
+| AK passage | Disposition | Reason and limit |
+|---|---|---|
+| Line 106, “Alvin Hansen stepped in to fill this gap in American economic reasoning.” | Retain the actor-led entry function; hold the sentence as a literal transplant | Current §2 supplies a problem but does not document Hansen filling a specific gap exposed by Brookings or Commons. The demonstrative needs a historically defensible object. |
+| Line 110, “This intellectual shift coincided with a move into policy and institution-building.” | Retain relational movement; conditional literal reuse | Requires a documented preceding shift and temporal relation. P008–P011 begins in wartime rather than reproducing the earlier conversion account. |
+| Line 110, “He combined Keynesian analysis with the data-minded habits of his early work…” | Retain the union of reasoning and empirical work; hold the early-career attribution | Current Hansen calculations supply concrete empirical work, but they do not by themselves establish the historical origin of those habits. |
+| Line 110, “These proposals placed employment and investment within a program of public economic management.” | Compatible exact-language candidate | Can refer to current documented program proposals. Do not attach it to unsupported TNEC effects or treat it as new prose supplied by this pass. |
+| Line 112, “Wartime and reconstruction widened this corridor.” | Retain change-of-scale function; not a default reusable sentence | A corridor and earlier chronology must exist in the passage. Beginning with the wartime pamphlet changes that relation. |
+| Line 114, “By contrast, his…” and the paired treatment of the two books | Retain comparative structure and named objects | Correct the 1948/1955 chronology, distinguish publishers and keep methods separate from introductory exposition. A useful parallel is not a mandatory syntax template. |
+| Line 114, “architecture and the pedagogical vehicle” of the synthesis | Retain the ambition to join intellectual functions; re-evaluate the metaphor | It can make Foundations a direct doctrinal component of the synthesis without the distinctions now carried by P013 and P016. Not approved for verbatim reuse. |
+| Line 114, “This pedagogy supplied a language for discussing aggregate demand and equilibrium.” | Compatible interpretive language, subject to context | Keep it tied to introductory pedagogy; do not imply that general optimization methods alone supplied the same doctrinal language or caused official CU selection. |
+| Line 116, teaching as an active mediation, revised through editions | Retain the interpretive function | Current Pearce–Hoover record supports the specific pedagogical and edition account. Broad market rivalry and publisher-incentive claims require their own retained evidence. |
+| Line 118, distinct firm assessments and public comparison across industries | Retain the distinction as a bridge, not a new finding | Anchor the measurement side in existing §3.2. No permission to change that section or repeat its whole account here. |
+
+## B. Older historical propositions that cannot return automatically
+
+| AK material | Current disposition |
+|---|---|
+| 1921 dissertation narrative, pre-Keynesian trajectory, the 1936 essay and 1936–1938 conversion details | Optional earlier-history material held for claim-specific verification. Backhouse's retained institutionalist interpretation provides a narrower basis, not blanket validation of the biography. |
+| Hicks's formalization “consolidated his conversion” | Causal assertion held for verification; do not recover it merely because it improves narrative momentum. |
+| Harvard appointment details, Musgrave attribution, TNEC legitimation, and the sequence from testimony to the 1941 book | Held outside the present retained support. The mapping does not declare these events untrue; it separates them from the currently documented wartime program. |
+| Eccles advice, rate pegs, bond finance and a legislative “culmination” in the Employment Act/CEA | Do not reinstate as a causal chain on the strength of the current Hansen reprint or Nerozzi pp.5–6. A broader legislative history would be a separately authorized research task. |
+| NRPB pamphlet year treated interchangeably as 1942/1943 and cited with Senate pages | Preserve the 1965 reprint identity and its 1943 heading; do not claim text identity with an earlier cataloged pamphlet. |
+| Samuelson's 1939 model details, Clark/Keynes citation chain, Wilson tutelage and move to MIT | Retain only the relation supported in current P012–P014 unless the additional biographical and model claims are separately verified. Old citation strings are not a source-admission shortcut. |
+| IS–LM included in the first 1948 Economics presentation | Requires correction under the retained record: 1955 third-edition appendix. This is distinct from the older claims merely held for verification. |
+| Both books collapsed into one publisher, audience or form of Keynesian formation | Prevent this conflation. 2.0 distinguishes Harvard 1947 from McGraw–Hill 1948, and graduate methods from introductory teaching. AK does not explicitly assert a single publisher, but compressed reuse can create that implication. |
+| Competing textbooks, publisher incentives, cultural dominance, and Samuelson as the singular principal architect/diffuser | Do not carry these entire claims forward through a stylistic transfer. Separate retained pedagogical findings from broader reception and market arguments. No quantitative massification claim is newly established here. |
+
+## C. Exact current evidence requirements
+
+| Current IDs | Source identity and exact locators | Preserve / do not infer |
+|---|---|---|
+| P008–P010 | Hansen, “After the War—Full Employment,” in U.S. Senate 1965, pp.2081–2082; 2082–2085; 2085–2087 respectively. Full reprint pp.2081–2092; heading identifies an NRPB pamphlet, 1943. | Prospective risk, program and calculation. Original pamphlet edition equivalence was not established. Do not replace Senate container with an unverified original-edition citation. |
+| P011 | Sebastiano Nerozzi, 2007 working paper 08/2007, *Building Up a Multilateral Strategy for the United States*, printed pp.5–6. | Group, information exchange and research resources. These are working-paper locators, not locators in the later 2009 chapter. |
+| P012 | Backhouse 2015b, *Samuelson, Keynes and the Search for a General Theory of Economics*, accepted manuscript v2, pp.14–15. | Relationship through examples, algebraic reformulation and subsequent collaboration; Backhouse's interpretation remains attributed. Do not identify the examples with Hansen's P010 projection without evidence. |
+| P013 | Backhouse 2015a, *Revisiting Samuelson's Foundations of Economic Analysis*, accepted manuscript v3, pp.3, 21, 36–37. | Methodological reach and reception. Journal metadata does not convert these pinpoints to published journal pages. |
+| P014 | Kerry A. Pearce and Kevin D. Hoover, “After the Revolution: Paul Samuelson and the Textbook Keynesian Model,” 1995 article, printed pp.184–185, 193, 210. | Introductory exposition and changing editions; 1955 appendix timing. This is not an unrelated Principles of Economics book record. |
+| P016 | Backhouse 2015b, accepted manuscript v2, pp.15–17. | Synthesis, stabilization/allocation relation and the third edition's setting. Preserve source interpretation versus author synthesis. |
+| P017 | Klein 1958, *The Measurement of Capacity*, Cowles DP49, with assistance of M. David, printed p.5. | Corporate collection of investment/capacity information. Does not establish publishing-caused surveys or Fed adoption. |
+| P015 and P018 | Authorial connective synthesis; dependencies preserved in SOURCE_OVERLAY_EXTRACT.json | Not newly discovered source statements. Protect their interpretive content while allowing a future change of presentation. |
+
+The older W5 citation register was used for provenance and locator reconciliation only. Its historical references to an unrepaired live LaTeX bibliography or integration hold are not current instructions; the current bibliography and workflow govern. The frozen overlay and live bibliography agree on the retained source identities inspected here.

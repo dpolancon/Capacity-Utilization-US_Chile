@@ -1,0 +1,131 @@
+# Comparative assessment of the three-paragraph voice pilot
+
+**Date:** 3 November 2026. **Status:** external editorial assessment, awaiting author review. No revised prose or integration.
+
+The pilot demonstrates partial recovery of AK's explanatory manner, with different results across the three samples. It does not justify extending the same treatment through a whole section yet. The best next step is two narrowly specified repairs, while retaining the 2.0 Hansen paragraph as the preferred candidate. These are editorial recommendations, not author decisions.
+
+| Paragraph | Comparative verdict | Decisive reason |
+|---|---|---|
+| S03P-P009 — Hansen | Prefer the 2.0 original | The original already names Hansen, specifies his program and connects fiscal judgment directly to contraction and inflation. The proposal adds an abstract intermediate sentence and a strained budget metaphor without improving the explanation. |
+| AR-031-04 — Baran and Sweezy | Recommend one bounded repair before extension | Naming the authors and their investment problem helps, and the conditional argument is intact. The final sentence makes the still-open investment decision sound too much like a decision to proceed. |
+| AR-044-01 — Fed | Recommend one bounded repair before extension | Later sentences retain concrete statistical work and the repaired ending names the correct object of continuity. The opening unnecessarily puts four dated changes and two kinds of operation into a single framed sequence. |
+
+## Basis and limits
+
+The three preserved originals match the frozen 2.0 text and the current Markdown paragraphs exactly. The proposals match their recorded hashes. All 20 preserved input files match the pilot's input manifest. The only live-file difference from that earlier manifest is the pilot's own pass-register entry. There is no intervening manuscript version to reconcile.
+
+This assessment used actual local files, including uncommitted work. An initial comparative judgment was recorded before reopening the pilot's audit in this turn. Because the same assistant produced the pilot and retained its conversational context, this is not a blinded or independent-reviewer evaluation. Its warrant is the textual comparison below, not reviewer independence.
+
+Citation and numerical-token equality were rechecked. These checks establish transcription fidelity, not semantic fidelity. No primary sources were newly authenticated. Voice judgments refer to the author-selected AK source and remain subject to author judgment.
+
+## 1. Hansen — S03P-P009
+
+The paragraph's work is to specify the public/private responsibilities within the postwar commitment introduced in P008 and prepare the resource calculations of P010. Both versions accomplish that work. The proposal has not shown a sufficient gain to replace the original.
+
+### Meaning and evidence
+
+| Original → proposal | Classification | Assessment |
+|---|---|---|
+| “Hansen specified the relationship” → “Hansen gave this public commitment a specific division of responsibilities” | Meaning preserved | Both attribute the proposed arrangement to Hansen. The proposal makes the division explicit, but the original immediately specifies the same parties and responsibilities. Neither documents governmental implementation. |
+| Private business supplies goods; government helps sustain purchasing power | Meaning preserved | The same actors, dependency and governmental responsibility remain. No exclusive monopoly over provision or new claim about actual state behavior is added. |
+| “His program included” → “belonged to his program” | Meaning preserved | Public improvements, housing, health, other social services and private investment remain substantive. Neither version reduces these to a generic demand-management label. |
+| “Fiscal responsibility depended on economic conditions:” → an additional sentence about “circumstances in which expenditure and taxation operated” | Meaning preserved; exposition weaker | The original colon immediately introduces the concrete conditions. The proposal inserts a general statement before reaching them, adding distance between the criterion and its explanation. |
+| Contraction/debt-retirement example and inflationary-boom example | Meaning preserved | Both “could” qualifications remain. “Just as” parallels the conditional judgments; it does not assert equal magnitudes or identical mechanisms. |
+| Judgment by effects rather than invariant budget balance → “making the balance of the budget answerable to those conditions” | Meaning preserved in context; expression less precise | The intended conditional fiscal criterion remains recoverable. The abstract budget balance becomes “answerable,” whereas the original identifies the evaluation of expenditure and taxation directly. This is a stylistic and grammatical weakness, not proof of a changed fiscal doctrine. |
+
+The final citation remains **(Hansen, in U.S. Senate 1965, pp.2082–2085)**. It covers the same proposed fiscal program. “Hansen,” “his program” and “Hansen thus judged” retain attribution even though the proposal removes the original's explicit phrase “These were proposed responsibilities.” No new implemented-policy claim is found.
+
+### Voice and connected reading
+
+AK line 110 develops an institutional account through concrete verbs: Hansen “combined Keynesian analysis” with his empirical habits and “pursued an institution-building agenda.” The proposal resembles that actor-led manner in its first sentence. However, the original already begins with Hansen and his act of specification. Naming an actor again is not, by itself, a demonstrated recovery of voice.
+
+AK line 106 sustains a long sentence by relating a historical diagnosis to a subsequent intellectual development. Its length carries explanatory dependencies. The Hansen proposal's extra sentence about fiscal-policy “circumstances” adds less explanatory work: those circumstances are already supplied by the following contraction/boom comparison. The original's colon performs that connection more directly. This is an objection to redundant framing, not a preference for shorter prose.
+
+Both openings connect clearly to P008's public commitment. Both retain “his program,” allowing P010's “This program” to lead into labor, productivity and equipment calculations. Neither damages the later Hansen–Samuelson progression. In the containing subsection, however, the proposal repeats the vocabulary of responsibility without adding another historical operation.
+
+**Verdict:** prefer the 2.0 paragraph. Preserve the rejected alternative in the external pilot; do not revise the canonical text or treat this editorial preference as the author's acceptance. No new Hansen-opening decision is implied.
+
+## 2. Baran and Sweezy — AR-031-04
+
+This paragraph moves from the authors' defense of capacity observations in AR-031-03 to their criticism of an inference about investment. It then prepares AR-031-05's qualifications concerning different forms of innovation.
+
+### Meaning and evidence
+
+| Original → proposal | Classification | Assessment |
+|---|---|---|
+| “The dispute became explicit” → “Baran and Sweezy made the investment problem explicit” | Clarified without substantive change | The proposal identifies the interpreters and the economic question at the point of transition. The original is understandable, but its opening is less specific. |
+| Accepted McGraw–Hill's observation while “challeng[ing] the passage” to investment demand → “questioning whether” replacement requirements generate it | Meaning preserved, with a mild rhetorical softening | Both deny that the observation settles effective investment demand. The following argument keeps this from becoming a mere expression of uncertainty. Do not strengthen it into a universal claim that replacement cannot generate investment. |
+| “With demand unchanged, they argued…” | Meaning preserved verbatim | The complete conditional sentence is unchanged: monopolist, continued use, normal introduction when replacement becomes necessary and other investment opportunities all remain. |
+| Technical obsolescence does not establish firm timing or aggregate expenditure → superior replacement leaves both to be explained | Meaning preserved | Both distinguish an available improvement from the timing and amount of spending. Neither identifies a realized historical investment outcome. |
+| Original McGraw–Hill interpretation remains mediated through Baran and Sweezy | Meaning preserved | The relative clause in the proposal still locates ownership with the survey's authors and access through the critical authors. It does not imply direct verification of the original survey argument. |
+| “economic decision separating an improvable facility from an investment outlet” → “decision to undertake replacement…its realization as an investment outlet” | Ambiguous; requires local repair | The positive formulation “to undertake” can narrow an open decision about whether and when to spend. “Its realization” also burdens the reader with deciding whether the referent is the facility, improvement or possibility. The earlier conditional sentence prevents a full reversal, but the closing implication is less exact. |
+
+The locator remains **(1968, pp.95–97, especially pp.96–97 n.19)**, with narrative ownership assigned to Baran and Sweezy. The cited identity remains the **1968 English first Modern Reader Paperback edition of Monopoly Capital**, not the Spanish 1988 edition. Their monopolist example remains their argument; AR-031-07's explicit non-endorsement is intact. No adoption of monopoly-capital theory is found in the proposal.
+
+### Voice and connected reading
+
+AK line 179 begins with Klein's paper and follows the analyst's successive operations: he compared, defended, acknowledged and proposed. The new Baran–Sweezy opening similarly makes the historical intervention intelligible through its authors and object. That is a useful resemblance in rhetorical function, not merely shared vocabulary.
+
+AK's connective practice also favors a clearly identified relationship. At line 114, the author names the two books before joining their different functions. That rhetorical practice is usable here even though the older paragraph's substantive IS–LM chronology must not be restored. The proposal's final “its realization” falls short of the same explicitness: more abstract language has made the connected object harder to hold in view.
+
+AR-031-03 ends with the disputability of conclusions drawn from corporate observations. The new opening supplies the relevant investment question. AR-031-05 begins “Innovation could also change the relation,” and still has the replacement case as a clear antecedent. AR-031-06 and AR-031-07 continue to stress unresolved timing and decisions about whether and when to invest; that surrounding account is why the final sentence deserves repair.
+
+**Verdict:** retain the proposal as a repair candidate. Recommend one change to its last sentence: preserve the decision's openness, give the connective referent an explicit object, and distinguish productive improvement from expenditure. Do not supply replacement prose in this assessment or reopen the whole paragraph.
+
+## 3. Fed — AR-044-01
+
+The proposal preserves the institutional account. Its main weakness is the organization of the opening, rather than the loss of a date, source or statistical operation.
+
+### Opening, clause by clause
+
+| Element in the proposal | What remains clear | What needs attention |
+|---|---|---|
+| “The Board's revisions developed through a sequence of changes in coverage and publication” | The Board remains the institutional actor. | This general frame precedes information already concrete enough to introduce itself. It groups construction, coverage and publication under “revisions”; the later reconstruction verb nevertheless preserves construction as an operation. |
+| “it reconstructed the major-materials measure in 1973” | Operation, object and date remain explicit. | No factual loss identified. |
+| “expanded its coverage in 1974” | “Its” locally refers to the major-materials measure. | No new referent ambiguity beyond the original. |
+| “broadened materials coverage and manufacturing detail in 1976” | Both materials and manufacturing remain named. | This introduces two related but distinct objects that must stay visible when the next paragraph differentiates their construction. |
+| “before beginning monthly utilization publication in January 1977” | The change in publication frequency and its date remain explicit. | Publication enters as a subordinate endpoint of the revision sequence. It deserves a more visible distinction from changes in coverage and construction. |
+| “(Board of Governors 2017)” | The same retrospective citation supports the same dated events. | The citation has not become evidence of a unified plan or a causal account of why the changes occurred. |
+
+The opening expands from 24 to 46 whitespace-delimited words, but the verdict does not depend on a word threshold. Its difficulty comes from a prefatory abstraction, four dated operations and the shift from statistical construction to publication inside one sentence. The original separates the publication event. AK's directly comparable passage at line 191 also distributes these events across sentences, using a semicolon to distinguish publication within the later sequence. AK therefore supplies evidence against treating consolidation into one sentence as a necessary feature of this voice.
+
+The proposal does **not** explicitly claim a single plan or say the earlier revisions caused monthly publication. “Before” establishes chronology. Its framing makes the events read more like stages of one developing undertaking, creating a modest interpretive pressure, not an established new causal assertion. Repair should improve the separation of operations without adding an unnecessary disclaimer about intentions.
+
+### Remaining propositions and evidence
+
+| Element | Classification | Assessment |
+|---|---|---|
+| Manufacturing continues to draw primarily on production and McGraw–Hill utilization rates | Meaning preserved | “Primarily” and both inputs remain. The proposal gives the claim its own sentence. |
+| Retained estimation approach for years since 1955; additional survey observations, production-index revisions and detail | Meaning preserved | The distinction between retained approach and revised inputs remains. “As Raddock and Forest describe” keeps source ownership visible. |
+| Earlier years require different backward extrapolation because surveys begin at year-end 1954 | Meaning preserved; agency made more explicit | The temporal boundary and reason are unchanged. Naming staff is consistent with the original paragraph's later staff operations; it does not introduce a new institutional actor. |
+| Revision of inputs and the representation of years before observations | Meaning preserved | “Reworking” retains the historical-estimation object; it is not a claim that earlier physical production changed. |
+| McGraw–Hill supplies survey responses; Board staff transform their relationship to production and publish | Clarified without substantive change | The proposal makes “survey” explicit and retains the public transformation. It does not infer adoption of an unchanged company measure. |
+| Final sentence identifies continuing estimation/revision work despite changing numbers | Clarified relative to the pilot's superseded ending; meaning preserved relative to 2.0 | The repair correctly changes the continuing object from “the series” to the Board's statistical undertaking. The 2.0 original already protected this distinction through “performing and revising this work.” |
+
+Raddock and Forest retain the exact locator **(1976, pp.894–895)** for the construction account. The identity remains their November 1976 Federal Reserve Bulletin article, pp.892–905. The Board history remains an unpaginated retrospective updated in 2017, used for in-period events. The unchanged manufacturing-input sentence inherits its support from the construction account; this assessment does not newly authenticate that support.
+
+### Voice and connected reading
+
+The later proposal resembles AK line 110 in making institutional work intelligible through named actors and operations. It also resembles line 195's distinction between continuing public statistical work and changing interpretations. The final repair is sound in that respect. Repetition of “work,” estimation and publication has an explanatory object and is not automatically a defect to compress.
+
+The incoming AR-043-04 requires the reader to follow the Board's operations rather than infer revision causes from the Brookings debate. The proposal does follow those operations and introduces no debate-caused mechanism. AR-044-02 then specifies the partly different materials construction, and AR-044-03 describes altered historical utilization rates. Neither is contradicted by the proposal. The opening's tight grouping nevertheless makes the materials/manufacturing distinction harder to notice on first reading.
+
+The first §4.5 paragraph establishes inflation analysis as an earlier analytical use. Nothing in this substitution establishes a new standing policy rule, displacement of manufacturing survey inputs, the original Fed selection motive or a uniform transformation of all measures. Jessop remains implicit in sustained responsibilities and operations rather than appearing as theoretical exposition.
+
+**Verdict:** recommend one bounded repair of the opening. Group construction/coverage and publication intelligibly while preserving the four dated developments, their objects and citation scope. Retain the already repaired ending and the other explanatory relationships. No length reduction is required.
+
+## 4. What the pilot establishes about the method
+
+The transferable practices are explicit historical actors, attribution kept beside interpretations, precise conditional relationships and named objects of continuity. The original passages already contain several of these qualities; revision should demonstrate a local improvement rather than manufacture visible difference.
+
+The practices that remain experimental are merging chronological statements, adding interpretive sentence frames and increasing nominal abstraction at paragraph endings. The three proposals grow from 412 to 462 words in total. That is neither a failure nor evidence of fidelity. It shows why keeping compression on hold must not become a requirement to expand every paragraph.
+
+After rereading the earlier audit, its factual-preservation findings largely hold. This assessment is less favorable about Hansen's added framing and the Baran–Sweezy ending. It also finds stronger AK-based grounds for repairing the Fed opening than the earlier suggestion that its density is simply a matter of preference. The repaired Fed ending remains defensible. No audit is itself evidence of author acceptance.
+
+## 5. Extension decision
+
+Do not extend to a whole section yet. The smallest useful next task is a two-location external repair: AR-031-04's final sentence and AR-044-01's opening, followed by connected rereading. Leave the Hansen original as the preferred option in the review package and preserve its alternative. No repair has been executed here.
+
+If the author finds those repairs successful, the smallest useful subsequent extension is **AR-044-02–03**, with repaired AR-044-01, incoming AR-043-04 and outgoing AR-045-01 as read-only context. That unit tests the same historical manner across the materials/manufacturing distinction and revisions to the historical record. This recommendation does not authorize that extension.
+
+The exact correction instructions and unresolved author decisions are in [the bounded repair and extension note](02_REPAIR_AND_EXTENSION.md). Preservation results are in [checks.json](checks.json). The original pilot remains unchanged.

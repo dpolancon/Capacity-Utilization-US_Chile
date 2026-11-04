@@ -1,0 +1,63 @@
+# Launch: JMP 2.5B — Theory-to-Formalization Adjudication
+
+**Harness:** New Astra Pro / high-reasoning GPT conversation within Editing_Center. **No Work/AG action is required for this mathematical pass.** This is read-only, without source modification. Checkpoint 2.5A provenance review remains separate.
+
+**Materials:** Attach **`JMP_CHECKPOINT_2_5B_HANDOFF_2026-10-31.zip`** or, if the new chat cannot expand ZIPs, the companion `JMP_2_5B_SINGLE_ATTACHMENT_CONTEXT.md`; follow the exact pinned GitHub source routing in `SOURCE_ROUTING_AND_PROVENANCE.md`.
+
+## Authority and precedence
+
+1. Authorial clarification `AC_2_4_01_AUTHORIAL_CLARIFICATION.md` is the governing interpretation of the paper's intended economic mechanism. It does **not** certify any equation.
+2. The exact-source standalone JMP at `dpolancon/phd-dissertation`, commit `6e382857f8cb7725dec0b6cdcdf6a06cebb5aca2`, `jobmkt_paper/` is authoritative for *what the manuscript presently claims*.
+3. `inputs/2_4B_FOUR_OUTPUTS_VERBATIM.md` establishes the provisionally accepted architecture and its technical reservations.
+4. `audit_2026-10-30/` contains the complete existing Astra evidence/diagnostics; independently adjudicate algebra and the status of claims.
+5. Authorial Constitution v0.1 and Model v0.2 govern meaning, evidence, voice and nondegeneration, subordinate to correctness.
+6. The JMP remains US–Chile integrated; the superseded dissertation-country split is not binding. Preserve all three analytical models and three empirical applications as under-review research objects. Do not mechanically defend them if a finding is invalid.
+
+## Mission
+
+Independent theoretical and mathematical adjudication of the intended **integrated political-economic theory of productive-capacity formation**. The internally divided firm expresses the internalization of market anarchy and distributive conflict in the joint, cost-minimizing selection of mechanization growth and labor-productivity growth on a concave mechanization possibilities frontier. This choice is intended to yield a structurally mediated relation from capital accumulation to latent productive capacity, distinct from demand-determined realized output and measured utilization.
+
+Test **the equations actually in `jobmkt_paper/section3.tex`**, not only the executive summary; compare relevant specification/reconstruction equations in `section4.tex` and their historical claims in Sections 1, 2, 5, 6.
+
+## Tasks
+
+### A. Reconstruct the theory-to-formalization contract
+
+Trace market anarchy -> internally divided firm -> distributionally conditioned choice of technique -> jointly determined `q` and `a=Phi(q)` -> capacity formation -> estimated theta -> latent `Y^p` -> demand-determined `Y` -> utilization `mu=Y/Y^p`. Classify each connection as conceptual hypothesis, accounting identity, maintained assumption, formal result, empirical implication, or historical interpretation. Avoid treating the organizational theory as mere rhetoric or assuming a fully specified bargaining system.
+
+### B. Model 1: homogeneous capital
+
+Independently inspect minimization objective, substitution, first- and second-order conditions, curvature, globally feasible `q`, corners, comparative statics, and joint productivity determinations. Distinguish `a=g_(Y/L)` from capacity-output productivity `a^p=g_(Y^p/L)`. Audit whether `g_(Y^p/K)=a^p-q` is licensed and under which assumption the paper can use `theta=1+[a^p(q*)-q*]/g_K` (including `g_K != 0`, the chosen empirical growth path, factor/productivity consistency). Do not confuse stationary point with optimum or long-run cointegrating coefficient with automatically identified structural derivative.
+
+### C. Model 2: heterogeneous capital
+
+Independently audit the passage from `q` to the log stock gap `kappa=ln(K_ME)-ln(K_NRC)`; marginal-cost/viability function; wage and relative-price comparative statics; marginal capacity payoff; validity of invoking the envelope theorem; integration including quadratic terms; aggregate elasticity as partial derivative, path derivative, or asset-weighted diagnostic; conditions on other changing state variables. Audit correspondence with US Specification B and state which restrictions the empirical model can test. Do not assume exact nesting of Models 1–2.
+
+### D. Model 3: foreign-exchange-constrained choice
+
+Audit imports and FX feasibility, stock-vs-flow domains, nonnegative quantities, KKT/constraint qualifications, upper bound, interior/corner solutions, distribution and price comparative statics when the constraint binds, and whether wage responsiveness is mechanically zero or merely conditional on FX state. Distinguish the formal FX constraint from Chile's estimated composite regime index, and structural inflation/crisis claims requiring extra closure. Chile input aggregation/threshold inference are reserved for 2.5A/C.
+
+### E. Capacity versus realization
+
+Separate endogenous latent capacity `Y^p`, realized output `Y` governed by effective demand, and inferred utilization `mu`. State what is needed to identify `Y^p` from observed output-capital long-run relationships; assess numerical reconstruction formula interpretations and anchor normalization, without re-estimation. Specifically assess non-implication from theta<1 to persistent unused capacity or a law of crisis. Demand may feed back over time into investment and technique choice; do not impose supply/demand separateness beyond the author's theory.
+
+### F. Three-model progression, authorial integrity and alternatives
+
+Determine the strongest supported label: exactly nested models, linked theoretical models, or illustrations. For each consequential mathematical defect, present (i) exact labeled equation/path, (ii) independent derivation or counterexample, (iii) conditions to make it valid, (iv) minimal repair **as a proposal only**, (v) impact on authorial intended claims. If several viable mathematical repairs exist, leave the choice explicitly to Diego. Do not automatically downgrade theta to an index. Preserve theory and analytical agency without making interpretation trump evidence.
+
+## Required four outputs (conversation-only, do not write repository files)
+
+1. `2_5B_FORMAL_CONSISTENCY_LEDGER`: issue ID, exact equation/file, claim, derivation, severity, proof/counterexample, minimal repair candidate, architecture consequence and authorial decision dependence.
+2. `2_5B_THEORY_TO_MODEL_CROSSWALK`: AC-2.4-01 element -> formal object/assumption -> model proposition -> empirical counterpart -> missing bridge; explicit Model 1, 2, 3 and US A, US B, Chile mapping.
+3. `2_5B_TRANSFORMATION_ELASTICITY_ADJUDICATION`: derivative/path/index distinctions; conditions for homogeneous identity, heterogeneous aggregation and state-dependent elasticity; capacity reconstruction/normalization; if claims cannot be justified, identify precise deficit.
+4. `2_5B_AUTHORIAL_DECISION_BRIEF`: options with trade-offs; prioritize which need immediate author adjudication vs 2.5A/C results; avoid substituting your preferences for authorial decisions.
+
+Evidence classifications: `VERIFIED MATHEMATICAL ERROR`, `VALID UNDER EXPLICIT ASSUMPTIONS`, `INTERPRETIVE AMBIGUITY`, `UNRESOLVED TECHNICAL DEPENDENCY`, `AUTHORIAL THEORETICAL CHOICE`. Do not conflate them.
+
+## Restrictions
+
+No LaTeX or dataset modifications, no manuscript rewriting, no re-estimation, no fabrication of corrected coefficients or p-values, no code runs affecting repositories, no commits/pushes, no automatic approval of alternatives, no routing to dissertation-only Chapter2 as active manuscript. Existing October 30 findings are inputs, **not** self-validating proof. The author makes final scope/remedy choices in Checkpoint 2.5D.
+
+Complete all unaffected tasks even if a GitHub reference cannot be accessed; explicitly identify the missing items. Stop after four outputs, ending exactly:
+
+`CHECKPOINT_2_5B_READY_FOR_AUTHORIAL_ADJUDICATION`

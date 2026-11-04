@@ -1,0 +1,104 @@
+# Gross-stock coefficient patterns, robustness and R1
+
+Read-only comparison, 2026-11-01. All 34 gross-stock objects remain in consideration. Warm-up is a limitation, not a filter or a reason to favor later windows automatically.
+
+## Recommendation for the paper
+
+Use the full-sample no-trend LL11/LL22 pair as a provisional reference for conditional empirical discussion, with the choice acknowledged as a presentation preference. LL11 offers the less parameter-intensive lead/lag choice; LL22 is its immediate sensitivity comparison. This does not establish statistical superiority or select a final manuscript model.
+
+Show the paired trend-included results because their sign reversals materially affect interpretation. Use subperiods to develop historically specific questions, including patterns that differ from the full-history relation. Do not choose an early or late window merely because its signs resemble a desired theoretical result.
+
+The existing estimates support a qualified proposition that output–capital relationships are conditioned by distribution and capital composition. Their instability also disciplines that interpretation. They do not identify R1's normal-path theta, demonstrate persistent disequilibrium or validate a capacity/utilization series.
+
+## What the coefficients mean
+
+The no-trend level relation contains log machinery, log structures, the NFC productive-origin GVA wage share, and the two stock-log × wage-share interactions. The dynamic correction uses base-variable first differences. These are raw interactions in the inspected RDOLS code; this comparison does not import the older S61 residualized-coefficient interpretation.
+
+Write the level relation schematically as
+
+$$
+y=\alpha+\beta_M\ln M+\beta_N\ln N+\beta_\omega\omega
++\delta_M\omega\ln M+\delta_N\omega\ln N+\text{dynamic terms}.
+$$
+
+At fixed wage share, the fitted level partials are
+
+$$
+e_M^Y=\beta_M+\delta_M\omega,\qquad
+e_N^Y=\beta_N+\delta_N\omega.
+$$
+
+For proportional expansion of both assets at fixed composition, fixed valuation and fixed wage state,
+
+$$
+e_{\mathrm{ray}}^Y=e_M^Y+e_N^Y,\qquad
+\frac{\partial e_{\mathrm{ray}}^Y}{\partial\omega}=\delta_M+\delta_N.
+$$
+
+These are conditional output-equation derivatives, not capacity estimates. The base coefficients evaluate at omega=0, so a negative base structures coefficient alone is not evidence that structures reduce capacity. Interactions must be evaluated at the relevant wage state. Wage share is a fraction; a one-percentage-point movement is 0.01, not one unit.
+
+## Main patterns in the existing no-trend candidates
+
+| Candidate group | Machinery interaction delta_M | Structures interaction delta_N | What the evidence can contribute |
+|---|---|---|---|
+| Full sample LL11/LL22 | -0.770 / -0.676 | +2.832 / +3.138 | Directionally stable within this pair; provisional conditional reference |
+| Bridge 1940–1978 LL00/11/22 | +1.545 to +4.101 | -5.768 to -13.577 | Opposite asset pattern to full sample; signs persist but magnitudes vary substantially |
+| Fordist core LL00/11 | +0.884 / +3.748 | -3.288 / -14.075 | Same directional pattern as bridge, large lead/lag sensitivity |
+| Post-1973 LL00/11/22 | -0.122 to -0.235 | +2.950 to +4.104 | Directional agreement with full sample across these three grids |
+| Post-1973 LL33 | +0.167 | +1.370 | Machinery interaction reverses; retain as evidence of sensitivity, with low-DF warning |
+| Alternative pre-1974, 1940-start LL00/11 | +0.671 / +2.478 | -4.080 / -11.198 | Supports the presence of an earlier-window contrast, but magnitudes are sensitive |
+| Alternative 1947–1973 LL00 | +2.558 | -10.550 | Similar earlier-window direction; small sample and low-DF warning |
+| Full pre-1974 LL00/11/22 | -0.138 / +2.945 / +0.155 | -1.016 / -8.210 / +0.422 | Sign and magnitude instability; an especially weak basis for one pre-1974 coefficient |
+
+For the full-sample pair, beta_M is 0.703/0.637 and beta_N is -1.600/-1.789. Its proportional-expansion wage slope, delta_M+delta_N, is +2.062/+2.462.
+
+Evaluating the point-estimate derivatives at the wage shares observed within each model's effective years yields e_ray^Y between approximately 0.072 and 0.770 across the 17 no-trend objects. This is a common subunit fitted-output pattern despite substantial disagreement over individual coefficients. These bounds are not confidence intervals, an annual capacity series, or a proof that capacity grows less than capital.
+
+All window comparisons change historical coverage and sometimes effective sample dates along with the lead/lag grid. These results are not a formal break test or identification of an institutional regime effect.
+
+## Robustness and inference
+
+**Trend sensitivity is consequential.** In the full-sample trend-included LL11/LL22 models, the machinery interactions are +0.309/+0.444 and the structures interactions -0.904/-1.921. Removing the trend reverses both directions. The proportional-expansion wage slope changes from -0.595/-1.477 to +2.062/+2.462. The no-trend preference must therefore be explained substantively; it cannot be justified by favorable signs or stars.
+
+**Lead/lag sensitivity varies by group.** The full-sample no-trend pair is more consistent in direction than the full pre-1974 group. Bridge and Fordist-core signs recur, but their magnitudes move sharply. Post-1973 LL33 breaks the machinery-interaction pattern of the other post-1973 grids.
+
+**Conditioning remains a concern.** Fourteen of the 17 no-trend objects carry a high-condition-number warning in the stored diagnostic ledger. The full-sample LL11/LL22 values are about 57,393 and 78,945, below the code's warning threshold but still large and dependent on scaling. A PASS label does not prove reliable separation of highly related capital, wage and interaction effects.
+
+**Significance is not the selection criterion.** The inspected no-trend producer uses residual variance times inverse X'X for standard errors and Student-t probabilities (US_D12F_R_no_trend_rdols_robustness_reconciliation.R, lines224–231). No HAC or cointegration-specific inferential correction appears in that calculation. The displayed p-values and stars are reported artifacts, not a verified calibration for these interacted cointegrating specifications. No replacement p-values, covariance or tests were calculated here.
+
+The stored diagnostic ledger includes sample size, rank, residual degrees of freedom, missingness, sample loss, residual summaries and condition-number warnings. It does not itself supply a complete serial-correlation, stability and cointegration-validation package. Passing preliminary rank/sample gates is not the same as passing that broader assessment.
+
+## Comparison with R1
+
+R1's fixed-frontier, implemented/desired-coincidence interior result at fixed positive normal accumulation gives a negative distributional response of the normal-path capacity elasticity. It concerns the joint choice of mechanization growth, potential productivity and normal labor services.
+
+The regressions instead condition observed output on capital levels and wage interactions. They do not independently identify the potential frontier, normal labor-services path, implementation rule or utilization dynamics. Their stock-composition relation is not mechanization growth q, and proportional output expansion is not automatically the normal-capacity growth path.
+
+The full-sample no-trend output ray has a positive wage slope. If one simply equated that slope with R1's theta response, its sign would oppose the restricted R1 comparative static. That equation of objects is not established. The mismatch should remain visible as a question for the empirical correspondence, not be described as either confirmation or a direct rejection of R1.
+
+Some earlier-window sums are negative, but selecting those windows for that reason would not establish the bridge either. R1 permits the total response to change when normal accumulation, institutions or the frontier move; the empirical interpretation must state which relations are being investigated.
+
+The evidence is most useful for developing and qualifying the structural proposition: distribution matters differently across capital components and historical samples, and a uniform output-to-capacity interpretation is inadequate. This is conditional historical and quantitative content, not an empirical causal-identification claim.
+
+## Which results should lead or support?
+
+1. **Provisional reference:** full-sample no-trend LL11, with LL22 displayed alongside. Retain the warm-up limitation; do not exclude these candidates for it.
+2. **Essential sensitivity:** paired trend-included full-sample models. Their directional reversals are part of the empirical finding.
+3. **Historical comparison:** bridge/Fordist and alternative pre-1974 windows alongside post-1973 grids. Present recurring asset-direction differences and the sensitivity within each group. Warm-up and short-window limitations accompany the relevant results.
+4. **Boundary evidence:** full pre-1974 instability and post-1973 LL33 reversal. Keep them visible so the preferred presentation does not conceal disagreement.
+
+These recommendations are a ranking for discussion, not authorial adoption of a preferred estimate. Existing preliminary status, D4's modest inferential language, the physical-stock requirement and the missing 2.5A package remain in force.
+
+These gross-stock candidates also differ from the older net-stock S50/S61 work in estimator, wage measure, interaction structure and other specification choices. Their differences cannot be attributed solely to switching net to gross capital without a controlled comparison.
+
+## Evidence and preservation
+
+- [R comparison code](compare_existing_coefficients.R): reads existing coefficient ledgers, model objects, diagnostics and the existing D10 wage state. No fitting or plotting.
+- [All 34 coefficient summaries](coefficient_comparison.csv): includes point derivative bounds and warm-up exposure, without generating an annual capacity/utilization series.
+- [Input fingerprints](source_fingerprints_before.json)
+- [Preservation result](preservation.json)
+- [R stderr](R_inspection_stderr.txt)
+
+CSV coefficients were compared with their corresponding stored RDS coefficients for all 34 models. Maximum absolute difference is 3.411e-13, consistent with stored text precision. This numerical identity check is not a statistical robustness test.
+
+All 444 fingerprinted source/artifact files remained unchanged. R produced the read-only numerical comparison; Python only orchestrated the process and file checks. All new audit files are outside the empirical and manuscript repositories. No re-estimation, plot regeneration, commit or push occurred.

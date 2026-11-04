@@ -1,0 +1,285 @@
+{
+  "section1.tex": {
+    "status": "REVIEW",
+    "summary": {
+      "total_flags": 1,
+      "flag_counts": {
+        "sentence_start_repetition": 1
+      },
+      "protected_terms_identified": 4
+    },
+    "flags": [
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 3 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "3 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      }
+    ],
+    "protected_terms": [
+      "balance-of-payments constraint",
+      "effective demand",
+      "rate of exploitation",
+      "transformation elasticity"
+    ]
+  },
+  "section2.tex": {
+    "status": "REVIEW",
+    "summary": {
+      "total_flags": 2,
+      "flag_counts": {
+        "contrast_template_repetition": 2
+      },
+      "protected_terms_identified": 2
+    },
+    "flags": [
+      {
+        "family": "contrast_template_repetition",
+        "severity": "REVIEW",
+        "line": 150,
+        "matched_text": "rather than a temporary friction.\nPrivate investment physically builds capacity before the market\ncan realize its social use,; not how proportionality re-emerges, but",
+        "pattern_label": "contrast_formula_cluster",
+        "message": "Multiple contrast formulas (2 found in paragraph). Convert secondary contrasts into direct declarative assertions."
+      },
+      {
+        "family": "contrast_template_repetition",
+        "severity": "REVIEW",
+        "line": 264,
+        "matched_text": "rather than\nfrontier selection: \\citet{Kaldor1957} links productivity\ngrowth to capital deepening,; Rather than selecting along a given\nfrontier,",
+        "pattern_label": "contrast_formula_cluster",
+        "message": "Multiple contrast formulas (2 found in paragraph). Convert secondary contrasts into direct declarative assertions."
+      }
+    ],
+    "protected_terms": [
+      "effective demand",
+      "transformation elasticity"
+    ]
+  },
+  "section3.tex": {
+    "status": "REVIEW",
+    "summary": {
+      "total_flags": 3,
+      "flag_counts": {
+        "sentence_start_repetition": 3
+      },
+      "protected_terms_identified": 2
+    },
+    "flags": [
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 4 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "4 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 3 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "3 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 4 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "4 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      }
+    ],
+    "protected_terms": [
+      "leontief",
+      "transformation elasticity"
+    ]
+  },
+  "section4.tex": {
+    "status": "REVIEW",
+    "summary": {
+      "total_flags": 15,
+      "flag_counts": {
+        "contrast_template_repetition": 3,
+        "sentence_start_repetition": 12
+      },
+      "protected_terms_identified": 5
+    },
+    "flags": [
+      {
+        "family": "contrast_template_repetition",
+        "severity": "REVIEW",
+        "line": 1469,
+        "matched_text": "rather than resolve them. First,; rather than a binding external constraint,; rather than to the balance of payments. Second,",
+        "pattern_label": "contrast_formula_cluster",
+        "message": "Multiple contrast formulas (3 found in paragraph). Convert secondary contrasts into direct declarative assertions."
+      },
+      {
+        "family": "contrast_template_repetition",
+        "severity": "REVIEW",
+        "line": 1476,
+        "matched_text": "rather than the letter of the 1925 law: while the statute defined requirements against note issue alone,; rather than balance-of-payments flows,",
+        "pattern_label": "contrast_formula_cluster",
+        "message": "Multiple contrast formulas (2 found in paragraph). Convert secondary contrasts into direct declarative assertions."
+      },
+      {
+        "family": "contrast_template_repetition",
+        "severity": "REVIEW",
+        "line": 1613,
+        "matched_text": "rather than\ncreating new capacity,; rather than\ndistributive,",
+        "pattern_label": "contrast_formula_cluster",
+        "message": "Multiple contrast formulas (2 found in paragraph). Convert secondary contrasts into direct declarative assertions."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 4 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "4 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 3 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "3 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'Vertical' repeated 3 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "3 consecutive sentences start with 'Vertical'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'Item' repeated 3 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "3 consecutive sentences start with 'Item'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 3 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "3 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 4 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "4 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 3 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "3 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 3 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "3 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'Item' repeated 4 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "4 consecutive sentences start with 'Item'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 3 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "3 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 3 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "3 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 5 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "5 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      }
+    ],
+    "protected_terms": [
+      "balance-of-payments constraint",
+      "effective demand",
+      "null hypothesis",
+      "rate of exploitation",
+      "transformation elasticity"
+    ]
+  },
+  "section5.tex": {
+    "status": "REVIEW",
+    "summary": {
+      "total_flags": 2,
+      "flag_counts": {
+        "sentence_start_repetition": 2
+      },
+      "protected_terms_identified": 3
+    },
+    "flags": [
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'The' repeated 4 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "4 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+      },
+      {
+        "family": "sentence_start_repetition",
+        "severity": "REVIEW",
+        "line": 1,
+        "matched_text": "'In' repeated 3 times",
+        "pattern_label": "mechanical_sentence_openings",
+        "message": "3 consecutive sentences start with 'In'. Vary sentence openings using conditional clauses or substantive nouns."
+      }
+    ],
+    "protected_terms": [
+      "balance-of-payments constraint",
+      "effective demand",
+      "transformation elasticity"
+    ]
+  },
+  "section6.tex": {
+    "status": "PASS",
+    "summary": {
+      "total_flags": 0,
+      "flag_counts": {},
+      "protected_terms_identified": 1
+    },
+    "flags": [],
+    "protected_terms": [
+      "transformation elasticity"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+# Bounded repair of the connected reconstruction
+
+1 November 2026 · AR-01 repair 1 · External review candidate
+
+## Result and provenance
+
+The coordinating assistant repaired four paragraphs of Astra's connected reconstruction and two adjacent transitions. This is a bounded edit of Astra's preserved candidate, not a newly delegated Astra pass. The complete reading sequence is in [the repaired reconstruction](01_REPAIRED_CONNECTED_RECONSTRUCTION.md). The [original candidate](00_BEFORE_CONNECTED_RECONSTRUCTION.md) remains intact, as do the earlier authorial and compression proposals.
+
+The primary reference for voice was `AK_workingpaper.tex`, especially its development of the public/private relationship, the explicit sequence from observation to calculation and use, and its explanation of the public consequence of corporate information. The repair draws on that movement through concrete operations and their significance. It does not restore the superseded monopoly-capital allegiance or unsupported historical claims from the earlier manuscript.
+
+No reduction target was used. The locked principle remains governing: repeated interpretation may be compressed in a separately authorized pass, but explicit historical process and the object of a connective claim receive greater protection. This pass develops the explanation; compression remains on hold.
+
+## Four substantive repairs
+
+| Paragraph | Earlier formulation | Repair and explanatory consequence |
+|---|---|---|
+| AR-031-01 | The use and enlargement of facilities “remained organized through private investment.” | Restores Hansen's purchasing-power measures, public improvements, housing, health and services alongside private investment. Samuelson remains a distinct reformulation, and Baran–Sweezy's surplus-absorption question follows as a different explanation. Public action is no longer reduced to support for private expenditure alone. |
+| AR-031-07 | Calculation “did not secure the investment”; the ending announced that “the inquiry must follow” institutional positions. | Names the economic relation: public employment efforts coexist with firms' replacement decisions under demand and investment opportunities. Then follows reporting, corporate compilation, public estimation and critical appropriation. The connection rests on those activities rather than the truism that a number cannot generate investment. The author's explicit no-endorsement statement is retained. |
+| AR-032-03 | The acquisitions were placed “alongside” the survey department's work. | Explains the corporate setting of observations entering public calculation, identifies where ownership and control accumulated, and retains the distinction between that ownership history and the survey/Fed operations. It makes public knowledge assembled through private control the interpretive point without treating acquisition effects as demonstrated. |
+| AR-032-08 | Unequal institutional support was explained chiefly as recurring availability. | Connects firms' assessments to the publicly constructed denominator and to judgments about room for expansion. Distinguishes researchers' ability to interpret or transform observations from the Board's responsibility for maintaining the official series. Authority follows from organized work with particular inputs, not mere publication frequency or theoretical superiority. |
+
+The full before-and-after wording is preserved in `CHANGE_RECORD.json`, alongside the complete before and repaired reading copies. These excerpts identify changes in reasoning, not word-saving achievements.
+
+## Two transition repairs
+
+- **AR-031-06:** only the final sentence changes. It now connects reported capacity, entrepreneurial decisions, and the timing and scale of expenditure directly, replacing the announcement about what the comparison accomplishes. Klein's behavioral warrant and its technical-accuracy qualification remain unchanged.
+- **AR-041-01:** only the first two sentences change. They carry public expenditure and services into the crisis setting alongside private production and investment. The Vidal account, differentiation of interests, profitability connection and non-synchronous institutional change remain unchanged.
+
+No change was needed in AR-032-09 or AR-041-03 to keep their substantive connections. The [contextual reading](03_TRANSITIONS_IN_CONTEXT.md) includes these passages and the actual adjoining Section 3 ending and §4.2 opening. Those neighboring repository paragraphs are reproduced unchanged for review, not included as new replacement proposals.
+
+Reading in context: the Section 3 ending previews the institutional problem; the repaired §3.1 opening specifies Hansen's program and Baran–Sweezy's distinct question. The revised Klein ending leads to firms' investment decisions and then the organization of information. The official-standing paragraph leads into the unchanged investment/constraint dispute; the crisis opening carries the public/private relation into strained accumulation. The overhead-labour and profitability discussion continues to lead into the concrete classification problem in §4.2. Some thematic recurrence remains necessary across these functions; no global repetition removal was undertaken.
+
+## Evidence and §3.2 preservation
+
+The only added local citation is Hansen in the 1965 Senate reprint, pp.2082–2085, already used and reconciled in the current Section 3 opening. It supports the restored public-program detail. No new source, edition claim or locator was introduced into the project. Other citations in the changed paragraphs retain their supported claims.
+
+Within §3.2, only AR-032-03 and AR-032-08 change. The other seven paragraphs and the complete acquisitions exhibit remain text-identical to Astra's candidate. This preserves the detailed survey account, observation/concept/calculation/use distinctions, Board calculation and chronology, Klein's qualified cost-function and interindustry proposals, Foss's distinct object, shared-input counterexamples and the crisis transition.
+
+The repaired ownership paragraph retains every material boundary: compilation attribution; 1953–1972 scope; ownership rather than market concentration or an integrated survey network; unestablished coverage and Board-reliance effects; the impossibility of later purchases explaining earlier survey creation; and no acquisition-caused adoption. The unchanged AR-032-04 retains the open availability of alternative inputs and the limit on corporate indispensability, as well as active Board transformation and the limits on accuracy, acceptance and policy effects.
+
+The repaired official-standing paragraph retains Klein's practical/basic distinction and exact locator, recurrent calculation/revision/publication, the difference between a proposal and an official series, conflicting possible interpretations, the absence of a statistical-performance ranking, the unrecovered original selection motive and the limits on suppression or strategic-exclusion inference. It explicitly names the Board's own estimates, so its work cannot be mistaken for adoption of Klein's cost-function proposal.
+
+Jessop's role remains beneath these relationships. Neither his name nor a definition of strategic selectivity appears in the article prose. More substantively, the Board remains active, the firms/compiler/statistician/researcher roles remain differentiated, and public authority is explained without inferring a single state strategy. This is an interpretation of the already documented operations, not a new demonstration of selection motives or policy consequences.
+
+## Checks and stop point
+
+`VALIDATION_AND_PRESERVATION.json` records the scope and preservation checks. Six of the nineteen candidate paragraphs change: four substantive repairs and two transitions. The other thirteen paragraphs and the acquisitions exhibit are unchanged. No headings, section order or paragraph identifiers change; only the external status note is updated outside the prose replacements.
+
+The check also compares all repository files and Git files with the unchanged checkpoint baseline, verifies the original candidate and assessment hashes, and checks the preserved before-copy. The existing manuscript, live Markdown, assembled review, bibliography, source notes, accepted snapshot and LaTeX remain unchanged.
+
+This candidate is ready for a connected authorial reading, not automatic installation or extension. Its voice remains for the author to judge. The remainder of Section 4 still supplies the next historical task: show reconstruction and reuse over time through the existing evidence. No such extension, compression, source admission or LaTeX integration has occurred here.

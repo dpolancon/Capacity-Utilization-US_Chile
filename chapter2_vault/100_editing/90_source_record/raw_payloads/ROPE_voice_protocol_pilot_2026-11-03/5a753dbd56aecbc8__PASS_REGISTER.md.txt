@@ -1,0 +1,11 @@
+# Pass register
+
+| ID | Type | State | Record |
+|---|---|---|---|
+| NATBIB-2026-11-03 | Historical recorded pass | See original record; no new acceptance inferred | [NATBIB-2026-11-03](passes/NATBIB-2026-11-03/record.md) |
+| PDF-2026-11-03 | Historical recorded pass | See original record; no new acceptance inferred | [PDF-2026-11-03](passes/PDF-2026-11-03/record.md) |
+| RL-2026-11-02 | Historical recorded pass | See original record; no new acceptance inferred | [RL-2026-11-02](passes/RL-2026-11-02/record.md) |
+| SYS-2026-11-03 | Historical recorded pass | See original record; no new acceptance inferred | [SYS-2026-11-03](passes/SYS-2026-11-03/record.md) |
+| REORG-2026-11-03 | Structural migration | Completed; no prose acceptance inferred | [Handoff](passes/REORG-2026-11-03/handoff.md) |
+
+Create new work from [the template](templates/PASS_TEMPLATE.md). States: planned → authorized → running → editorially checked → author review → accepted/revise/rejected. Version capture and promotion require separately recorded scope. Historical reports are not retrospectively assigned missing approvals.

@@ -1,0 +1,34 @@
+{
+  "pass_id": "VOICE-ASSESS-2026-11-03-01",
+  "date": "2026-11-03",
+  "status": "PASS",
+  "preexisting_files_checked": 1415,
+  "preexisting_files_unchanged": 1414,
+  "modified_existing_files": [
+    "workflow/PASS_REGISTER.md"
+  ],
+  "register_amendment": "One navigation row; exact removal restores original bytes.",
+  "missing_files": [],
+  "new_files_before_this_receipt": 6,
+  "previous_pilot_files_unchanged": 35,
+  "section_3_2_file_sha256": "1450d8b5d4a1e71d86756dc764864a751d82d6f73c1437ef1920b9e9b40089ce",
+  "manuscript_bibliography_bindings_generated_builds_frozen_versions_unchanged": true,
+  "git_metadata_files_unchanged": 574,
+  "repository_check": {
+    "status": "PASS",
+    "frozen_payload_files": 27,
+    "tagged_blocks": 64,
+    "sources": 19,
+    "citation_locations": 59,
+    "working_text_sha256": "fb98d32c0577bf3623bf0bc5ebafb4e1188504cb9b504bbe7bde708d73f3ffeb",
+    "errors": [],
+    "semantic_limits": "Mechanical checks do not certify authorial voice, source truth or author acceptance."
+  },
+  "assessment_limits": "Textual and editorial assessment by the same assistant; no independent reviewer, primary-source authentication or numerical voice score.",
+  "revised_prose_produced": false,
+  "repairs_executed": false,
+  "extension_started": false,
+  "author_accepted": false,
+  "integration_authorized": false,
+  "compression_authorized": false
+}

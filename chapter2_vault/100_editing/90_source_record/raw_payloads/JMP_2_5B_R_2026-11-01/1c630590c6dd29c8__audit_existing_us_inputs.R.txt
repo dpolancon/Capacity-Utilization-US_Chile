@@ -1,0 +1,168 @@
+# Read-only source inspection and descriptive accounting.
+# R produces every numerical table; no producer scripts, fits, tests or plots run.
+args<-commandArgs(trailingOnly=TRUE)
+if(length(args)!=2L)stop("Usage: Rscript audit_existing_us_inputs.R REPO AUDIT_OUTPUT")
+repo<-normalizePath(args[1],winslash="/",mustWork=TRUE)
+out<-normalizePath(args[2],winslash="/",mustWork=TRUE)
+if(out==repo||startsWith(paste0(out,"/"),paste0(repo,"/")))stop("Audit outputs must stay outside the empirical repository.")
+write_audit<-function(x,name)write.csv(x,file.path(out,name),row.names=FALSE,na="")
+
+
+b<-file.path(repo,'output','US')
+s21<-read.csv(file.path(b,'S21_PROVIDER_V1_SOURCE_OF_TRUTH_INTAKE/csv/S21_source_panel_long_v1.csv'),check.names=FALSE)
+s24<-read.csv(file.path(b,'S24A_INCOME_DISTRIBUTION_SOURCE_INPUTS_CONSTRUCTION/csv/S24A_income_distribution_source_inputs_long.csv'),check.names=FALSE)
+get<-function(x,id,nm){z<-x[x$variable_id==id,c('year','value')];stopifnot(!anyDuplicated(z$year));names(z)[2]<-nm;z}
+spec<-list(
+ list(s21,'NFC__ME__gross_investment_current_cost','I_ME'),
+ list(s21,'NFC__NRC__gross_investment_current_cost','I_NRC'),
+ list(s21,'NFC__TOTAL__gross_investment_current_cost','I_total'),
+ list(s24,'NFC_GVA','GVA'),list(s24,'NFC_COMP','W'),
+ list(s24,'NFC_NOS','NOS'),list(s24,'NFC_CFC','CFC'))
+p<-Reduce(function(x,y)merge(x,y,by='year',all=FALSE),lapply(spec,function(z)get(z[[1]],z[[2]],z[[3]])))
+p<-p[order(p$year),];stopifnot(all(diff(p$year)==1))
+p$I_P<-p$I_ME+p$I_NRC;p$omega<-p$W/p$GVA
+p$GOS<-p$NOS+p$CFC;p$sI<-p$I_P/p$I_total
+p$chi_NOS<-ifelse(p$NOS>0,p$I_P/p$NOS,NA_real_)
+p$chi_GOS<-ifelse(p$GOS>0,p$I_P/p$GOS,NA_real_)
+change<-function(x)c(NA_real_,diff(x))
+pct<-function(x)c(NA_real_,100*(x[-1]/x[-length(x)]-1))
+p$dw_pp<-100*change(p$omega);p$dI_pct<-pct(p$I_P)
+p$dNOS_pct<-pct(p$NOS);p$dGOS_pct<-pct(p$GOS)
+p$dchi_NOS_pp<-100*change(p$chi_NOS);p$dchi_GOS_pp<-100*change(p$chi_GOS)
+p$lag_dw_pp<-c(NA_real_,head(p$dw_pp,-1))
+q<-p[p$year>=1931&p$year<=2024,]
+cat('Joined source support:',min(p$year),max(p$year),'n=',nrow(p),'\n')
+cat('1931-2024 support: n=',nrow(q),'; nonpositive NOS=',sum(q$NOS<=0),'; nonpositive GOS=',sum(q$GOS<=0),'\n')
+clean<-read.csv(file.path(b,'D10_CLEAN_US_ECONOMETRIC_AND_ACCOUNTING_SOURCE_OF_TRUTH_DATASET/csv/D10_clean_us_source_of_truth_panel_wide.csv'),check.names=FALSE)
+common<-match(q$year,clean$year)
+cat('maximum wage-share difference versus estimator D10=',max(abs(q$omega-clean$omega_NFC_productive_origin_GVA[common]),na.rm=TRUE),'\n')
+summarize<-function(z,tag,lagged=FALSE){
+ w<-if(lagged)z$lag_dw_pp else z$dw_pp
+ for(sur in c('NOS','GOS')){
+  ds<-z[[paste0('d',sur,'_pct')]];dc<-z[[paste0('dchi_',sur,'_pp')]]
+  ok<-is.finite(w)&is.finite(ds)&is.finite(z$dI_pct)&is.finite(dc)
+  zz<-z[ok,];ww<-w[ok];ss<-ds[ok];cc<-dc[ok]
+  up<-ww>0;smaller<-up&ss<0;joint<-smaller&zz$dI_pct>0
+  cat(tag,'; timing=',if(lagged)'lagged wage change' else 'same-year wage change','; surplus=',sur,
+      '; changes=',nrow(zz),'; wage_up=',sum(up),'; wage_up_I_up=',sum(up&zz$dI_pct>0),
+      '; wage_up_chi_up=',sum(up&cc>0),'; wage_up_surplus_down=',sum(smaller),
+      '; full_pattern=',sum(joint),'; full_pattern_years=',paste(zz$year[joint],collapse=','),'\n',sep='')
+ }
+}
+summarize(q[q$year>=1932,],'1932-2024')
+summarize(q[q$year>=1932&q$year<=1973,],'1932-1973')
+summarize(q[q$year>=1974,],'1974-2024')
+summarize(q[q$year>=1948,],'1948-2024')
+summarize(q[q$year>=1933,],'1933-2024',TRUE)
+cat('\nAll same-year matching NOS cases:\n')
+z<-q[is.finite(q$dw_pp)&q$year>=1932&q$dw_pp>0&q$dNOS_pct<0&q$dI_pct>0,]
+print(z[,c('year','dw_pp','dNOS_pct','dI_pct','dchi_NOS_pp','sI')],digits=6,row.names=FALSE)
+cat('\nAll same-year matching GOS cases:\n')
+z<-q[is.finite(q$dw_pp)&q$year>=1932&q$dw_pp>0&q$dGOS_pct<0&q$dI_pct>0,]
+print(z[,c('year','dw_pp','dGOS_pct','dI_pct','dchi_GOS_pp','sI')],digits=6,row.names=FALSE)
+cat('\nRecent plus historical selected levels (millions current dollars):\n')
+print(q[q$year%in%c(1931,1947,1973,1974,1975,1980,2000,2007,2008,2009,2019,2020,2021,2024),
+        c('year','omega','I_P','I_total','NOS','GOS','chi_NOS','chi_GOS','sI','dw_pp','dI_pct','dNOS_pct')],digits=7,row.names=FALSE)
+cat('\nDistribution-change groups, descriptive medians:\n')
+z<-q[q$year>=1932,]
+for(group in c('wage rises','wage falls')){
+ x<-if(group=='wage rises')z[z$dw_pp>0,] else z[z$dw_pp<0,]
+ cat(group,': n=',nrow(x),'; median nominal productive investment growth=',median(x$dI_pct),
+ '; median NOS change=',median(x$dNOS_pct),'; median chi_NOS pp change=',median(x$dchi_NOS_pp),
+ '; median chi_GOS pp change=',median(x$dchi_GOS_pp),'\n',sep='')
+}
+
+
+# Exact candidate inputs, with explicit sector, unit, table and row identifiers.
+inventory<-list()
+for(sec in c("NFC","FIN"))for(asset in c("ME","NRC"))for(kind in c("gross_investment_current_cost","net_stock_current_cost","net_stock_quantity_index")){
+ id<-paste0(sec,"__",asset,"__",kind);x<-s21[s21$variable_id==id,]
+ if(nrow(x))inventory[[length(inventory)+1L]]<-data.frame(variable_id=id,sector=sec,asset=asset,kind=kind,
+ start=min(x$year),end=max(x$year),n=nrow(x),missing=sum(is.na(x$value)),
+ unit=paste(unique(x$unit),collapse="|"),source_table=paste(unique(x$source_table),collapse="|"),
+ source_line=paste(unique(x$source_line),collapse="|"),candidate_status=paste(unique(x$candidate_status),collapse="|"))
+}
+write_audit(do.call(rbind,inventory),"source_inventory.csv")
+# Validate propagation against source contents, not NFC labels on downstream files.
+d07<-read.csv(file.path(b,"D07_LEVEL_ACCOUNTING_PANEL_CONSUMPTION/csv/D07_level_accounting_panel_wide.csv"),check.names=FALSE)
+d07<-d07[d07$year>=1931&d07$year<=2024,]
+checks<-list()
+for(asset in c("ME","NRC"))for(sec in c("FIN","NFC")){
+ x<-s21[s21$variable_id==paste0(sec,"__",asset,"__gross_investment_current_cost"),]
+ src<-x$value[match(d07$year,x$year)];got<-d07[[paste0("I_current_",asset)]]
+ checks[[length(checks)+1L]]<-data.frame(check_id=paste0("D07_FLOW_VS_",sec,"_",asset),n=sum(is.finite(src)&is.finite(got)),max_abs_difference=max(abs(got-src),na.rm=TRUE),exact_equal_years=sum(got==src,na.rm=TRUE),meaning=if(sec=="FIN")"Confirms financial-sector source" else "Rejects NFC source identity")
+}
+cap<-read.csv(file.path(b,"D06_GPIM_REFREEZE_WITH_GPIM_GUARDED_pKN/csv/D06_capacity_refrozen_panel.csv"),check.names=FALSE)
+for(asset in c("ME","NRC")){
+ src<-cap[[paste0("K_real_",asset,"_refrozen")]][match(q$year,cap$year)]
+ got<-clean[[paste0("K_",asset)]][match(q$year,clean$year)]
+ checks[[length(checks)+1L]]<-data.frame(check_id=paste0("D10_STOCK_VS_D06_",asset),n=sum(is.finite(src)&is.finite(got)),max_abs_difference=max(abs(got-src),na.rm=TRUE),exact_equal_years=sum(got==src,na.rm=TRUE),meaning="Confirms propagation of D06 capital into estimator input")
+}
+checks[[length(checks)+1L]]<-data.frame(check_id="D10_WAGE_SHARE_VS_DIRECT_NFC",n=nrow(q),max_abs_difference=max(abs(q$omega-clean$omega_NFC_productive_origin_GVA[common]),na.rm=TRUE),exact_equal_years=sum(q$omega==clean$omega_NFC_productive_origin_GVA[common],na.rm=TRUE),meaning="Arithmetic agreement up to text precision; not a statistical test")
+write_audit(do.call(rbind,checks),"source_identity_checks.csv")
+counts<-list()
+add_counts<-function(z,window,lagged=FALSE){
+ w<-if(lagged)z$lag_dw_pp else z$dw_pp
+ for(sur in c("NOS","GOS")){
+  ds<-z[[paste0("d",sur,"_pct")]];dc<-z[[paste0("dchi_",sur,"_pp")]]
+  ok<-is.finite(w)&is.finite(ds)&is.finite(dc)&is.finite(z$dI_pct)
+  zz<-z[ok,];ww<-w[ok];ss<-ds[ok];cc<-dc[ok];up<-ww>0
+  counts[[length(counts)+1L]]<<-data.frame(window=window,timing=if(lagged)"wage change t-1; investment and surplus changes t" else "all changes t",
+  surplus=sur,transitions=nrow(zz),wage_up=sum(up),wage_up_I_up=sum(up&zz$dI_pct>0),
+  wage_up_chi_up=sum(up&cc>0),wage_up_surplus_down=sum(up&ss<0),
+  joint_pattern=sum(up&ss<0&zz$dI_pct>0),
+  joint_years=paste(zz$year[up&ss<0&zz$dI_pct>0],collapse=";"),
+  ratio_up_investment_down=sum(up&cc>0&zz$dI_pct<0))
+ }
+}
+add_counts(q[q$year>=1932,],"1932-2024")
+add_counts(q[q$year>=1932&q$year<=1973,],"1932-1973")
+add_counts(q[q$year>=1974,],"1974-2024")
+add_counts(q[q$year>=1948,],"1948-2024")
+add_counts(q[q$year>=1933,],"1933-2024",TRUE)
+write_audit(do.call(rbind,counts),"reinvestment_counts.csv")
+write_audit(q[q$year%in%c(1959,1960,1973,1974,2019,2020),c("year","omega","I_P","I_total","NOS","GOS","chi_NOS","chi_GOS","sI")],"historical_examples.csv")
+# Stored model coefficients only: no re-fitting and no new covariance estimates.
+stages<-c("D12C_CONTROLLED_PRELIMINARY_RDOLS_ESTIMATION","D12F_CONTROLLED_RDOLS_ROBUSTNESS_EXECUTION","D12F_R_NO_TREND_RDOLS_ROBUSTNESS_RECONCILIATION")
+scope<-list()
+for(stage in stages)for(f in list.files(file.path(b,stage,"rds"),pattern="[.]rds$",full.names=TRUE)){
+ obj<-readRDS(f);co<-obj$coefficients
+ scope[[length(scope)+1L]]<-data.frame(stage=stage,model_id=sub("[.]rds$","",basename(f)),rds_path=f,stored_status=paste(obj$status,collapse=";"),present_role="Retained diagnostic; NFC capacity interpretation suspended pending sector repair")
+}
+write_audit(do.call(rbind,scope),"affected_models.csv")
+inference<-list()
+for(grid in c("LL11","LL22")){
+ id<-paste0("RDOLS_ME_NRC_OMEGA_INT_FULL_SAMPLE_NO_TREND_",grid)
+ obj<-readRDS(file.path(b,stages[3],"rds",paste0(id,".rds")))
+ co<-obj$coefficients;z<-co[co$term%in%c("k_me_log_x_omega","k_nrc_log_x_omega"),c("term","estimate","std_error","t_value","p_value")]
+ z$model_id<-id;z$n<-obj$sample$n_effective;z$df<-obj$run$df_residual
+ z$t_arithmetic_difference<-z$estimate/z$std_error-z$t_value
+ z$p_arithmetic_difference<-2*pt(abs(z$t_value),df=z$df,lower.tail=FALSE)-z$p_value
+ z$interpretation<-"Conventional stored probabilities; proper calibration and sum covariance unresolved"
+ inference[[length(inference)+1L]]<-z
+}
+write_audit(do.call(rbind,inference),"existing_inference_audit.csv")
+cat("\nAudit tables written outside repository. No estimation, tests, capacity reconstruction, or plotting performed.\n")
+
+# Audit integrity checks: these are source/arithmetic checks, not inferential tests.
+ci<-read.csv(file.path(out,"source_identity_checks.csv"),check.names=FALSE)
+ri<-read.csv(file.path(out,"reinvestment_counts.csv"),check.names=FALSE)
+ii<-read.csv(file.path(out,"existing_inference_audit.csv"),check.names=FALSE)
+ai<-read.csv(file.path(out,"affected_models.csv"),check.names=FALSE)
+si<-read.csv(file.path(out,"source_inventory.csv"),check.names=FALSE)
+checksR<-data.frame(check_id=c("12_NFC_FIN_primitive_definitions","six_NFC_primitives_present","all34_models_inventoried","stage_counts_2_15_17","94_FIN_flow_matches_ME","94_FIN_flow_matches_NRC","94_D10_D06_stock_matches_ME","94_D10_D06_stock_matches_NRC","wage_source_agreement","93_annual_changes","46_wage_increases","joint_net18_gross5","stored_t_and_p_arithmetic","four_full_sample_interaction_records"),
+passed=c(nrow(si)==12L,sum(si$sector=="NFC")==6L,nrow(ai)==34L,
+all(as.integer(table(factor(ai$stage,levels=stages)))==c(2L,15L,17L)),
+ci$exact_equal_years[ci$check_id=="D07_FLOW_VS_FIN_ME"]==94,
+ci$exact_equal_years[ci$check_id=="D07_FLOW_VS_FIN_NRC"]==94,
+ci$exact_equal_years[ci$check_id=="D10_STOCK_VS_D06_ME"]==94,
+ci$exact_equal_years[ci$check_id=="D10_STOCK_VS_D06_NRC"]==94,
+ci$max_abs_difference[ci$check_id=="D10_WAGE_SHARE_VS_DIRECT_NFC"]<1e-12,
+all(ri$transitions[ri$window=="1932-2024"]==93),
+all(ri$wage_up[ri$window=="1932-2024"]==46),
+identical(as.integer(ri$joint_pattern[ri$window=="1932-2024"]),c(18L,5L)),
+max(abs(ii$t_arithmetic_difference),abs(ii$p_arithmetic_difference))==0,nrow(ii)==4L),
+scope="Audit evidence integrity; not statistical calibration")
+write_audit(checksR,"validation_r.csv")
+if(!all(checksR$passed))stop("Audit integrity check failed; inspect validation_r.csv.")
+cat("All R audit-integrity checks passed.\n")

@@ -1,0 +1,101 @@
+# Assessment of the corrected Markdown draft
+
+1 November 2026. Read-only verification of SC-R01 against the author's restored subject: **Capacity Utilization and the Political Economy of Macroeconomic Measurement during American Keynesianism**.
+
+## Judgment
+
+**The scope correction succeeds. The draft now connects Baran and Sweezy, measurement routines and the Fordist crisis through a defensible historical argument, although the connection is developed unevenly.** It is ready for a bounded repair of its earlier historical foundations, rather than another architectural reconstruction. It is not yet ready for final assembly into LaTeX.
+
+The article now has five sections. The in-period analytical comparison belongs to §4.5; the conclusion is Section 5, despite retaining its stable file name `06_CONCLUSION.md`. The later survey-closure, 1990-revision and 1995–1996 forecasting episodes are preserved as research outside the active article. They no longer supply the abstract's promise or the conclusion's historical result. The current [research reserve](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/RESEARCH_RESERVE.md) governs this distinction; earlier six-section plans remain historical records.
+
+This verdict concerns the current prose and its relationship to the recorded evidence. It does not constitute fresh authentication of every original source, author acceptance of the draft, or passage of Gate A.
+
+## Verification against the requested correction
+
+| Requirement | Evidence in the current draft | Verdict |
+|---|---|---|
+| Restore American Keynesianism and its crisis as the subject | F00-P006; S01-P013–P018; S04-P013–P017; S06-P005 | Met. The opening and ending now promise the history the body develops. |
+| Remove dependence on the later episodes | S05 is excluded by the assembly order; the reserve identifies the displaced findings and their preserved locations | Met. No later policy case is required to complete the active argument. |
+| Give Baran and Sweezy a substantive role | S031-P007/P008 distinguish their index construction, selective defense of measurements and investment-demand objection | Met. They supply identifiable analytical operations and a critical inference, rather than a general ideological label. |
+| Develop routines and sedimentation within the period | S032-P005; S04-P004/P005/P010/P013; S06-P005 | Met at the level of documented reporting, classification, estimation, revision and publication. A stronger causal explanation of institutional persistence is not established. |
+| Specify the crisis relationship | S04-P002 distinguishes Weisskopf's distributional mechanism; P008 distinguishes Perry's investment-location problem; P016 identifies the use of revised official data | Substantially met. Some surrounding sentences overstate the novelty of the problem or repeat the conclusion instead of developing this connection. |
+| Preserve accepted §3.2 | Entire S032 note, preserved TeX payload and mirror checked | Met. Its brief G.17 naming clarification remains a protected chronological clarification, not a later historical case. |
+
+A source published after the period does not itself extend the subject. The 1978 and 1979 studies analyze the relevant measurements and crisis-era relationships; later historical scholarship documents earlier activities. Likewise, the final implication for contemporary normal-utilization debates remains an implication, not a second historical episode.
+
+## How the argument now connects
+
+### Baran and Sweezy distinguish information from the inference made with it
+
+[§3.1, S031-P007/P008](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/03_1_FRAMING.md:20) supplies the essential link. Their use of Federal Reserve production and McGraw–Hill capacity information, their favorable treatment of a particular engineering-based Fed measure, and their qualifications about replacement demand show selective critical use of organized information. An index rebased to 1950 = 100 is not an operating-rate percentage. Replacement requirements do not by themselves establish effective investment demand under unchanged demand conditions.
+
+This is a stronger distinction from other analysts than a simple opposition between critical economics and official statistics. Eckstein and Fromm also incorporate oligopolistic pricing; Klein, Perry and the other discussants do not offer one uniform interpretation. The comparison should remain organized around the economic question, the measure used and the warrant for the inference. Baran and Sweezy's surplus-absorption argument, an investment equation and an inflation relationship can use related information without becoming the same explanation.
+
+### Routines identify what became institutionalized
+
+Accepted [§3.2, S032-P005](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/03_2_ACCEPTED_INFRASTRUCTURE.md:27) identifies operations performed upon reported rates and production indexes. Section 4 adds questionnaire and classification problems, changes in coverage, revision of historical observations and recurring publication. These are concrete activities and organizational responsibilities.
+
+The seven-percentage-point revision of the published 1976 third-quarter manufacturing rate in [S04-P010](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/04_CRISIS.md:50) makes continuity distinguishable from numerical invariance. What accumulated was a capability to produce and reconstruct estimates. The evidence supports sedimentation through repeated work and retained responsibilities across years; it does not establish a uniform speed of institutionalization, an unchanged series, or inevitable persistence.
+
+### The crisis connects these practices to contested judgments about accumulation
+
+[S04-P002](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/04_CRISIS.md:20) gives a specified profitability mechanism: adverse sectoral relative-price movements reduced real income, while workers' defense of purchasing power transmitted part of that loss to profits. The text appropriately distinguishes domestic and foreign sectoral relations and leaves the underlying causes of the relative-price movement unresolved in Weisskopf's account. This supplies one mechanism within the broader Fordist interpretation, not a complete explanation of the regime's crisis.
+
+[S04-P008](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/04_CRISIS.md:42) then separates Perry's question about where investment might relieve an input constraint from Baran and Sweezy's question about whether investment becomes effective demand. Their difference is productive: spare facilities and supply constraints cannot, by themselves, explain accumulation.
+
+The strongest operational connection is **S04-P010 → S04-P016**. The official 1976 reconstruction becomes an identifiable input to Weisskopf's profitability analysis, with further transformation and an assumed planning benchmark. [S04-P015/P016](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/04_CRISIS.md:61) contrasts this use with McElhattan's conditional inflation estimate. The paper therefore shows more than measurement and crisis occurring at the same time: it identifies how constructed observations enter different accounts of the conditions for expansion.
+
+That connection does not demonstrate that profitability pressure caused a particular statistical revision, that a discussant's proposal was adopted, or that the estimates determined a policy decision. The conclusion largely respects these limits. There is no need to demand those stronger results unless the article begins claiming them.
+
+## Remaining gaps, in order of priority
+
+### 1. Repair the inherited antecedent-to-Keynesianism bridge
+
+This is the largest obstacle to a coherent full paper. [S02-P006](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/02_ANTECEDENTS.md:45) says capacity became legible to policy “not because theory demanded it” and promises entangled measurement and intellectual pathways. [S03P-P001](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/03_SECTION_OPENING.md:13) opens with Hansen filling the preceding gap. The later pedagogical discussion correctly acknowledges that intellectual circulation does not establish statistical construction. The bridge promises a transmission that the following material does not demonstrate.
+
+Section 2 also retains priority claims, detailed methodological assertions and broad contemporary-review paraphrases already flagged for verification. The Section 3 opening retains unresolved claims about intellectual influence and TNEC testimony. Its Samuelson paragraph compresses the textbook's first publication in 1948 and later IS–LM presentation. The inherited audit identifies the diagram in the 1955 third edition; the current prose has not yet resolved that compression.
+
+These are documented open issues, not new findings that the historical propositions are false. The finite repair list is already available in the [historical claim audit, HC01–HC09 and HC30](C:/ReposGitHub/ROPE_capacity_utilization/outputs/whole_manuscript_independent_ars_review_2026-10-30_01/03_HISTORICAL_CLAIM_EVIDENCE_AUDIT.md) and the two modules' working notes. Their level of detail and length should be proportionate to their explanatory role in a paper about capacity measurement.
+
+### 2. Tighten the crisis connection without enlarging the claim
+
+S04-P003 says that productive facilities, investment outlets and expansion became sharply different questions, and that they could no longer be related through a single reading of slack. Baran and Sweezy's earlier argument and the 1968 pricing study already show differences before the 1973 controversy. A later prose pass should say that the crisis intensified their stakes or exposed their practical difficulty, without implying a prior unified reading.
+
+S04-P004 repeats part of the protected construction account; P013, P017 and S06-P005 repeat the persistence-with-disagreement result. Some recurrence is useful, especially in the conclusion. Within Section 4, however, more prominence should go to the actual 1976-revision-to-Weisskopf operation. P014's final comparison with critical political economy is too general: its specific contribution is that pricing behavior and a chosen index generate a conditional benchmark, not a common meaning of utilization.
+
+These are focused development and wording issues. They do not require rebuilding Sections 4–5 or reopening §3.2.
+
+### 3. Preserve the boundary of the monopoly-capital interpretation
+
+The public/corporate division of information work is documented; its interpretation through monopoly capital remains an authorial argument. Baran and Sweezy's selective use strengthens that argument but does not prove why the Board chose a supplier or that acquisitions changed survey design. Protected S032-P006 expressly retains those limits. The introduction and conclusion should continue to respect them. Institutional dependence on corporate observations is not, on its own, evidence of a particular ownership-driven mechanism.
+
+### 4. Resolve retained citation identities before integration
+
+The inherited record flags Pearce–Hoover's identity, the Colander version/year, De Vroey's pagination and the literal Keynes/TNEC references. Four proposed active source identities also remain outside the live bibliography. The next pass should identify what survives its narrowing and record exact support; it must not silently admit entries to the bibliography. These are traceability tasks, distinct from the successful scope correction.
+
+McElhattan's exact release vintage, direct policy-adoption lineage, later continuity, acquisition effects and distributive consequences are **not essential remaining gaps for the claims currently made**. Reopening them would risk recreating the scope drift.
+
+## Recommended next bounded pass
+
+**One existing-source repair and narrowing pass on Section 2 and the Section 3 opening.** The core argument is developed enough that repairing these foundations now has greater value than another general rewrite of Section 4.
+
+**Proposed prose boundary:** only `sections/02_ANTECEDENTS.md` and `sections/03_SECTION_OPENING.md`: S02-P001–P006, their associated lists and existing footnote; S03P-P001–P007. This is a recommendation for a subsequent authorized pass, not an instruction executed by this assessment.
+
+The pass should:
+
+1. Use the existing claim audit, reconciliation notes and available source passages to map each retained flagged claim to an exact locator. Distinguish source statements from the author's interpretation. If adequate support is unavailable within the existing corpus, narrow or remove the claim rather than opening a broad literature search.
+2. Preserve a concise Brookings antecedent and heterogeneous measurement practices. Remove unsupported priority or procedural detail; retain the existing figure, caption, attribution and internal reference unchanged.
+3. Rewrite the S02-P006/S03P-P001 transition together. Establish relevant historical context without claiming that measurement excluded theoretical demand or that a documented chain runs from those estimates to Hansen's conversion.
+4. Resolve the Samuelson edition distinction and shorten the Hansen–Samuelson account to the context needed for public commitments to employment and expansion. Record unresolved source identities in working notes; omit dispensable unsupported detail from article prose.
+5. Check the handoff into the existing §3.1. The transition should prepare the distinction between critical interpretation and institutional measurement without altering §3.1 or accepted §3.2.
+6. Rebuild only the normal derived Markdown reading copy and map, and report retained, narrowed and removed claims. Update related staging records only where the two-module change requires it; no live bibliography admission.
+
+**Completion criteria:** every retained flagged empirical or influence claim has an exact existing-source locator; unsupported claims are narrowed or removed; the early transition no longer promises an unshown transmission mechanism; 1948 and later editions are distinguished; the five-section scope and historical endpoint remain intact. The figure, all other substantive modules, the entire accepted §3.2 note and payload, LaTeX, bibliography, controls, source library and Git index/HEAD remain unchanged. Gate A remains unpassed.
+
+After that repair, a short coherence pass can address the specific Section 4 and conclusion sentences identified above. That later task should not be folded into the next pass by default. It is followed by citation reconciliation and author review before any separate integration decision.
+
+## Review method and preservation
+
+The assessment used the actual local working tree, including uncommitted staging files, rather than a GitHub or committed-only copy. The current modules, working notes, scope correction, research reserve and inherited claim audit were consulted. A separate AI reader examined the complete assembled draft and returned the same principal judgment and next-pass priority. Agreement between readers is not independent historical corroboration. No fresh original-source authentication, new literature search or native Obsidian rendering was performed.
+
+The assembler's read-only check passed: **8 active modules, 53 paragraph IDs, 205 local links; protected payload and mirror unchanged; no writes**. The full before/after comparison also passed: **all 522 repository files and Git HEAD, branch, index, staged difference and status remained unchanged**, as recorded in the [preservation receipt](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_scope_assessment_2026-11-01/PRESERVATION_RECEIPT.json). This assessment and its audit records are external to the repository. No manuscript rewriting or LaTeX integration was performed.

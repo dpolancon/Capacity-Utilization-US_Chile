@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "inventories": {
+    "C:\\ReposGitHub\\ROPE_capacity_utilization": {
+      "files": 1102,
+      "all_unchanged": true,
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "C:\\ReposGitHub\\academic-research-skills": {
+      "files": 3454,
+      "all_unchanged": true,
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01": {
+      "files": 218,
+      "all_unchanged": true,
+      "added": [],
+      "removed": [],
+      "changed": []
+    }
+  },
+  "final_sha256": "e1cb6de022f68caab94382a0d02b6fade5cbb2ed75baedc022b73fe9aae3371a",
+  "whole_paper_main_text_paragraphs": 60,
+  "abstract_paragraphs": 1,
+  "metadata_blocks": 3,
+  "changed_prose_ids": [
+    "F00-P007",
+    "S01-P021",
+    "S01-P023"
+  ],
+  "unchanged_main_text_paragraphs": 58,
+  "recovered_body_paragraphs_unchanged": 37,
+  "section32_paragraphs_unchanged": 9,
+  "acquisitions_exhibit_unchanged": true,
+  "hansen_samuelson_paragraphs_unchanged": 11,
+  "antecedent_paragraphs_unchanged": 5,
+  "all_visible_parenthetical_citations_unchanged": true,
+  "reference_identities": 19,
+  "native_scope_results": {
+    "task_02": "PASS",
+    "task_03": "PASS",
+    "task_06": "PASS"
+  },
+  "broken_local_links": [],
+  "changed_prose_scan_flags": 0,
+  "repair_rounds": 0,
+  "references_changed": "Only three local link targets relocated in external copy; no identity or reference text edits.",
+  "git_preservation": "On-disk .git files included in byte inventories; no Git status claim. Previous turn established status command was inaccessible.",
+  "limitations": [
+    "No new primary-source verification.",
+    "Figure 1 original-page collation and inherited disclosure review remain pending.",
+    "Mechanical checks do not establish voice, historical truth or author acceptance."
+  ],
+  "compression_performed": false,
+  "latex_integration_performed": false,
+  "promotion_performed": false,
+  "author_acceptance": "not_inferred"
+}

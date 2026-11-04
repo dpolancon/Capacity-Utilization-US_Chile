@@ -1,0 +1,58 @@
+---
+module_id: "F00"
+text_status: "baseline_imported"
+protection: "editable"
+seed_path: "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex"
+seed_sha256: "CD9E75F2099335042A775E369ABCF7C197E0E50CBE27013CFD60352EB10C44F0"
+reconciliation_status: "recorded_pending"
+---
+<!-- manuscript:start -->
+# Capacity Utilization and the Political Economy of Macroeconomic Measurement during American Keynesianism [^F00-fn1]
+
+<!-- pid:F00-P001 -->
+Diego Polanco[^F00-fn2]  
+Department of Economics, University of Massachusetts Amherst  
+`dpolanconeco@umass.edu`
+
+## Abstract
+
+<!-- pid:F00-P002 -->
+This article investigates capacity-utilization measurement within the Fordist–Keynesian configuration of American capitalism, tracing the development of postwar measurement institutions and the crisis of American Keynesianism. Through conceptual history and institutional analysis, it reconstructs how managerial assessments assembled by McGraw–Hill entered Federal Reserve capacity estimates and how the 1973 Brookings debate exposed competing definitions of productive constraint. The central finding is that public statistical authority depended on a division of informational work: corporate surveys supplied observations, while public statisticians transformed them into recurring estimates whose interpretation remained contested. Read through monopoly-capital analysis, this relationship made privately organized knowledge of production and investment a resource for understanding accumulation beyond the individual firm. The crisis made distinctions among idle facilities, input shortages, investment requirements and price pressures consequential for interpreting the possibilities of expansion. Documented changes in coverage and publication coexisted with continuing investment and inflation questions; they do not establish a completed neoliberal conversion of utilization into a mechanism of labor discipline. The article therefore locates measurement within the institutions and tensions of Keynesian economic management while distinguishing statistical incorporation from policy effects. Its contribution to contemporary heterodox debates is to show why the construction and purpose of utilization measures matter when interpreting evidence about normal utilization.
+
+<!-- pid:F00-P003 -->
+**Keywords:** Capacity Utilization; American Keynesianism; Fordism; Macroeconomic Measurement; Ideology.
+
+<!-- pid:F00-P004 -->
+**JEL Codes:** E01; E32; B22; N12; P16.
+
+[^F00-fn1]: This paper benefited from AI-assisted editing using Qwen3.6 Plus for syntax refinement, structural suggestions, and stylistic consistency checks. All analytical arguments, historical interpretations, and substantive content remain the author's sole responsibility.
+
+[^F00-fn2]: Doctoral Candidate in Economics, Department of Economics, University of Massachusetts Amherst.
+<!-- manuscript:end -->
+
+# Working notes
+
+This material is excluded from the assembled paper. The manuscript region above is the section editing source; accepted S032 is a protected reading mirror. Staging records decisions and does not certify author acceptance, source admission or Gate A.
+
+## Reconciliation decisions
+
+| Item | Affected text | Action or remaining work | Authority / evidence | Disposition | Neighboring dependency |
+|---|---|---|---|---|---|
+| Scope and endpoint | Title; F00-P002 abstract | Import the current title and abstract unchanged. Later align them with the substantive later-practices section and the 1995–1996 endpoint; current wording primarily describes the 1973-centered version. | [revision 6](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/execution_06/RECONSTRUCTION_BRIEF.md) | recorded_pending | Align with S01 and S04–S06 after prose review; no new title chosen. |
+| Disclosure and front matter | F00-P001/P003/P004; F00-fn1/fn2 | Preserve the author, affiliation, email, assistance disclosure, keywords and JEL codes. Their import is not a submission-compliance certification. | [target and declarations](../../editorial/00_ROPE_TARGET.md) | applied_in_seed | Later disclosure/compliance review is separate from this migration. |
+| IR01/IR07 and Gate A | Abstract | Current text already separates statistical incorporation from labor-discipline effects. Keep that claim ceiling; older queue statuses remain historical. | [IR response record](../../outputs/whole_manuscript_integration_2026-10-30_01/IR_RESPONSE_MATRIX.md) | applied_in_seed | Later abstract alignment must match the stronger documented continuity/use cases without claiming adoption or consequences. |
+
+## Claim and source links
+
+- [source registry and access history](../../literature/SOURCE_REGISTRY.md)
+- [Cu routines and institutional change](../../literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md)
+- [Citation register](../CITATION_REGISTER.md) — exact live keys, edition boundaries, proposed references and locator crosswalk.
+- [Paper map](../00_PAPER_MAP.md) — current module status and reading sequence.
+
+## Open work and neighboring sections
+
+After body and framing review, align abstract/title/endpoint and assess declarations. Do not silently update the existing assistance disclosure.
+
+## Import record
+
+Imported from [the actual working manuscript](../../manuscript/AK_workingpaper.tex), lines 32–53. Seed hash covers this exact byte region, not the whole file. LaTeX presentation became Markdown: readable citations, Unicode dashes/quotes, numbered lists, stable anchors and relocated footnote definitions. Figure/table captions and attribution remain intact. No substantive sentence was revised.

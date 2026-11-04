@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "before_file_count": 521,
+  "after_file_count": 521,
+  "changed_files": {
+    "manuscript_staging/sections/03_1_FRAMING.md": "5A4B3203B9D960B073E28044E54F9F63EA53EB1037692F14E31DF92D83F6DD7A",
+    "manuscript_staging/sections/04_CRISIS.md": "3BC02C92E2198D4D094CEEE6A23EE7093A405CDDFD21146F3E57EB83525FA02B",
+    "manuscript_staging/sections/05_LATER_PRACTICES.md": "21FF1C469B84F665B0EB1E8A2872EAEBA88895D9E538D88D61A8FF4D86EBE1AC",
+    "manuscript_staging/sections/06_CONCLUSION.md": "2016B0AFAD23BD920C2D01B85E56E8745B39CF7A0947E01C122D358A9CB6FC0D",
+    "manuscript_staging/CITATION_REGISTER.md": "8DB8DC852A57246AC82A7364C81A3141B697B7218A5DFD68450D946E57005B1F",
+    "manuscript_staging/tools/assemble_review.py": "EADECFB540999737C4530B63A8CC4C0FF470A1D47A85EC8312AB577354499E8A",
+    "manuscript_staging/00_PAPER_MAP.md": "FD6B836F559AFB07A72D6D69556CCE27BDDFD8E3C087E078880EDE3F1EA263D7",
+    "manuscript_staging/ASSEMBLED_REVIEW.md": "58499BF29977F727C3C33E28C80DB6F1A3A1C006AA5B3192D8BF13EB1D20839E"
+  },
+  "unchanged_preexisting_files": 513,
+  "added_repository_files": [],
+  "deleted_repository_files": [],
+  "git_head_branch_index_staged_diff_and_status": "unchanged",
+  "accepted_section32_entire_note_and_payload": "unchanged",
+  "manuscript_controls_bibliography_literature_and_prior_outputs": "unchanged",
+  "LaTeX_integration": "not_performed",
+  "Gate_A": "not_passed",
+  "qa": {
+    "status": "passed",
+    "modules": 9,
+    "paragraph_ids": 57,
+    "local_links_checked": 235,
+    "S031_paragraph_word_counts": {
+      "S031-P006": 106,
+      "S031-P007": 147,
+      "S031-P008": 185
+    },
+    "S031_total_words": 438,
+    "bounded_later_prose_checks": {
+      "sections/04_CRISIS.md": [
+        "S04-P003"
+      ],
+      "sections/06_CONCLUSION.md": [
+        "S06-P001"
+      ],
+      "sections/05_LATER_PRACTICES.md": "manuscript region unchanged"
+    },
+    "protected_payload_and_entire_S032_note": "unchanged",
+    "reading_view_deterministic": true,
+    "status_notice_branches_checked": 2,
+    "native_Obsidian_UI_rendered": false
+  }
+}

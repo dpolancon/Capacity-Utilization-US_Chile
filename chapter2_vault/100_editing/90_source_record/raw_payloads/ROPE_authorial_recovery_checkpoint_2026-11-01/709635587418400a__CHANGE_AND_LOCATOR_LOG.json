@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "record_type": "completed_agent_editorial_assessment",
+  "paragraph_id": "S01-P023",
+  "input": {
+    "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\opening_alignment_01\\task_03\\BEFORE.md",
+    "file_sha256": "2a827056b9432c52b47946cea5fffa63c432df700bdad9c81e8f95641222e5da",
+    "paragraph_sha256": "3520d94b8daffb03fe2a6b9b7838bb4825756ce109633d9b674066c9603e2166"
+  },
+  "output": {
+    "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\opening_alignment_01\\task_03\\AFTER.md",
+    "file_sha256": "7bd0613f1d3dfc05be0ccaabc8158a4ec6cf67a11c80bb1c2f61243dbed657a3",
+    "paragraph_sha256": "eda39b3747df80c2304979c7a489994c8981dbfdf08c99a2cd9ba9c309cf4c64"
+  },
+  "diagnosed_problem": "Two programmatic definitions stand apart from the historical account. Recast them through reporting, organization, public calculation and accumulated responsibilities without losing the conceptual relation.",
+  "operation": "paragraph_flow",
+  "allowed_operations": [
+    "syntax",
+    "rhythm",
+    "citation_placement",
+    "paragraph_flow"
+  ],
+  "before": "The analysis combines conceptual history with institutional accounts of survey organization, public estimation and revision, read alongside published economic arguments. Operational routines identify the repeated work of reporting and calculation. Sedimentation concerns the procedures and responsibilities accumulated through that work, including the ability to revise a series. Producer accounts document stated practices and rationales, while analytical studies show how particular observations entered economic judgments. This evidence establishes the organization and reconstruction of a statistical capability. The Fordist crisis gives the investment questions their historical stakes, examined through a specified profitability mechanism and interindustry constraints. Its relationship to measurement is traced through these problems and uses; the causes of particular Fed revisions remain a separate historical question.",
+  "after": "The analysis combines conceptual history with institutional accounts of survey organization, public estimation and revision, read alongside published economic arguments. Firms reported their conditions, corporate staff organized the responses, and public staff calculated and revised estimates. Through these operational routines, procedures and responsibilities accumulated, sustaining an ability to revise a series as well as continue its production. Producer accounts document stated practices and rationales, while analytical studies show how particular observations entered economic judgments. This evidence establishes the organization and reconstruction of a statistical capability. The Fordist crisis gives the investment questions their historical stakes, examined through a specified profitability mechanism and interindustry constraints. Its relationship to measurement is traced through these problems and uses; the causes of particular Fed revisions remain a separate historical question.",
+  "claim_checks": {
+    "causal_direction": {
+      "verdict": "preserved",
+      "reason": "Accumulated procedures/responsibilities sustain production and revision, as already developed in §3.2 and §4.4. No motive, learning effect, switching cost or policy outcome is inferred.",
+      "evidence_span": {
+        "before": "Operational routines identify the repeated work of reporting and calculation. Sedimentation concerns the procedures and responsibilities accumulated through that work, including the ability to revise a series.",
+        "after": "Firms reported their conditions, corporate staff organized the responses, and public staff calculated and revised estimates. Through these operational routines, procedures and responsibilities accumulated, sustaining an ability to revise a series as well as continue its production."
+      }
+    },
+    "scope": {
+      "verdict": "preserved",
+      "reason": "The two sentences concern the documented corporate–public division of work, not every component of government by numbers.",
+      "evidence_span": {
+        "before": "Operational routines identify the repeated work of reporting and calculation. Sedimentation concerns the procedures and responsibilities accumulated through that work, including the ability to revise a series.",
+        "after": "Firms reported their conditions, corporate staff organized the responses, and public staff calculated and revised estimates. Through these operational routines, procedures and responsibilities accumulated, sustaining an ability to revise a series as well as continue its production."
+      }
+    },
+    "quantity": {
+      "verdict": "preserved",
+      "reason": "No date, magnitude or source locator added or removed.",
+      "evidence_span": {
+        "before": "Operational routines identify the repeated work of reporting and calculation. Sedimentation concerns the procedures and responsibilities accumulated through that work, including the ability to revise a series.",
+        "after": "Firms reported their conditions, corporate staff organized the responses, and public staff calculated and revised estimates. Through these operational routines, procedures and responsibilities accumulated, sustaining an ability to revise a series as well as continue its production."
+      }
+    },
+    "qualification": {
+      "verdict": "preserved",
+      "reason": "Producer testimony still documents stated practices/rationales; the causes of particular Fed revisions remain a separate question in the unchanged ending.",
+      "evidence_span": {
+        "before": "Operational routines identify the repeated work of reporting and calculation. Sedimentation concerns the procedures and responsibilities accumulated through that work, including the ability to revise a series.",
+        "after": "Firms reported their conditions, corporate staff organized the responses, and public staff calculated and revised estimates. Through these operational routines, procedures and responsibilities accumulated, sustaining an ability to revise a series as well as continue its production."
+      }
+    },
+    "agency": {
+      "verdict": "preserved",
+      "reason": "Firms, corporate staff and public staff are named with their different work; the institutional relation is not reduced to passive Fed adoption.",
+      "evidence_span": {
+        "before": "Operational routines identify the repeated work of reporting and calculation. Sedimentation concerns the procedures and responsibilities accumulated through that work, including the ability to revise a series.",
+        "after": "Firms reported their conditions, corporate staff organized the responses, and public staff calculated and revised estimates. Through these operational routines, procedures and responsibilities accumulated, sustaining an ability to revise a series as well as continue its production."
+      }
+    },
+    "attribution": {
+      "verdict": "preserved",
+      "reason": "The methodological synthesis remains the current paper’s account of the source corpus; no new theoretical source or attributed passage is admitted.",
+      "evidence_span": {
+        "before": "Operational routines identify the repeated work of reporting and calculation. Sedimentation concerns the procedures and responsibilities accumulated through that work, including the ability to revise a series.",
+        "after": "Firms reported their conditions, corporate staff organized the responses, and public staff calculated and revised estimates. Through these operational routines, procedures and responsibilities accumulated, sustaining an ability to revise a series as well as continue its production."
+      }
+    },
+    "concept_ownership": {
+      "verdict": "preserved",
+      "reason": "Operational routines remain explicit. Sedimentation is retained as accumulated procedures/responsibilities and revision capacity, rather than a separate dictionary-style definition. No concept is dismissed because its label is not repeated.",
+      "evidence_span": {
+        "before": "Operational routines identify the repeated work of reporting and calculation. Sedimentation concerns the procedures and responsibilities accumulated through that work, including the ability to revise a series.",
+        "after": "Firms reported their conditions, corporate staff organized the responses, and public staff calculated and revised estimates. Through these operational routines, procedures and responsibilities accumulated, sustaining an ability to revise a series as well as continue its production."
+      }
+    }
+  },
+  "locators": {
+    "before": [
+      {
+        "source_id": "klein1958",
+        "container_identity": "Klein, Lawrence R. 1958. *The Measurement of Capacity*. With the assistance of M. David. Cowles Foundation Discussion Paper 49, January 17. [Local original](../literature/Klein-TheMeasurementofCapacity-1958.pdf).",
+        "accessed_version": "Cowles DP49 original scan, 53 PDF pages; printed narrative through p.34 with inserted exhibits.",
+        "exact_locator": "Printed pp.3–6 and p.5; antecedent and reporting account",
+        "retained_source_locators": "Printed pp.3–6, 8–15, 15–22, 22–25 (especially 23), 26–29, 33–34. Verified mappings: p.3/PDF4, p.5/PDF6, pp.33–34/PDF52–53; there is no single global PDF offset.",
+        "limits": "Title leaf verified in W5. Pinpoint support inherits accepted §3.2 and W1/W2 checks; no new full reading is claimed.",
+        "verification": "inherited_project_findings_not_new_primary_reading"
+      },
+      {
+        "source_id": "klein1973",
+        "container_identity": "Klein, Lawrence R. 1973. \"Capacity Utilization: Concept, Measurement, and Recent Estimates.\" Assisted by Virginia Long. *Brookings Papers on Economic Activity* 1973 (3): 743–763, including comments by Alan Greenspan, Douglas Greenwald, Nathan Edmonson and George Perry, and general discussion. [Stable record](https://www.jstor.org/stable/2534206).",
+        "accessed_version": "Published paper with comments/discussion; JSTOR cover metadata lists contributors together.",
+        "exact_locator": "Greenwald pp.759–760; Edmonson pp.760–761; discussion pp.762–763",
+        "retained_source_locators": "Klein pp.743–749; Greenspan 757–759; Greenwald 759–760; Edmonson 760–761; Perry 761–762; general discussion 762–763. PDF page = printed page −741.",
+        "limits": "Comments remain attributed to their speakers, not silently reassigned to Klein. Virginia Long is assisted-by on the article title page.",
+        "verification": "inherited_project_findings_not_new_primary_reading"
+      },
+      {
+        "source_id": "board2017",
+        "container_identity": "Board of Governors of the Federal Reserve System. 2017. \"History of the Capacity and Capacity Utilization Index.\" *Industrial Production and Capacity Utilization (G.17)*. Last updated June 30, 2017. Accessed November 1, 2026. [Source](https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm).",
+        "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+        "exact_locator": "Unpaginated initial construction and 1973–1977 operations",
+        "retained_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+        "limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+        "verification": "inherited_project_findings_not_new_primary_reading"
+      },
+      {
+        "source_id": "raddockforest1976",
+        "container_identity": "Raddock, Richard D., and Lawrence R. Forest. 1976. \"New Estimates of Capacity Utilization: Manufacturing and Materials.\" *Federal Reserve Bulletin* 62 (November): 892–905. [Local original](../literature/RaddockForest1976_NewEstimates_CU.pdf).",
+        "accessed_version": "Original Bulletin article, 14-page extract; signed authors in note on p.892.",
+        "exact_locator": "Printed pp.892, 894–897; manufacturing/materials reconstruction",
+        "retained_source_locators": "Printed pp.892, 894–897; PDF page = printed page −891.",
+        "limits": "A source for reconstruction and history, not evidence of McElhattan’s exact input vintage.",
+        "verification": "inherited_project_findings_not_new_primary_reading"
+      },
+      {
+        "source_id": "weisskopf1979",
+        "container_identity": "Weisskopf, Thomas E. 1979. \"Marxian Crisis Theory and the Rate of Profit in the Postwar U.S. Economy.\" *Cambridge Journal of Economics* 3 (4): 341–378. [Published record](https://doi.org/10.1093/oxfordjournals.cje.a035429).",
+        "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+        "exact_locator": "Printed pp.354–357, 360–361, 368, 372–373; bounded profitability mechanism",
+        "retained_source_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+        "limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+        "verification": "inherited_project_findings_not_new_primary_reading"
+      }
+    ],
+    "after": [
+      {
+        "source_id": "klein1958",
+        "container_identity": "Klein, Lawrence R. 1958. *The Measurement of Capacity*. With the assistance of M. David. Cowles Foundation Discussion Paper 49, January 17. [Local original](../literature/Klein-TheMeasurementofCapacity-1958.pdf).",
+        "accessed_version": "Cowles DP49 original scan, 53 PDF pages; printed narrative through p.34 with inserted exhibits.",
+        "exact_locator": "Printed pp.3–6 and p.5; antecedent and reporting account",
+        "retained_source_locators": "Printed pp.3–6, 8–15, 15–22, 22–25 (especially 23), 26–29, 33–34. Verified mappings: p.3/PDF4, p.5/PDF6, pp.33–34/PDF52–53; there is no single global PDF offset.",
+        "limits": "Title leaf verified in W5. Pinpoint support inherits accepted §3.2 and W1/W2 checks; no new full reading is claimed.",
+        "verification": "inherited_project_findings_not_new_primary_reading"
+      },
+      {
+        "source_id": "klein1973",
+        "container_identity": "Klein, Lawrence R. 1973. \"Capacity Utilization: Concept, Measurement, and Recent Estimates.\" Assisted by Virginia Long. *Brookings Papers on Economic Activity* 1973 (3): 743–763, including comments by Alan Greenspan, Douglas Greenwald, Nathan Edmonson and George Perry, and general discussion. [Stable record](https://www.jstor.org/stable/2534206).",
+        "accessed_version": "Published paper with comments/discussion; JSTOR cover metadata lists contributors together.",
+        "exact_locator": "Greenwald pp.759–760; Edmonson pp.760–761; discussion pp.762–763",
+        "retained_source_locators": "Klein pp.743–749; Greenspan 757–759; Greenwald 759–760; Edmonson 760–761; Perry 761–762; general discussion 762–763. PDF page = printed page −741.",
+        "limits": "Comments remain attributed to their speakers, not silently reassigned to Klein. Virginia Long is assisted-by on the article title page.",
+        "verification": "inherited_project_findings_not_new_primary_reading"
+      },
+      {
+        "source_id": "board2017",
+        "container_identity": "Board of Governors of the Federal Reserve System. 2017. \"History of the Capacity and Capacity Utilization Index.\" *Industrial Production and Capacity Utilization (G.17)*. Last updated June 30, 2017. Accessed November 1, 2026. [Source](https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm).",
+        "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+        "exact_locator": "Unpaginated initial construction and 1973–1977 operations",
+        "retained_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+        "limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+        "verification": "inherited_project_findings_not_new_primary_reading"
+      },
+      {
+        "source_id": "raddockforest1976",
+        "container_identity": "Raddock, Richard D., and Lawrence R. Forest. 1976. \"New Estimates of Capacity Utilization: Manufacturing and Materials.\" *Federal Reserve Bulletin* 62 (November): 892–905. [Local original](../literature/RaddockForest1976_NewEstimates_CU.pdf).",
+        "accessed_version": "Original Bulletin article, 14-page extract; signed authors in note on p.892.",
+        "exact_locator": "Printed pp.892, 894–897; manufacturing/materials reconstruction",
+        "retained_source_locators": "Printed pp.892, 894–897; PDF page = printed page −891.",
+        "limits": "A source for reconstruction and history, not evidence of McElhattan’s exact input vintage.",
+        "verification": "inherited_project_findings_not_new_primary_reading"
+      },
+      {
+        "source_id": "weisskopf1979",
+        "container_identity": "Weisskopf, Thomas E. 1979. \"Marxian Crisis Theory and the Rate of Profit in the Postwar U.S. Economy.\" *Cambridge Journal of Economics* 3 (4): 341–378. [Published record](https://doi.org/10.1093/oxfordjournals.cje.a035429).",
+        "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+        "exact_locator": "Printed pp.354–357, 360–361, 368, 372–373; bounded profitability mechanism",
+        "retained_source_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+        "limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+        "verification": "inherited_project_findings_not_new_primary_reading"
+      }
+    ],
+    "placement_reason": "No visible citation removed, added or moved. Synthesis remains connected to its body support; exact inherited locators remain recorded."
+  },
+  "connective_check": {
+    "incoming_object": "Critical inquiry into productive possibilities and the different interpretations of shared observations",
+    "outgoing_object": "The historical scope, differentiated uses and relevance of the measure to theoretical questions",
+    "neighbors": [
+      "S02-P007",
+      "S02-P010",
+      "AR-032-01",
+      "AR-032-02",
+      "AR-032-04",
+      "AR-032-08",
+      "AR-041-02",
+      "AR-044-01",
+      "AR-044-02",
+      "AR-044-03"
+    ],
+    "result": "Historical actors/operations replace framework definition; body relations and qualifications retained."
+  },
+  "voice_traits_used": [
+    "V01",
+    "V02",
+    "V05",
+    "V06"
+  ],
+  "remaining_preference": "Author may prefer a different cadence; no numerical voice score or acceptance inferred.",
+  "editorial_outcome": "preserved",
+  "action_taken": "revised externally",
+  "authorization": {
+    "scope": "S01-P023",
+    "human_instruction_reference": "Proceed with the seven opening-alignment tasks sequentially. Preserve my voice, Hansen–Samuelson and §3.2’s substance; keep Jessop under the hood. Return an external whole-paper review, with compression and LaTeX on hold.",
+    "status": "explicitly_authorized"
+  },
+  "author_acceptance": {
+    "status": "not_inferred",
+    "evidence": null
+  },
+  "repair_count": 0,
+  "retained_or_restored": null,
+  "preexisting_issue": null,
+  "source_verification": "inherited_project_findings_not_new_primary_reading"
+}

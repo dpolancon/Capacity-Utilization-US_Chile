@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "summary": {
+    "total_flags": 0,
+    "flag_counts": {},
+    "protected_terms_identified": 4
+  },
+  "flags": [],
+  "protected_terms": [
+    "constant-equilibrium",
+    "nonfinancial corporate sector",
+    "overhead-labour",
+    "unfilled-orders-to-sales"
+  ]
+}

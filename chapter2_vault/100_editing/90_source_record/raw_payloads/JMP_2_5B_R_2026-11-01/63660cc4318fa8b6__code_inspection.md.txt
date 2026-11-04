@@ -1,0 +1,149 @@
+# Static capacity-code inspection
+
+R is the producer for empirical construction, estimation and plots. Python is limited to inspection and repository orchestration.
+
+No inspected program was executed and no data file was opened.
+Matches are review candidates. They do not prove activity, execution order, data consumption or compliance.
+
+Excluded directories: .cache, .git, .venv, __pycache__, build, data, node_modules, output, outputs, renv, venv.
+R Markdown/Quarto files are inspected as text, not executed.
+
+## capacity
+
+Root: C:\ReposGitHub\Capacity-Utilization-US_Chile
+
+Inspected files: 412; read errors: 0.
+Git-state verification: UNAVAILABLE; see recorded command errors. Source hashes were checked independently.
+
+| Language | Files |
+|---|---:|
+| .py | 66 |
+| .r | 346 |
+
+### Capital-related source candidates
+
+| File | Context | Source evidence |
+|---|---|---|
+| codes/CL_S20_rer_splice_base_audit.R | activity_unverified | L138: "K-Stock-Harmonization gross stock", |
+| codes/US_D01_gpim_gross_survival_remediation.R | activity_unverified | L10: normalizePath("codes/US_D01_gpim_gross_survival_remediation.R", winslash = "/", mustWork = TRUE); L16: output_dir &lt;- path("output", "US", "D01_GPIM_GROSS_SURVIVAL_REMEDIATION") |
+| codes/US_D02_gpim_input_initialization_audit.R | activity_unverified | L24: d01_core_path &lt;- path("output", "US", "D01_GPIM_GROSS_SURVIVAL_REMEDIATION", "D01_gpim_core_capital_panel.csv"); L25: d01_asset_path &lt;- path("output", "US", "D01_GPIM_GROSS_SURVIVAL_REMEDIATION", "D01_gpim_gross_survival_panel.csv") |
+| codes/US_D03_s29c_price_deflator_provenance_audit.R | activity_unverified | L40: d01_core = path("output", "US", "D01_GPIM_GROSS_SURVIVAL_REMEDIATION", "D01_gpim_core_capital_panel.csv"),; L81: path("output", "US", "D01_GPIM_GROSS_SURVIVAL_REMEDIATION", "D01_gpim_gross_survival_panel.csv"), |
+| codes/US_D04_s12db_source_price_seed_audit.R | activity_unverified | L66: d01_core = path("output", "US", "D01_GPIM_GROSS_SURVIVAL_REMEDIATION", "D01_gpim_core_capital_panel.csv"),; L283: source_description = paste("Current-cost NFC", spec$asset, "net stock anchor."), |
+| codes/US_D05_gpim_guardian_price_stock_flow_coherence.R | activity_unverified | L94: "FIN__ME__net_stock_current_cost",; L97: "FIN__NRC__net_stock_current_cost", |
+| codes/US_D06_gpim_refreeze_with_guarded_pkn.R | activity_unverified | L45: survival_max_age &lt;- 200L; L106: survival_weibull &lt;- function(age, alpha, lambda) { |
+| codes/US_D07_0_source_of_truth_level_accounting_contract.R | activity_unverified | L104: "K_real_ME_refrozen", "K_real_NRC_refrozen", "K_real_capacity_refrozen",; L169: list("K_real_capacity_refrozen", "D06 refrozen real capacity capital", "ME_PLUS_NRC", "real", "fixed_assets_level", "AUTHORIZED_FOR_D07_LEVEL_PANEL", "csv/D06_capacity_refrozen_panel.csv", "baseline capacity-capital level object", "total capital; total fixed assets; IPP; residential; government transportation baseline capital", "K_capacity = ME + NRC, refroz |
+| codes/US_D07_level_accounting_panel_consumption.R | activity_unverified | L233: "K_real_ME_refrozen", "K_real_NRC_refrozen", "K_real_capacity_refrozen",; L267: paste("D06", spec$asset, spec$column, "read without pKN, survival, or warmup revision.")) |
+| codes/US_D08_source_of_truth_review_gpim_repair_audit.R | activity_unverified | L231: capacity_id_1 &lt;- d07_wide$K_real_ME_refrozen + d07_wide$K_real_NRC_refrozen; L235: cap_identity("K_real_capacity_refrozen_equals_ME_plus_NRC", "K_real_capacity_refrozen", "D08_tmp_real_sum") |
+| codes/US_D09_R_visual_validation_report_repair_nrc_service_life_interpretation.R | activity_unverified | L95: `6. Warmup, Survival Profiles, and the NRC Service-Life Concern` =; L96: c("D09_fig09_gpim_warmup_timeline", "D09_fig10_locked_survival_profiles_ME_NRC"), |
+| codes/US_D09_S_Kgross_GPIM_service_life_sensitivity_analysis.R | activity_unverified | L92: paste0("Directly observed discard data; Weibull discard/survival; office-building S0 15.4, Sv 22.2, adjusted Sv-hat 23.0; status ", office_values_status, "."),; L94: "D06 guarded real investment, pKN, baseline ME/NRC stocks, and survival parameters.", |
+| codes/US_D09_gpim_capital_output_distribution_visual_validation_report.R | activity_unverified | L229: real_vars &lt;- c("K_real_ME_refrozen", "K_real_NRC_refrozen", "K_real_capacity_refrozen"); L235: save_plot(line_plot(real_levels, title = "Real gross surviving GPIM stock levels", ylab = "D06 real GPIM stock units"), "D09_fig01_real_gpim_stock_levels", "Real GPIM stock levels", "D09_figdata_gpim_real_stock_levels.csv", "Real and current-cost stock levels", "main", real_vars, character()) |
+| codes/US_D10_clean_build_source_of_truth_dataset.R | activity_unverified | L141: mk_long_rows(real_capital$year, "K_ME", real_capital$K_real_ME_refrozen, "2017 dollars",; L145: mk_long_rows(real_capital$year, "K_NRC", real_capital$K_real_NRC_refrozen, "2017 dollars", |
+| codes/US_D10_us_econometric_and_accounting_source_of_truth_dataset.R | activity_unverified | L46: "year", "K_real_ME_refrozen", "K_real_NRC_refrozen", "K_real_capacity_refrozen",; L99: wide$ln_K_ME &lt;- log(wide$K_real_ME_refrozen) |
+| codes/US_D12C_controlled_preliminary_rdols_estimation.R | activity_unverified | L97: sample_status = if (nrow(complete) >= 30) "PASS_SAMPLE_SURVIVAL" else "WARN_SMALL_EFFECTIVE_SAMPLE"; L118: compute_sample_survival &lt;- function(aligned) { |
+| codes/US_D12F_R_no_trend_rdols_robustness_reconciliation.R | activity_unverified | L438: sample_status = ifelse(fit$n &lt; 25L, "WARN_SMALL_SAMPLE", "PASS_SAMPLE_SURVIVAL"),; L457: sample_survival_gate = "PASS_SAMPLE_SURVIVAL", |
+| codes/US_D12F_controlled_rdols_robustness_execution.R | activity_unverified | L390: sample_status = ifelse(fit$n &lt; 25L, "WARN_SMALL_SAMPLE", "PASS_SAMPLE_SURVIVAL"),; L408: sample_survival_gate = "PASS_SAMPLE_SURVIVAL", |
+| codes/US_D13_gov_transport_gpim_readiness_audit.R | activity_unverified | L35: "D01_GPIM_GROSS_SURVIVAL_REMEDIATION",; L36: "D01_survival_schedule_table.csv") |
+| codes/US_D14_gov_transport_gpim_gross_stock_build.R | activity_unverified | L59: survival_max_age &lt;- 500L; L62: survival_weibull &lt;- function(age, alpha, lambda) { |
+| codes/US_GPIM_shaikh_capital_stock_decay_diagnostic.R | activity_unverified | L120: weibull_survival &lt;- function(age, L, alpha) {; L126: survival_type = c("weibull", "constant"), |
+| codes/US_S11B_nipa_handbook_crosswalk_audit.R | activity_unverified | L492: "FAAt402 publishes Fisher chain-type quantity indexes for net stocks.",; L634: "6. FAAt402 is a Fisher quantity-index table for BEA net stocks.", |
+| codes/US_S11C_output_price_proxy_search.R | activity_unverified | L568: "Chain-Type Quantity Indexes for Net Stock of Private Nonresidential Fixed Assets",; L577: "ME/NRC net stocks by legal form", "capital_side_only", |
+| codes/US_S12A_observation_payload_import.R | activity_unverified | L355: "NFC__ME__net_stock_current_cost",; L356: "NFC__NRC__net_stock_current_cost", |
+| codes/US_S12C_capital_input_gpim_protocol.R | activity_unverified | L86: "NFC__ME__net_stock_current_cost",; L87: "NFC__NRC__net_stock_current_cost", |
+| codes/US_S12D_A2_net_value_schedule_protocol.R | activity_unverified | L164: "SURVIVAL_ONLY_REJECTED",; L176: survival &lt;- exp(-((age / lambda)^alpha)) |
+| codes/US_S12D_A3_external_depreciation_anchor.R | activity_unverified | L182: locked_survival_life = c(14, 30),; L183: locked_survival_shape = c(1.7, 1.6), |
+| codes/US_S12D_A4_manual_gpim_net_value_theory_lock.R | activity_unverified | L82: "from physical survival as V_i(j)=S_i(j)(1-d_i)^j, where S_i(j) is the",; L83: "locked asset-specific Weibull survival schedule and the externally", |
+| codes/US_S12D_A_gpim_sfc_price_index_test.R | activity_unverified | L169: survival &lt;- exp(-((age / lambda)^alpha)); L173: survival_weight = survival, |
+| codes/US_S12D_B_gpim_baseline_construction.R | activity_unverified | L45: "For the Chapter 2 GPIM baseline, net-value weights are defined separately from physical survival as ",; L46: "V_i(j)=S_i(j)(1-d_i)^j, where S_i(j) is the locked asset-specific Weibull survival schedule and the ", |
+| codes/US_S12D_C_gpim_downstream_readiness_lock.R | activity_unverified | L226: "GROSS_SURVIVAL_GPIM_STOCK_BASELINE"; L302: GROSS_SURVIVAL_GPIM_STOCK_BASELINE = "BASELINE_CONSUMABLE", |
+| codes/US_S12_source_of_truth_construction_scaffold.R | activity_unverified | L329: formula = "Import FAAt401 NFC equipment current-cost net stock for validation only.",; L331: notes = "Not a GPIM gross-stock product." |
+| codes/US_S13_consume_locked_gpim_baseline.R | activity_unverified | L123: "gross_survival_gpim_stock_2017_millions", "gross_stock_role",; L149: "GROSS_SURVIVAL_GPIM_STOCK_BASELINE" |
+| codes/US_S14_ch2_source_of_truth_consolidation.R | activity_unverified | L127: "GROSS_SURVIVAL_GPIM_STOCK_BASELINE" |
+| codes/US_S20_build_capital_distribution_frontier.R | activity_unverified | L253: K_ME = "NFC__ME__net_stock_current_cost",; L254: K_NRC = "NFC__NRC__net_stock_current_cost", |
+| codes/US_S20_build_model_input_layer.R | activity_unverified | L294: "no independent aggregate GPIM or aggregate survival/depletion profile"; L324: "AGGREGATE_SURVIVAL_DEPLETION_PROFILE", |
+| codes/US_S29A_income_distribution_variables_construction.R | activity_unverified | L588: check("no_fixed_assets_or_capital_stock_variables_constructed", !contains_any(constructed_ids, "FIXED_ASSET\|CAPITAL_STOCK\|NET_STOCK\|GROSS_STOCK\|^K_"), "no fixed-asset or capital-stock variable ids constructed"), |
+| codes/US_S29B_fixed_assets_capital_stock_setup.R | activity_unverified | L340: numerator_concept = c("locked SFC recovery", "locked SFC recovery", "net stock current cost", "net stock current cost", "ME nominal level", "gross investment current cost"),; L341: denominator_concept = c("locked GPIM-compatible real flow/stock architecture", "locked GPIM-compatible real flow/stock architecture", "FAAt402 quantity index", "FAAt402 quantity index", "NRC quantity index", "net stock quantity index"), |
+| codes/US_S29C_fixed_assets_deflator_real_investment.R | activity_unverified | L486: object_family = c("gross_stock", "net_stock", "retirements", "consumption_of_fixed_capital", "core_capital_stock", "gpim_stock_paths"),; L606: check("no_gross_stock_constructed", !any(grepl("GROSS\|STOCK\|K_", constructed_ids)), "no gross stock constructed"), |
+| codes/US_S29D_asset_specific_gpim_stock_construction.R | activity_unverified | L149: survival &lt;- exp(-((ages / lambda)^alpha)); L150: net_value &lt;- survival * ((1 - d)^ages) |
+| codes/US_S29E_stock_flow_consistent_core_capital_aggregation.R | activity_unverified | L433: check("core_gross_stock_constructed", "G_CORE_GPIM_2017" %in% core_panel$variable_id, "G_CORE_GPIM_2017"),; L438: check("core_gross_stock_exact_addition_pass", reconciliation$reconciliation_status[reconciliation$variable_id == "G_CORE_GPIM_2017"] == "PASS", "G exact addition"), |
+| codes/US_S29F_total_capital_analytical_transformations.R | activity_unverified | L472: list(variable_id = "GROSS_ACCUMULATION_NET_FLOW_ME", asset = "ME", i = "I_ME", out = "RET_ME", delta = "G_ME", source = "I_ME_REAL_2017; RET_ME_GPIM_2017", family = "gross_stock_flow_net_change", formula = "I_ME_REAL_2017 - RET_ME_GPIM_2017"),; L473: list(variable_id = "GROSS_ACCUMULATION_NET_FLOW_NRC", asset = "NRC", i = "I_NRC", out = "RET_NRC", delta = "G_NRC", source = "I_NRC_REAL_2017; RET_NRC_GPIM_2017", family = "gross_stock_flow_net_change", formula = "I_NRC_REAL_2017 - RET_NRC_GPIM_2017"), |
+| codes/US_S29G_total_capital_analytical_readiness_review.R | activity_unverified | L178: if (fam %in% c("level_alias", "gross_stock_flow_net_change", "net_stock_flow_net_change")) return("REDUNDANT_ALIAS"); L199: if (fam %in% c("gross_stock_flow_net_change", "net_stock_flow_net_change", "level_alias")) return("accounting_redundancy") |
+| codes/US_S29H_total_capital_downstream_input_selection_contract.R | activity_unverified | L182: "gross_stock_flow_net_change", "net_stock_flow_net_change", "arithmetic_log_growth_gap")) return("accounting_diagnostic"); L206: if (variable_id %in% c("DLOG_G_TOT", "GROWTH_ARITH_G_TOT")) return("Gross-stock growth candidate. A later stage must choose the log or arithmetic definition explicitly.") |
+| codes/legacy/CL/14_merge_kstock.py | historical_or_reference | L63: print(f"\nk_ME, k_NRC, k (log gross stocks) constructed") |
+| codes/legacy/CL/chile_data_construction.py | historical_or_reference | L101: "Gross stocks are required — halting."); L110: print("  ✓ Gross stocks verified (Kg_ME, Kg_NRC present, complete in sample)") |
+| codes/legacy/CL/ch2_panel_scripts_v3/11_construct_panel.py | historical_or_reference | L10: K_net_cc = Kn * p_K  (net current cost = real net x investment price deflator); L70: df["Kn_cc_ME"]  = df["Kn_ME"] * df["pK_ME"]     # ME net current cost |
+| codes/legacy/US/01_US_theta_DOLS.R | historical_or_reference | L93: sprintf("WARNING: k_col='%s' looks like a NET stock. Gross required for theta.", k_col)) |
+| codes/runs/S34R_gpim_repaired_pre_regression/02_rebuild_q_paths.py | activity_unverified | L23: ("K_ME_repaired", "D07:K_real_ME_refrozen", "repaired ME capacity stock", "capacity_capital_component", "REBUILT_FROM_D06_D07"),; L24: ("K_NRC_repaired", "D07:K_real_NRC_refrozen", "repaired NRC capacity stock", "capacity_capital_component", "REBUILT_FROM_D06_D07"), |
+| codes/runs/S34R_gpim_repaired_pre_regression/s34r_common.py | activity_unverified | L137: panel["K_ME_repaired"] = pd.to_numeric(from_d07("K_real_ME_refrozen"), errors="coerce"); L138: panel["K_NRC_repaired"] = pd.to_numeric(from_d07("K_real_NRC_refrozen"), errors="coerce") |
+
+### Python calls requiring classification
+
+These may be historical code, diagnostics, data preparation or empirical producers. Classification requires reading the function and its role.
+
+| File | Calls |
+|---|---|
+| .agents/teamwork_preview_worker_m4/standardize_yaml.py | L6: pd.read_csv |
+| .agents/teamwork_preview_worker_m4/test_sample.py | L6: pd.read_csv |
+| .agents/teamwork_preview_worker_m4/verify_yaml_standardization.py | L23: pd.read_csv |
+| codes/00_build_gdp_deflator_dataset.py | L30: pd.read_csv; L31: pd.read_csv; L68: pd.read_csv; L69: pd.read_csv; L95: pd.read_csv; L137: df.to_csv |
+| codes/CL_S05_query_and_splice_bcch_gdp.py | L48: pd.read_csv; L75: df_out.to_csv |
+| codes/CL_S06_query_and_splice_bcch_deflator.py | L33: pd.read_excel; L60: df_out.to_csv |
+| codes/export_specB_paper_tables.py | L10: pd.read_csv |
+| codes/generate_appendixD_mc_bounds_table.py | L26: pd.read_csv; L27: pd.read_csv |
+| codes/generate_md_tables.py | L8: pd.read_csv |
+| codes/generate_paper_specA_tables.py | L12: pd.read_csv; L13: pd.read_csv; L14: pd.read_csv |
+| codes/generate_s31_latex_tables.py | L12: pd.read_csv; L13: pd.read_csv; L14: pd.read_csv |
+| codes/generate_s32_latex_tables.py | L4: pd.read_csv; L7: pd.read_csv; L8: pd.read_csv; L257: pd.read_csv; L258: pd.read_csv |
+| codes/legacy/CL/00_deflator_splice_diagnostic.py | L51: pd.read_excel; L65: pd.read_excel; L169: df_diag.to_csv; L170: df_summ.to_csv |
+| codes/legacy/CL/10_data_assembly.py | L13: pd.read_csv; L21: pd.read_excel; L26: pd.read_excel; L39: df.to_csv |
+| codes/legacy/CL/11_construct_panel.py | L39: pd.read_excel; L71: pd.read_excel; L92: pd.read_excel; L124: pd.read_csv; L129: pd.read_csv; L245: panel.to_csv |
+| codes/legacy/CL/12_extend_panel_bcch.py | L49: pd.read_excel; L70: pd.read_csv; L155: panel.to_csv |
+| codes/legacy/CL/13_merge_distribution.py | L16: pd.read_csv; L17: pd.read_excel; L49: panel.to_csv |
+| codes/legacy/CL/14_merge_kstock.py | L18: pd.read_csv; L19: pd.read_csv; L62: panel.to_csv |
+| codes/legacy/CL/30_results_package.py | L26: pd.read_csv; L27: pd.read_csv; L28: pd.read_csv; L29: pd.read_csv; L30: pd.read_csv; L31: pd.read_csv |
+| codes/legacy/CL/_diag_compare_mu.py | L7: pd.read_csv; L8: pd.read_csv |
+| codes/legacy/CL/_diag_mu_regimes.py | L5: pd.read_csv; L6: pd.read_csv |
+| codes/legacy/CL/_regen_fig4.py | L11: pd.read_csv; L67: fig4.savefig; L68: fig4.savefig; L44: ax4.plot; L50: ax4.scatter |
+| codes/legacy/CL/chile_data_construction.py | L89: pd.read_csv; L189: pd.read_excel; L211: pd.read_excel; L230: pd.read_excel; L239: pd.read_excel; L542: panel.to_csv |
+| codes/legacy/CL/ch2_panel_scripts_v3/11_construct_panel.py | L34: pd.read_csv; L54: pd.read_csv; L168: df_out.to_csv |
+| codes/runs/S34R_A_repaired_design_review_state_dependence/run_s34r_a_repaired_design_review_state_dependence.py | L117: df.to_csv; L413: pd.read_csv; L564: pd.read_csv |
+| codes/runs/S34R_B_cpr_realigned_design_gate/run_s34r_b_cpr_realigned_design_gate.py | L84: df.to_csv; L115: np.linalg.lstsq; L340: pd.read_csv; L447: pd.read_csv |
+| codes/runs/S34R_gpim_repaired_pre_regression/00_discover_inputs.py | L78: pd.read_csv |
+| codes/runs/S34R_gpim_repaired_pre_regression/01_repair_capital_base.py | L11: read_csv |
+| codes/runs/S34R_gpim_repaired_pre_regression/03_rerun_integration_order.py | L13: read_csv; L14: read_csv |
+| codes/runs/S34R_gpim_repaired_pre_regression/04_design_diagnostics.py | L9: read_csv; L10: read_csv |
+| codes/runs/S34R_gpim_repaired_pre_regression/05_residual_cointegration_gate.py | L17: read_csv; L18: read_csv |
+| codes/runs/S34R_gpim_repaired_pre_regression/06_s35_unblock_decision.py | L21: read_csv; L22: read_csv; L23: read_csv; L24: read_csv; L25: read_csv; L26: read_csv |
+| codes/runs/S34R_gpim_repaired_pre_regression/s34r_common.py | L46: pd.read_csv; L51: df.to_csv; L124: read_csv; L125: read_csv |
+
+## manuscript
+
+Root: C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\JMP_2_5B_R_2026-11-01\phd-dissertation
+
+Inspected files: 26; read errors: 0.
+Git-state verification: available
+
+| Language | Files |
+|---|---:|
+| .py | 16 |
+| .r | 10 |
+
+### Capital-related source candidates
+
+| File | Context | Source evidence |
+|---|---|---|
+
+### Python calls requiring classification
+
+These may be historical code, diagnostics, data preparation or empirical producers. Classification requires reading the function and its role.
+
+| File | Calls |
+|---|---|
+| Chapter1/generate_fig_A3.py | L5: pd.read_csv; L11: plt.plot; L16: plt.plot; L21: plt.plot; L46: plt.savefig; L47: plt.savefig |
+| Chapter1/generate_fig_S3.py | L34: ax1.plot; L42: ax1.plot; L78: ax2.plot; L86: ax2.plot; L129: plt.savefig; L130: plt.savefig |
+| Chapter3/audits/ty_demotion/generate_audit_report.py | L14: pd.read_csv; L15: pd.read_csv; L16: pd.read_csv; L17: pd.read_csv; L18: pd.read_csv; L19: pd.read_csv |
+
+## Next review
+
+Read the net-stock intake and the gross-survival candidates together, then verify their data lineage and actual consumption by selected estimators. Do not choose a producer from its filename alone.
+Shared literal basenames in JSON are navigation hints, not resolved dependency edges.
+No replacement stock, estimation run or plot regeneration is authorized by this report.

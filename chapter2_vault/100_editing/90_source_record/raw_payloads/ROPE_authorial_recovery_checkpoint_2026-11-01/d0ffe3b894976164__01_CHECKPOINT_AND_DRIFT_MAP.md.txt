@@ -1,0 +1,49 @@
+# Bounded authorial-recovery checkpoint
+
+1 November 2026 · External proposal only · AR-01
+
+## Purpose and authority
+
+The author requests an upgrade of the original paper in their own voice, supported by the research subsequently verified. Jessop's strategic-relational approach should guide the historical explanation beneath the narrative. The article should develop the actors, institutional relationships and economic problems; it should not repeatedly define the framework or explain the editing process.
+
+The author's purpose governs the narrative. `AK_workingpaper.tex` supplies the primary authorial reference, with the legacy manuscript secondary. Verified source findings constrain historical assertions. The current Markdown supplies developed material and evidence distinctions, but does not determine the narrative to which all further prose must conform. Earlier formulations that endorse monopoly-capital theory or make unsupported causal connections are not recoverable merely because they occur in the style reference.
+
+The present checkpoint reconstructs one continuous sequence: all of §3.1, all of §3.2 and the opening §4.1. It does not rewrite the whole article. The abstract, introduction, remainder of Section 4 and conclusion remain outside the writing boundary. The candidate is external and has no installation authority.
+
+## What drifted
+
+The current assembled article repeats the construction “Strategic selectivity concerns…” in five places. Repetition alone is not the entire problem: the sentence makes the conceptual framework the subject where the historical relationship should carry the explanation. Several passages also make the status of the evidence the narrative's endpoint. Necessary qualifications have accumulated alongside repeated methodological explanations, making it harder to hear the author's sustained political-economic argument.
+
+| Location | Diagnosis | Recovery needed |
+|---|---|---|
+| F00-P007, abstract | A definition of strategic selectivity occupies scarce space in the account of what the paper finds. | A later authorized pass should state the historical relationship and consequence. No abstract edit in this checkpoint. |
+| S01-P021, introduction | McGraw–Hill and the Board give way to an explanation of the conceptual lens. | Let public responsibility, corporate information and institutional authority establish the problem. Outside this pilot. |
+| S031-P015, §3.1 ending | The appropriate no-endorsement position coexists with a roadmap explaining what the next subsection will do. | Retain the author's theoretical position, then make critical appropriation lead to the institutions producing the information. |
+| S032-P009, ownership paragraph | Concrete corporate/public work is present, but the accumulated qualifications threaten to dominate its historical significance. | Explain ownership and the division of work positively; retain the limits on acquisition effects, concentration and indispensability where they prevent unsupported inference. |
+| S032-P010, official standing | The difference between an analytical proposal and maintained public estimates becomes an explicit definition of strategic selectivity. | Show how calculation, responsibility, revision and publication give some representations continuing institutional support, without equating support with accuracy, political agreement or a recovered selection motive. |
+| S032-P011 → S04-P018–P020 | The passage into crisis is interrupted by explanations of what the argument can and cannot claim. | Carry the unresolved relation between productive possibility and investment into the specified Fordist setting and profitability mechanism. Retain differences between Baran–Sweezy and Weisskopf. |
+| S04-P026 and S06-P007 | Later framework definitions repeat the same drift. | Flag for a subsequent whole-paper alignment only if this connected reconstruction succeeds. Not rewritten here. |
+
+This diagnosis does not identify every qualification as expendable. It separates repeated explanation of the research design from limits that change the meaning of a historical assertion. For example, removing the distinction between an operating rate and Baran–Sweezy's base-year index would change substance; removing a repeated definition of strategic selectivity need not.
+
+## Historical reasoning to recover
+
+The sequence begins with a problem internal to American Keynesianism's public purposes: the existence of productive possibilities did not settle how private investment would realize them. Baran and Sweezy used corporate and public information to investigate that problem critically. Following their information back to its production brings McGraw–Hill's organization of observations and the Fed's statistical transformations into the explanation. Recurring official estimates depended on accumulated procedures and responsibilities. Their institutional support gave them a position different from an analytical proposal, while leaving users free to draw conflicting conclusions. The crisis then sharpens the stakes of that unresolved relation between representation, investment and the public responsibility for employment.
+
+These are connections to demonstrate in prose, not a claim that Hansen caused survey adoption, acquisitions caused Fed reliance, the state pursued one strategy, or the crisis caused a particular statistical revision. Institutional asymmetry and historical contingency should remain explanatory even when their theoretical label is absent.
+
+## Boundaries and assessment criteria
+
+- Preserve §3.2's distinctions among observation, concept, calculation and use; survey organization; cost-function and interindustry proposals; Foss's intensity distinction; Fed operations and chronology; corporate ownership; shared-input counterexamples; competing interpretations; and all material evidentiary limits.
+- Preserve the complete acquisitions exhibit and its compilation attribution. The superseded monopoly-capital allegiance is not reinstated.
+- Keep critical inquiry central, with no endorsement of Baran and Sweezy's theory. Preserve the specific Weisskopf mechanism and the limits of its explanation.
+- Keep actors and historical processes as subjects of the prose. Interpret their relationships rather than explaining the editorial plan.
+- Recover AK's development of a relationship through connected clauses and paragraphs; do not imitate its unsupported historical assertions or use sentence length as a proxy for voice.
+- Apply the locked principle: repeated interpretation may be compressed, but explicit historical process and the object of a connective claim receive greater protection. No word-reduction target governs this pass.
+- Treat voice fidelity as an authorial judgment. Preservation checks and an editor's assessment cannot certify that the author recognizes the result as their own.
+
+## Reading order and stop point
+
+Read `02_ASTRA_CONNECTED_RECONSTRUCTION.md` first as a continuous argument, then `03_ASTRA_REASONING_AND_SUBSTANCE_MAP.md` for the decisions and preservation map. `04_REVIEW_AND_HANDOFF.md` records the independent check and what remains outside the pilot. The pre-change modules, accepted snapshot and style references are preserved in `preserved/`.
+
+No active Markdown, assembled review, bibliography, source registry, editorial controls, Git state or LaTeX is to change. No source admission, Gate A decision or whole-paper acceptance follows from this checkpoint. The next decision is whether the connected candidate recovers the intended historical explanation and authorial voice well enough to guide a later pass.

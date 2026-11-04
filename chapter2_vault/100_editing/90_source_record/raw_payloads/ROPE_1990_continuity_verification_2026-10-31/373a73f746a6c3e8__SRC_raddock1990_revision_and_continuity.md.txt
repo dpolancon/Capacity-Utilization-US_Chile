@@ -1,0 +1,60 @@
+---
+type: institutional-source-note
+status: targeted-original-continuity-verified
+created: 2026-10-31
+source_year: 1990
+source_available_local: true
+manuscript_admission: pending-author-decision
+tags: [ROPE, Federal-Reserve, McGraw-Hill, Census, statistical-continuity]
+---
+# Raddock's 1990 revision and continuity after the survey ended
+
+Richard D. Raddock (1990), “Recent Developments in Industrial Capacity and Utilization,” *Federal Reserve Bulletin* 76, June, pp.411–435. The same issue's separately authored Board announcement at 448 identifies the release's implementation date.
+
+[[literature/Raddock1990_Revision_and_ReleaseNotice.pdf|Local article and release notice]]; [FRASER original issue](https://fraser.stlouisfed.org/files/docs/publications/FRB/1990s/frb_061990.pdf); [archive transcription](https://fraser.stlouisfed.org/title/federal-reserve-bulletin-62/june-1990-20816/fulltext); [Board retrospective history](https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm).
+
+## Provenance and reading boundaries
+
+The 162-page issue has SHA-256 `8525BD102DFE2CAB2A41FB0653C18F55BF09906BB7139F70CFE5235E301C1BF9`. The local 26-page reading copy extracts article 411–435 from issue PDF4–28, followed by notice 448 from issue PDF41. Local SHA-256: `1945A0D54D3AB069A708E183B3DD8F394BB895AF544551B647383E66F5A99C6C`. Article PDF position = printed page −410; notice 448 = PDF26. Extracted text was compared page by page with the original issue and matches.
+
+Targeted prose reading:411–412,425–428, the technical note at 432–434, and the industrial-release section at 448; selected Table A.1 rows at 429–431. Visual checks:425–432,434,448; Table A.1 at 429–431 received selected source-row checks. Historical data arrays and all aggregation formulas were not audited or replicated. The web PDF viewer rejected the issue's size; the local PDF supplied the original reading and visual checks. The 2017 retrospective was reread for the 1990 passage and survey footnotes.
+
+## Dates, responsibility and data supply
+
+At 411, Raddock's affiliation is the Board's Industrial Output Section, Division of Research and Statistics. Raddock and Charles E. Gilbert, assisted by Tory M. Wolff, are credited with the revised estimates. This is an identified staff reconstruction, not an anonymous series transition.
+
+The revision took effect with the **April 1990 release**; the explanatory article was published in June. The separate G.3 capacity-utilization and G.12.3 production releases were combined in G.17 (notice 448). Article 411 and the notice distinguish the revised capacity/utilization history, back to 1967, from the IP revision back to 1977.
+
+At 426, Raddock reports that McGraw-Hill/DRI had discontinued its survey, its last observations referring to **year-end 1988**, because responses were declining and it was unprofitable. He also reports inadequate Census funding for the late 1989 utilization survey. The later Board history dates discontinuation to 1988; the contemporary article identifies the final observation date without a separate closure date. Do not imply an uninterrupted annual public-survey handover.
+
+## The continuity mechanism
+
+The six-step procedure at 427 continues implied-capacity estimation: IP divided by a survey utilization fraction, refinement with physical-capacity/capital-stock indicators, monthly interpolation, adjustments, aggregation and a final output/capacity ratio. Step 4 distinguishes an adjustment from short-run peak to sustainable annual capability from a further level adjustment when survey sources change.
+
+The three operating guidelines at **428** are decisive:
+
+1. Give priority to physical output/capacity data where available.
+2. Retain pre-1967 two-digit manufacturing levels apart from rebasing; these rested largely on McGraw-Hill/DRI.
+3. Align Census-and-capital-stock-based manufacturing capacity estimates with the McGraw-Hill history. A level adjustment generally sufficed; some cases required both level and trend adjustment because Census-based utilization trended lower.
+
+The overlapping source periods are Census 1974–1988 and McGraw-Hill/DRI1955–1988. Staff thus carried an earlier statistical reference into a system with changed observations and detail. This is not simply raw Census rates replacing raw company rates.
+
+## What changed and what remained
+
+| Object | Checked result | Locator |
+|---|---|---|
+| Manufacturing detail |24 series became 54; the new detail allowed heterogeneous production/capacity paths within larger groups. |412,425 |
+| Materials system | Removed as a separate system; physical components were incorporated into manufacturing/mining. |411–412,425,448 |
+| Historical reference | Pre-1967 major-group levels retained apart from rebasing; Census/capital estimates aligned with McGraw-Hill levels and, where necessary, trends. |427–428 |
+| Mixed source architecture | Table A.1 lists historical McGraw-Hill references at some group rows and Census/capital or physical sources below them. For example, SIC35's group row names McGraw-Hill/DRI, while its three components name Census/capital stock. These labels do not indicate new post 1988 McGraw-Hill returns. |430 |
+| Publication | A redesigned integrated monthly release made output, capacity and utilization available together. |425–426,448 |
+
+The technical note at 432–434 adds a **different** continuity operation: separately linking output and capacity indexes across changing weights could distort aggregate utilization, so staff adjusted affected aggregate capacity paths. Do not confuse this correction with Census/McGraw-Hill level-and-trend alignment. Neither operation establishes that all historical observations remained numerically unchanged.
+
+## Limits and implications
+
+At 426, Raddock distinguishes survey-determined utilization levels from choosing a numerical level to signal accelerating inflation. This is the producer's stated construction rationale, not independent proof of political neutrality. Statistical alignment to an inherited level is a different object from McElhattan's model-derived inflation benchmark.
+
+Q5's bounded mechanism is now authenticated. Adjustment coefficients, a complete component-by-component reconstruction, the counterfactual unadjusted series and effects on inflation estimates were not recovered. The 1990 method does not identify McElhattan's 1978 input vintage or establish adoption of her equation in 1995. Nor does the reported commercial closure explain itself through Fordism or prove an ownership-induced policy effect.
+
+[[literature/arguments/SURVEY_CESSATION_AND_MEASUREMENT_CONTINUITY_1990|Historical argument and component map]]; [[literature/concepts/Sedimentation_and_institutionalization|Sedimentation]]; [[literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF|Q5 and Section5 in the brief]].

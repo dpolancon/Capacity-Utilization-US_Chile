@@ -1,0 +1,63 @@
+{
+  "title": "Accumulation and public responsibility: §4.1",
+  "ids": ["AR-041-01", "AR-041-02", "AR-041-03"],
+  "continuous_assessment": "The three paragraphs preserve a differentiated account of Fordist crisis: the institutional arrangement, one retrospective profitability mechanism, and utilization's role in causal interpretation. One conditional sentence is recast so the observed wage share, rather than overhead labour, is the grammatical subject of the possible rise. Its timing and modality are preserved. This small repair does not replace the longer economic explanation or turn Weisskopf's mechanism into a complete theory of the crisis.",
+  "argument_map_extension": [
+    {
+      "paragraph_id": "AR-041-01",
+      "argumentative_job": "Locate the public employment/private investment relation within American Fordism and distinguish institutional strain from synchronous collapse.",
+      "incoming_dependency": {"from": ["AR-032-09", "AR-031-01"], "object": "Disputed economic meaning of official estimates and public responsibility for employment."},
+      "outgoing_connective_object": {"to": "AR-041-02", "object": "Profitability and investment relations through which productive resources could be used."},
+      "source_support": [{"source_id":"vidal2015","speaker":"Matt Vidal","exact_locator":"Printed pp.284–285, 299–301","role":"Fordist configuration and national differentiation"},{"source_id":"hansen1965reprint","speaker":"Alvin Hansen in the accessed Senate reprint","exact_locator":"Printed pp.2082–2085","role":"Public expenditure/services callback to the established opening and AR-031-01"}],
+      "body_dependencies": ["Samuelson synthesis is an inherited Section 3 opening callback, not a new claim supported by Vidal or Hansen."],
+      "required_qualifications": ["National Fordist forms differ.", "Firms, workers and public authorities do not have identical interests.", "Growth crisis does not imply a common date of institutional breakdown."],
+      "prohibited_stronger_claims": ["No complete collapse or uniform state intention.","No crisis-caused statistical revision inferred."],
+      "author_acceptance":"not_inferred"
+    },
+    {
+      "paragraph_id":"AR-041-02",
+      "argumentative_job":"Specify the transmission of adverse sectoral relative prices through defensive labour strength to profits, without explaining the entire crisis.",
+      "incoming_dependency":{"from":["AR-041-01"],"object":"Profitability relations within the Fordist arrangement"},
+      "outgoing_connective_object":{"to":"AR-041-03","object":"How output/utilization changes affect the interpretation of distribution"},
+      "source_support":[{"source_id":"weisskopf1979","speaker":"Thomas E. Weisskopf","exact_locator":"Printed pp.357, 360–361, 368, 372–373","role":"US nonfinancial corporate sector 1949–1975; cyclical offensive versus longer-run defensive labour; sectoral terms of trade"}],
+      "required_qualifications":["Domestic and foreign relative-price relations; not foreign trade alone.","Not simply wages exceeding productivity.","Origins of adverse price movements unresolved.","Retrospective explanation rather than 1973 actor knowledge."],
+      "prohibited_stronger_claims":["No complete explanation of Fordist demise.","No attribution of price origins to an unverified cause."],
+      "author_acceptance":"not_inferred"
+    },
+    {
+      "paragraph_id":"AR-041-03",
+      "argumentative_job":"Distinguish overhead-labour effects and possible reverse causation from direct readings of wage share or slack, then connect the explanation to measurement routines.",
+      "incoming_dependency":{"from":["AR-041-02","AR-031-04","AR-031-05"],"object":"Distribution, expenditure and the difference between surplus-absorption and profitability explanations"},
+      "outgoing_connective_object":{"to":"AR-042-01","object":"Concrete reported observations used to judge expansion"},
+      "source_support":[{"source_id":"weisskopf1979","speaker":"Thomas E. Weisskopf","exact_locator":"Printed pp.354–357; p.373","role":"Overhead-labour adjustment and possible profit decline → investment weakening → lower utilization"},{"source_id":"baransweezy1968","speaker":"Paul Baran and Paul Sweezy","exact_locator":"Printed pp.95–99; pp.246–247 n.25/Table 14","role":"Backward reference to their distinct productive-improvement/surplus-absorption inquiry"}],
+      "required_qualifications":["Wage-share effect is possible, not inevitable.","Adjustment rests on explicit assumptions.","Observed slack need not be the original cause.","Critical accounts remain substantively distinct."],
+      "prohibited_stronger_claims":["No wage share as unqualified bargaining-power index.","No shared critical theory inferred from comparing inquiries."],
+      "author_acceptance":"not_inferred"
+    }
+  ],
+  "decisions": {
+    "AR-041-01": {
+      "diagnosis":"Retain: the extended sentence locates four institutional relations and the final sentence protects their different temporalities. No syntax obstacle warrants changing this historical opening.",
+      "voice_traits":["V01","V02","V06"],
+      "citation_decision":"Keep Vidal's exact locators with the Fordist configuration; Hansen and Samuelson remain callbacks to earlier exposition rather than claims attributed to Vidal.",
+      "connective_assessment":"The §3.2 ending on continued estimation becomes a concrete employment/profitability problem; AR-041-02 specifies one relation without claiming to exhaust the setting.",
+      "checks":{"causal_direction":"No crisis-to-revision causation added.","scope":"American arrangement and national differentiation unchanged.","quantity":"Early-1970s timing and locators unchanged.","qualification":"Different interests and non-synchronous breakdown retained.","agency":"Public authorities, firms and workers remain distinct.","attribution":"Vidal supports configuration; the public-program callback is not reassigned.","concept_ownership":"Fordist setting is not a new Jessop exposition or unified state strategy."}
+    },
+    "AR-041-02": {
+      "diagnosis":"Retain: defensive labour, sectoral exchanges and the unresolved origins of adverse prices are sufficiently explicit. The contrast sentences prevent two substantive misreadings.",
+      "voice_traits":["V02","V03","V06"],
+      "citation_decision":"Keep Weisskopf's printed pp.357, 360–361, 368, 372–373. The domestic/foreign qualification remains in the same bounded source account.",
+      "connective_assessment":"The account narrows the Fordist setting to a transmission mechanism and prepares the utilization/distribution distinction without importing another cause.",
+      "checks":{"causal_direction":"Real-income loss transmitted partly to profits remains the mechanism.","scope":"US nonfinancial corporate sector in 1949–1975 retained.","quantity":"Dates and exact locators unchanged.","qualification":"Origins unresolved; not a complete demise explanation.","agency":"Workers defend their position; Weisskopf provides the retrospective analysis.","attribution":"The explanatory mechanism remains Weisskopf's.","concept_ownership":"No attribution of this mechanism to Baran–Sweezy or 1973 discussants."}
+    },
+    "AR-041-03": {
+      "diagnosis":"The conditional sentence embeds 'could not' inside a subject followed by another 'could'. Recasting the condition makes the observed wage share the subject of the possible change while retaining immediate labour-adjustment limits.",
+      "operation":"syntax",
+      "replacements":[["When production fell, overhead labour that could not immediately be reduced with it could raise the observed wage share without an equivalent increase in bargaining strength.","When production fell and overhead labour could not immediately be reduced with it, the observed wage share could rise without an equivalent increase in bargaining strength."]],
+      "voice_traits":["V02","V06"],
+      "citation_decision":"The pp.354–357 locator remains with Weisskopf's adjustment; p.373 remains with the possible reversed causal sequence. No pages are removed or moved.",
+      "connective_assessment":"The mechanism still depends on output falling with overhead labour not immediately reducible. The final transition continues into the reporting operations already reviewed in §4.2.",
+      "checks":{"causal_direction":"Falling production under the labour condition can raise the observed share; profit→investment→utilization possibility remains exact elsewhere in the paragraph.","scope":"Only the grammatical form of the overhead-labour condition changes.","quantity":"No date, quantity, assumption or locator changes.","qualification":"Both 'could not immediately' and 'could rise' preserve conditional timing and possibility; no inevitability introduced.","agency":"The observed share becomes the grammatical subject; neither workers nor bargaining strength are made a new cause.","attribution":"Weisskopf still adjusts under explicit assumptions; the paper retains the comparison with Baran–Sweezy.","concept_ownership":"Surplus absorption and distributional emphasis remain different explanations."}
+    }
+  }
+}

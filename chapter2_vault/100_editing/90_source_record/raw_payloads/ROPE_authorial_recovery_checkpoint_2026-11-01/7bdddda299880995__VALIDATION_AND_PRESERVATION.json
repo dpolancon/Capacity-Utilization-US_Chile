@@ -1,0 +1,56 @@
+{
+  "repository": {
+    "files_before": 528,
+    "files_after": 528,
+    "unchanged": true,
+    "differences": []
+  },
+  "git": {
+    "files_before": 574,
+    "files_after": 574,
+    "unchanged": true,
+    "differences": []
+  },
+  "prior_external_files": {
+    "files_before": 93,
+    "files_after": 93,
+    "unchanged": true,
+    "differences": []
+  },
+  "connected_review": {
+    "paragraphs": 37,
+    "changed_paragraphs": [
+      "AR-045-02",
+      "AR-045-03"
+    ],
+    "other_paragraphs_identical": 35,
+    "retained_reviewed_paragraphs": [
+      "AR-045-01",
+      "AR-045-04"
+    ],
+    "section3_2_paragraphs_identical": 9,
+    "all_nonparagraph_content_including_acquisitions_exhibit_identical_except_status_banner": true,
+    "prior_pilot_repairs_and_section4_4_identical": true,
+    "exact_citation_strings_including_page_only_locators_preserved": 5
+  },
+  "diagnostic": {
+    "total_flags": 0,
+    "flag_counts": {},
+    "protected_terms_identified": 4
+  },
+  "scope": "External syntax pass complete. No primary-source reverification, compression pass or active integration.",
+  "output_hashes": {
+    "00_BEFORE_CONNECTED_REVIEW.md": "1ce95223fb5e45985fd83ee9474370443952f7ec20e4a60a916629aa2256fa0b",
+    "00_PREVIOUS_PASS_LOG.json": "e96708933df2fb7bbe73d2ab67585e430b516c99427a43f6f771523c788184b4",
+    "01_BEFORE_AFTER_AND_RETAINED.md": "28496499138dcba04f4bf15c4ac239709dc2cdfaf2c4a21e164a39d2f8b64375",
+    "02_SECTION4_5_CONNECTED_REVIEW.md": "3376158c3bfcd9354da455c8e6ff483314a07a030eea38217803c1428de81dc0",
+    "03_CONNECTED_SECTIONS3_5_REVIEW.md": "6a8060fdfd2e24648e5f4524ced443a73ecfcef45c7ebcb7208f2c748f9cc558",
+    "04_REVIEW_AND_HANDOFF.md": "b65171bd0993255a9785da14a91efd772488a961c1af594fda466249d8bcd32e",
+    "BASELINE.json": "76b1cba11b6e297e0d11cc9f432e1feb589d9ebff3b51da47a682cc348ea4442",
+    "PROSE_SCAN.json": "94dae49a468126abf4751d1671eb2d221478c970c5dabefb45f8c99e31874da0",
+    "PROSE_SCAN_INPUT.md": "751c3e758aaa63c5a8688e9646a4413fda175e1026dfa92b89b412b589d22d3f",
+    "REFERENCING_DECISION_LOG.json": "e351b351d2b1aca6d42dd23d9c66732e35510019196e6e0f13e724dcfc383400",
+    "REFERENCING_DECISION_LOG.md": "c269b22818f748067f98ea1b1b5a5e99a58bdfab216946b5ef408359b997f7d0",
+    "W5_CITATION_LEDGER_REFERENCE.json": "3f276500e5c9470d59518afeba9bc0268f10f1402548435359634bd292b9b480"
+  }
+}

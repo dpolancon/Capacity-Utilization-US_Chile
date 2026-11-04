@@ -1,0 +1,74 @@
+---
+module_id: "F00"
+text_status: "abstract_aligned_review_pending"
+protection: "editable"
+seed_path: "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex"
+seed_sha256: "CD9E75F2099335042A775E369ABCF7C197E0E50CBE27013CFD60352EB10C44F0"
+reconciliation_status: "abstract_aligned_other_front_matter_preserved"
+revision_id: "F01-R01"
+---
+<!-- manuscript:start -->
+# Capacity Utilization and the Political Economy of Macroeconomic Measurement during American Keynesianism [^F00-fn1]
+
+<!-- pid:F00-P001 -->
+Diego Polanco[^F00-fn2]  
+Department of Economics, University of Massachusetts Amherst  
+`dpolanconeco@umass.edu`
+
+## Abstract
+
+<!-- pid:F00-P005 -->
+This article examines how capacity-utilization measurement organized knowledge about accumulation within the development, crisis and aftermath of American Keynesianism. Drawing on statistical accounts, economic analyses and Federal Open Market Committee discussions, it traces a division of informational work: McGraw–Hill assembled managerial observations, while Federal Reserve staff transformed them into recurring public estimates. Baran and Sweezy's critical appropriation of corporate and official data shows how those sources also supported disagreement about surplus absorption and investment demand. The Fordist crisis sharpened the problem of relating unused facilities to profitable investment and constraints across industries, even as measurement routines continued and changed. Inflation studies attached different economic conditions to utilization ratios. The 1990 Fed revision maintained historical reference levels through adjustments after the survey's final observations for year-end 1988, while forecast discussions in 1995–1996 subjected utilization readings to judgments about investment, costs and prices. Institutional continuity depended on reconstructing usable measurements under changing conditions of accumulation. Corporate information persisted through public statistical mediation, while its economic interpretation remained contestable. This history clarifies why official ratios, firms' desired operating rates and estimated inflation benchmarks cannot be treated as interchangeable measures of theoretical normal utilization.
+
+<!-- pid:F00-P003 -->
+**Keywords:** Capacity Utilization; American Keynesianism; Fordism; Macroeconomic Measurement; Ideology.
+
+<!-- pid:F00-P004 -->
+**JEL Codes:** E01; E32; B22; N12; P16.
+
+[^F00-fn1]: This paper benefited from AI-assisted editing using Qwen3.6 Plus for syntax refinement, structural suggestions, and stylistic consistency checks. All analytical arguments, historical interpretations, and substantive content remain the author's sole responsibility.
+
+[^F00-fn2]: Doctoral Candidate in Economics, Department of Economics, University of Massachusetts Amherst.
+<!-- manuscript:end -->
+
+
+# Working notes
+
+This material is excluded from the assembled paper. F01-R01 implements the author's bounded abstract/introduction instruction against the current Sections 3–6. The text remains review-pending. Accepted S032 and all body notes remain unchanged. Citation admission, LaTeX integration and Gate A remain open.
+
+## Reconciliation decisions
+
+| Item | Affected text | Action or remaining work | Authority / evidence | Disposition | Neighboring dependency |
+|---|---|---|---|---|---|
+| Scope and endpoint | New F00-P005 replaces P002 | Rewrite the abstract around public construction, critical appropriation, crisis, maintained historical references and actual forecast scrutiny through 1995–1996. | Author's bounded writing instruction; [current introduction](01_INTRODUCTION.md#working-notes); [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/abstract_introduction_revision_01/REVISION_REPORT.md) | applied_review_pending | Every proposition is mapped to existing S031/S032/S04/S05/S06 below; no new historical finding. |
+| Evidence ceiling | F00-P005 | Describe reconstruction and conditional judgment positively. Do not promise a demonstrated conversion to labor discipline, a crisis-caused survey closure, or adoption of McElhattan's equation. | [source and handoff](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md); [Section 5](05_LATER_PRACTICES.md#working-notes) | applied_review_pending | The stronger later evidence establishes specific continuity and use, with author-specific transmission and outcomes unresolved. |
+| Protected surrounding front matter | Title; F00-P001/P003/P004; F00-fn1/fn2 | Preserve title, author, affiliation, contact, keywords, JEL codes and disclosure exactly. | Author's bounded scope; [target and declarations](../../editorial/00_ROPE_TARGET.md) | preserved | Title's chronology, keyword fit and disclosure review remain separate decisions; this pass does not certify them for submission. |
+
+## Claim and source links
+
+| Abstract proposition | Body support | Boundary |
+|---|---|---|
+| Development, crisis and aftermath; source range | S03P; S04; S05-P001–P007 | Defined US historical inquiry, not a complete explanation of the Fordist crisis. |
+| Corporate observations transformed into recurring public estimates | Accepted S032-P002/P005/P006 | Public construction retains its own operations; ownership alone does not explain interpretation. |
+| Critical appropriation and investment demand | S031-P006–P008; S06-P001 | Baran–Sweezy's surplus-absorption question is distinct from Weisskopf's mechanism. |
+| Crisis and unused facilities, investment and interindustry constraints | S04-P001–P003/P007–P009; S06-P002 | Perry's possible upstream investment remains intact. |
+| Different economic conditions in inflation studies | S05-P001/P002 | Stable prices and unchanged inflation use different indexes and model conditions. |
+| Final 1988 observations and 1990 continuity adjustments | S05-P004/P005; S06-P003 | The survey ceased after year-end observations; no crisis-caused closure or unchanged numerical series is inferred. |
+| Forecast scrutiny in 1995–1996 | S05-P006/P007 | Actual institutional judgment, not proof of a model's adoption or a formal threshold target. |
+| Normal-utilization implication | S06-P004; S01-P007/P011 | Correspondence among concepts and measures must be justified; no econometric or stationarity result is claimed. |
+
+- [Institutional routines and crisis argument](../../literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md)
+- [Citation register](../CITATION_REGISTER.md)
+- [Paper map](../00_PAPER_MAP.md)
+
+## Open work and neighboring sections
+
+The abstract now matches the staged body and its 1995–1996 endpoint. Author review remains pending. The original title's “during American Keynesianism” wording, keyword selection and declarations remain preserved for a separately authorized front-matter decision. Remaining S02/S03P repairs and bibliography admission are not resolved by this alignment.
+
+## Import record
+
+The original front matter was imported from [the actual working manuscript](../../manuscript/AK_workingpaper.tex), lines 32–53. The seed hash still identifies that initial byte region. F01-R01 replaces only its abstract in the manuscript region; all surrounding front matter remains unchanged. P002 is retired, not reused. Its text remains in the before-snapshot and earlier staging records.
+
+## Revision record
+
+F01-R01, 2026-10-31: new abstract F00-P005. The [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/abstract_introduction_revision_01/REVISION_REPORT.md) records body alignment, scope checks and preservation. No new original-source reading or web research was conducted.

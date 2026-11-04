@@ -1,0 +1,68 @@
+# Section 4 extension: source and authorial handoff
+
+1 November 2026 · External authorial extension · No installation or compression
+
+## Deliverables and scope
+
+- [Complete Section 4 candidate](01_SECTION4_AUTHORIAL_EXTENSION.md): the repaired §4.1 is reproduced unchanged, followed by thirteen developed paragraphs in §§4.2–4.5.
+- [Connected §§3.1–4 review](02_CONNECTED_SECTIONS3_4_REVIEW.md): the entire repaired sequence is reproduced unchanged before the extension. This is an external partial-paper reading copy, not a regenerated active manuscript.
+
+The coordinating assistant extended the approach established by Astra's reconstruction and the subsequent bounded repair. This is not a newly delegated Astra pass. The current local Section 4 note, including uncommitted text and working notes, supplied the source basis; the repaired external sequence supplied the incoming argument. `AK_workingpaper.tex` supplied the primary voice reference, especially the treatment of Perry's investment problem, the corporate/public division of work and the account of continuity and change. Its superseded theory allegiance and retired claims are not reinstated.
+
+Writing is confined to §§4.2–4.5. No abstract, introduction, Section 2, Section 3, §4.1 or conclusion was rewritten. The complete prior Section 4 note and repaired sequence are preserved as `00_BEFORE_SECTION4_NOTE.md` and `00_BEFORE_REPAIRED_SEQUENCE.md`.
+
+## How the historical argument develops
+
+Reporting begins with a concrete difficulty: the company responding to a survey and the industry receiving an addition to capacity can differ. Classification and public estimation therefore belong within the explanation of what the economy's productive conditions could look like to its analysts. The materials discussion adds substitution and the relation between statistical inputs, without turning Edmonson's conjecture into a verified bias.
+
+The investment discussion then distinguishes unused facilities, the location of a bottleneck and the expenditure that could relieve it. Perry's case makes that distinction consequential; Baran and Sweezy and Weisskopf bring different explanations of expenditure and profitability to it. The movement is organized around these questions rather than a participant-by-participant account of Brookings. The published disagreement is kept distinct from the Board's institutional responsibility for its official estimates and from evidence about the causes of revisions.
+
+The reconstruction follows dated operations: retained survey inputs, changed production indexes and historical estimation, wider materials coverage, differentiated adjustments, and the move to monthly publication. These operations make accumulated procedures and responsibilities visible through change. A definition of sedimentation is unnecessary because the text shows what was carried forward and what was reworked. It does not infer institutional learning, switching costs or a deliberate strategy that the records do not establish.
+
+Finally, the analytical uses show the consequences of this maintained capacity for economic inquiry. Eckstein–Fromm supplies the pre-1973 inflation antecedent; McElhattan gives an expansion judgment governed by an inflation criterion; Weisskopf supplies an identified connection from the November 1976 revision to a critical profitability reconstruction. Shared public inputs do not make their constructions, benchmarks or institutional influence identical. The section closes on the relation between continued measurement and disputed conditions of accumulation, leaving the final article conclusion unwritten.
+
+Jessop remains beneath this account. The actors have different capacities and responsibilities, the Board actively transforms information, and continued public authority does not follow from agreement on a uniquely superior measure. None of these points requires the article to define the framework or attribute a unitary strategy to the state.
+
+## Paragraph and source map
+
+External identifiers below do not replace repository paragraph IDs. Citations and locators follow the existing project findings; this pass does not claim fresh authentication of every original.
+
+| Candidate | Current source paragraph | Historical work and retained boundary |
+|---|---|---|
+| AR-042-01 | S04-P021 | Greenwald, in Klein 1973 pp.759–760: package survey, worksheets, diversified rubber/chemicals example and classification. Producer account remains distinct from independent validation. Classification gives the public/private relation a concrete operation. |
+| AR-042-02 | S04-P022 | Edmonson, pp.760–761: low-dispersion materials rationale and separate product-mix conjecture. Possible bias is not established magnitude. Baran–Sweezy's favorable use is a callback to §3.1, not a claim of theoretical agreement. |
+| AR-043-01 | S04-P023 | Klein pp.744–749 and Greenspan pp.757–759: interindustry constraints, substitution and a combined-system research prospect. No complete implemented official alternative is asserted. |
+| AR-043-02 | S04-P024 | Perry pp.761–762: steel constraint versus spare automobile plant; labour/materials context. Upstream investment is a conditional implication, not an attributed adopted program. The location of a useful addition does not establish incentives for expenditure. |
+| AR-043-03 | S04-P025 | Previously developed Baran–Sweezy and Weisskopf arguments alongside Perry. Distinct explanations remain distinct, and the 1979 retrospective account is not assigned to the 1973 participants. The public-expenditure sentence carries the Hansen correction already established in the repaired §3.1 and §4.1. |
+| AR-043-04 | S04-P026 | General discussion, pp.762–763: Branson/Krause and price-equation criteria. Public calculation/revision/publication explains institutional standing. Published disagreement does not establish official adoption or cause a statistical revision by chronology alone. |
+| AR-044-01 | S04-P027 | Board 2017 and Raddock–Forest 1976 pp.894–895: 1973/1974/1976 changes, January 1977 monthly publication, retained manufacturing sources, since-1955 approach and different earlier extrapolation tied to year-end 1954 surveys. |
+| AR-044-02 | S04-P028 | Raddock–Forest pp.894–896: nine series, 96 detailed materials series, trade-association/Census inputs, peak-load to annual-capacity adjustments not yet applied to manufacturing. No single replacement method is inferred. |
+| AR-044-03 | S04-P029 | Raddock–Forest pp.892, 897: about seven percentage points higher for 1976Q3, early postwar downward revisions. This is a changed statistical representation, not equivalent physical expansion. Survey retention and unknown causes of particular revision decisions remain explicit. |
+| AR-045-01 | S04-P030 | Eckstein–Fromm 1968 pp.1164–1172, 1181: competitive/oligopolistic pricing, quarterly 1954Q1–1965Q4 sample, corrected Klein–Summers index, conditional stable-price rate, uncertainty and Fed-below-80 comparison. No modern cross-vintage conversion or absence of corporate pricing in mainstream analysis is inferred. |
+| AR-045-02 | S04-P031 | McElhattan 1978 pp.22–25, 27–30: annual total manufacturing, principal samples, constant-equilibrium assumption, unchanged inflation which may be positive, and the 1978 expansion recommendation. Exact release remains unknown and standing-policy-rule adoption unestablished. |
+| AR-045-03 | S04-P032 | Weisskopf 1979 pp.376–377: November 1976 manufacturing proxy, sectoral output division, centered seven-quarter smoothing, recomputation and assumed 90% overhead-labour benchmark. No transfer of this vintage to McElhattan or validation by official standing. |
+| AR-045-04 | S04-P033 | Synthesis of preceding operations and uses. Inflation sentinel remains one analytical role, not an established exclusive policy function. Continued corporate inputs, active public work, critical appropriation and disputed accumulation remain connected. |
+
+The wording “unfilled-orders-to-sales relationship” makes explicit the variable summarized more briefly as “orders-to-sales” in the previous draft. It follows the existing verified comparison note, which describes unfilled orders rising with sales under the stable-price calculation. It adds neither a source nor a new numerical result.
+
+## Source reading and limits
+
+Reading covered the complete current Section 4 note and its source map, the repaired connected sequence, the relevant AK crisis prose, the consolidated Section 4 outline, and the existing notes on the 1976 revision, benchmark/data-vintage comparison, and Fordist profitability mechanism. The source notes are used for their findings; their historical instructions about obsolete section numbers or later-period branches do not govern the present scope.
+
+No fresh original-PDF reading, replication, web verification, new bibliographic admission or Gate A decision is claimed. Citations retain the already reconciled identities. The [staged reference list](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/REFERENCES.md) remains the bibliographic companion. McElhattan's exact vintage, the original selection rationale, acquisition effects, policy adoption and crisis-to-revision causation are not filled by inference. Coloniality, the 1988 survey closure, 1990s cases and the optional 1978 legislative bridge remain outside this extension.
+
+## Authorial and connective review
+
+The incoming §4.1 explains why an observation of unused facilities does not settle expenditure and profitability. AR-042-01 takes up the observations themselves, so the transition continues the same problem through the work that makes it measurable. The reporting/materials paragraphs lead to the industries' interdependence; Perry then distinguishes the need and location of investment from its realization. The institutional-standing paragraph leads to the actual reconstruction rather than claiming the debate caused it. The revision of the historical series opens into specified analytical uses, and Weisskopf's identified transformation reconnects the end of the section to its opening profitability explanation.
+
+The public/private relationship remains concrete throughout. Firms report, corporate staff classify, Board staff construct and revise, and analysts transform or interpret the available estimates. Qualifications stay at the inferences they limit. The extension avoids repeated definitions of the theoretical framework and a closing inventory of research instructions. It retains the author's willingness to connect a technical distinction to its consequence for accumulation, without importing stronger causal claims for rhetorical force.
+
+These are editorial findings, not certification that the author recognizes every sentence as their own. Fuller material is preserved for later judgment. No sentence-length rule or word-saving target was applied.
+
+## Proportions, checks and handoff
+
+Under a whitespace count of tagged prose only, the complete external Section 4 is **2,720 words**, including the unchanged repaired §4.1; the new §§4.2–4.5 contain **2,202 words**. The active Section 4 is 2,242 words. The external candidate is therefore 478 words longer, including the earlier §4.1 recovery. Counts exclude headings and comments and include in-text citations. This is a fuller authorial development, not a reduction pass or acceptance of a revised whole-paper word allocation.
+
+The preservation receipt checks the sixteen Section 4 paragraphs, the exact three-paragraph §4.1 carryover, the unchanged preceding repaired sequence, the source/paragraph mapping, and all repository, Git and prior-checkpoint files. §3.2 is unchanged both in the repository and in the connected external review. The complete acquisitions exhibit and fuller earlier proposals remain preserved.
+
+The stop point is author review of the connected sequence. The next possible extension would be the conclusion, followed by alignment of the introduction and abstract, after assessing whether this Section 4 carries the intended historical argument and voice. Neither that extension nor installation, compression or LaTeX integration has been performed.

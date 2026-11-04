@@ -1,0 +1,51 @@
+# P4 — Measurement validation matrix
+
+**Arithmetic and source contracts pass; investment-price and empirical survival validation remain open.** The new saved R validator passes 12 checks on hash-verified phase-one results. It retains all 11 NFC pairs and their 1,034 annual rows for 1931–2024. This is a validation record, not a reconstruction of new productive-capacity or utilization paths.
+
+## What the evidence establishes
+
+| Item | Result | Interpretation |
+|---|---|---|
+| Preserved producers, definitions and tables | 29 artifact hashes and five scientific input hashes match | Reuse justified; unchanged reconstruction skipped |
+| NFC boundary | Eight asset/concept series; 848 selected observations match the source panel exactly | Equipment row 38, structures row 39; FAAt407 investment, FAAt401 net stock, FAAt402 net-stock quantity, FAAt404 CFC |
+| Units and numerical admissibility | Monetary inputs in millions of current dollars; positive finite candidate stocks and recovered prices | Source and numerical integrity, not proof of economic validity |
+| Fixed-reference-price inventory addition | Equipment plus structures equals the paired operating stock | The construction values fixed-quality surviving quantities in reference-year dollars; it does not sum official chained-dollar investment measures |
+| Annual physical stock-flow identity | Maximum paired residual divided by the largest paired stock: 9.97731963312e-16 | Rounding-level agreement under the maintained age-zero investment convention |
+| Net-stock anchors and 2017 normalization | Exact within numerical resolution | Identities of the recovery procedure; neither is independent price evidence |
+| Survival mathematics | Continuous mean equals L; survival remains positive after L; withdrawals nonnegative | A coherent physical inventory schedule, conditional on maintained parameters |
+| Independent investment prices | Held in P1 | No valid matched-vintage investment-price observations acquired |
+| US NFC survival/composition, valuation interpretation and annual timing | Open under P2 | These gates are separate from mathematical consistency |
+| R1 productive-capacity interpretation and final estimate | Open / authorial review pending | Operating capital is an input to the structural construction, not an identified capacity series on its own |
+
+The 12 new checks include reading the 11 retained phase-one checks; those counts must not be added together as 23 independent validations. Several checks concern the same identities. No statistical robustness, replacement inference or preferred-model selection was performed.
+
+## Initialization remains visible
+
+Under C4, the fraction of the constructed inventory contributed by observed investment vintages whose prices were initialized is:
+
+| Year | Equipment | Structures |
+|---|---:|---:|
+| 1931 | 56.7% | 76.9% |
+| 1947 | 13.1% | 53.9% |
+| 1973 | 0.052% | 14.1% |
+| 2024 | Effectively zero | 0.277% |
+
+These are R-produced shares of the constructed stock, not estimated errors. They show why 1947 does not by itself establish that initialization is negligible for structures. They also do not disqualify an observation or candidate. All early years remain available with the limitation attached.
+
+The pre-1901 attenuation column is the survival probability at an age threshold. It is **not a bound on the missing capital stock** without information about the amount and age distribution initially present. Observed seed-priced cohorts and entirely unobserved prehistory are different issues. Neither a small survival probability nor an exact anchor match alone identifies the initial-stock error.
+
+## Separate sensitivity questions
+
+The existing C2 mean-life/shape variants jointly change survival, valuation and recursively recovered prices. Their differences cannot be described as pure physical-survival effects. The separately retained fixed-price table varies survival at C4 investment prices and is a mechanical sensitivity exercise. Its schedules are not empirically fitted confidence intervals or additional preferred estimates.
+
+C0/C1 expose the extra terminal-value cutoff; C2 extends observed gross-stock history; C4 changes recovery anchors while retaining the full product valuation rule. C3 explores a cohort-geometric value interpretation and does not supersede that rule. Comparing CFC gaps is a diagnostic of combined valuation, price and timing choices. It supplies no selection loss function and does not validate a survival distribution.
+
+## Source-date correction to P1
+
+`output/verified_source_contract.csv`, produced by this run's R validator from the retained mapping, records **June 9, 2026** API snapshots for all eight fixed-asset series. The P1 report's June 11 shorthand must not be used as the retrieval date of these series. The per-series metadata checked here governs; an observation's recorded retrieval date still does not identify the release vintage. This clarification leaves the matched-vintage gate open and preserves the earlier report rather than silently changing it.
+
+## Downstream use
+
+Use `output/measurement_gates.csv` for the readiness disposition and `output/candidate_inventory.csv` for retained coverage. There is no fully validated capacity-estimation baseline at this gate. P8 may nominate a conditional technical comparison set, with explicit price, parameter, valuation, timing and structural-interpretation obligations. Warm-up alone supplies no exclusion rule. R1 remains principal, the normal path remains a constructed counterfactual, and the missing 2.5A package remains pinned.
+
+The R producer is `codes/validate_reused_candidates.R`; its log, runtime and deterministic check results are saved in this run. Quantitative tables remain attributable to saved R code. Existing empirical/provider/dissertation repositories, phase-one results, manuscripts and plots are unchanged.

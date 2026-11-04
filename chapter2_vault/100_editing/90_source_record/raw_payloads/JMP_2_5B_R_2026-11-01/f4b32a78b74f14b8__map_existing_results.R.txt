@@ -1,0 +1,52 @@
+# Read-only impact mapping. No reconstruction, fitted model, test or plot is run.
+args<-commandArgs(trailingOnly=TRUE);stopifnot(length(args)==3L)
+project<-normalizePath(args[1],winslash="/",mustWork=TRUE)
+repo<-normalizePath(args[2],winslash="/",mustWork=TRUE)
+dest<-normalizePath(args[3],winslash="/",mustWork=TRUE)
+loop<-dirname(dirname(dest))
+emit<-function(x,nm)write.csv(x,file.path(dest,"output",nm),row.names=FALSE,na="")
+a<-read.csv(file.path(project,"inspection/us_repair_audit_consolidation_2026-11-01/affected_models.csv"),stringsAsFactors=FALSE)
+i<-read.csv(file.path(loop,"runs/005_inference_protocol/output/retained_model_inference_inventory.csv"),stringsAsFactors=FALSE)
+stopifnot(nrow(a)==34L,!anyDuplicated(a$model_id),setequal(a$model_id,i$model_id))
+i<-i[match(a$model_id,i$model_id),]
+a$declared_input_route<-"D05 FIN selectors -> D06 gross-survival inventory -> D09 capital export -> D10 clean panel -> D12"
+a$historical_fit_matrix_retained<-!is.na(i$named_design_payload)&nzchar(i$named_design_payload)
+a$full_covariance_retained<-!is.na(i$named_covariance_payload)&nzchar(i$named_covariance_payload)
+a$permitted_use<-"Historical conditional coefficient patterns, source/inference diagnostics"
+a$capacity_claim_disposition<-"HELD: correct NFC boundary and capacity/normal-path mapping before promotion"
+a$future_action<-"Preserve original; nominate corrected measurement inputs separately; no silent replacement"
+emit(a,"gross_model_impact.csv")
+source<-read.csv(file.path(repo,"output/US/S21_PROVIDER_V1_SOURCE_OF_TRUTH_INTAKE/csv/S21_source_panel_long_v1.csv"),stringsAsFactors=FALSE)
+legacy<-read.csv(file.path(repo,"output/gpim_specB_components_long.csv"),stringsAsFactors=FALSE)
+identity<-lapply(c("ME","NRC"),function(asset){
+ z<-source[source$variable_id==paste0("NFC__",asset,"__net_stock_current_cost"),]
+ ix<-match(legacy$year,z$year);keep<-is.finite(ix)&is.finite(legacy[[paste0("K_",asset)]])
+ data.frame(asset=asset,panel="output/gpim_specB_components_long.csv",comparison_source=paste0("NFC__",asset,"__net_stock_current_cost"),matched_years=sum(keep),exact_equal_years=sum(legacy[[paste0("K_",asset)]][keep]==z$value[ix[keep]]),max_abs_difference=max(abs(legacy[[paste0("K_",asset)]][keep]-z$value[ix[keep]])),interpretation="Source equality for current retained panel, not proof of exact historical fit matrix")
+})
+emit(do.call(rbind,identity),"legacy_net_input_identity.csv")
+export_names<-c("s60_capacity_utilization_series.csv","s60_section32_series.csv","s60_section423_series.csv","s60_specB_aggregate_elasticity.csv","us_mu_m244b.csv")
+writers<-c("US_S60_capacity_utilization_recovery.R","US_S60_section32_reconstruction.R","US_S60_section423_reconstruction.R","US_S60_section432_aggregate_elasticity.R","US_S60_section432_dual_plot_specB.R")
+exports<-lapply(seq_along(export_names),function(j){
+ path<-file.path(repo,"output/US/S60_CAPACITY_RECOVERY/csv",export_names[j])
+ x<-read.csv(path,nrows=0,check.names=FALSE)
+ data.frame(absolute_path=path,declared_writer=file.path(repo,"codes",writers[j]),columns=paste(names(x),collapse=";"),family="Older S50/S61-based capacity/utilization exports; separate from D12 gross-stock objects",permitted_use="Provisional historical illustration with model/input/state/recovery qualifications",blocked_claim="Not a newly repaired, validated NFC capacity or utilization estimate",required_action="Map exact model/state and recovery law; audit physical stock, price, generated measure and inference; preserve file")
+})
+emit(do.call(rbind,exports),"capacity_export_impact.csv")
+dirs<-c("D06_GPIM_REFREEZE_WITH_GPIM_GUARDED_pKN/csv","D07_LEVEL_ACCOUNTING_PANEL_CONSUMPTION/csv","D09_GPIM_CAPITAL_OUTPUT_DISTRIBUTION_VISUAL_VALIDATION_REPORT/figure_data","D09_R_VISUAL_VALIDATION_REPORT_REPAIR_AND_NRC_SERVICE_LIFE_INTERPRETATION/figure_data")
+stockexports<-lapply(dirs,function(d){
+ files<-list.files(file.path(repo,"output/US",d),pattern="[.]csv$",full.names=TRUE)
+ files<-files[grepl("capacity|capital|stock|asset|accounting|output",basename(files),ignore.case=TRUE)]
+ if(!length(files))return(NULL)
+ data.frame(absolute_path=files,family="D06-D09 gross-stock lineage",object_meaning="Capital inventory/accounting or figure data; capacity in a filename does not identify latent Y^p",disposition="Preserve; FIN-source lineage prevents NFC-capacity promotion; source correction requires new version")
+})
+emit(do.call(rbind,stockexports),"gross_stock_export_impact.csv")
+codefiles<-list.files(file.path(repo,"codes"),pattern="[.]R$",full.names=TRUE)
+patterns<-c("COMMON_S40_baseline_imols_cpr_estimation.R","COMMON_VW_fixedb_critical_values.R","US_S33_break_aware_common.R","fwl_orthogonalize(","s60_capacity_utilization_series.csv","us_mu_m244b.csv")
+hits<-list()
+for(f in codefiles){lines<-readLines(f,warn=FALSE);for(pat in patterns){idx<-grep(pat,lines,fixed=TRUE);if(length(idx))hits[[length(hits)+1L]]<-data.frame(absolute_path=f,line=idx,pattern=pat,excerpt=trimws(lines[idx]),evidence_type="Static source reference; comment/function definition/call distinguished in review")}}
+emit(do.call(rbind,hits),"code_reference_evidence.csv")
+stage<-as.data.frame(table(a$stage),stringsAsFactors=FALSE);names(stage)<-c("stage","objects")
+emit(stage,"gross_model_stage_counts.csv")
+stopifnot(all(!a$historical_fit_matrix_retained),all(!a$full_covariance_retained),all(vapply(identity,function(z)z$max_abs_difference==0,logical(1))))
+writeLines(c(R.version.string,"Existing files read only; no source producer sourced or executed","Model lineage is declared code plus inspected artifact identity, not a recovered historical design"),file.path(dest,"reports/R_runtime.txt"))
+cat("Impact inventory complete: 34 gross-stock objects, separate legacy net-input identity, and named capacity exports. No estimation or plotting.\n")

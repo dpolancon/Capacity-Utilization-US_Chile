@@ -1,0 +1,226 @@
+{
+  "date": "2026-10-31",
+  "scope": "Q4 institutional-use verification; source/argument notes and reconstruction brief revision5 only; no manuscript or Git mutations",
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "baseline": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_McElhattan_institutional_use_2026-10-31\\BASELINE.json",
+  "beforeFiles": 496,
+  "afterFiles": 502,
+  "unchangedPreexistingFiles": 489,
+  "changed": [
+    "literature/SOURCE_REGISTRY.md",
+    "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+    "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+    "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+    "literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading.md",
+    "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+    "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md"
+  ],
+  "new": [
+    "literature/FOMC19950523_Transcript.pdf",
+    "literature/FOMC19960820_Transcript.pdf",
+    "literature/Gittings1989_CapacityUtilization_Inflation.pdf",
+    "literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md",
+    "literature/notes/SRC_fomc1995_1996_capacity_forecast_review.md",
+    "literature/notes/SRC_gittings1989_forecast_reception.md"
+  ],
+  "missing": [],
+  "hashChecks": [
+    {
+      "path": "literature/Gittings1989_CapacityUtilization_Inflation.pdf",
+      "sha256": "7D25CFF55790FB6B1CB57455D218E4418C5508D9BFE9273658D4C527DCF807D8",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/FOMC19950523_Transcript.pdf",
+      "sha256": "670DA236958E4FEE44A239A010A21DAD653920275B1329FBE2722C944C54AE40",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/FOMC19960820_Transcript.pdf",
+      "sha256": "4DDE4763E94D51D1C2246FFBAA3B7D47B14432D02F67719A39CB56D60679AB9E",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/notes/SRC_gittings1989_forecast_reception.md",
+      "sha256": "79EC4BFF79831AA39BACE40BC96BBC3DC99B368BB152DEFFBEA006BA2E50D1BF",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/notes/SRC_fomc1995_1996_capacity_forecast_review.md",
+      "sha256": "6AC97F930EF32A27445F8065503FD825AE08497F53B0AA99456B950869176C67",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md",
+      "sha256": "C62D9B4A673CF08AC9AF1C87E8420B95F5871EA9F8133548DB6174C4776FF3A9",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading.md",
+      "sha256": "C2FD47C6FFCE197CF26182E837356446FD37AC88ACA7736F3570292B7B292F23",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+      "sha256": "07EF23A4FC6BBF267619B710FE2478C642BFF61A7EF694C16F82AF5C34FCE932",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "sha256": "8C15D7BDEBE10E35604D3B6ED2CE92312A594FA74ABB7D5FBF40C60A09BFAC03",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "sha256": "2A05D7F05335A020D6C7BF69ED71B69CE25E035AA554B7B3E663275E55C867BC",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "sha256": "E4485BA54400EBB04C252F017D953032668E4DDEE9F970451B6770695824691C",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "sha256": "6E16D9833AE149ACF7ED271F5AA055F4AE8F8574CD62D28457E1F08B8D20E2BA",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+      "sha256": "C79C8476B47D9224A5FCCD53C5C4C8545EF9E244FFEDAB96F4826CA0A3853EE3",
+      "matchesPayload": true
+    }
+  ],
+  "historicalBodies": [
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "originalBodyUnchanged": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "originalBodyUnchanged": true
+    }
+  ],
+  "git": {
+    "headUnchanged": true,
+    "branchUnchanged": true,
+    "indexUnchanged": true,
+    "stagedUnchanged": true,
+    "noPreexistingStatusRemoved": true,
+    "onlyExpectedUntrackedAdded": true,
+    "beforeStatusCount": 487,
+    "afterStatusCount": 493
+  },
+  "readOnlyGit": "GIT_OPTIONAL_LOCKS=0 and --no-optional-locks; no staging,commit,reset,checkout or push",
+  "wikiLinksChecked": 140,
+  "brokenLinks": [],
+  "briefCopiesMatch": true,
+  "briefSha256": "C79C8476B47D9224A5FCCD53C5C4C8545EF9E244FFEDAB96F4826CA0A3853EE3",
+  "oldExternalArtifactChecks": [
+    {
+      "path": "execution_01/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_01/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    },
+    {
+      "path": "execution_02/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_02/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    },
+    {
+      "path": "execution_03/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_03/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    },
+    {
+      "path": "execution_04/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_04/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    }
+  ],
+  "briefWordsInclusiveApproximate": 3215,
+  "openingWords": 296,
+  "transitionWords": 170,
+  "sourceVerification": {
+    "date": "2026-10-31",
+    "question": "Whether McElhattan1978 inflation benchmark entered a documented forecasting or policy routine",
+    "queryFamilies": [
+      "McElhattan1978/1985 with forecast, FOMC, Greenbook and82percent",
+      "capacity utilization82percent in FOMC transcripts",
+      "Balles and capacity/inflation in1978-1985"
+    ],
+    "primaryReadings": [
+      {
+        "name": "Gittings1989_CapacityUtilization_Inflation.pdf",
+        "url": "https://www.chicagofed.org/-/media/publications/economic-perspectives/1989/ep-may-june1989-part1-gittings-pdf.pdf",
+        "pages": 8,
+        "sha256": "7D25CFF55790FB6B1CB57455D218E4418C5508D9BFE9273658D4C527DCF807D8",
+        "bytes": 682615
+      },
+      {
+        "name": "FOMC19950523_Transcript.pdf",
+        "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC19950523meeting.pdf",
+        "pages": 39,
+        "sha256": "670DA236958E4FEE44A239A010A21DAD653920275B1329FBE2722C944C54AE40",
+        "bytes": 2936542
+      },
+      {
+        "name": "FOMC19960820_Transcript.pdf",
+        "url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC19960820meeting.pdf",
+        "pages": 48,
+        "sha256": "4DDE4763E94D51D1C2246FFBAA3B7D47B14432D02F67719A39CB56D60679AB9E",
+        "bytes": 3708777
+      }
+    ],
+    "discoveryOnly": [
+      "Mattey1996 FRBSF Economic Letter; read as lead, no claim of institutional adoption derived",
+      "Throop1988 expected-inflation study; title/metadata inspected, not pursued",
+      "Later research and earlier FOMC McElhattan-name hits were leads, not authenticated transmission evidence"
+    ],
+    "readingWindows": {
+      "Gittings1989": "Visual printed2-3,8-9; intervening tables not audited",
+      "FOMC19950523": "Printed10-11/PDF12-13 text; printed11 visual; roster",
+      "FOMC19960820": "Printed27-28/PDF29-30 text; printed28 visual"
+    },
+    "fullTextNameSearch": "No McElhattan occurrence in either complete transcript text; not a full substantive reading of meetings",
+    "result": "Related benchmark used in actual forecast review byMay1995; further utilization scrutiny inAugust1996. Explicit adoption of McElhattan estimate, first-use date, formal82percent target and policy effect not established.",
+    "limits": "Bounded targeted search, not exhaustive archival survey. Underlying Greenbooks and staff model equations were not inspected; original input vintage and statistical-method continuity not reconstructed."
+  },
+  "Q4": {
+    "institutionalForecastReviewVerified": true,
+    "specificMcElhattan1978AdoptionVerified": false,
+    "firstAdoptionDateVerified": false,
+    "formal82PercentPolicyTargetVerified": false,
+    "policyOrDistributiveEffectVerified": false,
+    "finding": "Related benchmark present in staff forecast review byMay1995; indicator reviewed againAugust1996. Direct transmission remains unresolved."
+  },
+  "remainingDependencies": {
+    "Q3": "Exact McElhattan input vintage remains unrecovered",
+    "Q4": "Author-specific transmission,adoption timing,changed priority not established",
+    "Q5": "1990 statistical-method continuity not executed"
+  },
+  "preservation": {
+    "protectedChanges": [],
+    "manuscript": "Unchanged; edits on hold",
+    "acceptedSection32": "Unchanged",
+    "PerryM01": "Preserved in design",
+    "bibliography": "Unchanged",
+    "editorialControls": "Unchanged",
+    "priorRepoOutputs": "Unchanged",
+    "obsidianSettings": "Unchanged",
+    "GateA": "Unchanged,unpassed"
+  },
+  "preservationPassed": true
+}

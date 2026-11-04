@@ -1,0 +1,224 @@
+{
+  "date": "2026-10-31",
+  "scope": "Q5 June1990 revision and survey-continuity verification; notes and reconstruction brief revision6; manuscript edits on hold",
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "baseline": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_1990_continuity_verification_2026-10-31\\BASELINE.json",
+  "beforeFiles": 502,
+  "afterFiles": 505,
+  "unchangedPreexistingFiles": 494,
+  "changed": [
+    "literature/SOURCE_REGISTRY.md",
+    "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+    "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+    "literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md",
+    "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+    "literature/concepts/Sedimentation_and_institutionalization.md",
+    "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+    "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md"
+  ],
+  "new": [
+    "literature/Raddock1990_Revision_and_ReleaseNotice.pdf",
+    "literature/arguments/SURVEY_CESSATION_AND_MEASUREMENT_CONTINUITY_1990.md",
+    "literature/notes/SRC_raddock1990_revision_and_continuity.md"
+  ],
+  "missing": [],
+  "hashChecks": [
+    {
+      "path": "literature/Raddock1990_Revision_and_ReleaseNotice.pdf",
+      "sha256": "1945A0D54D3AB069A708E183B3DD8F394BB895AF544551B647383E66F5A99C6C",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/notes/SRC_raddock1990_revision_and_continuity.md",
+      "sha256": "373A73F746A6C3E82B08A94B2F72C6996371A888FDC3DDDCF007E386A88C597F",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/arguments/SURVEY_CESSATION_AND_MEASUREMENT_CONTINUITY_1990.md",
+      "sha256": "263C4795B1AA3A29B2EEE01C82A300915E4C797BBD0C6D4A6B5762FECA2D9191",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/concepts/Sedimentation_and_institutionalization.md",
+      "sha256": "FE69D92AF90BD6FA03166738AE26993C4824ACD5F606B097D1F0C23CDB95BB3F",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "sha256": "B39B6C8729F73FD3BD732F0FEECD65212D2EF6007B7D118043D7F60184997B56",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "sha256": "EA47E01821AD006B7BAAE680309EA2265344218D43835FBD39C24A26E78E67FB",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md",
+      "sha256": "0C32B6E9F88FAA2CCAB513C6748C31C35848BCC16AD3D8A81B477FD42AC210C0",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+      "sha256": "6F04A1BB0128367D08109650AF94D1E2AFE034951E37CE8BAE0746DBB1C40DA2",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "sha256": "8FCAB83295B9BF968D7EEE6B0D77A9CB73C611F54E0F7CE5DFF5EF08B22932F9",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "sha256": "62367C06A5D3C7B0406EF09FA1AA77C1A7BB7EF9DB2E9EE949199D2A07013112",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+      "sha256": "9E45F1561B7C012C86483CE8D8E26C517E1780C48C8BEEE62406842B3E75EE24",
+      "matchesPayload": true
+    }
+  ],
+  "historicalBodies": [
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "originalBodyUnchanged": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "originalBodyUnchanged": true
+    }
+  ],
+  "git": {
+    "headUnchanged": true,
+    "branchUnchanged": true,
+    "indexUnchanged": true,
+    "stagedUnchanged": true,
+    "noPreexistingStatusRemoved": true,
+    "onlyExpectedUntrackedAdded": true,
+    "beforeStatusCount": 493,
+    "afterStatusCount": 496
+  },
+  "readOnlyGit": "GIT_OPTIONAL_LOCKS=0 and --no-optional-locks; no staging,commit,reset,checkout or push",
+  "wikiLinksChecked": 147,
+  "brokenLinks": [],
+  "briefCopiesMatch": true,
+  "briefSha256": "9E45F1561B7C012C86483CE8D8E26C517E1780C48C8BEEE62406842B3E75EE24",
+  "oldExternalArtifactChecks": [
+    {
+      "path": "execution_01/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_01/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    },
+    {
+      "path": "execution_02/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_02/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    },
+    {
+      "path": "execution_03/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_03/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    },
+    {
+      "path": "execution_04/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_04/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    },
+    {
+      "path": "execution_05/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_05/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    }
+  ],
+  "briefWordsInclusiveApproximate": 3267,
+  "openingWords": 296,
+  "transitionWords": 166,
+  "sourceVerification": {
+    "date": "2026-10-31",
+    "question": "Verify1990 revision and continuity after McGraw-Hill/DRI survey cessation",
+    "original": {
+      "fullIssue": {
+        "url": "https://fraser.stlouisfed.org/files/docs/publications/FRB/1990s/frb_061990.pdf",
+        "pages": 162,
+        "sha256": "8525BD102DFE2CAB2A41FB0653C18F55BF09906BB7139F70CFE5235E301C1BF9",
+        "bytes": 35881411
+      },
+      "article": {
+        "name": "Raddock1990_IndustrialCapacity_Continuity.pdf",
+        "printed": "411-435",
+        "fullIssuePdfPositions": [
+          4,
+          28
+        ],
+        "pages": 25,
+        "sha256": "3A3970FDC8C8A7E89293B910348DE069838009500F4AC3766C215C964A7CCB47",
+        "bytes": 27936464
+      },
+      "history": {
+        "url": "https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm",
+        "sha256": "AE10EC56016F03970C8AD2270E076AD59D87A5F9F8CF969947EF22E9EF56A281"
+      },
+      "localReadingCopy": {
+        "name": "Raddock1990_Revision_and_ReleaseNotice.pdf",
+        "pages": 26,
+        "content": "Article411-435, followed by separate Board release notice448 from same issue",
+        "articlePagesTextMatch": true,
+        "noticeTextMatchesIssue": true,
+        "sha256": "1945A0D54D3AB069A708E183B3DD8F394BB895AF544551B647383E66F5A99C6C",
+        "bytes": 28435459
+      }
+    },
+    "readingWindows": "Prose411-412,425-428; selected TableA.1 source rows429-431; technical note432-434; industrial-release notice448. Visual425-432,434,448. No table-array audit or numerical replication.",
+    "comparison": "Board capacity history updated2017-06-30,1990 revision passage and survey footnotes reread",
+    "findings": {
+      "implementation": "Effective April1990 release; explanatory article published June1990; notice448",
+      "lastSurveyObservations": "Year-end1988; contemporary426 reports survey discontinued and identifies declining response and unprofitability",
+      "publicDataConstraint": "Census funding inadequate for late1989 survey,426; no seamless handover assumed",
+      "retained": "Pre-1967 two-digit manufacturing levels retained aside from rebasing,428",
+      "alignment": "Census/capital-stock estimates aligned to McGraw-Hill history; usually level, some level and trend adjustments,427-428",
+      "changed": "Physical data prioritized; materials components integrated; manufacturing24to54; integrated G.17",
+      "separateLinkingAdjustment": "432-434 explains additional correction for aggregation distortions caused by independent output/capacity links; distinct from survey alignment",
+      "constructionVersusInflation": "426 states survey-based levels were not selected to mark accelerating inflation; not proof of political neutrality"
+    },
+    "limits": "No full coefficient reconstruction, counterfactual unadjusted series, proof of a particular policy or distributive effect, or causal attribution of survey closure to Fordism. McElhattan1978 vintage and author-specific adoption remain unresolved."
+  },
+  "Q5": {
+    "documentaryMechanismVerified": true,
+    "exactAdjustmentCoefficientsReconstructed": false,
+    "statisticalContinuityMeansNumericalIdentity": false,
+    "finding": "Retained historical major-group levels and explicit survey alignment verified; April1990 implementation and separate June publication authenticated."
+  },
+  "remainingDependencies": {
+    "Q3": "Exact McElhattan input vintage remains unrecovered",
+    "Q4": "Author-specific transmission,adoption timing,changed priority not established",
+    "Q5": "Bounded mechanism verified; full coefficient reconstruction and counterfactual unadjusted paths not executed"
+  },
+  "preservation": {
+    "protectedChanges": [],
+    "manuscript": "Unchanged; edits on hold",
+    "acceptedSection32": "Unchanged",
+    "PerryM01": "Preserved in design",
+    "bibliography": "Unchanged",
+    "editorialControls": "Unchanged",
+    "priorRepoOutputs": "Unchanged",
+    "obsidianSettings": "Unchanged",
+    "GateA": "Unchanged,unpassed"
+  },
+  "preservationPassed": true
+}

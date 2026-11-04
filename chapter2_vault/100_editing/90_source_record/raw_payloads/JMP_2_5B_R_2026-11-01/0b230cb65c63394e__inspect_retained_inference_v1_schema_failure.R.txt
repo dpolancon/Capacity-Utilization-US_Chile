@@ -1,0 +1,36 @@
+# Inspect existing model payloads only. No fitting, variance reconstruction or p-values.
+args<-commandArgs(trailingOnly=TRUE);stopifnot(length(args)==2L)
+project<-normalizePath(args[1],winslash="/",mustWork=TRUE)
+dest<-normalizePath(args[2],winslash="/",mustWork=TRUE)
+inventory<-read.csv(file.path(project,"inspection/us_repair_audit_consolidation_2026-11-01/affected_models.csv"),stringsAsFactors=FALSE)
+emit<-function(x,name)write.csv(x,file.path(dest,"output",name),row.names=FALSE,na="")
+fields<-function(x,path="root",depth=0L){
+ out<-list()
+ if(is.matrix(x)||is.data.frame(x))return(data.frame(path=path,kind=if(is.matrix(x))"matrix" else "data.frame",rows=nrow(x),cols=ncol(x),columns=paste(colnames(x),collapse=";")))
+ if(is.list(x)&&depth<4L)for(nm in names(x)){
+  z<-fields(x[[nm]],paste0(path,"$",nm),depth+1L)
+  if(!is.null(z)&&nrow(z))out[[length(out)+1L]]<-z
+ }
+ if(length(out))do.call(rbind,out) else NULL
+}
+rows<-list();payload<-list();terms<-list();examples<-list()
+for(i in seq_len(nrow(inventory))){
+ o<-readRDS(inventory$rds_path[i]);co<-o$coefficients
+ stopifnot(is.data.frame(co),all(c("term","estimate")%in%names(co)))
+ f<-fields(o)
+ if(!is.null(f)) {f$model_id<-inventory$model_id[i];payload[[i]]<-f}
+ covcandidate<-if(is.null(f))character() else f$path[grepl("cov|vcov|variance",f$path,ignore.case=TRUE)]
+ xcandidate<-if(is.null(f))character() else f$path[grepl("design|model_matrix|[.]X$|[$]X$|x_matrix",f$path,ignore.case=TRUE)]
+ rows[[i]]<-data.frame(model_id=inventory$model_id[i],stage=inventory$stage[i],rds_path=inventory$rds_path[i],top_level_fields=paste(names(o),collapse=";"),coefficient_rows=nrow(co),stored_standard_errors="std_error"%in%names(co),stored_probabilities="p_value"%in%names(co),named_covariance_payload=paste(covcandidate,collapse=";"),named_design_payload=paste(xcandidate,collapse=";"),inference_disposition="Retained diagnostic; source repair and exact-theory calibration pending")
+ co$model_id<-inventory$model_id[i];terms[[i]]<-co
+ if(grepl("FULL_SAMPLE_NO_TREND_LL11$",inventory$model_id[i]))examples[[1]]<-capture.output(str(o,max.level=2,give.attr=FALSE))
+}
+emit(do.call(rbind,rows),"retained_model_inference_inventory.csv")
+emit(do.call(rbind,payload),"retained_matrix_payload_inventory.csv")
+emit(do.call(rbind,terms),"retained_coefficients_unmodified.csv")
+writeLines(unlist(examples),file.path(dest,"reports/example_model_structure.txt"))
+r<-do.call(rbind,rows)
+emit(data.frame(models=nrow(r),named_covariance_present=sum(nzchar(r$named_covariance_payload)),named_design_present=sum(nzchar(r$named_design_payload)),stored_standard_error_models=sum(r$stored_standard_errors),stored_probability_models=sum(r$stored_probabilities),new_fits=0,new_p_values=0),"inventory_summary.csv")
+stopifnot(nrow(r)==34L,all(r$stored_standard_errors),all(r$stored_probabilities))
+writeLines(c(R.version.string,"readRDS/read.csv only; coefficient tables copied without recalculation", "Named-payload scan flags absence; exact unretained historical matrices cannot be recovered by a scan"),file.path(dest,"reports/R_runtime.txt"))
+cat("Inspected",nrow(r),"retained models; no fit, variance or probability recalculated.\n")

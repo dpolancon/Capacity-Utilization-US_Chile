@@ -1,0 +1,33 @@
+---
+type: source-note
+status: targeted-original-verified
+created: 2026-10-31
+source_year: 1976
+source_available_local: true
+tags: [ROPE, Federal-Reserve, revisions, data-vintage]
+---
+# Raddock and Forest on the 1976 utilization revision
+
+Richard D. Raddock and Lawrence R. Forest, “New Estimates of Capacity Utilization: Manufacturing and Materials,” *Federal Reserve Bulletin* 62, November 1976, pp.892–905. This is the document previously identified as N4.
+
+[[literature/RaddockForest1976_NewEstimates_CU.pdf|Local article copy]]; [Fed archive original issue](https://fraser.stlouisfed.org/files/docs/publications/FRB/1970s/frb_111976.pdf); [archive transcription](https://fraser.stlouisfed.org/title/federal-reserve-bulletin-62/november-1976-20423/fulltext).
+
+## Source and reading scope
+
+The 181-page issue was downloaded from FRASER. The article occupies PDF positions 11–24; its 14 pages were extracted without editorial alterations. Full-issue SHA-256: `C09238EB408F515460F7A8CF7463C3246FC49666CB267EA025A60E7734CB941A`. Article-copy SHA-256: `8CAFC6BCC3E03CC8E489BC7B18D96BC1AC188459F71DC645F7E69A23015504CD`.
+
+Fresh targeted text reading pp.892–897 and visual checks pp.892, 894–895, 897. The remaining article pages are available but were not reassessed. This adds an original to the earlier inherited N4 record; it does not authenticate every previous N4 claim.
+
+## Findings relevant to vintage
+
+The article describes the first manufacturing revision since 1971, raising later utilization estimates and lowering early postwar ones (p.892). It explains how IP indexes and survey rates, primarily McGraw–Hill for manufacturing, enter capacity estimation and smoothing (p.894). Pre-1955 estimates receive a different backward extrapolation because surveys begin at year-end 1954 (p.895).
+
+At p.897 the authors describe the new 1976Q3 manufacturing rate as about seven percentage points above the previously published rate. This is a revision of the representation of productive conditions, not seven points of contemporaneous physical expansion.
+
+## What this establishes for McElhattan
+
+The revision supplies a concrete historical reason to preserve input vintages. It does **not** identify McElhattan's exact release snapshot. Her paper postdates the revision but supplies no dated observation file. Do not silently substitute this article's table, Weisskopf's explicitly identified November 1976 input, or a modern Fed download for her data.
+
+For Sections 4–5, this source strengthens the account of reconstruction and retained operations. It does not establish that Brookings caused adoption, that every construction changed at once, or that the author's inflation recommendation became institutional policy.
+
+[[literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading|McElhattan]]; [[literature/notes/SRC_weisskopf1979_profitability_targeted_reading|Weisskopf's separately identified vintage]]; [[literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE|Comparison note]]; [[literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF|Reconstruction brief]].

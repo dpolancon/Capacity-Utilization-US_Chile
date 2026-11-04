@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "revision": "W5-C01",
+  "status": "reconciled_for_markdown_review_not_gate_A",
+  "sources": [
+    {
+      "id": "backhouse2015a",
+      "display": "Backhouse 2015a",
+      "reference": "Backhouse, Roger E. 2015a. \"Revisiting Samuelson's *Foundations of Economic Analysis*.\" *Journal of Economic Literature* 53 (2): 326–350. [Published record](https://doi.org/10.1257/jel.53.2.326). Cited locators refer to the [accepted manuscript](https://pure-oai.bham.ac.uk/ws/files/20456636/Backhouse_Foundations_version_3_.pdf), version 3, rather than journal pagination.",
+      "live_key": "backhouse2015",
+      "live_bibliography_action_for_later_transfer": "Retain work identity; add DOI and accessed-version note; disambiguate as 2015a.",
+      "accessed_version": "Birmingham peer-reviewed accepted manuscript, version 3; source cover separately identifies final journal article.",
+      "page_span": null,
+      "retained_locators": "AAM pp.3, 21, 36–37; PDF pp.4, 22, 37–38.",
+      "occurrences": [
+        {
+          "location": "S03P-P013",
+          "expected": "Backhouse 2015a, accepted manuscript, pp.3, 21, 36–37"
+        }
+      ],
+      "evidence": [
+        "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W1_foundations_2026-11-01/sources/Backhouse2015_Foundations_AAM.pdf"
+      ],
+      "limits": "Do not substitute journal pp.326–350 for AAM pinpoints without passage collation. The suffix a follows title order.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "backhouse2015b",
+      "display": "Backhouse 2015b",
+      "reference": "Backhouse, Roger E. 2015b. \"Samuelson, Keynes and the Search for a General Theory of Economics.\" *Italian Economic Journal* 1 (1): 139–153. [Published record](https://doi.org/10.1007/s40797-015-0009-4). Cited locators refer to the [accepted manuscript](https://pure-oai.bham.ac.uk/ws/files/22175659/Backhouse_Keynes_Samuelson_and_generality_version_2_.pdf), version 2.",
+      "live_key": null,
+      "live_bibliography_action_for_later_transfer": "Add as a separate work; never map to backhouse2015.",
+      "accessed_version": "Birmingham peer-reviewed accepted manuscript, version 2.",
+      "page_span": null,
+      "retained_locators": "AAM pp.14–15 and 15–17; PDF pp.15–18.",
+      "occurrences": [
+        {
+          "location": "S01-P020",
+          "expected": "Backhouse 2015b, accepted manuscript, pp.14–17"
+        },
+        {
+          "location": "S03P-P012",
+          "expected": "Backhouse 2015b, accepted manuscript, pp.14–15"
+        },
+        {
+          "location": "S03P-P016",
+          "expected": "Backhouse 2015b, accepted manuscript, pp.15–17"
+        }
+      ],
+      "evidence": [
+        "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W1_foundations_2026-11-01/sources/Backhouse2015_Generality_AAM.pdf"
+      ],
+      "limits": "Final-article metadata and AAM locators are explicitly distinguished.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "baransweezy1968",
+      "display": "Baran and Sweezy 1968",
+      "reference": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+      "live_key": "baransweezy1988",
+      "live_bibliography_action_for_later_transfer": "Add a separate English-edition record; retain Spanish 1988 as a different edition.",
+      "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+      "page_span": null,
+      "retained_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+      "occurrences": [
+        {
+          "location": "S01-P022",
+          "expected": "1968, pp.95–99, 246–247"
+        },
+        {
+          "location": "S031-P010",
+          "expected": "Baran and Sweezy 1968, pp.246–247 n.25 and Table 14"
+        },
+        {
+          "location": "S031-P011",
+          "expected": "1968, pp.246–247 n.25"
+        },
+        {
+          "location": "S031-P012",
+          "expected": "1968, pp.95–97, especially pp.96–97 n.19"
+        },
+        {
+          "location": "S031-P013",
+          "expected": "1968, pp.97–99"
+        },
+        {
+          "location": "S06-P008",
+          "expected": "1968, pp.95–99, 246–247"
+        }
+      ],
+      "evidence": [
+        "C:/ReposGitHub/ROPE_capacity_utilization/literature/BaranSweezy1968_MonopolyCapital.pdf",
+        "C:/ReposGitHub/ROPE_capacity_utilization/literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md"
+      ],
+      "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "board2017",
+      "display": "Board of Governors 2017",
+      "reference": "Board of Governors of the Federal Reserve System. 2017. \"History of the Capacity and Capacity Utilization Index.\" *Industrial Production and Capacity Utilization (G.17)*. Last updated June 30, 2017. Accessed November 1, 2026. [Source](https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm).",
+      "live_key": "bogfrs2017",
+      "live_bibliography_action_for_later_transfer": "Retain identity; clarify last-update and current verification dates.",
+      "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+      "page_span": null,
+      "retained_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+      "occurrences": [
+        {
+          "location": "S01-P019",
+          "expected": "Board of Governors 2017"
+        },
+        {
+          "location": "S032-P005",
+          "expected": "Board of Governors of the Federal Reserve System 2017"
+        },
+        {
+          "location": "S04-P027",
+          "expected": "Board of Governors 2017"
+        }
+      ],
+      "evidence": [
+        "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W5_citation_readiness_2026-11-01/sources/Board2017_history.html"
+      ],
+      "limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "ecksteinfromm1968",
+      "display": "Eckstein and Fromm 1968",
+      "reference": "Eckstein, Otto, and Gary Fromm. 1968. \"The Price Equation.\" *American Economic Review* 58 (5): 1159–1183. [Stable record](https://www.jstor.org/stable/1814023).",
+      "live_key": null,
+      "live_bibliography_action_for_later_transfer": "Add the identified retained article; use 1183 as end page.",
+      "accessed_version": "JSTOR scan of the published article, with one cover sheet.",
+      "page_span": [
+        1159,
+        1183
+      ],
+      "retained_locators": "Printed pp.1164–1172, 1181; PDF page = printed page −1157.",
+      "occurrences": [
+        {
+          "location": "S04-P030",
+          "expected": "1968, pp.1164–1172, 1181"
+        }
+      ],
+      "evidence": [
+        "C:/ReposGitHub/ROPE_capacity_utilization/literature/Eckstein-PriceEquation-1968.pdf",
+        "C:/ReposGitHub/ROPE_capacity_utilization/literature/notes/SRC_eckstein_fromm1968_price_equation.md"
+      ],
+      "limits": "End page is 1183 on the original, irrespective of the different page range in McElhattan’s reference list.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "foss1963",
+      "display": "Foss 1963",
+      "reference": "Foss, Murray F. 1963. \"The Utilization of Capital Equipment: Postwar Compared with Prewar.\" *Survey of Current Business* 43 (6): 8–16. [Original article](https://fraser.stlouisfed.org/files/docs/publications/SCB/pages/1960-1964/6621_1960-1964.pdf).",
+      "live_key": "foss1963",
+      "live_bibliography_action_for_later_transfer": "Retain identity and page extent; add original-source URL.",
+      "accessed_version": "June 1963 issue extract, nine pages.",
+      "page_span": [
+        8,
+        16
+      ],
+      "retained_locators": "Printed p.10 = PDF3; W5 visually checked the capacity/equipment-use distinction.",
+      "occurrences": [
+        {
+          "location": "S032-P004",
+          "expected": "Foss (1963, p. 10)"
+        }
+      ],
+      "evidence": [
+        "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W5_citation_readiness_2026-11-01/sources/Foss1963.pdf"
+      ],
+      "limits": "Original passage supports the retained distinction; §3.2 remains byte-identical.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "hansen1965reprint",
+      "display": "Hansen, in U.S. Senate 1965",
+      "reference": "Hansen, Alvin H. 1965. \"After the War—Full Employment.\" Reprinted in U.S. Senate, Subcommittee on Employment and Manpower of the Committee on Labor and Public Welfare, *History of Employment and Manpower Policy in the United States, Parts III and IV*, vol. 6 of *Selected Readings in Employment and Manpower*, 2081–2092. Washington, DC: U.S. Government Printing Office. Reprint heading identifies a National Resources Planning Board pamphlet, 1943. [Accessed scan](https://files.eric.ed.gov/fulltext/ED020385.pdf).",
+      "live_key": "hansen1942",
+      "live_bibliography_action_for_later_transfer": "Add the accessed 1965 reprint separately; do not assign reprint pages to the 1942 pamphlet.",
+      "accessed_version": "1965 Senate committee-print reprint, pp.2081–2092; title leaf inspected. Pamphlet heading reads 1943.",
+      "page_span": [
+        2081,
+        2092
+      ],
+      "retained_locators": "Retained pp.2081–2082, 2082–2085, 2085–2087. PDF page = printed page −2045.",
+      "occurrences": [
+        {
+          "location": "S03P-P008",
+          "expected": "Hansen, in U.S. Senate 1965, pp.2081–2082"
+        },
+        {
+          "location": "S03P-P009",
+          "expected": "Hansen, in U.S. Senate 1965, pp.2082–2085"
+        },
+        {
+          "location": "S03P-P010",
+          "expected": "Hansen, in U.S. Senate 1965, pp.2085–2087"
+        }
+      ],
+      "evidence": [
+        "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W1_foundations_2026-11-01/sources/Senate1965_Hansen1942_reprint.pdf"
+      ],
+      "limits": "The 1942 catalog record is evidence of an earlier pamphlet, not an interchangeable edition. W5 confirmed the reprint ends at 2092 (next item begins 2093). Original-pamphlet PDF access returned 403; no textual identity or revision content is assumed.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "klein1958",
+      "display": "Klein 1958",
+      "reference": "Klein, Lawrence R. 1958. *The Measurement of Capacity*. With the assistance of M. David. Cowles Foundation Discussion Paper 49, January 17. [Local original](../literature/Klein-TheMeasurementofCapacity-1958.pdf).",
+      "live_key": "kleindavid1958",
+      "live_bibliography_action_for_later_transfer": "Retain historical key if later imported, but author is Klein; M. David is credited as assistant.",
+      "accessed_version": "Cowles DP49 original scan, 53 PDF pages; printed narrative through p.34 with inserted exhibits.",
+      "page_span": [
+        1,
+        34
+      ],
+      "retained_locators": "Printed pp.3–6, 8–15, 15–22, 22–25 (especially 23), 26–29, 33–34. Verified mappings: p.3/PDF4, p.5/PDF6, pp.33–34/PDF52–53; there is no single global PDF offset.",
+      "occurrences": [
+        {
+          "location": "S02-P007",
+          "expected": "Klein (1958, p.3)"
+        },
+        {
+          "location": "S03P-P017",
+          "expected": "Klein described in 1958 (p.5)"
+        },
+        {
+          "location": "S031-P014",
+          "expected": "1958, p.34"
+        },
+        {
+          "location": "S032-P001",
+          "expected": "Klein (1958, pp. 3–6)"
+        },
+        {
+          "location": "S032-P002",
+          "expected": "Klein 1958, p. 5"
+        },
+        {
+          "location": "S032-P003",
+          "expected": "Klein 1958, pp. 8–15"
+        },
+        {
+          "location": "S032-P003",
+          "expected": "Klein 1958, pp. 15–22"
+        },
+        {
+          "location": "S032-P003",
+          "expected": "Klein 1958, pp. 22–25, especially p. 23"
+        },
+        {
+          "location": "S032-P007",
+          "expected": "Klein 1958, pp. 26–29"
+        },
+        {
+          "location": "S032-P007",
+          "expected": "Klein 1958, p. 34"
+        },
+        {
+          "location": "S032-P010",
+          "expected": "1958, pp.33–34"
+        }
+      ],
+      "evidence": [
+        "C:/ReposGitHub/ROPE_capacity_utilization/literature/Klein-TheMeasurementofCapacity-1958.pdf"
+      ],
+      "limits": "Title leaf verified in W5. Pinpoint support inherits accepted §3.2 and W1/W2 checks; no new full reading is claimed.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "klein1973",
+      "display": "Klein 1973, including named comments",
+      "reference": "Klein, Lawrence R. 1973. \"Capacity Utilization: Concept, Measurement, and Recent Estimates.\" Assisted by Virginia Long. *Brookings Papers on Economic Activity* 1973 (3): 743–763, including comments by Alan Greenspan, Douglas Greenwald, Nathan Edmonson and George Perry, and general discussion. [Stable record](https://www.jstor.org/stable/2534206).",
+      "live_key": "kleinetal1973",
+      "live_bibliography_action_for_later_transfer": "Retain essay-and-discussion identity; preserve named-speaker attribution in prose.",
+      "accessed_version": "Published paper with comments/discussion; JSTOR cover metadata lists contributors together.",
+      "page_span": [
+        743,
+        763
+      ],
+      "retained_locators": "Klein pp.743–749; Greenspan 757–759; Greenwald 759–760; Edmonson 760–761; Perry 761–762; general discussion 762–763. PDF page = printed page −741.",
+      "occurrences": [
+        {
+          "location": "S032-P002",
+          "expected": "Klein 1973, pp. 759–760"
+        },
+        {
+          "location": "S032-P003",
+          "expected": "Klein 1973, pp. 744–745"
+        },
+        {
+          "location": "S032-P011",
+          "expected": "Klein 1973, pp.743–749, 757–763"
+        },
+        {
+          "location": "S04-P021",
+          "expected": "in Klein 1973, pp.759–760"
+        },
+        {
+          "location": "S04-P022",
+          "expected": "in Klein 1973, pp.760–761"
+        },
+        {
+          "location": "S04-P023",
+          "expected": "1973, pp.744–749"
+        },
+        {
+          "location": "S04-P023",
+          "expected": "pp.757–759"
+        },
+        {
+          "location": "S04-P024",
+          "expected": "in Klein 1973, pp.761–762"
+        },
+        {
+          "location": "S04-P026",
+          "expected": "in Klein 1973, pp.762–763"
+        }
+      ],
+      "evidence": [
+        "C:/ReposGitHub/ROPE_capacity_utilization/literature/Klein-CapacityUtilizationConcept-1973.pdf"
+      ],
+      "limits": "Comments remain attributed to their speakers, not silently reassigned to Klein. Virginia Long is assisted-by on the article title page.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "mcelhattan1978",
+      "display": "McElhattan 1978",
+      "reference": "McElhattan, Rose. 1978. \"Estimating a Stable-Inflation Capacity-Utilization Rate.\" *Federal Reserve Bank of San Francisco Economic Review*, Fall, 20–30. [Local original](../literature/McElhattan1978_Stable_Inflation_CU.pdf).",
+      "live_key": null,
+      "live_bibliography_action_for_later_transfer": "Add the retained identified article as a separate record.",
+      "accessed_version": "Fall 1978 article extract with cover sheet.",
+      "page_span": [
+        20,
+        30
+      ],
+      "retained_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+      "occurrences": [
+        {
+          "location": "S04-P031",
+          "expected": "1978, pp.22–25, 28"
+        },
+        {
+          "location": "S04-P031",
+          "expected": "(p.27)"
+        },
+        {
+          "location": "S04-P031",
+          "expected": "pp.29–30 n.18"
+        }
+      ],
+      "evidence": [
+        "C:/ReposGitHub/ROPE_capacity_utilization/literature/McElhattan1978_Stable_Inflation_CU.pdf",
+        "C:/ReposGitHub/ROPE_capacity_utilization/literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading.md"
+      ],
+      "limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "munroe2007",
+      "display": "Munroe 2007",
+      "reference": "Munroe, Mary H. 2007. \"The McGraw-Hill Companies Timeline.\" In *The Academic Publishing Industry: A Story of Merger and Acquisition*. Northern Illinois University Libraries. Project last updated March 13, 2007. Accessed November 1, 2026. [Timeline](https://ulib.niu.edu/publishers/McGraw-Hill.htm); [project attribution](https://ulib.niu.edu/publishers/).",
+      "live_key": "munroe2007",
+      "live_bibliography_action_for_later_transfer": "Retain identity; specify that 2007 is the project-update date and identify timeline locations.",
+      "accessed_version": "NIU timeline plus project home page crediting Mary H. Munroe and update date.",
+      "page_span": null,
+      "retained_locators": "Timeline heading “1930–1980”; retained event rows 1953, 1954, 1961, 1965, 1966 (two), 1972. No invented page number.",
+      "occurrences": [
+        {
+          "location": "S032-P009",
+          "expected": "Munroe's compilation (2007)"
+        },
+        {
+          "location": "TABLE1",
+          "expected": "Source: Selected entries reported by Munroe (2007)."
+        }
+      ],
+      "evidence": [
+        "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W5_citation_readiness_2026-11-01/sources/Munroe_project.html",
+        "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W5_citation_readiness_2026-11-01/sources/Munroe_timeline.html"
+      ],
+      "limits": "W5 checked cited compilation rows; this does not independently authenticate transactions or causal effects. The original table wording remains unchanged.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "nerozzi2007",
+      "display": "Nerozzi 2007",
+      "reference": "Nerozzi, Sebastiano. 2007. *Building Up a Multilateral Strategy for the United States: Alvin Hansen, Jacob Viner and the Council on Foreign Relations (1939–1945)*. Working Paper 08/2007. Dipartimento di Scienze Economiche, Università degli Studi di Firenze, November. [Accessed working paper](https://www.disei.unifi.it/upload/sub/pubblicazioni/repec/pdf/wp08_2007.pdf).",
+      "live_key": "nerozzi2009",
+      "live_bibliography_action_for_later_transfer": "Add the accessed 2007 working paper separately; the existing 2009 chapter has a different version and erroneous author/pagination.",
+      "accessed_version": "November 2007 departmental working paper, title leaf and numbered text.",
+      "page_span": null,
+      "retained_locators": "Printed pp.5–6 = PDF6–7.",
+      "occurrences": [
+        {
+          "location": "S03P-P011",
+          "expected": "Nerozzi 2007, pp.5–6"
+        }
+      ],
+      "evidence": [
+        "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W1_foundations_2026-11-01/sources/Nerozzi2007_WP08.pdf"
+      ],
+      "limits": "Author is Sebastiano, not Sergio. No WP locator transfer to the later chapter.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "nikiforos2016",
+      "display": "Nikiforos 2016",
+      "reference": "Nikiforos, Michalis. 2016. \"On the ‘Utilisation Controversy’: A Theoretical and Empirical Discussion of the Kaleckian Model of Growth and Distribution.\" *Cambridge Journal of Economics* 40 (2): 437–467. [Published record](https://doi.org/10.1093/cje/beu076). First published online January 22, 2015.",
+      "live_key": "nikiforos2016",
+      "live_bibliography_action_for_later_transfer": "Retain issue-year identity; add DOI and distinguish online 2015.",
+      "accessed_version": "Publisher issue record and abstract; no new full-text reading in W5.",
+      "page_span": [
+        437,
+        467
+      ],
+      "retained_locators": "General relevance citation; no pinpoint is asserted.",
+      "occurrences": [
+        {
+          "location": "S01-P024",
+          "expected": "Nikiforos 2016"
+        }
+      ],
+      "evidence": [
+        "https://academic.oup.com/cje/article-abstract/40/2/437/2605022"
+      ],
+      "limits": "Metadata and abstract support topic relevance only; W5 does not adopt or verify its empirical conclusions.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "nourse1934",
+      "display": "Nourse et al. 1934",
+      "reference": "Nourse, Edwin G., and associates. 1934. *America's Capacity to Produce*. Washington, DC: The Brookings Institution. Vol. 1 of *The Distribution of Wealth and Income in Relation to Economic Progress*. [Catalog record](https://www.loc.gov/item/39015233/).",
+      "live_key": "nourseetal1934",
+      "live_bibliography_action_for_later_transfer": "Use Nourse and associates rather than presenting the live three-name list as complete; catalog identifies Frederick Gale Tryon, not Frederick G. expanded by guess.",
+      "accessed_version": "1934 work identity; catalog consulted describes fifth impression, August 1938, and explicitly records first publication June 1934.",
+      "page_span": [
+        1,
+        608
+      ],
+      "retained_locators": "Figure 1 retains inherited printed p.229 attribution. No fresh original-page collation was achieved.",
+      "occurrences": [
+        {
+          "location": "FIGURE1",
+          "expected": "Source: Nourse et al. (1934, p.229)"
+        }
+      ],
+      "evidence": [
+        "https://www.loc.gov/item/39015233/",
+        "C:/ReposGitHub/ROPE_capacity_utilization/manuscript/figure1.png"
+      ],
+      "limits": "Do not imply the cataloged 1938 impression is the specific copy from which the existing figure was made. Figure attribution remains inherited; identity reconciliation does not authenticate the full volume or image provenance.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "pearcehoover1995",
+      "display": "Pearce and Hoover 1995",
+      "reference": "Pearce, Kerry A., and Kevin D. Hoover. 1995. \"After the Revolution: Paul Samuelson and the Textbook Keynesian Model.\" *History of Political Economy* 27 (Supplement): 183–216. [Published record](https://doi.org/10.1215/00182702-27-Supplement-183).",
+      "live_key": "pearcehoover1995",
+      "live_bibliography_action_for_later_transfer": "Replace defective live book record (wrong authors/title/type) with this article identity at later transfer.",
+      "accessed_version": "Published article scan from Kevin Hoover’s Duke faculty site; publisher-deposited Crossref metadata checked.",
+      "page_span": [
+        183,
+        216
+      ],
+      "retained_locators": "Printed pp.184–185, 193, 210; PDF page = printed page −182.",
+      "occurrences": [
+        {
+          "location": "S03P-P014",
+          "expected": "Pearce and Hoover 1995, pp.184–185, 193, 210"
+        }
+      ],
+      "evidence": [
+        "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W1_foundations_2026-11-01/sources/PearceHoover1995.pdf",
+        "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W5_citation_readiness_2026-11-01/sources/PearceHoover_crossref.json"
+      ],
+      "limits": "The existing Principles of Economics entry is not a variant of this source.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "raddockforest1976",
+      "display": "Raddock and Forest 1976",
+      "reference": "Raddock, Richard D., and Lawrence R. Forest. 1976. \"New Estimates of Capacity Utilization: Manufacturing and Materials.\" *Federal Reserve Bulletin* 62 (November): 892–905. [Local original](../literature/RaddockForest1976_NewEstimates_CU.pdf).",
+      "live_key": null,
+      "live_bibliography_action_for_later_transfer": "Add the retained identified article; use full two-author identity.",
+      "accessed_version": "Original Bulletin article, 14-page extract; signed authors in note on p.892.",
+      "page_span": [
+        892,
+        905
+      ],
+      "retained_locators": "Printed pp.892, 894–897; PDF page = printed page −891.",
+      "occurrences": [
+        {
+          "location": "S01-P019",
+          "expected": "Raddock and Forest 1976, pp.892, 894–897"
+        },
+        {
+          "location": "S04-P027",
+          "expected": "1976, pp.894–895"
+        },
+        {
+          "location": "S04-P028",
+          "expected": "Raddock and Forest 1976, pp.894–896"
+        },
+        {
+          "location": "S04-P029",
+          "expected": "Raddock and Forest 1976, pp.892, 897"
+        }
+      ],
+      "evidence": [
+        "C:/ReposGitHub/ROPE_capacity_utilization/literature/RaddockForest1976_NewEstimates_CU.pdf"
+      ],
+      "limits": "A source for reconstruction and history, not evidence of McElhattan’s exact input vintage.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "trezzinipignalosa2026",
+      "display": "Trezzini and Pignalosa 2026",
+      "reference": "Trezzini, Attilio, and Daria Pignalosa. 2026. \"Determining the Normal Degree of Capacity Utilisation: Insights from the History of Economic Thought.\" *Review of Political Economy* 38 (3): 1031–1056. [Published record](https://doi.org/10.1080/09538259.2024.2332289). First published online April 8, 2024.",
+      "live_key": "trezzinipignalosa2024",
+      "live_bibliography_action_for_later_transfer": "Correct given name Davide→Daria; reconcile final issue year 2026 and pp.1031–1056, retaining online 2024 and DOI.",
+      "accessed_version": "Publisher page and Crossref deposited metadata; final issue 38(3), 2026; online April 8, 2024.",
+      "page_span": [
+        1031,
+        1056
+      ],
+      "retained_locators": "General relevance citation; no pinpoint is asserted or converted from early pagination.",
+      "occurrences": [
+        {
+          "location": "S01-P024",
+          "expected": "Trezzini and Pignalosa 2026"
+        }
+      ],
+      "evidence": [
+        "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W5_citation_readiness_2026-11-01/sources/TrezziniPignalosa_crossref.json",
+        "https://www.tandfonline.com/doi/abs/10.1080/09538259.2024.2332289"
+      ],
+      "limits": "The author-year update is a citation correction only. No new substantive claim is attributed to the article.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "vidal2015",
+      "display": "Vidal 2015",
+      "reference": "Vidal, Matt. 2015. \"Fordism and the Golden Age of Atlantic Capitalism.\" In *The SAGE Handbook of the Sociology of Work and Employment*, edited by Stephen Edgell, Heidi Gottfried and Edward Granter, 283–305. London: SAGE. [Publisher record](https://www.sagepub.com/shop/buy-a-book/the-sage-handbook-of-the-sociology-of-work-and-employment-1-241928).",
+      "live_key": "vidal2015",
+      "live_bibliography_action_for_later_transfer": "Correct end page 303→305; retain the title of the accessed chapter and 2015 publication.",
+      "accessed_version": "Typeset 23-page chapter from author’s publication page; publisher book record gives December 2015.",
+      "page_span": [
+        283,
+        305
+      ],
+      "retained_locators": "Printed pp.284–285, 299–301; PDF page = printed page −282.",
+      "occurrences": [
+        {
+          "location": "S04-P018",
+          "expected": "2015, pp.284–285, 299–301"
+        }
+      ],
+      "evidence": [
+        "C:/ReposGitHub/ROPE_capacity_utilization/literature/Vidal2015_Fordism_Golden_Age.pdf",
+        "https://www.sagepub.com/shop/buy-a-book/the-sage-handbook-of-the-sociology-of-work-and-employment-1-241928"
+      ],
+      "limits": "Publisher catalog variants prepend “Industrialization”; retain the title printed on the accessed chapter. Do not substitute the distinct Jessop work referenced in its bibliography.",
+      "status": "reconciled_for_markdown_review"
+    },
+    {
+      "id": "weisskopf1979",
+      "display": "Weisskopf 1979",
+      "reference": "Weisskopf, Thomas E. 1979. \"Marxian Crisis Theory and the Rate of Profit in the Postwar U.S. Economy.\" *Cambridge Journal of Economics* 3 (4): 341–378. [Published record](https://doi.org/10.1093/oxfordjournals.cje.a035429).",
+      "live_key": "weisskopf1979",
+      "live_bibliography_action_for_later_transfer": "Retain identity and extent; add DOI.",
+      "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+      "page_span": [
+        341,
+        378
+      ],
+      "retained_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+      "occurrences": [
+        {
+          "location": "S04-P019",
+          "expected": "1979, pp.357, 360–361, 368, 372–373"
+        },
+        {
+          "location": "S04-P020",
+          "expected": "1979, pp.354–357"
+        },
+        {
+          "location": "S04-P020",
+          "expected": "(p.373)"
+        },
+        {
+          "location": "S04-P032",
+          "expected": "1979, pp.376–377"
+        }
+      ],
+      "evidence": [
+        "C:/ReposGitHub/ROPE_capacity_utilization/literature/Weisskopf1979_Marxian_Crisis_Theory.pdf",
+        "https://academic.oup.com/cje/issue/3/4"
+      ],
+      "limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+      "status": "reconciled_for_markdown_review"
+    }
+  ],
+  "excluded_reference_policy": "Only sources directly cited in active prose/exhibits appear in References. Historical reserve and retired references remain in the earlier register and live bibliography.",
+  "mediated_mentions": [
+    {
+      "work": "Samuelson, Foundations of Economic Analysis (1947, Harvard University Press)",
+      "basis": "S03P-P013 cites Backhouse 2015a; no direct original-book locator is asserted."
+    },
+    {
+      "work": "Samuelson, Economics: An Introductory Analysis (1948, McGraw–Hill)",
+      "basis": "S03P-P014 cites Pearce–Hoover 1995; no direct textbook-edition locator is asserted."
+    }
+  ],
+  "interpretation_only": [
+    "Strategic selectivity: organizing interpretation, no newly attributed Jessop passage.",
+    "Normal-utilization implication: author’s bounded inference, not adoption of any cited article’s results."
+  ],
+  "remaining_access_limits": [
+    "Nourse Figure 1 p.229 attribution is inherited, not independently collated in W5.",
+    "Original Hansen pamphlet not collated; the accessed 1965 reprint has a complete unambiguous identity."
+  ],
+  "live_latex_bibliography": "manuscript/references.bib remains unchanged; crosswalk records exact actions for a later authorized transfer."
+}

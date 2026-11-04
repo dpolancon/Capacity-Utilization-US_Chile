@@ -1,0 +1,43 @@
+{
+  "scope": "External review package, not integration automation",
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "modules": [
+    {
+      "id": "S4",
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\writing_01\\01_SECTION_4_DRAFT.md",
+      "status": "external-review-pending",
+      "words": 1715,
+      "sha256": "41FC0509F467ACFC463841C07E6F9071BA01F779570127C499D7334361B20C6B"
+    },
+    {
+      "id": "S5",
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\writing_01\\02_SECTION_5_DRAFT.md",
+      "status": "external-review-pending",
+      "words": 1067,
+      "sha256": "06072B92C79D053AAF7A23615B92A9720DCDB80CA67292B04E14E1B67CB805BC"
+    },
+    {
+      "id": "S6",
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\writing_01\\03_CONCLUSION_DRAFT.md",
+      "status": "external-review-pending",
+      "words": 651,
+      "sha256": "AC7E7725C6D1A1B9D043C3C7FBEBEFD1307BD42C5593A64A9A8CB2F933B43698"
+    }
+  ],
+  "protectedSection32": {
+    "startLine": 134,
+    "endExclusiveLine": 175,
+    "sha256": "91891D8B532F6E1647A3FBFF24960C73355923F04CDBEA6A8FEF064E0AE8F7CD",
+    "bytes": 11539
+  },
+  "pendingModule": "Section3.1 redesign is outline-only",
+  "currentSource": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+  "currentBuildInputs": [
+    "figure1.png",
+    "references.bib"
+  ],
+  "unreferencedPreservedAsset": "manuscript/figure2.png",
+  "section4BodyMatchesAccepted": true,
+  "integrationAuthorized": false,
+  "GateA": "unpassed"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "repository_files": 528,
+  "existing_staging_files_changed": 7,
+  "other_existing_files_byte_unchanged": 521,
+  "new_or_deleted_repository_files": 0,
+  "changed_paths": [
+    "manuscript_staging/00_PAPER_MAP.md",
+    "manuscript_staging/ASSEMBLED_REVIEW.md",
+    "manuscript_staging/ASSEMBLY_READINESS.md",
+    "manuscript_staging/S03_2_REVISION_RECORD.json",
+    "manuscript_staging/sections/03_2_ACCEPTED_INFRASTRUCTURE.md",
+    "manuscript_staging/sections/06_CONCLUSION.md",
+    "manuscript_staging/tools/assemble_review.py"
+  ],
+  "Git_head_branch_index_staged_diff": "unchanged",
+  "Git_status_text_unchanged": true,
+  "fuller_original_proposals_and_pilot_versions": "unchanged; extra reserve copies verified",
+  "section32_six_accepted_paragraphs_exhibit_and_historical_artifacts": "unchanged",
+  "section32_substance": "preserved; P009/P010 selected pilot replacements only",
+  "other_62_tagged_paragraphs": "unchanged",
+  "LaTeX_live_bibliography_figures_literature_original_editorial_controls": "byte_unchanged",
+  "source_admission_Gate_A_and_global_author_acceptance": "not_performed"
+}

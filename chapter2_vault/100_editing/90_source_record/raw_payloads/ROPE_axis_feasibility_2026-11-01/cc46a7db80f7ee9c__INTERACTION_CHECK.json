@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": [
+    "fragment and size",
+    "unique DOM ids",
+    "12 step details",
+    "route and breadth changes",
+    "proportions sum to 100",
+    "protected §3.2 control",
+    "notes and choices",
+    "state restoration including revision 2",
+    "no saves on initial load or host restore",
+    "state size",
+    "discussion prompt and preservation scope"
+  ],
+  "preview": "Interaction logic checked in an isolated DOM harness; no browser layout inspection claimed."
+}

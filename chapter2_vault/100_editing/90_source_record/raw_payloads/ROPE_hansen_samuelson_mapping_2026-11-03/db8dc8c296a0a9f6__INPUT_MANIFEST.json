@@ -1,0 +1,51 @@
+{
+  "pass_id": "HS-MAP-2026-11-03-01",
+  "date": "2026-11-03",
+  "input_files": {
+    "README.md": "3a8a13fc1be419e33cdcf1de5aeb71f5ab03b68b9a4f01fadccfcf337845bbe4",
+    "AGENTS.md": "992d66ecc4eae46697054eaa9c4b59515a220e0662861abaa2bae38b5b81333a",
+    "workflow/CURRENT_STATE.md": "315bc3cf702d958be068352a2ab3e61209793ff1ed5384e1d2a38ec2119ade9e",
+    "workflow/STATE.json": "a9dc01aa0f08dc701885f0eb86eab55b106d4066aef1618d60b54073ee46b900",
+    "workflow/AUTHORIAL_CONTRACT.md": "101264c285bb798210b943287b74b06894f46fdd2ddad8aa9a428812b7ec6721",
+    "workflow/voice/README.md": "ebbefd719deb740cbb2f83d5e5870e8515feb75915b4475086c8d2f01aa02fb3",
+    "workflow/voice/VOICE_PROFILE.md": "762609a31498232fb10ac78a2f5e98c1e224fe4cabedcd5cc7be77aca66bf6ad",
+    "workflow/PASS_REGISTER.md": "6bb86cdc511868660dbdb56eff3dfd54b89957da5e5397842071deacba25238a",
+    "manuscripts/working/assembly.json": "2dc08a82f58b06925fe84bbe1db19934d4c161659e64cf6312146571e5c5084a",
+    "manuscripts/working/references.bib": "97840c4c409b30285c69b350200fb517b089e955463e7e9b0670f5a57bb9a6a6",
+    "manuscripts/working/citation_bindings.json": "8b77d9c7dcf7872e232bc66dfcb670a45dc8a437ca66b42d620c74f64f780a45",
+    "archive/original-manuscripts/AK_workingpaper.tex": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+    "manuscripts/working/sections/03_opening.md": "b93128cade179348e32a42f786bf7224a8bbc9d77f3ff382a9874ead70ec63bf",
+    "manuscripts/working/sections/02_antecedents.md": "cab92856a540b8d4f95b2456c933faca4fd36c11490dd8c0e19b4763d16f13fa",
+    "manuscripts/working/sections/03_1_critical_inquiry.md": "dd4ad8d9e09bbfbbbd927c9415386a1c91fa724da836cf5fe27d51480b29e4de",
+    "manuscripts/working/sections/03_2_infrastructure.md": "1450d8b5d4a1e71d86756dc764864a751d82d6f73c1437ef1920b9e9b40089ce",
+    "manuscripts/versions/2.0-reconstruction/capture/source/review.md": "04f01311aa3d5e6611087b0c9633226c328af991ad4c1c70400625f1ae9aa5bd",
+    "manuscripts/versions/2.0-reconstruction/capture/source/REFERENCE_OVERLAY.json": "14a47a603004e4b04f93a11760053267d61923d88bd91f5dc4d66496f4de1d8c",
+    "manuscripts/versions/2.0-reconstruction/capture/source/CLAIM_AUDIT.json": "44e175a18c047f5d1002019a889b0ad0a1633750f6735b3f1275fa64571e5f98",
+    "manuscripts/versions/2.0-reconstruction/capture/source/ALTERNATIVE_PARAGRAPHS.json": "687ec07567285068818eb3d887df0151a36c353e29f1017d9ecafe27d59a20b1",
+    "archive/previous-staging/CITATION_REGISTER.md": "7f5c0fdfe0f6f899df189b51fa1412f0df77188158eede0c9940339bd73b0ec2",
+    "workflow/passes/VOICE-ASSESS-2026-11-03-01/01_COMPARATIVE_ASSESSMENT.md": "7e89439aee6fca8f8ce1e2d533b3cb1e63977d61242616e24f206ab57c8fdfe5"
+  },
+  "all_11_paragraphs_match_frozen_2_0_and_reference_overlay": true,
+  "paragraph_words_whitespace": {
+    "S03P-P008": 102,
+    "S03P-P009": 111,
+    "S03P-P010": 113,
+    "S03P-P011": 102,
+    "S03P-P012": 94,
+    "S03P-P013": 107,
+    "S03P-P014": 103,
+    "S03P-P015": 103,
+    "S03P-P016": 102,
+    "S03P-P017": 97,
+    "S03P-P018": 97
+  },
+  "word_groups": {
+    "Hansen_P008_P011": 428,
+    "relationship_P012": 94,
+    "Samuelson_P013_P016": 415,
+    "bridges_P017_P018": 194,
+    "total": 1131
+  },
+  "new_primary_source_authentication": false,
+  "source_status": "Existing project findings and reconciled source identities; old claims without retained support are held for verification, not declared false."
+}

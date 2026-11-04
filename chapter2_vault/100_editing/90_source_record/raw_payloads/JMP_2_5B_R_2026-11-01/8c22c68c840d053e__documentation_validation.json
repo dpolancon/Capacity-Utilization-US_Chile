@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checks": {
+    "all_12_display_values_match_existing_R_output": true,
+    "exact_authorial_lock_source_and_abstract_preserved": true,
+    "original_TeX_excerpt_matches_source": true,
+    "before_sources_and_after_extractions_match": true,
+    "all_claim_evidence_paths_exist": true,
+    "local_markdown_links_exist": true
+  },
+  "local_links_checked": 21,
+  "broken_links": [],
+  "independent_semantic_verification": "PENDING",
+  "prose_adopted": false,
+  "scientific_calculations": "None; only display-format and document-source inspection",
+  "manuscript_edits": 0,
+  "new_estimation": 0
+}

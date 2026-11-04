@@ -1,0 +1,21 @@
+# AC-2.4-01 — Authorial clarification of the theoretical mechanism
+
+**Status:** Authorial clarification supplied by Diego Polanco and expressly agreed in Editing_Center, 2026-10-31. Governs the interpretation of the intended argument; does **not** ratify the correctness of the present equations.
+
+## Author's clarification (verbatim, as submitted)
+
+> precisely the argument of internally devided firm is that distributive conflict internalization of market anarchy entails a disproportionality in the choice of technique via the mechanization function and jointly decision of growth in factors productivity where labour prodcuctivity growth is a function of capital intensity or mechanization growth with decreasing returns. The elasticity that is a byproduct of the choice of technique via the mechanization possiblities frontier restriction to cost-minimization entails productive capacity. Realized output and utilization is identified with aggregate demand and productive capacity as a non-observed estimated structural macroeocnomic variable
+
+## Working interpretive translation — subject to the mathematical audit
+
+1. Market anarchy and distributive conflict are internalized within the contradictory organization of capitalist production (the internally divided firm). They are not independent contextual decorations added to a frictionless optimizer.
+2. Competitive cost-cutting and distributive conflict condition the **joint determination of mechanization/capital-intensity growth and labor-productivity growth**, with a concave mechanization possibilities frontier. Let `q = g_(K/L)`, `a = g_(Y/L)` and `a = Phi(q)` with `Phi''(q) < 0`. The exact identification of observed vs. potential-productivity growth must be checked rather than assumed.
+3. The cost-minimizing choice of technique along the possibilities frontier is intended to govern capital productivity and the transformation of accumulated capital into latent productive capacity `Y^p`, such that `theta = d ln(Y^p)/d ln(K)` is a theoretical object—not automatically a time-varying estimated output coefficient or a normalized index.
+4. Accounting identities and hypotheses require separation: for actual output, `g_(Y/K) = g_(Y/L) - g_(K/L)`; an equivalent expression for **potential** output requires defensible substitutions/normal-capacity definitions. The suggested `theta = 1 + [a^p(q*) - q*]/g_K` is an **audit target, not an approved derivation**. Conditions include `g_K != 0`, proper aggregation/path interpretation, and justified definition of potential labor productivity.
+5. Realized output `Y` is demand-determined in the demand-led interpretation; productive capacity `Y^p` is an **unobserved, estimated structural macroeconomic variable**. Utilization `mu = Y / Y^p` relates them. Demand may also affect investment, technical change, and productive capacity over time: no absolute causal partition is presumed.
+6. Model 1 analyzes this distributionally conditioned choice with homogeneous capital; Model 2 adds disproportionate accumulation of machinery and structures; Model 3 adds foreign-exchange constraints on feasible technique in the periphery.
+7. The audit must preserve the integrated Vidal–Okishio question while independently testing each mathematical claim, even if a formal bridge fails.
+
+## Precedence rule
+
+This clarification supersedes **interpretations** in older audit materials that portray the internally divided firm as merely an after-the-fact organizational implementation restriction. It does **not** supersede source evidence, algebraic counterexamples, valuation/provenance findings, the authorial Constitution, or the 2.5D approval gate.

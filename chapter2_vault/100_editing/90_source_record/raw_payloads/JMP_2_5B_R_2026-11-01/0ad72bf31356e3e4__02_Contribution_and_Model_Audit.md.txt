@@ -1,0 +1,94 @@
+# Contribution architecture and three-model audit
+
+Components B and D. Detailed independent derivations and source checks are preserved in [the editorial review](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/reviews/editor_review.md). Equations below diagnose the current manuscript; no equation in the manuscript was changed.
+
+## The contribution is a chain of justified connections
+
+**SUPPORTED:** The paper's strongest prospective contribution is a comparative explanation of how distribution, asset composition, and external constraints condition the relationship between accumulation and productive capacity, investigated through constructed capital series and three related empirical applications. The relationship between these elements matters more than their number.
+
+**HYPOTHESIS — central question for author ratification:** How do distribution, capital composition, and external constraints condition the long-run output–capital relation, and what capacity and utilization paths follow under explicitly stated reconstruction assumptions? The stronger structural-capacity formulation can be retained only to the extent that the missing identification and derivation links are supplied.
+
+| Stage | Claimed contribution | Documented/verified content | Current ceiling and dependency |
+|---|---|---|---|
+| Framework | Internally divided firm joined to market anarchy | Vidal, Okishio, induced technique choice, and structuralist external constraints are brought into one argument | **SUPPORTED** synthesis; priority **UNVERIFIED**. Organizational conflict is not separately formalized or identified. |
+| Model 1 | Distribution conditions transformation of accumulation into capacity | Wage-dependent mechanization choice and an expression for theta | Conditional mechanism; optimization/domain and actual-output/capacity distinctions need resolution. |
+| Model 2 | Asset heterogeneity supplies an intensive composition margin | Structures, machinery/structures log ratio, wage pressure, relative prices | Missing integration term, envelope interpretation, and aggregate elasticity are consequential defects. |
+| Model 3 | External constraints limit implementation in the periphery | Desired technique is bounded by FX feasibility | Generic constrained-choice logic is useful; signed-log domain and empirical threshold mapping do not yet support all claims. |
+| Data | Original US and Chile capital stocks; possibly a comparative dataset | Substantial reconstruction procedures and source reconciliation are documented | Actual saved estimation objects differ materially from the manuscript's description. Resolve lineage before novelty/harmonization certification. |
+| Applications | Three advanced cointegrating applications | US A, US B, and Chile are distinguishable specifications using established methods | Original specification/application, not estimator invention. Measurement, inference, coefficient and figure provenance require correction or delimitation. |
+| Reconstruction | Time-varying elasticity, capacity, utilization | Functions of fixed coefficients and observed states are constructed | Not a separately estimated latent-state process. Aggregate derivative and path rules require a defensible contract. |
+| Comparison | Center–periphery contrast | A shared question with different national constraints and reported response patterns | Preserve the asymmetric design; separate statistical associations, constructed paths, and historical interpretation. |
+
+The dependency order is **definitions and source data → admissible models and estimating objects → valid estimation/inference → coefficient/state transformations → capacity construction → utilization → comparison and historical interpretation**. A failure upstream limits downstream claims even when later figures are attractive or compile successfully.
+
+## Intellectual lineage and claim ceilings
+
+**Inherited:** Vidal's divided managerial imperatives; Okishio's viability/disequilibrium reasoning; induced mechanization and distribution mechanisms acknowledged through Cajas-Guijarro; structuralist import constraints; official/historical source series, GPIM, IM-OLS, fixed-b inference, break and threshold methods. These should be credited as foundations rather than counted as new inventions.
+
+**Adapted:** The use of those ideas to distinguish accumulation from capacity formation; asset composition and distribution as conditioning variables; an external feasibility extension; source-specific historical capital reconstruction; and established cointegration tools applied to these objects.
+
+**Author-developed candidates:** The precise synthesis, transformation-elasticity construction, linked sequence of analytical models, empirical specifications, historical data assembly decisions, and integrated US–Chile interpretation. Their presence is documented; first-in-literature priority and the validity of each connection are separate questions. The limited source checks in this audit cannot certify priority.
+
+Vidal–Okishio is most defensible as a relationship between organizational limits on implementation and decentralized conditions of realization. Neither a concave frontier nor an aggregate interaction coefficient uniquely identifies internal conflict. The manuscript's own qualification that its objective represents one managerial pole should remain. [Section 3, Remark 1](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:121).
+
+Okishio's cited chapter includes an investment adjustment rule responding to utilization relative to one. Disequilibrium can coexist with a behavioral reference; lack of guaranteed convergence does not establish the absence of a target. This directly limits the manuscript's stronger dismissal of utilization targets. [Okishio, mathematical appendix §4.1.1](https://link.springer.com/chapter/10.1007/978-981-16-7905-6_4). The central JMP need not resolve every debate about normal utilization to make its conditional measurement contribution.
+
+## Model 1: The Baseline Model of Cost-Minimizing Mechanization (Homogeneous Capital Stock)
+
+Source: [section3.tex:36](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:36).
+
+**Purpose.** Connect distribution to desired mechanization and then to capital productivity and transformation elasticity. Variables include actual output Y, potential output Yp, labor L, capital K, A=Y/L, B=Yp/K, utilization mu=Y/Yp, wage share omega, mechanization growth q, productivity growth a, and normal accumulation gK^N. The identity r=mu B(1−omega) and growth decompositions must be distinguished from behavioral relations.
+
+**Assumptions and closure.** The technique frontier is a=Phi(q)=lambda0+lambda1 q+lambda2 q² with lambda0,lambda1>0 and lambda2<0. Wage share is given to the tactical choice. Normal accumulation is introduced through gK^N=chi^N r^N−delta. This supplies a normalization/accounting expression; a behavioral investment adjustment law requires additional content. Demand and realization dynamics are not closed. There is no full dynamic state-transition system whose stability establishes persistent excess capacity.
+
+**VERIFIED mathematical inconsistency (A089–A090/R01).** The announced minimand c(q)=q(1−omega)−Phi(q) is convex: c''=−2lambda2>0. The displayed substituted expression has the opposite sign and is described using a maximum. The stationary value q*=[(1−omega)−lambda1]/(2lambda2) can agree under minimizing cost or maximizing the negative cost. Agreement of the stationary point does not make the two named objectives interchangeable without correcting their interpretation.
+
+**Domain and corners.** For a nonnegative q domain, an interior positive solution needs lambda1>1−omega; otherwise the convex minimization selects q=0. If disinvestment is allowed, that is a different domain that must be stated. Bounds on feasible productivity and technique remain necessary. The comparative static dq*/domega=−1/(2lambda2)>0 is conditional on the interior and given parameters. It does not alone establish the sign of dtheta/domega.
+
+**VERIFIED identity/definition problem.** With A=Y/L and mu B=Y/K, the Leontief equation Y=min(AL,mu BK) reduces to Y=min(Y,Y). It cannot independently restrict production without distinguishing technical productivity/capacity coefficients from realized ratios. Similarly, a−q=gY−gK when a and q are actual growth rates; interpreting it as growth of Yp/K requires a utilization restriction or revised definitions.
+
+**Transformation claim.** Theta=1+b/gK^N is conditional on a nonzero denominator and the definition of b. It need not be below one, and it becomes singular when normal net accumulation is zero. Signs and feasibility must be demonstrated on the stated domain. An observed conditional coefficient below one cannot verify the entire mechanism.
+
+**Empirical connection.** US A provides a distribution-conditioned output–aggregate-capital relation. Its IPP-adjusted wage-pressure state and the actual capital series introduce additional measurement decisions. It does not estimate all frontier primitives or a full investment/realization system. Treat this as an empirical implication under specified restrictions, not a direct recovery of all model parameters.
+
+## Model 2: Heterogeneous Capital, the Mechanization Gap, and State-Dependent Viability
+
+Source: [section3.tex:210](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:210).
+
+**Purpose and variables.** Decompose capital into machinery/equipment ME and nonresidential structures NRC; define Kcap=KME+KNRC, kappa=log KME−log KNRC, and a relative asset-price log ratio. The capacity relation takes the form yp=thetaNRC kNRC+Psi(kappa,omega,p). The cost term is MC=gamma0−gamma1 omega+gamma2 p, with positive gamma1,gamma2, and the frontier again contains lambda2 kappa².
+
+**Objective and restrictions.** A cost expression kappa MC−Phi(kappa) has the same sign/curvature inconsistency as Model 1 when its negative is substituted. Conditional interior comparative statics are positive for wage share and negative for relative machinery price. Kappa is a signed log ratio, not a nonnegative volume or investment flow; its admissible domain cannot be borrowed from q without explanation.
+
+**VERIFIED derivation failure.** The purported marginal capacity payoff is Phi'(kappa)−MC. Integrating the displayed 2lambda2 kappa term requires a lambda2 kappa² term, absent from the final capacity equation. An integration constant can also depend on the other state variables. At the interior optimum, Phi'−MC equals zero by the first-order condition. Identifying this surplus derivative with a generic marginal physical-capacity yield therefore requires an additional argument. [section3.tex:344](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:344).
+
+**VERIFIED aggregation failure.** The manuscript first obtains a path elasticity (thetaNRC+MP h)/(1+sME h), h=dkappa/dkNRC, then replaces it with thetaNRC+sME MP. These expressions are not generally equal. For the stated level relation, conditional component derivatives are MP with respect to kME and thetaNRC−MP with respect to kNRC. Proportionally scaling both assets holds kappa fixed and gives thetaNRC. Thus the proposed weighted object requires its own index interpretation or a valid aggregate-derivative derivation. Calling a dollar-valued share physical does not remove valuation dependence. [section3.tex:392](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:392).
+
+The asserted total differential omits changes in wages and prices; it is conditional if they are held fixed. The later explanation that h crossing zero makes 1+sME h vanish is also false: at h=0 it equals one. These are mathematical issues, not disagreements about heterodox theory.
+
+**Empirical restrictions.** The theory names theta_(omega,kappa)=gamma1>0 and theta_(kappa,p)=−gamma2<0; the preferred US B table reports −7.93 and +1.41. These estimates cannot be called confirmation of those signs without an explicit transformation or different theoretical interpretation. A cross-partial of output with respect to distribution and composition is not d(kappa*)/domega. [section3.tex:368](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:368), [section4.tex:1298](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1298).
+
+**Relationship to Model 1.** The sequence adds a useful compositional question, but q is a growth rate and kappa is a log stock ratio. No demonstrated parameter restriction maps all variables, objectives, and results back to Model 1. Preserve the sequence as related models unless exact nesting is proved.
+
+## Model 3: The Peripheral Extension: Balance-of-Payments Constraint and the Corner Solution
+
+Source: [section3.tex:438](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:438).
+
+**Purpose.** Distinguish desired technique from externally feasible implementation. FX availability depends on exports and imports associated with consumption and other claims; a linear condition nu kappa≤m_available produces an upper bound kappa_bar. Given convex cost and a coherent feasible domain, the constrained solution min(kappa*,kappa_bar) is a useful generic result. Distribution can alter both desired technique and the external ceiling.
+
+**VERIFIED domain problem.** Kappa is the same signed log stock ratio used empirically. Multiplying a negative log ratio by a positive import coefficient gives negative imports. The manuscript's phi=min(1,kappa_bar/kappa*) can exceed the intended compression interpretation: with kappa*=−0.5 and a binding kappa_bar=−1, phi=1 despite the constraint binding. Zero and negative ratios create further problems. These counterexamples concern the stated domain, not the plausibility of external constraints.
+
+**Comparative statics and limits.** The binding-bound derivative is (mc ck−mw)/nu; it can be positive, zero, or negative. Binding does not universally eliminate wage responsiveness. The assertion thetaB<thetaA is not established merely by kappa_bar<kappa*: the elasticities are ratios involving other derivatives. The proposed structural-inflation conclusion lacks an explicit price-setting/demand/financial closure and should be identified as a theoretical-historical hypothesis unless derived.
+
+**Empirical connection.** The formal constraint uses a log stock ratio, an intermediate scarcity expression uses imported investment relative to exports, and the Chile regression uses a selected composite threshold state. They are not identical objects. The mapping from one to another must be argued and its sign predictions stated before the threshold interactions count as a test. The estimated interaction is an output cross-partial, not a direct technique-choice response. The measured Chile composition itself has a verified component-mapping defect, documented in the empirical audit.
+
+## Persistence, identification, and interpretation
+
+**VERIFIED non-implication (A078/R03).** From gmu=gY−theta gK, theta<1 does not imply low or falling utilization. If gY=theta gK, utilization is constant at its initial level; at fixed output and capital growth, a lower theta raises utilization growth. Persistent excess capacity requires a demand/investment/realization mechanism, not only a subunit transformation elasticity. A bounded conditional JMP can acknowledge this without becoming a complete crisis model.
+
+**VERIFIED identification limit.** Cointegration of actual output with capital and states does not uniquely decompose y into yp+log mu. Capacity interpretation needs restrictions on utilization, the equilibrium residual, or an independent capacity benchmark. A pinch-year normalization fixes a level convention, not this identification problem. A time-varying function of fixed estimated coefficients and observed states is a constructed trajectory; it is not a Kalman-filtered or independently estimated latent state.
+
+**VERIFIED logical error.** Downward attenuation cannot itself strengthen a claim that the true coefficient is below one. A true unit coefficient could be attenuated below one. Whether classical attenuation is even the appropriate error model here remains unverified; its invoked logic is already insufficient.
+
+**Necessary versus optional mechanisms.** Necessary for the proposed JMP are a consistent capacity object; distribution/composition channels; the external implementation distinction; transparent capital measurement; and a defensible estimator-to-reconstruction bridge. A full crisis dynamic, comprehensive firm-conflict model, national causal identification, and general structural-inflation theory are optional extensions unless the author retains claims that depend on them. Deferral narrows claim obligations without deleting the intellectual framework.
+
+**Authorial decisions remain:** whether theta is an identified capacity derivative or a conditional diagnostic index; whether persistent excess capacity is a principal proposition or a bounded implication; whether the managerial objective represents desired or implemented technique; and whether exact nesting is necessary. These choices cannot be made by copyediting or by silently changing equations.

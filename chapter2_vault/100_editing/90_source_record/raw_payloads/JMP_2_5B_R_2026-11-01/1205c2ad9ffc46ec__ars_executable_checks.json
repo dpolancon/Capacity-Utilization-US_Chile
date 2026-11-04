@@ -1,0 +1,44 @@
+[
+  {
+    "path": "scripts/check_claim_audit_consistency.py",
+    "sha256": "a3961925d8fac011780f8a345b21fa47683ea85a8e673c316f269322cd080d5b",
+    "help_exit_code": 0,
+    "stdout": "usage: check_claim_audit_consistency.py [-h] --passport PASSPORT\n\ncheck_claim_audit_consistency.py \u2014 ARS v3.8 claim-faithfulness audit lint.\n\noptions:\n  -h, --help           show this help message and exit\n  --passport PASSPORT  Path to a passport-shaped JSON containing the six\n                       aggregates the lint reads.\n",
+    "stderr": ""
+  },
+  {
+    "path": "scripts/check_experiment_provenance.py",
+    "sha256": "1b6a5d74c2bffb5b72edef0f9c7a1182d56777824a3118b7c0b754166ee9d418",
+    "help_exit_code": 0,
+    "stdout": "usage: check_experiment_provenance.py [-h] passport\n\nValidate a Material Passport YAML's `experiment_provenance[]` entry SHAPE\n(#260).\n\npositional arguments:\n  passport\n\noptions:\n  -h, --help  show this help message and exit\n",
+    "stderr": ""
+  },
+  {
+    "path": "scripts/revision_guard.py",
+    "sha256": "d72ae55e7dd09883113000dffbea4b0af4f5cb3f68434ad0350d6567ed5c71bd",
+    "help_exit_code": 0,
+    "stdout": "usage: revision_guard.py [-h] [--request REQUEST] [--workspace WORKSPACE]\n                         [--governance GOVERNANCE] [--baseline BASELINE]\n                         [--current CURRENT] [--json]\n\nARS Lightweight Editorial Governance Revision Guard (Deterministic & Offline)\n\noptions:\n  -h, --help            show this help message and exit\n  --request REQUEST     Path to JSON verification request file.\n  --workspace WORKSPACE\n                        Workspace directory for relative artifact paths.\n  --governance GOVERNANCE\n                        Path to editorial governance sidecar JSON file.\n  --baseline BASELINE   Path to baseline source document.\n  --current CURRENT     Path to revised current source document.\n  --json                Emit output strictly as formatted JSON.\n",
+    "stderr": ""
+  },
+  {
+    "path": "scripts/check_sprint_contract.py",
+    "sha256": "6ca12810f085c1a83023300eea6bc6a535a1d0ff0c78f181bcfe7f4e2293807b",
+    "help_exit_code": 0,
+    "stdout": "usage: check_sprint_contract.py [-h] [--ars-version ARS_VERSION] contract\n\nValidate an ARS sprint contract against sprint_contract.schema.json. Usage:\npython scripts/check_sprint_contract.py path/to/contract.json [--ars-version\nvX.Y.Z] Exit 0 on pass (warnings may still be printed to stderr). Exit 1 on\nschema or structural validation failure, or file error.\n\npositional arguments:\n  contract              Path to the sprint contract JSON\n\noptions:\n  -h, --help            show this help message and exit\n  --ars-version ARS_VERSION\n                        Current ARS version (e.g. v3.6.2) for SC-1 baseline\n                        lag check\n",
+    "stderr": ""
+  },
+  {
+    "path": "literature-review/scripts/control_bundle_validator.py",
+    "sha256": "fe08d38377441e3eb26f690957f5fcf242e6c265ce41261bd0f688404f050774",
+    "help_exit_code": 0,
+    "stdout": "usage: control_bundle_validator.py [-h] [--schemas SCHEMAS] bundle_dir\n\nValidate literature review control bundle.\n\npositional arguments:\n  bundle_dir         Path to control bundle directory.\n\noptions:\n  -h, --help         show this help message and exit\n  --schemas SCHEMAS  Path to schemas directory.\n",
+    "stderr": ""
+  },
+  {
+    "path": "tools/prose_checks/check_prose_patterns.py",
+    "sha256": "d285867887cbbc02fba7448447a900b6c565c7d42d567179dc639fa6771cacf8",
+    "help_exit_code": 0,
+    "stdout": "usage: check_prose_patterns.py [-h] [--json] [--text TEXT]\n                               [--protected-terms [PROTECTED_TERMS ...]]\n                               [file]\n\nARS Deterministic Prose Pattern Diagnostic Tool (Offline)\n\npositional arguments:\n  file                  Path to the academic text or LaTeX file to inspect. If\n                        omitted, reads stdin.\n\noptions:\n  -h, --help            show this help message and exit\n  --json                Emit output formatted as structured JSON.\n  --text TEXT           Direct text snippet to inspect instead of reading a\n                        file.\n  --protected-terms [PROTECTED_TERMS ...]\n                        Additional Category A protected terms to preserve.\n",
+    "stderr": ""
+  }
+]

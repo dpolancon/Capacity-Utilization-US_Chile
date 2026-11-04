@@ -1,0 +1,77 @@
+---
+module_id: "S01"
+text_status: "introduction_aligned_review_pending"
+protection: "editable"
+seed_path: "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex"
+seed_sha256: "C1CE203881DB39AD0F080CEE9A21870922F9E860C060AB0E060184F734E0EBFE"
+reconciliation_status: "question_endpoint_and_roadmap_aligned_review_pending"
+revision_id: "F01-R01"
+---
+<!-- manuscript:start -->
+# 1. Introduction
+
+<!-- pid:S01-P007 -->
+Capacity-utilization estimates enter judgments about how far production can expand, which investments are needed and whether higher output will raise prices. Relating these judgments to a measured ratio requires specifying what counts as capacity and how observations have been made comparable. This requirement also matters for debates over normal utilization in heterodox macroeconomics (Trezzini and Pignalosa 2024; Nikiforos 2016). A published utilization rate, a firm's desired operating rate and an estimated inflation benchmark answer different questions. This article asks how corporate observations became public capacity estimates, how economists used them to interpret accumulation, and how those practices persisted or changed through the crisis and aftermath of American Keynesianism.
+
+<!-- pid:S01-P008 -->
+The central historical finding concerns the division of informational work through which privately organized knowledge became available for public economic judgment. McGraw–Hill gathered and classified managerial assessments, while Federal Reserve staff constructed and maintained estimates through their own statistical procedures. Recurrent publication gave corporate observations a public role whose form depended on that transformation. I interpret this relationship through monopoly-capital analysis, locating corporate informational capabilities within the institutions of accumulation. Baran and Sweezy's own use of the measurements supplies a distinct critical comparison. They combined Fed production with McGraw–Hill capacity estimates and defended selected official measures, while questioning the inference from replacement requirements to effective investment demand under unchanged demand (1968, pp.95–99, especially pp.96–97 n.19; 246–247). Their practice shows how corporate and public information could support an inquiry into surplus absorption that disputed the investment interpretation offered by the corporate observers.
+
+<!-- pid:S01-P009 -->
+The Fordist–Keynesian configuration connected the corporate organization of production and investment to public commitments to employment and expansion. Its crisis strained the relationship between growth, profitability and income distribution (Vidal 2015, pp.284–285, 299–301). Weisskopf's retrospective account identifies one longer-run mechanism in the US nonfinancial corporate sector: adverse sectoral relative prices reduced real income, while workers' defense of purchasing power transmitted part of that loss to profits (1979, pp.368, 372–373). This distributional explanation remains distinct from Baran and Sweezy's surplus-absorption argument. Capacity estimation continued within these strained relations. In the 1973 discussion, Perry's example showed why idle plant in an industry facing input shortages did not settle the investment question: relieving the constraint could require investment upstream (in Klein 1973, pp.761–762). The controversy made productive interdependence consequential for judging expansion through established measures. The crisis of the broader configuration and changes in particular statistical routines therefore require different historical explanations.
+
+<!-- pid:S01-P010 -->
+The later history gives this uneven persistence a concrete institutional form. After McGraw–Hill's final survey observations for year-end 1988, Federal Reserve staff maintained historical reference levels by adjusting estimates drawn from changed sources. The 1990 revision made continuity a task of statistical reconstruction (Raddock 1990, pp.425–428). Earlier observations remained active through the procedures connecting new estimates to past levels. This is the sedimentation of measurement practices examined here: accumulated references carried forward through revision. Forecast discussions at the Federal Open Market Committee in 1995–1996 then show utilization readings entering scrutiny of investment-created capacity, costs and pricing assumptions (FOMC 1995, pp.10–11; 1996, pp.27–28). The record establishes institutional use and contested economic judgment; it leaves the adoption of a particular model and the policy or distributive consequences as separate questions.
+
+<!-- pid:S01-P011 -->
+The inquiry combines conceptual history with institutional analysis of corporate and public statistical accounts, published economic arguments and forecast discussions. Producer accounts identify reported procedures and rationales; model estimates specify conditional economic relationships; meeting transcripts document judgments made in an institutional setting. Reading these sources together connects the construction of measures to their uses while keeping claims about intentions and outcomes within the evidence. This history also sharpens the empirical question in normal-utilization debates. Eckstein and Fromm's roughly 82 percent concerned stable prices on a corrected Klein–Summers index, whereas McElhattan's similar value concerned unchanged inflation on the Fed index (1968, p.1181; 1978, pp.22–25). Their numerical proximity does not establish a common economic benchmark. Historical continuity adjustments add another reason to examine how a published series was maintained. Arguments about theoretical normal utilization must justify the correspondence between their proposition and the particular ratio or benchmark used as evidence.
+
+<!-- pid:S01-P012 -->
+Section 2 examines the Brookings inquiries as antecedents to postwar measurement. Section 3 situates American Keynesianism, develops the critical interpretation and reconstructs corporate surveys and public statistical construction. Section 4 relates the structural crisis to productive constraints, investment judgments and the reconstruction of measurement routines. Section 5 follows analytical uses, the 1990 continuity adjustments and the 1995–1996 forecast discussions. Section 6 draws together the historical findings and their implications for interpreting evidence about normal utilization.
+<!-- manuscript:end -->
+
+
+# Working notes
+
+This material is excluded from the assembled paper. F01-R01 rewrites the introduction to the existing staged body under CU-REINTERPRETATION-01. It adds no research episode and changes no body paragraph. Draft status does not imply author acceptance, source admission or Gate A.
+
+## Reconciliation decisions
+
+| Item | Affected text | Action or remaining work | Authority / evidence | Disposition | Neighboring dependency |
+|---|---|---|---|---|---|
+| Historical question and contemporary payoff | S01-P007/P011 replace earlier P001/P005 functions | Introduce normal-utilization relevance early, then state the inquiry into corporate observations, public estimates and changing interpretation. Give the benchmark comparison a concrete basis. | [S06](06_CONCLUSION.md#working-notes); [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/abstract_introduction_revision_01/REVISION_REPORT.md) | applied_review_pending | S06-P004 contains the fuller distinction; no theoretical or econometric adjudication is promised. |
+| Institutional organization and critical appropriation | S01-P008 | Present the corporate/public division as the article's historical finding and the monopoly-capital interpretation as the author's. Introduce Baran–Sweezy's selective use and conditional investment critique. | [S031](03_1_FRAMING.md#subsec-technocratic-corridor); [accepted S032](03_2_ACCEPTED_INFRASTRUCTURE.md#subsec-survey-infrastructure) | applied_review_pending | Do not attribute the article's institutional mechanism to Baran–Sweezy or infer corporate control from acquisitions. |
+| Crisis and uneven persistence | S01-P009/P010 | Connect the specified Weisskopf mechanism to strained accumulation, preserve Perry's upstream-investment implication, and distinguish breakdown of the configuration from reconstruction of statistical practices. | [S04](04_CRISIS.md#working-notes); [S05](05_LATER_PRACTICES.md#working-notes) | applied_review_pending | Different mechanisms and dates remain visible. No proof of crisis-caused survey cessation or unchanged series. |
+| Method and evidentiary ceiling | S01-P010/P011 | Identify the source types and what each establishes. State actual forecast scrutiny while leaving model adoption, policy effects and distributive outcomes separate. | Existing source notes and [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md) | applied_review_pending | Exact McElhattan data release and author-specific transmission are not repaired by introductory wording. |
+| R24 / six-section roadmap | S01-P012 replaces P006 | Provide one roadmap that includes the substantive S05 and S06 conclusion, retaining the actual placement of S03P context in Section 3. | [current paper map](../00_PAPER_MAP.md); author-approved staged structure | applied_review_pending | No renumbering, movement or rewrite of body sections. |
+
+## Claim and source links
+
+| Paragraph | Claim and body destination | Source window / limit |
+|---|---|---|
+| S01-P007 | Opening question and normal-utilization relevance; S06-P004 | Retained Trezzini–Pignalosa 2024 and Nikiforos 2016 citations. Existing identity/reading scope is unchanged; no new pinpoint or interpretation of their findings is supplied. |
+| S01-P008 | Division of work; critical selection and investment inference; S031/S032 | English Baran–Sweezy 1968 pp.95–99, especially pp.96–97 n.19; 246–247. Institutional division is author synthesis of accepted S032-P002/P005/P006. |
+| S01-P009 | Fordist configuration, specified distributional mechanism and upstream investment; S04-P001–P003/P008 | Vidal pp.284–285, 299–301; Weisskopf pp.368, 372–373; Perry in Klein pp.761–762. Weisskopf is retrospective, the underlying adverse-price causes remain open, and sectoral terms of trade include domestic and foreign relations. |
+| S01-P010 | Reconstructed continuity and actual forecast use; S05-P004–P007 | Raddock 1990 pp.425–428; FOMC 23 May 1995 pp.10–11 and 20 August 1996 pp.27–28. Sedimentation denotes retention of references through changed procedures, not numerical immobility or a universal institutional law. |
+| S01-P011 | Method, benchmark comparison and bounded implication; S05-P001/P002; S06-P004 | Eckstein–Fromm 1968 p.1181; McElhattan 1978 pp.22–25. Stable prices on corrected Klein–Summers differs from unchanged inflation on Fed. No direct translation of vintages, adoption lineage or stationarity finding. |
+| S01-P012 | One roadmap | Matches the ordered modules: S02, S03P/S031/S032, S04, S05, S06. It makes no promise to implement the still-open antecedent/source repairs. |
+
+- [Baran–Sweezy original verification](../../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md)
+- [Specified crisis mechanism](../../literature/arguments/FORDIST_CRISIS_PROFITABILITY_AND_ROUTINES.md)
+- [Investment inferences](../../literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md)
+- [Continuity after survey cessation](../../literature/arguments/SURVEY_CESSATION_AND_MEASUREMENT_CONTINUITY_1990.md)
+- [Forecast-review evidence](../../literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md)
+- [Benchmark and vintage comparison](../../literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md)
+- [Citation register](../CITATION_REGISTER.md)
+- [Paper map](../00_PAPER_MAP.md)
+
+## Open work and neighboring sections
+
+The question, contribution, endpoint and single roadmap now correspond to the staged Sections 3–6 and [abstract](00_FRONT_MATTER.md#abstract). The rewritten introduction awaits author review. S02/S03P documentary/framing repairs remain separate; this pass does not certify every retained earlier claim. Title, declarations and final citation normalization also remain open. Earlier S031/S04/S06 working-note recommendations to align the introduction remain preserved as dated handoff records; this current status records completion of that bounded writing step, not acceptance of the entire manuscript.
+
+## Import record
+
+The original introduction came from [the actual working manuscript](../../manuscript/AK_workingpaper.tex), lines 54–67. Its seed hash remains historical provenance. F01-R01 retires P001–P006 and assigns P007–P012 to the replacement paragraphs. Original text survives in the live TeX, earlier packages and this pass's before-snapshot.
+
+## Revision record
+
+F01-R01, 2026-10-31: six-paragraph introduction aligned to the current body; no changes to Sections 2–6. See the [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/abstract_introduction_revision_01/REVISION_REPORT.md) for claim-to-body mapping, manual prose-register review and preservation checks. The pass reuses documented evidence; it performs no new original-source verification.

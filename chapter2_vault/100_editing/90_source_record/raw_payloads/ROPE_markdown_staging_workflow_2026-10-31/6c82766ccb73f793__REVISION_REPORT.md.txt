@@ -1,0 +1,46 @@
+# Abstract and introduction alignment: F01-R01
+
+2026-10-31. Authority: the author's bounded rewrite instruction. The actual local working tree, including uncommitted notes, supplies the text and evidence. No Git checkout, committed-only copy or older LaTeX candidate replaces the current staged body.
+
+## Completed writing
+
+The [abstract](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/00_FRONT_MATTER.md#abstract) and [introduction](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/01_INTRODUCTION.md) now present the argument across Sections 3–6: corporate observations transformed into public estimates; Baran and Sweezy's selective critical use; measurement within the strained Fordist configuration; and the reconstruction and use of statistical references through the 1995–1996 forecast discussions. The normal-utilization payoff appears near the start and is illustrated through distinct price/inflation benchmarks.
+
+The abstract is unstructured and contains 190 words. The introduction contains 749 words in six paragraphs, with one six-section roadmap. It replaces the earlier emphasis on the 1973 exchange alone with the body’s extended historical question, while keeping the 1973 constraint/investment problem substantive.
+
+F00-P002 is retired and replaced by F00-P005. S01-P001–P006 are retired and replaced by S01-P007–P012. Old IDs are not reused. Seed hashes and the preserved baseline manifest continue to identify the initial import. The earlier wording remains available in the before-snapshot, the initial staging package and the unchanged active LaTeX.
+
+## Alignment and limits
+
+| New text | Argument carried forward | Body/source basis |
+|---|---|---|
+| Abstract; S01-P007 | Historical question and contemporary normal-utilization relevance | S031/S032; S04–S06; retained Trezzini–Pignalosa and Nikiforos references |
+| S01-P008 | Corporate/public division of work and critical appropriation | Accepted S032-P002/P005/P006; S031-P006–P008; English Baran–Sweezy pp.95–99 and 246–247 |
+| S01-P009 | Fordist configuration, a specified longer-run distributional mechanism and possible investment upstream | S04-P001–P003/P008; Vidal pp.284–285, 299–301; Weisskopf pp.368, 372–373; Perry in Klein pp.761–762 |
+| S01-P010 | Sedimentation as historical references carried through changed procedures; actual forecast scrutiny | S05-P004–P007; Raddock pp.425–428; FOMC 1995 pp.10–11 and 1996 pp.27–28 |
+| S01-P011 | Method, conditional benchmarks and the implication for empirical argument | S05-P001/P002 and S06-P004; Eckstein–Fromm p.1181; McElhattan pp.22–25 |
+| S01-P012 | One roadmap through Sections 2–6 | Actual ordered modules, including context in S03P and the substantive Section 5 |
+
+The abstract's working notes map each proposition to the body. The introduction's working notes record each paragraph's source window and boundary. No new original-source verification or internet research occurred. Existing verification records support the reused claims; their original limits remain in force. The citation register adds current paragraph locations without admitting new bibliography records.
+
+The rewrite distinguishes Baran–Sweezy's surplus-absorption question from Weisskopf's longer-run profitability mechanism. It retains Perry's upstream-investment possibility, describes survey cessation after the final year-end 1988 observations accurately, and separates reconstruction of the series from later institutional use. It does not claim a crisis-caused survey closure, adoption of McElhattan's equation, an automatic inflation target, a policy/distributive outcome, or a result about stationarity or theoretical normal utilization. Inflation analysis is not assigned a post-crisis origin.
+
+## Scope and handoff
+
+No Section 2–6 note is edited, including the accepted §3.2 mirror and its exact preserved TeX. Title, author details, keywords, JEL codes, both front-matter footnotes and the existing AI disclosure remain unchanged. The title's “during American Keynesianism” wording may need a separate decision now that the abstract explicitly includes the aftermath; this pass does not change it or certify submission compliance.
+
+The [paper map](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/00_PAPER_MAP.md) and [assembled review](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md) are regenerated from the notes. Their status notices now recognize the completed abstract/introduction alignment. Earlier body working-note recommendations remain preserved as dated handoff records; current front-matter/introduction status and the map identify what has now been written.
+
+The [prose-register-critic skill](C:/Users/User/.codex/skills/prose-register-critic/SKILL.md) was applied manually to the new prose: specific actors and procedures replace internal editing labels, source distinctions remain substantive, and no workflow metadata enters the manuscript region. Its advertised helper script is absent from the installed skill, so no result from that helper is claimed. A separate literal scan checks the new prose for internal labels.
+
+The abstract and introduction await author review. S02/S03P source/framing repairs, title/declaration review and citation admission remain separate. LaTeX integration and Gate A remain on hold.
+
+## Verification
+
+Installation completed in the actual working tree. Of 521 pre-existing repository files, exactly six allowed staging files changed and 515 remained byte-identical. No repository file was added or deleted. The changed files are the two section notes, citation register, reading-view generator and two generated views. The active manuscript, bibliography, editorial controls, literature notes and all previous outputs remain unchanged. All Section 2–6 notes, including accepted §3.2 and its preserved TeX payload, remain unchanged.
+
+The comparison also confirms unchanged HEAD, branch, Git index bytes, staged diff and all 512 status entries. Content changed inside previously uncommitted staging files; unchanged status does not mean unchanged contents.
+
+Validation passed for nine modules, 57 unique paragraph IDs, three matched footnote definitions and 244 local links/anchors. The complete front-matter region outside the replacement abstract is identical after normalizing line endings. Eleven citation-location rows were updated; their source identities, evidence columns and admission status were preserved. The generated reading views are deterministic, exclude editing scaffolding and correctly distinguish pending from completed opening alignment. The literal scan found no internal editing labels in the new prose. Native Obsidian UI rendering was not performed.
+
+Audit records: [preservation receipt](PRESERVATION_RECEIPT.json), [validation results](PACKAGE_QA.json), [exact changes](CHANGE_REVIEW.md), [prose review snapshot](PROSE_SNAPSHOT.md) and [initial snapshot](BASELINE.json). All new audit records are external to the repository in this directory. LaTeX integration was not performed, and Gate A remains unpassed.

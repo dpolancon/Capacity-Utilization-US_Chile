@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "source_identities": 19,
+  "recorded_occurrences": 57,
+  "module_prose": {
+    "F00": "entire manuscript region unchanged",
+    "S01": "one citation-year substitution only",
+    "S02": "entire manuscript region unchanged",
+    "S03P": "entire manuscript region unchanged",
+    "S031": "entire manuscript region unchanged",
+    "S032": "entire manuscript region unchanged",
+    "S04": "entire manuscript region unchanged",
+    "S06": "entire manuscript region unchanged"
+  },
+  "existing_protection_and_structural_functions": "unchanged",
+  "negative_cases": [
+    {
+      "case": "duplicate_reference",
+      "status": "rejected_as_expected",
+      "message": "Missing or duplicate reference identity."
+    },
+    {
+      "case": "unknown_paragraph",
+      "status": "rejected_as_expected",
+      "message": "Citation occurrence missing or stale: backhouse2015a / S03P-P999"
+    },
+    {
+      "case": "stale_citation_text",
+      "status": "rejected_as_expected",
+      "message": "Citation occurrence missing or stale: backhouse2015a / S03P-P013"
+    },
+    {
+      "case": "empty_reference",
+      "status": "rejected_as_expected",
+      "message": "Incomplete reference record: backhouse2015a"
+    }
+  ],
+  "reference_list": "19 records; included exactly once at end of review",
+  "assembly_check": {
+    "status": "passed",
+    "mode": "check",
+    "modules": 8,
+    "paragraph_ids": 65,
+    "local_links_checked": 184,
+    "reference_identities": 19,
+    "recorded_citation_occurrences": 57,
+    "accepted_payload_and_snapshot": "unchanged",
+    "current_S032_draft": "matches_review_pending_revision_record",
+    "writes": []
+  },
+  "limitations": "Recorded occurrence checks do not guarantee discovery of every possible future new citation or authenticate historical claims."
+}

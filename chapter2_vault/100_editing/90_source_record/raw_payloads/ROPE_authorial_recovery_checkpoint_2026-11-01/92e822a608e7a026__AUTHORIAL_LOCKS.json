@@ -1,0 +1,51 @@
+{
+  "authority": "Explicit author instructions in the current conversation; not inferred style statistics.",
+  "setup_authorization": "Implement external protections only.",
+  "future_prose_authorization": "not_granted_by_setup",
+  "locks": [
+    {
+      "id": "L01",
+      "instruction": "American Keynesianism and its crisis remain the paper’s scope; excluded later-period and coloniality branches are not reopened."
+    },
+    {
+      "id": "L02",
+      "instruction": "Preserve the substantive Hansen public-management program and its connection to Samuelson’s methodological and pedagogical role."
+    },
+    {
+      "id": "L03",
+      "instruction": "Baran and Sweezy’s critical inquiry is central without endorsement of monopoly-capital theory."
+    },
+    {
+      "id": "L04",
+      "instruction": "Jessop remains under the hood; show differentiated capacities and responsibilities through historical operations."
+    },
+    {
+      "id": "L05",
+      "instruction": "Protect explicit historical process and the object of a connective claim. No compression or word-saving target is authorized."
+    },
+    {
+      "id": "L06",
+      "instruction": "McGraw–Hill ownership/reporting, active Fed construction and official standing remain distinct; no inferred acquisition-caused adoption or indispensability."
+    },
+    {
+      "id": "L07",
+      "instruction": "Retain exact source identities, speaker/container distinctions, editions, locators, mediated access and limits of warrant."
+    },
+    {
+      "id": "L08",
+      "instruction": "No inference of policy-rule adoption, superior accuracy, matched vintages, complete survey displacement or revision causation from chronology."
+    },
+    {
+      "id": "L09",
+      "instruction": "§3.2’s substance is protected; all its prose and the acquisitions exhibit are unchanged in this setup and the proposed next unit. This is not a permanent prose freeze for separately authorized future work."
+    },
+    {
+      "id": "L10",
+      "instruction": "All current prose is unchanged during setup. The next six-paragraph prose pass is not yet authorized or executed."
+    },
+    {
+      "id": "L11",
+      "instruction": "Compression, active manuscript/bibliography/control changes, Gate A and LaTeX integration remain on hold."
+    }
+  ]
+}

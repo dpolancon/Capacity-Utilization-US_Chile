@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "inventories": {
+    "C:\\ReposGitHub\\ROPE_capacity_utilization": {
+      "before_files": 1102,
+      "after_files": 1102,
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "all_unchanged": true
+    },
+    "C:\\ReposGitHub\\academic-research-skills": {
+      "before_files": 3454,
+      "after_files": 3454,
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "all_unchanged": true
+    },
+    "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01": {
+      "before_files": 160,
+      "after_files": 160,
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "all_unchanged": true
+    }
+  },
+  "final_sha256": "ab97fcbeeb517060501129fb38c44e4da338f6dbb60da1d8c36ae87f8618c61c",
+  "prose_paragraphs": 37,
+  "changed_ids": [
+    "AR-031-05",
+    "AR-041-03",
+    "AR-042-02",
+    "AR-043-01",
+    "AR-043-02",
+    "AR-043-03"
+  ],
+  "unchanged_paragraph_count": 31,
+  "protected_section32_paragraphs_unchanged": 9,
+  "exhibit_unchanged": true,
+  "nonparagraph_content": "Unchanged apart from declared external provenance header; checked per cycle.",
+  "native_guard_results": {
+    "task_02": "PASS",
+    "task_03": "PASS",
+    "task_04": "PASS"
+  },
+  "reference_overlay_paragraphs": 37,
+  "input_hashes_verified": 27,
+  "repair_rounds": 0,
+  "restored_experiments": 0,
+  "git_status_access": {
+    "C:\\ReposGitHub\\ROPE_capacity_utilization": {
+      "returncode": 128,
+      "stdout": "",
+      "stderr": "fatal: cannot change to 'C:\\ReposGitHub\\ROPE_capacity_utilization': Permission denied\n",
+      "note": "Read-only Git status; if unavailable, full on-disk .git inventory still provides preservation evidence."
+    },
+    "C:\\ReposGitHub\\academic-research-skills": {
+      "returncode": 128,
+      "stdout": "",
+      "stderr": "fatal: cannot change to 'C:\\ReposGitHub\\academic-research-skills': Permission denied\n",
+      "note": "Read-only Git status; if unavailable, full on-disk .git inventory still provides preservation evidence."
+    }
+  },
+  "git_preservation_method": "Full byte-hash inventories include on-disk .git files; Git status command unavailable (permission denied). No HEAD-based substitute was used for working files.",
+  "limits": "Mechanical checks do not certify voice, source truth, author acceptance or integration readiness. No fresh original-source authentication.",
+  "author_acceptance": "not_inferred",
+  "promotion_performed": false,
+  "compression_performed": false,
+  "latex_integration_performed": false
+}

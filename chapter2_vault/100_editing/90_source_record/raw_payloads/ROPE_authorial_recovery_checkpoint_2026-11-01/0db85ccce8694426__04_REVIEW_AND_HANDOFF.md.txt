@@ -1,0 +1,34 @@
+# Conclusion pass: review and handoff
+
+1 November 2026 · External candidate only
+
+All five conclusion paragraphs were reviewed together. AR-05-02 and AR-05-05 receive one local sentence change each; AR-05-01, AR-05-03 and repaired AR-05-04 remain exact. The other 35 paragraphs of the connected external review are unchanged from the immediate baseline.
+
+In AR-05-02, reporting, calculation and publication become the grammatical subject sustaining the relationship. A semicolon separates that historical statement from the unresolved original selection motive and acquisition effects. This avoids making an institutional relationship appear to perform the act of leaving a research question unresolved. The passage still distinguishes ownership, survey inputs, active public construction and official standing; it supplies no new acquisition-to-adoption mechanism.
+
+In AR-05-05, researchers using the different indicators become explicit actors responsible for explaining the correspondence between an observation and a theoretical proposition. The requirement is already present in the original; the change makes its subject and object clearer. The historical ending and its disputed investment, profitability and employment questions remain intact. This is a concluding implication, not an added empirical claim.
+
+The retained paragraphs continue to do necessary work. AR-05-01 keeps Hansen's public program connected to Samuelson's methodological and pedagogical role. AR-05-03 retains Baran and Sweezy's critical inquiry without endorsing monopoly-capital theory. AR-05-04 preserves the repaired parallel analytical actors and distinct locators. Reading it between the investment discussion and the concluding indicator question revealed no boundary problem requiring another edit.
+
+The conclusion therefore retains its sequence: public responsibilities and private economic relations; corporate observations and public construction; critical inquiry into realization through accumulation; reconstruction and differentiated uses; the correspondence between an indicator and the proposition it is asked to represent. The incoming §4.5 synthesis remains unchanged. Jessop remains under the hood.
+
+## Referencing and review
+
+All three displayed citation strings remain exact: Baran and Sweezy's `1968, pp.95–99, 246–247`, Weisskopf's `1979, pp.376–377`, and McElhattan's `1978, pp.22–25, 27`. None moves. The broader syntheses keep their existing source-to-body mappings rather than acquiring a terminal citation cluster. The decision log copies the precise accessed-version and locator information from the inherited conclusion map, while taking the current repaired prose from the latest reading copy. The older map is not used to restore superseded wording.
+
+Manual review found no lost historical step, economic condition, attribution or connective referent. The canonical prose checker returned zero pattern flags; this is not a certification of voice or source validity. The changes preserve the sustained explanation and identifiable operations used as voice criteria from `AK_workingpaper.tex`. They do not imply that the author has accepted every sentence.
+
+The same bounded guidance applies: [ARS econ-write](C:/ReposGitHub/academic-research-skills/econ-write/SKILL.md), [shared prose discipline](C:/ReposGitHub/academic-research-skills/shared/protocols/prose_discipline_protocol.md) reached through [prose-register-critic](C:/ReposGitHub/academic-research-skills/prose-register-critic/SKILL.md), and relevant prose guidance in the [user-specified UMass skill](C:/Users/User/.codex/skills/umass-applied-econometrics/SKILL.md). Generic shortening rules do not override the author's instructions. No new Astra run or fresh primary-source verification is claimed.
+
+Whitespace counts are descriptive: 110→110, 125→123, 141→141, 148→148 and 132→135. The conclusion is one word longer overall. There was no reduction target. Fuller versions, the repaired AR-05-04, §3.2 and the acquisitions exhibit remain preserved.
+
+## Deliverables and state
+
+- `01_BEFORE_AFTER_AND_RETAINED.md` contains the two before/after pairs and the retained paragraphs.
+- `02_CONCLUSION_CONNECTED_REVIEW.md` contains the complete conclusion and unchanged incoming context.
+- `03_CONNECTED_SECTIONS3_5_REVIEW.md` is the cumulative external reading copy. It is a partial-paper artifact, not a full article assembly.
+- `REFERENCING_DECISION_LOG.md` and `.json` retain exact locators, source responsibilities, full text and paragraph hashes.
+- `05_ITERATION_WORKFLOW.md` assesses the proposed bounded loop. Files `06`–`08` supply runnable prompts for continuation, conditional repair and a milestone assessment.
+- `CURRENT_CHECKPOINT.json` identifies this candidate and the suggested remaining units. It records that editorial readiness is not inferred author acceptance. It is local to this immutable external packet, not a repository control or automatically updated global pointer.
+
+Only the conclusion pass and workflow preparation were executed. The suggested future units are not executed or newly authorized by this packet. No active manuscript, bibliography, control file or Git state was changed. Compression and LaTeX remain on hold.

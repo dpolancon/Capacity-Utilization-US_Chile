@@ -1,0 +1,56 @@
+{
+  "register": [
+    {
+      "file": "01_SECTION_4_DRAFT.md",
+      "workflowTerms": [],
+      "emDashes": 0,
+      "manualReview": "Completed; historical claims, qualification and agency reviewed directly"
+    },
+    {
+      "file": "02_SECTION_5_DRAFT.md",
+      "workflowTerms": [],
+      "emDashes": 0,
+      "manualReview": "Completed; historical claims, qualification and agency reviewed directly"
+    },
+    {
+      "file": "03_CONCLUSION_DRAFT.md",
+      "workflowTerms": [],
+      "emDashes": 0,
+      "manualReview": "Completed; historical claims, qualification and agency reviewed directly"
+    }
+  ],
+  "paragraphs": [
+    {
+      "file": "01_SECTION_4_DRAFT.md",
+      "paragraphs": 12
+    },
+    {
+      "file": "02_SECTION_5_DRAFT.md",
+      "paragraphs": 7
+    },
+    {
+      "file": "03_CONCLUSION_DRAFT.md",
+      "paragraphs": 4
+    }
+  ],
+  "sourceChecks": {
+    "PerryUpstreamInvestmentPreserved": true,
+    "EcksteinFrommFedBelow80": true,
+    "McElhattanAnnualSamples": true,
+    "McElhattanUnchangedInflation": true,
+    "McElhattanReportedPreferredLimits": true,
+    "BaranSweezyIndex1950Equals100": true,
+    "SurveyLastObservations1988": true,
+    "Pre1967Retention": true,
+    "April1990Implementation": true,
+    "NoClaimOfMcElhattanAdoption": true
+  },
+  "mapChecks": {
+    "includesFiveSectionCurrentAndSixSectionProposed": true,
+    "marksSection31OutlineOnly": true,
+    "recordsFigure2Discrepancy": true,
+    "distinguishesFlatBuild": true,
+    "marksReviewPending": true,
+    "mermaidFenceBalanced": true
+  }
+}

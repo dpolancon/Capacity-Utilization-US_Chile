@@ -1,0 +1,39 @@
+{
+  "status": "complete_reconciled",
+  "local_repairs": [
+    {
+      "unit": "U1",
+      "variant": "alternative_only",
+      "before": "Alvin Hansen approached the prospect of demobilization through the problem of resources left unused.",
+      "after": "Alvin Hansen approached the prospect of demobilization through the problem of resources that might be left unused.",
+      "reason": "Make prospective risk explicit; avoid suggesting established wartime idleness.",
+      "repair_round": 1,
+      "result": "passes_editorial_comparison"
+    }
+  ],
+  "conflicts": [
+    {
+      "location": "S03P-P008",
+      "candidates": [
+        "baseline_A",
+        "historical_entry_B"
+      ],
+      "resolution": "baseline_A_in_reading_copy; repaired_B_in_appendix",
+      "reason": "Author preference unresolved, neither claimed superior."
+    },
+    {
+      "location": "F00-P007",
+      "candidates": [
+        "baseline_sentence",
+        "two_sentence_recast"
+      ],
+      "resolution": "two_sentence_recast_provisional_for_pass_5",
+      "reason": "Nested coordination repaired with meaning preserved."
+    }
+  ],
+  "new_sources": 0,
+  "locator_changes": 0,
+  "bibliography_changes": 0,
+  "protected_prose_changes": 0,
+  "retained_qualifications": true
+}

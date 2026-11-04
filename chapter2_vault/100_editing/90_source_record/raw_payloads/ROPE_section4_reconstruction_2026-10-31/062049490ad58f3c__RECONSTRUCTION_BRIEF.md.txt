@@ -1,0 +1,177 @@
+# Capacity measurement, critical interpretation and the Fordist crisis
+
+31 October 2026 — revision 3. This brief supersedes the planning designs in `execution_01` and `execution_02`, which remain preserved. The linked Obsidian copy carries this revision. It incorporates the original-passage and structural-mechanism checks across Sections 3–5 and the conclusion, including the two provisional samples. Manuscript rewriting and integration remain on hold; Section 3.2, bibliography, controls, source notes and Gate A are unchanged.
+
+## Proposed historical explanation
+
+The article should explain how organized corporate information and public statistical work made productive conditions recurrently available for economic judgment, while leaving their meaning contested. Baran and Sweezy enter this history as practitioners of critical interpretation: they selected and combined McGraw–Hill and Federal Reserve materials within an argument about accumulation and surplus absorption. Their use of these resources, and their objection to inferring effective investment demand from replacement requirements, establish a substantive comparison with other analysts.
+
+This comparison prepares the crisis argument. The Fordist configuration connected privately organized production, income formation and public management of expansion. The checked profitability interpretation distinguishes cyclical bargaining pressure from a longer-run relative-price/distribution mechanism. These pressures belong in the explanation alongside the maintenance and reconstruction of statistical capabilities. Section 4 should explain how those conditions sharpened problems of judging productive constraints and investment responses. Brookings is an arena where these problems became explicit; it is one part of the historical explanation.
+
+Section 5 follows a specified measure into a later analytical practice. The conclusion then explains the relationship between durable informational capabilities, conflicting interpretations and institutional change. The political-economic stakes concern accumulation, investment outlets and the conditions imposed on expansion. Different purposes do not make every interpretation equally adequate.
+
+The earlier chapter supplies this explanatory movement but overstates conversion and consequences. The current text supplies operations, attributed arguments and Perry's investment distinction, while its speaker sequence obscures the movement. This revision combines those strengths and makes critical appropriation integral to the design.
+
+## Evidence and the connected note system
+
+**C** denotes the [[manuscript/AK_workingpaper.tex|current manuscript]]; **E** the [[manuscript/paper_V1_legacy_5-8-2026.tex|earlier chapter]]. Numbers denote one-based source lines. C still matches SHA-256 beginning `39201D8B1116`.
+
+| Key | Evidence and access status |
+|---|---|
+| S | [[literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification|Baran–Sweezy original verification]], English 1968 paperback, original 1966: p.82, pp.91–99 and 241–248 directly read; visual checks include pp.96–97 and 246–247. Original recovered locally and deposited in the vault; hash matches intake. Expertise windows pp.24–28, 47–49 remain inherited. Q1 is resolved for the central examples. |
+| W | [[literature/notes/SRC_weisskopf1979_profitability_targeted_reading|Weisskopf 1979]], university-hosted original. Targeted theoretical/results/appendix reading; visual checks include pp.357, 366–368, 372–373, 376–377. Supplies a bounded source-supported profitability mechanism and a critical reconstruction of official information. No independent replication. |
+| R | [[literature/notes/SRC_moos2021_social_reproduction_targeted_reading|Moos 2021]], targeted published-text transcription on the author-uploaded page. PDF downloads blocked. Relevant discussion pp.54–56, 63–72 narrows the E183 bridge; figures were not visually verified. |
+| K58 | [[literature/Klein-TheMeasurementofCapacity-1958.pdf|Klein 1958]]: pp.26, 34 visually checked in the preceding assessment; other findings inherited. Corporate-data reuse and entrepreneurial judgments have distinct warrants. |
+| K | [[literature/Klein-CapacityUtilizationConcept-1973.pdf|Klein/Long and the separately attributed discussion]]: earlier Work text checks pp.759–762 and visual checks pp.761–762; remaining windows retain their assessed status. |
+| V | [[literature/notes/SRC_vidal2015_fordism_targeted_reading|Vidal 2015]], pp.283–305: previously targeted pp.283–285, 295–296, 298–301 and reference p.304; visual checks pp.284, 301. Supports configuration and uneven pressures, not a specific CU mechanism. |
+| B | [Board capacity history](https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm), updated 30 June 2017, inspected in the initial reconstruction. Construction, 1973–1977 revisions, 1988 cessation and 1990 continuity adjustments are retrospective institutional evidence. |
+| M | [[literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading|McElhattan 1978]], pp.20–30: previously targeted text reading and visual checks pp.22, 27; notes 18–19 on pp.29–30. Identifies a published analytical use; adoption and model replication remain unassessed. |
+
+This revision adds direct checks of the recovered S original, the university-hosted W scan and R's published-text transcription. Scope and access limits are recorded in their notes. The [[literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT|comparative assessment]] assigns the wider corpus precise roles. Boumans and Stapleford sharpen adequacy and purpose; Backhouse–Cherrier supplies a model-maintenance comparison; Shenk complicates doctrinal succession. Phillips's separately authored surplus reconstruction is not unused capacity. DRI remains conditional on a CU connector; missing Jessop, Arrighi and Johnson passage records remain leads.
+
+Use [[literature/arguments/SHARED_DATA_AND_DIVERGENT_ECONOMIC_JUDGMENTS|shared information and divergent judgments]] for construction and interpretation, and [[literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES|capacity and investment inferences]] for the economic comparison. [[literature/concepts/Operational_routines|Routines]] identify recurrent work by named participants; [[literature/concepts/Sedimentation_and_institutionalization|institutionalization and sedimentation]] identify organizational support, authority and demonstrable carryover through revision. Gradual establishment can coexist with abrupt reconstruction. These concepts organize evidence rather than supplying a mechanism by themselves.
+
+## Verified structural relationship
+
+W distinguishes cyclical offensive wage gains from predominantly defensive longer-run distributional pressure. His sectoral terms-of-trade account concerns the nonfinancial corporate sector's relation to domestic and foreign activities, not foreign trade alone. Its adverse relative-price movement can reduce profitability when labour defends part of its real income (pp.357, 368, 372–373). This specifies a relationship within accumulation; the origins of that movement remain unresolved in his analysis.
+
+Use this as an attributed interpretation within V's institutional setting. Do not turn it into a complete proof of Fordism's collapse or evidence that it caused a Board revision. Nor does W's emphasis confirm S's surplus-absorption explanation: disagreement within critical political economy remains substantive. R supports continuing, contradictory public mediation; it does not establish E183's temporary-fix/early-1970s-failure sequence. See [[literature/arguments/FORDIST_CRISIS_PROFITABILITY_AND_ROUTINES|the crisis and routines argument]].
+
+## Selective recovery map
+
+| Passage and opening | Action and destination | Explanatory job |
+|---|---|---|
+| C128, “The political-economic issue”; C132, “The institutional history” | Reframe proposed 3.1 around the critical comparison. | Connect public management and privately organized knowledge without inferring statistical practice from pedagogy. |
+| S pp.246–247 and p.96 n.19; C170, “The use of corporate observations” | Introduce S in 3.1; recall the existing K58 comparison without editing 3.2. | Distinguish selection, construction and investment inference. Core passages now authenticated by Q1. |
+| E177, “The Regulation Approach”; E179, “Within this framework” | Compress into 4.1.1. | Recover the institutional relationship using V rather than restoring a theory preamble. |
+| E181, “Fordism hit its limits”; E183, “makes clear”; E193–199 | Correct the crisis design in 4.1.2. | Separate cyclical offensive from longer-run defensive pressure using W. Remove E183's unsupported temporary-fix/failure bridge; retain only R's supported mediation claim. |
+| E185, “Stagflation delegitimated”; E187–191 | Replace assumed conversion; reframe across 4.1–4.3. | Preserve the problem of expansion without assuming persuasion, policy adoption or disciplinary effects. |
+| C139/145/147; C179–187 | Recall operations; reorganize discussion within 4.2–4.3. | Integrate reporting, public estimation, constraint and investment; preserve corrected attributions and M01. |
+| E201–212, international/gold sequence | Omit as an independent sequence. | International pressures belong only where they explain the strained configuration. |
+| E214–216; C191/193/195 | Reframe into 4.4 and 5. | Compare changes in configuration, organization, procedure, series and purpose. |
+| E221–231; C200–210 | Rebuild the conclusion's design. | Answer the historical question through the critical comparison, then derive the utilization implication. |
+
+## Section 3: institutional construction and critical appropriation
+
+Retain the existing section architecture. Reorient the proposed **3.1**, approximately 450 words, through three paragraph jobs. These are design instructions for a later authorized pass.
+
+| Paragraph | Proposition, evidence and progression |
+|---|---|
+| 3.1.1 | Establish the relation between public responsibility for expansion and privately organized productive knowledge (C118/128). S's organized-expertise discussion can inform the author's interpretation of corporate capabilities; much of pp.24–26 quotes Earley and must remain mediated. Move to an actual critical use of the information. |
+| 3.1.2 | Present S's selective defense and combination of Fed production and McGraw–Hill capacity estimates (pp.246–247). Preserve the favorable reference to Fed engineering-based materials estimates. Table 14 is normalized to **1950 = 100**, not a percentage. Distinguish this hybrid from the Board's operating-rate/implied-capacity procedure. |
+| 3.1.3 | Explain the surplus-absorption problem through the objection to replacement need becoming effective investment demand (p.96 n.19). Contrast this warrant with K58's entrepreneurial-belief rationale, developed in the existing 3.2. Corporate provenance leaves interpretation open; lead into the institutional construction already reconstructed there. |
+
+**Keep all accepted Section 3.2 prose intact.** It supplies reporting, classifications, concepts, estimation, ownership and recurrent publication. Do not insert the new material there or recast C170. The later Section 4 opening can develop the connection beyond the current closing paragraph.
+
+The division of labor is substantive: 3.1 establishes critical appropriation and its economic question; 3.2 establishes the actual official construction. Neither the p.82 economic definition nor the Table 14 denominator automatically describes the official ratio. The excluded firm-planning/market-anarchy dissertation argument remains outside this design.
+
+## Section 4: routines within the structural crisis
+
+**Working heading: Capacity utilization measurement within the structural crisis of American Keynesianism.** Approximately 1,850 words; retain twelve paragraph jobs organized by problems.
+
+### 4.1 Accumulation and the limits of the postwar settlement
+
+Identify the relationship entering crisis before explaining its implications for productive judgment. Baran and Sweezy supply a prior critical problem; W supplies a distinct retrospective profitability interpretation. His 1979 account is not a 1973 intervention.
+
+| Paragraph | Proposition and relationship | Object, evidence, recovery and next move |
+|---|---|---|
+| 4.1.1 | Production, income and public management were institutionally connected within the postwar configuration. | V pp.284–285, 299–301; E177/179 and C118/128. Connect the division of informational work to this relationship, then establish its strain. |
+| 4.1.2 | Adverse sectoral relative prices and the distribution of real-income losses pressured profitability; distinguish this longer-run mechanism from cyclical offensive wage gains. | W pp.357, 368, 372–373; V p.301 for the setting. Reframe E181 and narrow E183 through R. Q2's bounded source check is complete; the origins of the price movement remain open. |
+| 4.1.3 | Unused possibilities, profitable investment outlets and operative shortages pose distinct problems within accumulation. | S, W and K remain different explanations or analytical questions. The author's comparison makes measurement consequential without pooling them as proof of one theory. Lead into recurrent operations. |
+
+### 4.2 Established routines and productive limits
+
+Follow who reported, classified and estimated. Institutional stabilization made information recurrently available without stabilizing a single interpretation.
+
+| Paragraph | Proposition and relationship | Object, evidence, recovery and next move |
+|---|---|---|
+| 4.2.1 | Public estimation transformed managerial observations into a recurring ratio. | B; accepted C145/147. Briefly recall implied capacity, smoothing and interpolation; distinguish the S construction. Move to the organization of reported conditions. |
+| 4.2.2 | Industrial classification mediated what productive and investment conditions could be compared. | Greenwald, K pp.759–760; C139/187. Diversified firms and combined survey questions connect reporting to aggregation. |
+| 4.2.3 | Public statisticians organized a measure around a specified constraint problem. | Edmonson, K pp.760–761; C187. Separate materials rationale from the product-mix conjecture. S's earlier favorable Fed comparison prevents a simple critical-versus-official division. |
+
+### 4.3 Competing judgments about expansion in 1973
+
+The progression follows constraint, investment and adequacy. Name participants and institutional positions within those problems.
+
+| Paragraph | Proposition and relationship | Object, evidence, recovery and next move |
+|---|---|---|
+| 4.3.1 | Judging joint expansion required choices about bottlenecks, substitution and aggregation. | Klein/Greenspan and Edmonson, K pp.743–749, 757–761; C179/181/187. Reframe E187–191 around the economic problem, then ask what investment response follows. |
+| 4.3.2 | The location of a constraint changes the investment judgment. | Perry, K pp.761–762; C183. Preserve M01: input shortages in a user industry may require investment upstream. Compare with S's replacement/effective-demand distinction while retaining their different mechanisms. |
+| 4.3.3 | Productive detail, actor judgments and equation performance supplied different adequacy criteria. | K58 p.34; Branson/Krause and other discussion, K pp.762–763; C179/185. Entrepreneurial belief can matter for investment without establishing technical accuracy. Lead to reconstruction of public capabilities. |
+
+The comparison with S must preserve surplus absorption and the conditions of profitable accumulation. It cannot reduce the critical interpretation to an interchangeable preference for one indicator, or reduce other analysts to a unified inflation doctrine.
+
+### 4.4 Reconstruction and uneven persistence
+
+Explain statistical change within the crisis, then identify what the subsequent inquiry can establish.
+
+| Paragraph | Proposition and relationship | Object, evidence, recovery and next move |
+|---|---|---|
+| 4.4.1 | The Board reconstructed coverage, detail and publication during 1973–1977. | B; C191. Connect revisions to 4.2's operations; the debate's causal role in adoption is unestablished. |
+| 4.4.2 | Reconstruction of statistical capabilities coexisted with disruption of the broader growth configuration. | V, B and the bounded W/R comparison; E214/216 and C193. Identify retained and altered components. R cautions against equating crisis with disappearance of public mediation; sedimentation requires specified carryover. |
+| 4.4.3 | Recurrent measures supported further judgments under changing conditions of management. | B and M; C195. Carry forward the question opened by S: how does an observation become a judgment about expansion? Introduce the specified later practice. |
+
+Compress C189's Sargent comparison into the later discussion only if it clarifies a formal benchmark. It supplies no statistical lineage.
+
+## Section 5: later analytical practice and measurement continuity
+
+**Working heading: Econometric interpretation and the reconstruction of usable capacity measures.** Approximately 1,150 words; five paragraph jobs:
+
+1. **Identify the measured object.** Establish M's official total-manufacturing variable, estimation vintage and distinction from the inflation-compatible benchmark (p.22). Compare the documented construction routes, not presumed identical numbers.
+2. **Explain the economic judgment.** M's inflation relation and expansion recommendation differ from S's surplus-absorption question. Add a short W comparison: his appendix transforms a Fed-based proxy for profitability analysis (p.376). These are distinct critical and managerial uses, not a single alternative theory or an established replacement sequence.
+3. **Establish the temporal comparison.** M's note 18 identifies a 1968 predecessor; K already considered prices and investment. W's 1979 reconstruction uses the November 1976 revision for an earlier period. Q3 still requires M's vintage and predecessor. Distinguish observation dates, revisions and publication; inflation analysis did not first appear after 1973.
+4. **Test sedimentation in a bounded case.** If the 1988–1990 comparison earns its space, identify the earlier component, organizational responsibility, transformation, continuity adjustment and later use. B supplies the lead; Q5 checks the method. Survey cessation alone cannot establish disappearance of earlier statistical influence.
+5. **State the demonstrated later finding.** Published analysis establishes a specific use of maintained statistical capabilities. Q4 determines whether a changed institutional routine can also be claimed. DRI enters only through an authenticated CU connection; FMP and commercial computing histories remain comparisons unless connected.
+
+This section should explain how informational capabilities remained usable under changed conditions, while specifying which purposes changed and which preceded the crisis. It must not make publication equivalent to institutional adoption.
+
+## Conclusion: the historical result and its utilization implication
+
+Approximately 700 words, in four connected paragraph jobs:
+
+1. **Organization and critical appropriation.** Explain the institutional accomplishment joining corporate observations to public estimation. Bring back S's selective construction and contested investment inference: organized information could sustain critical inquiry into accumulation as well as economic-management analysis. Preserve the differences among calculations.
+2. **Crisis and uneven institutional change.** Answer through the bounded relative-price/distribution relationship and documented statistical reconstruction. Keep W's distinction between cyclical and longer-run pressure, and R's evidence of continuing public mediation. State the article's synthesis of these relationships without claiming one source proves the entire institutional transition.
+3. **Later use and political economy.** State Section 5's finding at its demonstrated level. Explain why relating a measure to an inflation criterion poses a different question from S's structural interpretation of unused productive possibilities. Keep the interests and conditions of accumulation visible without inferring a policy or distributive outcome from a recommendation.
+4. **Normal utilization.** Distinguish S's rebased index, the official ratio, desired rates, M's model threshold and theoretical normal utilization. W's assumed 90% overhead-labour planning benchmark (p.377) is a concrete further example of a modelling convention. Correspondence requires an argument; the historical result concerns organized, contested judgment.
+
+The word plan remains 9,000 inclusive as an indicative reference. Relative to revision 1, add 100 words to 3.1 (350 to 450) and remove 100 from Section 5 (1,250 to 1,150); retain 1,850 for Section 4 and 700 for the conclusion. Section 3.2 supplies no compression. These allocations do not verify current journal rules.
+
+## Verification status and three remaining checks
+
+| Check and dependency | Precise next target | Finding that changes the design |
+|---|---|---|
+| Q1 — completed for central examples, 3.1/4.3/6 | S p.82, pp.91–99 and 241–248 checked in the recovered English scan; n.19 continues pp.96–97. | Construction, normalization and critical investment inference confirmed. Keezer p.23 and the 1962 hearings p.11 remain underlying-source leads, not completed checks. English locators cannot attach to the Spanish 1988 entry. |
+| Q2 — bounded source check completed, 4.1.2/6.2 | W's mechanism and results, especially pp.357, 368, 372–373; R's published-text discussion pp.54–56, 63–72. | Select the relative-price/distribution mechanism with its cyclical distinction; narrow E183. Ultimate causes of the price movement and a complete Fordist-collapse explanation remain unestablished. |
+| Q3 — measure and temporal comparison, 5.1/5.3 | M pp.22, 29–30; historical data vintage; Eckstein–Fromm 1968, *The Price Equation*, pp.1159–1184, at the cited capacity relation. | Separates change in data, analytical purpose and benchmark; may establish greater continuity than the older narrative allowed. |
+| Q4 — institutional use, 5.5/6.3 | One explicitly connected institutional evaluation, forecast routine or deliberation, with an earlier comparator if claiming changed priority. | Supports a finding beyond published analysis or leaves the conclusion at that narrower documented level. |
+| Q5 — retained components, 5.4/6.2 | June 1990 Bulletin revision account named by B, compared with the relevant predecessor method. | Determines whether continuity is demonstrable and the bounded later comparison deserves space. |
+
+V7's central examples are now authenticated through Q1. Q2 supplies a source-grounded design choice, rather than the earlier undifferentiated wage-militancy sequence. Earlier G1–G4 map to Q2–Q5. The old conditional G5/DRI branch remains nonblocking: absent a CU connector, omit the case. V6 activates only for a specific consequence claim; D01–D12 remain in the documentary plan.
+
+Retain the source-identity cautions: V extends through p.305, and its Jessop 2002 reference is *The Future of the Capitalist State*, whereas the manuscript key identifies another work. S's wartime/ideological passages are now checked as the authors' argument; validating the mobilization comparison would require different evidence. No bibliography repair or manuscript integration is executed here.
+
+## Provisional Section 4 opening
+
+The English Baran–Sweezy locators below are directly checked. Citation identity and admission remain matters for a separately authorized manuscript pass.
+
+American Keynesianism joined public responsibility for employment and expansion to productive conditions organized through capitalist firms. Corporate surveys and public estimation gave this relationship a recurring statistical form. Yet making productive conditions available for analysis did not settle their economic meaning. Baran and Sweezy combined Federal Reserve production with McGraw–Hill capacity estimates while asking how unused productive possibilities related to surplus absorption. They also disputed the inference from replacement requirements to effective investment demand (Baran and Sweezy 1968, pp.96–97 n.19, 246–247).
+
+These questions arose within an institutional configuration connecting production, household incomes and public intervention (Vidal 2015, pp.284–285, 299–301). Firms reported conditions, survey staff classified responses, and public statisticians maintained estimates. Institutionalization gave that work continuity and authority while leaving the economic conditions of profitable expansion open to dispute.
+
+The structural crisis sharpened the relationship between productive expansion and the distribution of real income. Weisskopf's retrospective account distinguishes cyclical bargaining pressure from a longer-run mechanism in which adverse sectoral relative prices depressed profitability while workers defended part of their real income (Weisskopf 1979, pp.357, 368, 372–373). His findings require more discrimination than a general claim that wages continually outran productivity. They also pose a different explanation from Baran and Sweezy's surplus-absorption argument. Both make the conditions of accumulation consequential for interpreting productive possibilities.
+
+The 1973 controversy brought related problems into the practical work of measurement. Idle facilities could coexist with input shortages; identifying a constraint did not settle where investment was needed or whether it would be profitable. Public statisticians and analysts assessed these conditions through established procedures while disputing what counted as an adequate estimate. The history therefore follows the strained relationship between expansion and accumulation together with the routines that continued to represent productive conditions. Statistical reconstruction formed part of this uneven institutional change.
+
+## Provisional transition into Section 5
+
+Federal Reserve statisticians reconstructed the means of assessing productive limits during the crisis, expanding coverage and introducing monthly utilization publication in January 1977 (Board of Governors 2017). Maintained and revised measures supplied resources for further judgments about accumulation under changing conditions.
+
+Those resources entered different analytical practices. McElhattan related official manufacturing utilization to inflation and derived a benchmark within that model (McElhattan 1978, pp.22, 27). Weisskopf instead transformed a Fed-based proxy for profitability analysis and specified an overhead-labour planning convention (Weisskopf 1979, pp.376–377). The public origin of their inputs did not make their constructions or economic questions identical. Nor did the use of official information place either analysis outside criticism.
+
+Following these operations carries forward Baran and Sweezy's critical appropriation while preserving disagreement over the explanation of accumulation. The comparison can establish what information persisted, how analysts transformed it and which judgments it supported. Claims about institutional adoption or changed policy require their own connection.
+
+## Assessment and stopping point
+
+The argument now runs through critical appropriation in 3.1, protected construction in 3.2, crisis and contested investment judgments in 4, and specified later practice in 5. The conclusion returns to accumulation and institutional change before deriving the normal-utilization implication. Routines name actual work; sedimentation requires a comparison; the Fordist crisis supplies a relationship to explain.
+
+Q1 and Q2's bounded source checks are complete; the specific limits are recorded above. Q3–Q5 still bound the later finding. This brief preserves M01 and verified source corrections. It authorizes no manuscript rewriting, integration, additional research, control changes or Gate A adjudication. Manuscript edits remain on hold.

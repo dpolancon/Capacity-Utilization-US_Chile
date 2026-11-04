@@ -1,0 +1,306 @@
+The approved **mechanism-led, theory-centered design is defensible as the organizing architecture**. Its central unresolved dependency is the passage from the integrated political-economic explanation to the particular capacity equations and empirical constructions. That passage needs adjudication; it does not require replacing the principal contribution with a measurement paper.
+
+The manuscript remains at `6e382857f8cb7725dec0b6cdcdf6a06cebb5aca2`, with no tracked differences in `jobmkt_paper/`. These four outputs are provisional and conversation-only.
+
+I apply Checkpoint 2.3’s repository assignments as instructed. Its descriptive statements remain answerable to source evidence: for example, Appendix A specifies service lives of **14/30 years**, and Appendix B contains estimation tables, not mathematical derivations. Those documentation discrepancies do not reopen the repository authority contract.
+
+## 1. `2_4B_MODEL_CONTRIBUTION_CONTRACT`
+
+### Principal contribution and explanatory hierarchy
+
+The principal contribution under evaluation is:
+
+> **An integrated political-economic theory of productive-capacity formation that relates decentralized investment commitments, internally contested production, distributively conditioned technique choice, and externally constrained implementation.**
+
+This is a contribution contract, not proposed manuscript prose or certification that every relationship has already been demonstrated.
+
+Its explanatory hierarchy is:
+
+1. **Decentralized accumulation:** investment commitments occur without assurance of proportional reproduction or subsequent realization.
+2. **Internally divided production:** installed capital becomes usable, sustainable productive capacity through organizational relations involving control, cooperation, maintenance, effort, and technical knowledge.
+3. **Distribution and technique:** distributive pressures and relative machinery prices condition desired technical change.
+4. **External feasibility:** access to foreign exchange and imported capital goods can constrain implementation, particularly in the peripheral application.
+5. **Historical measurement and empirical investigation:** capital-stock constructions and econometric applications investigate selected implications of these relations.
+6. **Comparative interpretation:** the US and Chile illuminate different configurations of the shared problem.
+
+The historical evidence should discipline this theory. It need not statistically identify every constitutive relationship for the theory to contribute, but the manuscript must identify which relationships are modeled, investigated empirically, or supported through historical interpretation.
+
+### A. Roles of Vidal and Okishio
+
+| Intellectual element | Role in the current manuscript | What is formally represented | Boundary that must remain explicit |
+|---|---|---|---|
+| **Vidal’s internally divided firm** | Theoretical foundation and substantive organizational explanation of capacity formation | A managerial technique-choice objective and a frontier interpreted partly through organizational limits | There is no explicit worker-cooperation variable, bargaining/settlement equation, or organizational implementation process distinguishing this explanation from other interpretations of frontier curvature. |
+| **Okishio’s market anarchy** | Theoretical foundation for decentralized commitments and ex-post realization; explanation of why proportional reproduction cannot simply be presumed | Normal accumulation and reproduction references, rather than a closed dynamic system of decentralized investment, demand, and adjustment | The models do not demonstrate persistent excess capacity through an explicit realization dynamic. Failure to guarantee convergence does not establish the absence of a behavioral utilization reference. |
+| **Okishio’s viability criterion** | A more directly formalized element connecting distribution and desired technique choice | Conditional cost-reducing choice under specified wages, prices, and frontier assumptions | This concerns a restricted technique-choice problem. It is not an exhaustive account of investment, and it does not automatically establish practical capacity or aggregate profitability outcomes under every closure. |
+| **Vidal–Okishio integration** | The paper’s organizing theoretical synthesis | Selected links are represented across the three models | The synthesis currently exceeds the formal system. Its contribution should be explained through its relationships, without presenting the equations as a complete formalization of all those relationships. |
+
+Sources: [§2, market anarchy](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:91), [§2, internally divided firm](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:165), [§2, distribution and technique](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:244), and [§3, managerial-pole qualification](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:121).
+
+**Necessary integration boundary:** the manuscript should not assign every organizational mechanism exclusively to capacity and every market mechanism exclusively to realized output. Its own examples show that maintenance, pacing, and cooperation can affect current throughput as well as sustainable capacity. Market conditions can also alter investment, maintenance, and organizational decisions. The distinction between capacity formation and realization is necessary; an exclusive allocation of causes to numerator and denominator is not established.
+
+**Checkpoint 2.5B obligation:** identify the precise mediation between desired managerial technique, implemented technique, practical capacity, and realized output. This does **not** automatically require a new bargaining model. It requires an explicit account of what the existing formalization represents and what remains theoretically or historically explained.
+
+### B. Three-model progression
+
+#### Model 1 — Cost-minimizing mechanization with homogeneous capital
+
+Source: [§3.1](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:36).
+
+- **Inherited analytical problem:** the preceding theoretical framework identifies distribution and organization as conditions of capacity formation, but needs a tractable account of technique choice.
+- **New assumptions and variables:** homogeneous capital; mechanization growth \(q\); productivity growth \(a\); wage share; a concave mechanization frontier; and a normal accumulation reference.
+- **Mechanism introduced:** distribution changes the relative attractiveness of labor-saving mechanization within a restricted managerial choice problem.
+- **Analytical content present:** the stationary solution and its positive wage comparative static can be followed algebraically under the stated parameter restrictions. The transformation expression relates capital-productivity change to accumulation.
+- **Not yet demonstrated:** that the stated objective, substituted expression, curvature, and feasible domain jointly define the announced optimum; that actual-productivity identities establish potential-capacity productivity; that transformation elasticity is generally below one; or that it establishes persistent underutilization.
+- **Empirical correspondence:** US Application A investigates a distribution-conditioned aggregate output–capital relationship. It does not estimate the complete frontier or investment-adjustment system.
+- **2.5B dependencies:** objective/sign reconciliation; admissible \(q\) and corners; actual versus potential productivity definitions; nonzero accumulation denominator; and the precise theoretical interpretation of the empirical capital coefficient.
+
+**Progressive contribution:** isolate the distributive inducement of technique choice. Do not ask this model to establish the full theory of organizational capacity formation or decentralized realization.
+
+Advisor relevance: **A083, A085–A086, A089–A090**, with **A078** governing the persistence claim.
+
+#### Model 2 — Heterogeneous capital, mechanization gap, and state-dependent viability
+
+Source: [§3.2](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:210).
+
+- **Problem inherited from Model 1:** homogeneous capital cannot distinguish expansion of the productive envelope from changes in machinery–structures composition or relative asset costs.
+- **New assumptions and variables:** machinery/equipment and nonresidential structures; their log ratio \(\kappa\); relative machinery prices; distribution-dependent marginal costs; extensive and intensive contributions.
+- **Mechanism introduced:** distribution and relative prices condition desired composition, potentially changing the capacity consequences of accumulation.
+- **Analytical content present:** conditional stationary comparative statics for desired composition and an extensive/intensive decomposition are displayed. They identify useful questions about distinct capital components.
+- **Not yet demonstrated:** the passage from the net marginal surplus expression to marginal capacity; the integral used to obtain the capacity equation; equivalence between the path derivative and the asset-weighted aggregate elasticity; or exact mathematical nesting within Model 1.
+- **Empirical correspondence:** US Application B investigates output–composition interactions with distribution and relative prices.
+- **2.5B dependencies:** distinguish a technique-choice response from an output cross-partial; resolve the missing quadratic and optimum/envelope interpretation; derive the aggregate elasticity for a declared expansion path; restore the residualized coefficient basis; and establish which state variables are held fixed.
+
+The change from **mechanization growth \(q\)** to a **log stock ratio \(\kappa\)** is substantive. The progression is presently defensible as related analytical extensions; exact nesting remains an unfulfilled claim.
+
+The preferred US B interaction signs also differ from the stated theoretical restrictions. That discrepancy must remain evidence capable of qualifying the mechanism, not be redescribed as confirmation.
+
+**Progressive contribution:** explain why the composition of accumulation matters, rather than treating heterogeneous stocks as interchangeable units.
+
+Advisor relevance: **A089–A090** for formal specification and **A098/A103** for the recovered elasticity.
+
+#### Model 3 — Peripheral external constraint and corner solution
+
+Source: [§3.3](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:438).
+
+- **Problem inherited from Model 2:** a privately attractive technique may not be implementable when machinery and complementary inputs require scarce foreign exchange.
+- **New assumptions and variables:** import requirements, export/foreign-exchange availability, competing claims on foreign exchange, and an upper feasibility boundary.
+- **Mechanism introduced:** external constraints mediate the passage from desired to implemented mechanization.
+- **Analytical content present:** under a coherent convex-choice problem and admissible upper bound, the distinction between an interior choice and a constrained corner is meaningful. The displayed boundary also shows that distribution can affect feasibility.
+- **Not yet demonstrated:** that a linear import requirement in a signed log stock ratio has the intended economic domain; that the proposed compression ratio behaves properly; that binding necessarily eliminates wage responsiveness or lowers aggregate transformation elasticity; or that structural inflation follows without additional closure.
+- **Empirical correspondence:** the Chile application investigates whether output–composition relations differ across an external-state classification.
+- **2.5B dependencies:** stock/flow and domain consistency; constrained comparative statics; elasticity ordering; the relationship between the formal constraint and the empirical composite; and the scope of the inflation implication.
+
+**Progressive contribution:** distinguish inducement from feasible implementation. This supplies the analytical basis for an asymmetric center–periphery comparison without making Chile an appendage to the US analysis.
+
+The corresponding measurement and threshold questions belong jointly to **2.5A and 2.5C**; they cannot be resolved by formal interpretation alone.
+
+### C. Measurement and empirical correspondence
+
+| Model/application | Intended research object | Actual saved-input issue | Dependency |
+|---|---|---|---|
+| **Model 1 → US A** | Aggregate productive capital, intended as gross real machinery plus structures, with a distribution-conditioned transformation relationship | Preferred saved designs match current-cost net stocks. Effective wage pressure includes an IPP stock-share adjustment. | **2.5A:** valuation, gross/net, sector and state definitions. **2.5B:** coefficient-to-capacity interpretation. **2.5C:** exact selected coefficients and recovery rule. |
+| **Model 2 → US B** | Separate machinery and structures, their composition and relative prices | Saved stocks again match current-cost net measures. The audit traces a different wage measure in elasticity reconstruction from the selected model’s measure. | **2.5A:** component and price definitions. **2.5B:** component derivatives, aggregation and FWL restoration. **2.5C:** model/state/figure identity. |
+| **Model 3 → Chile** | Distinct machinery and structures, historically constructed capital, and external feasibility conditions | The traced `NR` input is total nonresidential capital. The recovery sum therefore weights machinery twice. Under the 2.3 contract, this remains **VC-01: potential specification error requiring technical adjudication**. | **2.5A:** exact asset mapping and consequences. **2.5B:** theoretical object and domain. **2.5C:** threshold, controls, coefficients and recovery. **2.5D:** remedy decision. |
+
+Evidence: [October 30 empirical audit](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/04_Data_and_Econometric_Audit.md) and [2.3 conflict classifications](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_checkpoint_2_3/2_3_GOVERNANCE_CONFLICTS.md).
+
+The country-specific capital work remains an **enabling substantive contribution**: it makes historical questions about accumulated productive assets investigable. Its originality must be attributed to identifiable reconstruction decisions, historical bridging, valuation, classifications, and implementation. Neither official inputs nor inherited GPIM procedures become original inventions through use.
+
+A fully harmonized comparative dataset is not assumed. Nor is relabeling the Chile aggregate an accepted remedy.
+
+---
+
+## 2. `2_4B_ARGUMENT_SPINE`
+
+The seven blocks below specify argumentative functions. They do not prescribe seven sections. In particular, the theoretical block may require several sections without changing the functional architecture.
+
+### Block 1 — Establish the problem of productive-capacity formation
+
+**Indispensable contribution:** distinguish accumulation, productive capacity, and realized output; establish why their relationship demands political-economic explanation.
+
+**Evidentiary burden:** identify the particular limitations of existing approaches without claiming that every capacity method fails identically or imposes a unit elasticity.
+
+**Dependency:** creates the question answered by Block 2. It may announce the integrated contribution but cannot present disputed empirical recovery as already validated.
+
+**Relocatable material:** extended taxonomies of measurement approaches and repeated dissertation motivation.
+
+**Must remain until adjudication:** the definition of capacity, its distinction from actual output, and the scope of the principal claim. These govern **2.5B**.
+
+Existing material: [§1](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section1.tex:1). Advisor: **A076–A078**.
+
+### Block 2 — Construct the integrated mechanism and three-model progression
+
+**Indispensable contribution:** relate decentralized commitments, organizational conflict, distributive inducement, composition, and external implementation constraints. Explain what each successive model adds.
+
+**Evidentiary burden:** reconstruct inherited intellectual content accurately; distinguish theoretical explanation from formal representation; separate derived propositions from maintained assumptions and interpretations.
+
+**Dependency:** answers Block 1 and specifies the objects that Block 3 must measure and Block 4 must connect to empirical evidence.
+
+**Relocatable material:** repeated literature exposition and extended algebra once its validity and interpretive role are settled.
+
+**Must remain until adjudication:** objectives, domains, closures, capacity definitions, the desired/implemented distinction, and the derivation of aggregate elasticity. Moving these now would conceal the very links assigned to **2.5B**.
+
+Existing material: [§2](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:1), [§3](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:1). Advisor: **A078–A090**.
+
+### Block 3 — Make the historical research objects observable
+
+**Indispensable contribution:** show how country-specific capital, distribution, output, prices, and external conditions represent the theoretical objects.
+
+**Evidentiary burden:** distinguish official observations, inherited procedures, original construction decisions, and actual consumed inputs. Explain consequential country differences.
+
+**Dependency:** receives definitions from Block 2 and supplies observable variables to Block 4. Descriptive history here should show why the modeled distinctions matter before advanced estimation begins.
+
+**Relocatable material:** detailed source inventories, vintage recursions, splice calculations and extended construction diagnostics.
+
+**Must remain until adjudication:** gross/net and valuation choices; asset boundaries; sector coverage; stock/flow distinctions; and the unresolved intended-versus-consumed mapping. These belong to **2.5A** and cannot be hidden in an appendix.
+
+Existing material: [§4.1](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:3), [§4.2](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:685), Appendix A. Advisor: **A091–A096, E08**.
+
+### Block 4 — Establish the theory-to-estimation-to-reconstruction bridge
+
+**Indispensable contribution:** explain exactly what the econometric equations investigate and how their coefficients could support the construction of elasticity, capacity, and utilization.
+
+**Evidentiary burden:** specify stochastic assumptions, inference, selection, coefficient transformations, capacity interpretation, path construction, and normalization.
+
+**Dependency:** combines Blocks 2–3 into an empirical contract. Block 5 cannot interpret its results more strongly than that contract permits.
+
+**Relocatable material:** standard estimator exposition, complete simulation recipes and repetitive diagnostic tables.
+
+**Must remain until adjudication:** identifying restrictions, FWL restoration, derivative/index distinctions, state dependence, selection treatment and recovery law. Responsibilities divide between **2.5B** and **2.5C**, informed by **2.5A**.
+
+Existing material: [§4.3](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:888) and the recovery passages in §§4.4–4.6. Advisor: **A098–A099, A103, E09**.
+
+### Block 5 — Evaluate the three empirical applications
+
+**Indispensable contribution:** determine what each application contributes to the mechanism: aggregate conditioning, composition, and externally conditioned implementation.
+
+**Evidentiary burden:** identify one exact reported model at a time, its uncertainty, alternatives, and consistency or tension with theoretical restrictions.
+
+**Dependency:** uses Block 4’s empirical contract and supplies qualified findings to Block 6. Applications should accumulate analytical knowledge rather than repeat the same claim three times.
+
+**Relocatable material:** full specification grids, repeated estimation explanations and secondary output panels.
+
+**Must remain until adjudication:** coefficient conflicts, theory-sign disagreements, threshold alternatives, inference discrepancies and incompatible recovery rules. **2.5C** must resolve their status before they are condensed into headline results.
+
+Existing material: [US A](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1128), [US B](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1278), [Chile](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1390).
+
+### Block 6 — Reconstruct the comparative historical explanation
+
+**Indispensable contribution:** explain how the common capacity-formation problem operates through different institutional and external conditions in the US and Chile.
+
+**Evidentiary burden:** distinguish comparable quantities from country-specific constructions, statistical segmentation from historical periodization, and association from historical mechanism.
+
+**Dependency:** returns Block 5’s findings to Block 2’s theoretical argument. Mismatches may qualify the proposed mechanism; historical interpretation must not retroactively certify a disputed result.
+
+**Relocatable material:** extended chronologies and supporting episodes that do not alter the comparative inference.
+
+**Must remain until adjudication:** sample and sector differences, independent normalization anchors, external-regime interpretation, and limits on cross-country level comparisons. These depend on **2.5A–C**.
+
+Existing material: [historical mediation in §2](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:374) and [§5](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section5.tex:1). Advisor: **E07, A102, A105–A107**.
+
+### Block 7 — State the theoretical increment and its boundaries
+
+**Indispensable contribution:** explain what the completed investigation changes in understanding productive-capacity formation, retaining the hierarchy of principal and enabling contributions.
+
+**Evidentiary burden:** distinguish conceptual achievement, demonstrated proposition, conditional finding and unresolved mechanism.
+
+**Dependency:** synthesizes the qualifications produced by Blocks 2–6. It cannot return to stronger introductory claims after the evidence has narrowed them.
+
+**Relocatable material:** dissertation integration, broad future agendas and repeated technical summaries.
+
+**Must remain until adjudication:** the status of the central capacity claim and any persistence, crisis, or policy implications. Final ratification belongs to **2.5D**.
+
+Existing material: [§6](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section6.tex:1).
+
+### Advisor reconciliation governing this spine
+
+The following separates original criticism from remedies and later agreements. The complete 39-record ledger remains the reference; this table selects the architecture-relevant dependencies.
+
+| Feedback | Original diagnosis or recommendation | Dissertation remedy versus later agreement | Appropriate JMP response |
+|---|---|---|---|
+| **A078–A080** | Investment may adjust to persistent slack; sustained overbuilding needs explanation. Further expansion may be unsuitable for the dissertation; “animal spirits” is suggested. | The package’s compression/relocation recommendation is not itself Ash’s complete original wording. Meeting M04 concerned placement in Chapter 1; animal spirits was not adopted as a mandatory mechanism. | Retain the capacity/realization distinction and specify the persistence claim’s burden. Do not automatically expand into a complete crisis model or remove the question. |
+| **A081** | Praises the Vidal paragraph and suggests reducing the preceding paragraph. | Supports local consolidation, not deletion of the organizational foundation. | Preserve the paragraph’s explanatory work within Block 2; no global stylistic inference follows. |
+| **A083–A086** | Questions the scope of investment behavior, requests explanation of closures/aggregation, and asks where illustrative coefficients came from. | No agreement certifies the numerical examples or a universal investment rule. | State the modeled decision and aggregation limit; distinguish illustrations from estimates and theoretical closures from historical claims. |
+| **A087** | Calls an expansion out of dissertation scope. | Later parsimony/data-relocation agreements do not authorize deleting an indispensable empirical state. | Retain the minimum IPP explanation needed for its measured role; subordinate broader theory unless it is necessary to the principal mechanism. |
+| **A089–A090** | Questions the optimum and necessity of the quadratic. | No ratified functional-form remedy. | Route domain, curvature, objective and functional-form dependence to **2.5B**. |
+| **A092/A094, E08/E09** | Asks whether construction/methodology is original and requests simplification or citations. | Subsequent agreements preserve original construction while consolidating exposition and relocating detail. | Preserve consequential measurement choices and the empirical bridge; relocate standard procedural material after adjudication. |
+| **A098/A103** | Cannot follow how time-varying elasticity is estimated; asks whether it resembles Kalman filtering. | Recognition of original construction does not validate its formula. | Make Block 4 indispensable. Distinguish fixed coefficients evaluated at changing states from independently estimated latent dynamics. |
+| **E04–E06** | Questions the US contribution and proposes a separate chapter or Chile-led alternative. | Subsequent agreement retains both countries and the integrated architecture in exchange for parsimony. | Demonstrate the distinct analytical work of US A/B and Chile within one argument. Do not reopen splitting. |
+| **E07** | Values the comparative discussion. | Comparison retained. | Preserve Block 6, with explicit comparability and historical-evidence limits. |
+
+Source: [reconciled advisor ledger](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/03_Advisor_Reconciliation.md).
+
+---
+
+## 3. `2_4B_CLAIM_CEILING_MATRIX`
+
+**“Established conceptual content” means that the conceptual distinction or synthesis is present and can carry argumentative work. It does not certify first-in-literature priority, universal historical truth, or empirical identification.** Each row classifies a particular claim, allowing legitimate conceptual content to remain established even when a stronger quantitative claim is blocked.
+
+| Major contribution or claim | Current ceiling | Permitted argumentative role | Unresolved dependency |
+|---|---|---|---|
+| Distinguishing accumulation, productive capacity and realized output | **ESTABLISHED CONCEPTUAL CONTENT** | Defines the problem and prevents their automatic identification | Operational capacity definition: **2.5B** |
+| Relating internal control/cooperation tensions to practical capacity | **ESTABLISHED CONCEPTUAL CONTENT** | Organizational foundation of the theory | Particular historical effects require evidence; exact formal representation: **2.5B** |
+| Relating decentralized investment to ex-post realization | **ESTABLISHED CONCEPTUAL CONTENT** | Establishes why proportional reproduction requires explanation | A general persistence/convergence result is not established |
+| Vidal–Okishio integration as a complete capacity-formation mechanism | **PROVISIONAL THEORETICAL PROPOSITION** | Principal synthesis to develop and evaluate | Mediation among desired technique, implementation, capacity and realization: **2.5B/D** |
+| Distribution induces desired mechanization in Model 1 | **PROVISIONAL THEORETICAL PROPOSITION** | Conditional behavioral proposition | Optimization, domain, closure and interpretation: **2.5B** |
+| Capital composition and relative prices condition transformation | **PROVISIONAL THEORETICAL PROPOSITION** | Analytical increment of Model 2 | Capacity equation, marginal interpretation and signed restrictions: **2.5B** |
+| External constraints separate desired from implementable technique | **PROVISIONAL THEORETICAL PROPOSITION** | Analytical increment of Model 3 | Domain, stock/flow mapping and constrained comparative statics: **2.5B** |
+| All three models form an exactly nested mathematical system | **BLOCKED PENDING TECHNICAL ADJUDICATION** | May not support a claim of formal unity yet | Mapping of variables, limits and restrictions: **2.5B** |
+| The weighted heterogeneous-capital theta is the derived aggregate capacity elasticity | **BLOCKED PENDING TECHNICAL ADJUDICATION** | Cannot yet carry structural interpretation of the recovered path | Aggregate derivative, path and state conditions: **2.5B** |
+| Historical US and Chile capital construction enables the investigation | **ESTABLISHED CONCEPTUAL CONTENT** | Substantive measurement contribution within the theory-led hierarchy | Exact originality and actual-use claims: **2.5A** |
+| The reported applications use the intended capital measures | **BLOCKED PENDING TECHNICAL ADJUDICATION** | Intended and consumed objects must remain separately identified | VC-01/VC-02 and provenance: **2.5A/D** |
+| The country components constitute a fully harmonized comparative dataset | **BLOCKED PENDING TECHNICAL ADJUDICATION** | Not an available headline claim | Common boundaries, valuation and documented asymmetries: **2.5A/D** |
+| Applying established cointegration methods to these specifications is an empirical contribution | **EMPIRICALLY CONDITIONAL** | Original application/implementation, not estimator invention | Actual design, inference and reproducibility: **2.5C** |
+| US A/B coefficients establish the proposed distributive/compositional mechanisms | **EMPIRICALLY CONDITIONAL** | Candidate evidence about specified conditional relations | Measurement, theoretical correspondence, signs and inference: **2.5A–C** |
+| Chile’s threshold identifies foreign-exchange rationing of technique choice | **BLOCKED PENDING TECHNICAL ADJUDICATION** | A motivated empirical interpretation under evaluation | Composite direction, threshold/control selection and mechanism correspondence: **2.5A–C** |
+| Recovered theta, capacity and utilization form one validated chain | **BLOCKED PENDING TECHNICAL ADJUDICATION** | Current artifacts can be inspected, not treated as a reconciled structural recovery | Coefficients, states, FWL and distinct path rules: **2.5B/C** |
+| Theta below one establishes persistent excess capacity | **BLOCKED PENDING TECHNICAL ADJUDICATION** | This inference cannot carry the crisis argument | Additional output, realization and investment-adjustment relations: **2.5B/D** |
+| US–Chile asymmetry illuminates distinct institutional configurations of capacity formation | **EMPIRICALLY CONDITIONAL** | Integrated historical comparison with separate evidentiary supports | Comparable objects and historically supported mechanisms: **2.5A–C** |
+| Different coefficients identify a causal effect of center/periphery position | **BLOCKED PENDING TECHNICAL ADJUDICATION** | Not warranted by the current comparative design | An additional identification argument; not a required redesign imposed here |
+| Structural inflation and general crisis implications follow from the three models | **PROVISIONAL THEORETICAL PROPOSITION** | Possible extensions or historical hypotheses | Missing closures and evidence; scope decision: **2.5B/D** |
+
+A blocked empirical bridge does not erase the framework’s conceptual contribution. Conversely, conceptual coherence cannot certify a disputed measured object or estimated mechanism.
+
+---
+
+## 4. `2_4B_AUTHORIAL_DECISION_BRIEF`
+
+### Choices retained
+
+The following remain the design mandate, without reopening alternatives:
+
+- **Mechanism-led integration.**
+- **Integrated political-economic theory of productive-capacity formation as the principal contribution.**
+- **Seven functional argumentative blocks, with section count open.**
+- Both countries and the comparative architecture.
+- Country-specific capital work and three empirical applications as substantive components of that principal contribution.
+
+The evidence identifies defects in specific connections. It does not demonstrate that these architectural choices must be abandoned.
+
+### Remaining authorial decisions
+
+| Decision | Recommendation for evaluation | What must precede ratification |
+|---|---|---|
+| **What kind of theoretical integration is claimed?** | Treat the current architecture as an integrated theory with selective formalization. Do not yet describe it as a complete formal model of internal conflict and market anarchy. | **2.5B** must inventory represented and unrepresented mechanisms; **2.5D** decides the final claim. |
+| **What does managerial optimization represent?** | Distinguish desired managerial technique from implemented organizational settlement. Determine whether the existing models represent the former, the latter under assumptions, or a justified reduced representation. | **2.5B** conceptual adjudication; no new equation is prescribed here. |
+| **How central is persistent excess capacity?** | Preserve realization as a constitutive part of the theory. Decide whether persistence is a proposition the JMP must demonstrate or a historically investigated consequence whose conditions remain explicit. | **2.5B** establishes what follows; **2.5D** settles the scope. |
+| **What mathematical object must theta remain?** | Keep the intended capacity-elasticity claim under adjudication. Do not automatically replace it with an index because the present derivation is defective. | **2.5B** derivative/path analysis, followed by **2.5D**. |
+| **Must the models be exactly nested?** | Require a progressive analytical relationship now. Retain the stronger nesting claim only if a valid mapping is supplied. | **2.5B** proof ledger; **2.5D** terminology and scope. |
+| **What happens to mismatched saved inputs?** | Preserve the discrepancy and intended object separately. Neither relabeling nor re-estimation is approved by this architecture. | **2.5A** measurement findings, **2.5C** implications, **2.5D** remedy decision. |
+| **How strongly do the applications test the theory?** | State model-specific observables and sign restrictions before interpreting coefficients. Treat contrary signs and sensitivity as substantive evidence. | Joint **2.5B/C** correspondence ledger. |
+| **What supports comparative historical explanation?** | Combine qualified quantitative findings with independently supported institutional and historical reasoning. Preserve asymmetric comparison without claiming automatic numerical or causal equivalence. | **2.5A–C**, then **2.5D** claim ratification. |
+
+### Checkpoint handoff
+
+Under the [2.3 operating contract](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_checkpoint_2_3/2_3_IMPLEMENTATION_HANDOFF.md):
+
+- **2.5A — Measurement provenance:** settle the identities, valuation, asset boundaries and actual use of the intended research objects. Preserve the four agreed deliverables and VC-01’s adjudication status.
+- **2.5B — Mathematical and conceptual adjudication:** determine what each model establishes; resolve the optimization, capacity, aggregation, FWL and peripheral-domain dependencies. Use the actual §3 derivations rather than the handoff’s inaccurate “Appendix B derivations” reference.
+- **2.5C — Econometric and results reconciliation:** use 2.5A/B’s adjudicated objects to reconcile saved specifications, coefficients, states, inference, thresholds and recovery paths. No automatic re-estimation.
+- **2.5D — Authorial decision gate:** decide remedies, claim strength and final architecture from the consolidated evidence. Repository ownership does not substitute for this decision.
+
+The [Authorial Constitution](C:/ReposGitHub/paper-k-stock/paper-k-stock_vault/120_authorial_style/AUTHORIAL_CONSTITUTION.md) and [Model v0.2](C:/ReposGitHub/paper-k-stock/paper-k-stock_vault/120_authorial_style/AUTHORIAL_MODEL.md) govern the eventual implementation: preserve the relational political economy, interpret consequential technical constructions, and separate substantive correction from stylistic change. Later revisions require independent semantic verification; this architectural assessment neither rewrites prose nor certifies authorial distance.
+
+**Completion status:** the contribution hierarchy, three-model progression, seven-block dependencies, claim ceilings and remaining authorial decisions are identified. No files, equations, numerical results, repository state or manuscript structure were modified. Nothing is automatically ratified.
+
+CHECKPOINT_2_4B_READY_FOR_AUTHORIAL_REVIEW

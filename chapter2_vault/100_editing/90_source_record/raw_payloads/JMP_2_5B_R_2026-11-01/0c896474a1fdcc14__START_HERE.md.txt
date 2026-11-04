@@ -1,0 +1,26 @@
+# START HERE — JMP Checkpoint 2.5B attachable handoff
+
+**Assembled:** 2026-10-31 · Editing_Center  
+**Purpose:** One actual file package to attach to a **new Astra Pro / GPT-6 high-reasoning chat** for formal theoretical adjudication. The core documents from October 30 and 2.4B are included; no need to manually find them.
+
+## How to use
+
+1. Open a **new Astra Pro / high-reasoning chat** in the same Editing_Center project.
+2. **Attach this ZIP** (`JMP_CHECKPOINT_2_5B_HANDOFF_2026-10-31.zip`). If the chat cannot read ZIP attachments directly, instead attach the companion single Markdown context `JMP_2_5B_SINGLE_ATTACHMENT_CONTEXT.md` (contains the relevant text, not every supporting JSON/image).
+3. Copy/paste `LAUNCHER_2_5B_PASTE_IN_ASTRA.md` as the new user prompt. If using the single Markdown attachment instead, ask it to execute the launcher included at the end.
+4. The next session should retrieve the **active** source from GitHub at the pinned `6e382857...` commit, not from the frozen dissertation Chapter2. Exact seven-file blob SHAs and paths are in `SOURCE_ROUTING_AND_PROVENANCE.md`.
+5. Return the four diagnosis outputs to Editing_Center for authorial review. **Do not edit the manuscript.**
+
+## Package inventory
+
+- `AC_2_4_01_AUTHORIAL_CLARIFICATION.md`: your original intervention, verbatim, plus exact interpretation and precedence rule.
+- `inputs/2_4B_FOUR_OUTPUTS_VERBATIM.md`: all four outputs from your uploaded `Texto pegado.txt`, unmodified.
+- `audit_2026-10-30/`: full October 30 Astra intellectual audit ZIP contents, including advisor reconciliation and evidence files.
+- `governance/`: actual uploaded Authorial Constitution v0.1 and Authorial Model v0.2.
+- `SOURCE_ROUTING_AND_PROVENANCE.md`: exact GitHub pointers and source/authority caveats, including the warning about older 2.3 ZIPs.
+- `LAUNCHER_2_5B_PASTE_IN_ASTRA.md`: complete bounded execution prompt.
+- `MANIFEST_SHA256.txt`: this package's integrity list.
+
+## Important scope
+
+This is a **read-only audit preparation artifact**, not a ratified correction, dataset, runnable replication package, or replacement manuscript. The full 2.5B formal audit can proceed against GitHub's pinned manuscript. The Chilean dirty local worktree remains for 2.5A in Work/AG. The final 2.3 repaired ZIP was not available among mounted attachments; older snapshots were intentionally excluded. The 2.3 closure report was accepted based on AG's report.

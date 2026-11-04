@@ -1,0 +1,85 @@
+---
+module_id: "S05"
+text_status: "draft_review_pending"
+protection: "editable"
+seed_path: "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\writing_01\\02_SECTION_5_DRAFT.md"
+seed_sha256: "06072B92C79D053AAF7A23615B92A9720DCDB80CA67292B04E14E1B67CB805BC"
+reconciliation_status: "s031_links_coordinated_admission_pending"
+revision_id: "S031-R01_notes_only"
+---
+<!-- manuscript:start -->
+# 5. Analytical uses and constructed continuity
+
+## 5.1. Utilization, inflation and accumulation
+
+<!-- pid:S05-P001 -->
+Inflation analysis already formed part of capacity research before the crisis. Eckstein and Fromm fitted manufacturing price equations to quarterly observations for 1954Q1–1965Q4, using 1966–1967 to test coefficient stability. Their operating-rate measure was the Wharton Klein–Summers index with the Klein–Preston correction. Competitive and oligopolistic pricing mechanisms both entered their investigation, including target-return and full-cost pricing at a standard volume of output (1968, pp.1164–1168, 1170–1172). This approach allowed corporate pricing practices and demand pressures to contribute to the same explanation. Under stable labor costs and materials prices and an unchanged relationship between unfilled orders and sales, one quarterly price-change equation yielded an operating rate of approximately 82 percent consistent with stable prices. The authors emphasized uncertainty and variation across specifications. They also stated that this Klein–Summers value implied a Federal Reserve utilization rate below 80 percent (p.1181). Their result provides an antecedent for the later analytical problem while showing how the index and the economic conditions determine the meaning of a numerical benchmark.
+
+<!-- pid:S05-P002 -->
+McElhattan's 1978 study asked which utilization rate was compatible with unchanged inflation. Combining wage and price equations, she related utilization to the change in inflation, using annual Federal Reserve total-manufacturing observations. Her principal estimates covered 1954–1973 and 1954–1977. The baseline price measure was the GNP implicit deflator, and the reported benchmark was approximately 82 percent (1978, pp.22–25, 28). Her preferred specification gave 81.86 percent, with reported 95 percent limits of 79.79–83.39 percent. Constancy of the equilibrium rate was a maintained hypothesis within the estimation (pp.22, 25). At this utilization level, inflation could remain positive while ceasing to accelerate. The benchmark therefore differed from Eckstein and Fromm's conditional price-stability solution. McElhattan acknowledged the predecessor and the obstacles to strict comparison created by different prices and revised series (pp.29–30 n.18). Her expansion assessment followed from the estimated inflation relationship, rather than the historical production peak of 1973 (p.27). This made the measured ratio part of a judgment about room for expansion. The article identifies the frequency and sample periods but leaves the exact dated input release unspecified.
+
+<!-- pid:S05-P003 -->
+Official information also entered a different assessment of accumulation. Weisskopf used the Board's November 1976 manufacturing revision as a proxy in reconstructing utilization for the nonfinancial corporate sector, smoothing sectoral potential output with a centered seven-quarter moving average. His assumed 90 percent planning benchmark entered an adjustment for overhead labor (1979, pp.376–377). This critical transformation served an inquiry into profitability, alongside McElhattan's inquiry into inflation. Each imposed additional economic relationships on measured utilization. Subsequent reception likewise involved further work. Gittings explicitly revisited McElhattan's 1978 and 1985 studies, updated the approach and produced a conditional inflation forecast, while stressing uncertainty and sector differences (1989, pp.2–3, 8–9). These practices extended the uses of public estimates through transformations and tests whose adequacy depended on the problem being investigated.
+
+## 5.2. Survey cessation and historical continuity
+
+<!-- pid:S05-P004 -->
+The estimates available for such work themselves underwent reconstruction. Raddock reported that McGraw–Hill/DRI had discontinued its survey after the observations for year-end 1988, citing declining response and lack of profitability. He also reported inadequate Census funding for the late-1989 manufacturing-utilization survey (1990, p.426). Public estimation consequently continued under changing conditions of data supply. The Board's staff specified three operating guidelines: prioritize physical output and capacity information, retain pre-1967 two-digit manufacturing levels apart from rebasing, and align estimates based on Census utilization and capital stocks with the McGraw–Hill history. A level adjustment generally achieved the intended consistency, but some cases required trend adjustment as well because Census-based utilization trended lower (pp.427–428). The stated aim was that a given utilization reading should indicate roughly comparable tightness across cycles (p.426). Historical corporate observations thus retained a role through the public procedures connecting new estimates to earlier levels. The continuity of the series was actively constructed after the commercial collection ended.
+
+<!-- pid:S05-P005 -->
+Reconstruction also changed the detail and circulation of the estimates. Manufacturing expanded from 24 to 54 series, and physical-volume components from the former materials system entered the integrated manufacturing and mining measures (Raddock 1990, pp.411–412, 425). The redesigned G.17 release combined production, capacity and utilization from April 1990 (Board of Governors 1990, p.448). Raddock distinguished preservation of historical comparability from choosing a utilization level intended to signal accelerating inflation (p.426). Inherited statistical levels and a model's inflation threshold therefore belong to different operations. Additional corrections for distortions caused by linking output and capacity across changing weights further illustrate the work required to maintain comparable histories (pp.432–434). Sedimentation, in this case, consisted of carrying specified historical references through changed sources, estimation and publication. It accommodated revision of the numbers through which earlier conditions were represented.
+
+## 5.3. Capacity utilization in forecast review
+
+<!-- pid:S05-P006 -->
+Later forecast discussions show how maintained estimates entered an institutional practice of economic judgment. In May 1995, Governor Blinder questioned a staff forecast in which manufacturing utilization declined while unemployment and inflation remained stable. Prell explained that strong investment was adding capacity and helping moderate inflationary pressures. He connected the subsequent investment path to profits, cash flow and the lags involved in adding capacity, while Stockton assessed the projected utilization–unemployment relationship against historical experience. Asked where utilization might converge, Prell identified a price-behavior reference around 82 percent, possibly lower (FOMC 1995, pp.10–11). The exchange related a utilization reading to the production and investment processes expected to change it. Its practical significance lay in the scrutiny of a forecast and the explanation of expansion's inflation implications, with capacity-creating investment supplying one possible source of relief.
+
+<!-- pid:S05-P007 -->
+In August 1996, Governor Kelley discussed a Greenbook outlook containing utilization near 82 percent through 1997 alongside rising core inflation. He questioned how compensation, productivity, profit margins and pricing conditions would generate the projected acceleration (FOMC 1996, pp.27–28). His assessment considered whether competitive conditions and resistance to price increases would permit firms to pass higher costs into prices or induce them to absorb costs through their margins. These conditions gave the measured operating rate its place within a wider account of price formation. Similar utilization levels could therefore enter an assessment whose outcome depended on additional assumptions. These exchanges document institutional forecast scrutiny without identifying McElhattan's equation as the source of the staff benchmark. Their historical significance lies in the continued use of publicly maintained information within conditional and contested judgments. The earlier survey history, the 1990 continuity adjustments and the forecast exchanges reveal different parts of this relationship. Together they show how durable statistical capabilities supported inquiry into accumulation and expansion while the economic meaning of their outputs continued to be worked out in particular analytical and institutional settings.
+<!-- manuscript:end -->
+
+# Working notes
+
+This material is excluded from the assembled paper. The manuscript region above is the section editing source; accepted S032 is a protected reading mirror. Staging records decisions and does not certify author acceptance, source admission or Gate A.
+
+## Reconciliation decisions
+
+| Item | Affected text | Action or remaining work | Authority / evidence | Disposition | Neighboring dependency |
+|---|---|---|---|---|---|
+| S031-R01 / interpretive link | S05-P001–P007 working notes only | Connect the completed critical-appropriation argument to later model conditions, reconstruction and forecast scrutiny. Preserve every word of the manuscript region. | [S031](03_1_FRAMING.md#subsec-technocratic-corridor); [investment inferences](../../literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md) | applied_notes_only | Price/inflation and profitability models ask different questions from surplus absorption; no common doctrine or direct transmission is inferred. |
+| Q3 / predecessor and vintage | S05-P001/P002/P003 | Keep Eckstein–Fromm’s corrected Klein–Summers quarterly stable-price condition distinct from McElhattan’s annual Fed unchanged-inflation estimate. Weisskopf names a November 1976 input, which cannot be assigned to McElhattan. | [vintage comparison](../../literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md) | applied_in_seed | Q3 exact dated input snapshot remains open only for claims requiring matched data; no modern-series substitution. |
+| Q5 / continuity mechanism | S05-P004/P005 | Retain last company observations at year-end 1988, Census’s late-1989 funding constraint, pre-1967 level retention, level/trend alignment and 24→54 series. Distinguish April release implementation from June article publication and separate weight-linking corrections from survey alignment. | [continuity argument](../../literature/arguments/SURVEY_CESSATION_AND_MEASUREMENT_CONTINUITY_1990.md) | applied_in_seed | Documentary mechanism is checked; adjustment coefficients, counterfactual paths and stationarity are not established. |
+| Q4 / actual practice, transmission unresolved | S05-P003/P006/P007 | Gittings explicitly receives McElhattan; the 1995–1996 transcripts document related forecast scrutiny. Neither identifies her equation as the staff benchmark’s source, first adoption, an automatic 82% target or a distributive effect. | [forecast-review evidence](../../literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md) | applied_in_seed | S06 may state the institutional practice while leaving author-specific transmission and changed priority open. |
+| Crosswalk and admission | All seven paragraphs | Keep the external readable citations unchanged; proposed references and the separate Board release notice remain unadmitted to the live bibliography. | [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md) | recorded_pending | Resolve bibliography admission and exact metadata in a later authorized integration/normalization pass. |
+| DRI and the endpoint | Whole section | The corporate survey’s McGraw–Hill/DRI label does not establish a CU model/service pathway through DRI. No second industry-history case is introduced. The endpoint is the dated forecast-review evidence. | [CU-REINTERPRETATION-01 direction](../../outputs/cu_reinterpretation_architecture_2026-10-30_01/03_AUTHOR_DIRECTION_AND_NEXT_DECISION.md); [revision 6](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/execution_06/RECONSTRUCTION_BRIEF.md) | applied_in_seed | Abstract, title and S01 roadmap require later alignment to this bounded chronology. |
+
+## Claim and source links
+
+Paragraph-specific windows are inherited from [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md). They describe existing checks, not new original reading in this staging pass.
+
+| Paragraph | Source window | Claim and boundary |
+|---|---|---|
+| S05-P001 | Eckstein–Fromm pp.1164–1172, 1181 | Conditional stable prices; corrected Klein–Summers 82% implies Fed below 80. |
+| S05-P002 | McElhattan pp.22–25, 27–30; appendix p.28 | Annual Fed samples and unchanged inflation; exact dated input vintage unrecovered. |
+| S05-P003 | Weisskopf pp.376–377; Gittings pp.2–3, 8–9 | Critical proxy transformation and named reception; 90% is an assumption. |
+| S05-P004 | Raddock 1990 pp.426–428 | Commercial closure, public funding constraint and explicit retained levels/alignment. |
+| S05-P005 | Raddock pp.411–412, 425–426, 432–434; Board notice p.448 | Detail, integrated release and distinct linking corrections; no numerical-identity claim. |
+| S05-P006 | FOMC 23 May 1995 pp.10–11 | Actual forecast scrutiny; benchmark not attributed to McElhattan or a formal target. |
+| S05-P007 | FOMC 20 August 1996 pp.27–28 | Projected 82% with rising inflation; pricing and income assumptions matter. |
+
+- [source registry and access history](../../literature/SOURCE_REGISTRY.md)
+- [Cu routines and institutional change](../../literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md)
+- [Citation register](../CITATION_REGISTER.md) — exact live keys, edition boundaries, proposed references and locator crosswalk.
+- [Paper map](../00_PAPER_MAP.md) — current module status and reading sequence.
+
+## Open work and neighboring sections
+
+[S031-P007/P008](03_1_FRAMING.md#subsec-technocratic-corridor) establishes the distinction between selecting observations and warranting an economic inference. P001–P003 extends it through specified pricing, inflation and profitability relationships. Eckstein–Fromm includes oligopolistic pricing, so corporate practices do not separate all mainstream analysis from critical political economy. P004–P005 follows a different operation: maintaining historical statistical references after the survey ends. P006–P007 documents forecast scrutiny using maintained estimates. These connections develop [Section 4](04_CRISIS.md#working-notes)'s uneven persistence and support [S06-P003/P004](06_CONCLUSION.md#working-notes). Citation admission remains open; exact-vintage/adoption research is needed only for stronger claims. No S05 manuscript prose changed in S031-R01.
+
+## Import record
+
+Copied from [the external writing_01 draft](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/02_SECTION_5_DRAFT.md). After removing paragraph-ID comments, text matches the seed with line endings normalized and a single terminal newline. No headings, citations or qualifications were rewritten.
+
+## Revision record
+
+S031-R01, 2026-10-31: metadata and working-note links only. The complete manuscript region remains byte-identical after UTF-8 decoding to the pre-pass region. [Revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/section31_revision_01/REVISION_REPORT.md).

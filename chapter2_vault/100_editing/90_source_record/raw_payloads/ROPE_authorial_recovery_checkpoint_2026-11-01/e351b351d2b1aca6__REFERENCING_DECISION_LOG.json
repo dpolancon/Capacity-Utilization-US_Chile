@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "checkpoint": "AR-SYNTAX-45-01",
+  "date": "2026-11-01",
+  "source_draft": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_section44_01\\03_CONNECTED_SECTIONS3_5_REVIEW.md",
+  "source_draft_sha256": "1ce95223fb5e45985fd83ee9474370443952f7ec20e4a60a916629aa2256fa0b",
+  "source_register": "W5_CITATION_LEDGER_REFERENCE.json",
+  "status": "external_candidate_for_author_review_not_installed",
+  "scope": "Four §4.5 paragraphs reviewed; two changed and two retained exactly.",
+  "provenance": "Current editing agent; no fresh Astra run.",
+  "verification_boundary": "Editorial comparison and inherited source mapping; no primary-source reverification or whole-paper citation reconciliation.",
+  "style_reference": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+  "style_reference_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+  "records": [
+    {
+      "paragraph": "AR-045-01",
+      "before": "Inflation analysis had already assigned a particular economic meaning to utilization before the 1973 controversy. Eckstein and Fromm combined competitive and oligopolistic pricing mechanisms in their 1968 study, using quarterly observations for 1954Q1–1965Q4 and the Wharton Klein–Summers index with the Klein–Preston correction. With stable labour costs and materials prices and an unchanged unfilled-orders-to-sales relationship, one specification yielded approximately 82 percent utilization consistent with stable prices. The authors emphasized uncertainty across specifications and associated that figure with a Fed rate below 80 percent (1968, pp.1164–1172, 1181). The benchmark belonged to this combination of construction, pricing relation and maintained conditions. Corporate pricing practices were part of the explanation, so the difference from critical political economy cannot be reduced to their presence in one analysis and absence in the other. The question was how those practices and a utilization observation entered an account of economic adjustment. Inflation warnings already formed one possible use of capacity information within American Keynesianism; their later development did not require the crisis to invent that purpose.",
+      "after": "Inflation analysis had already assigned a particular economic meaning to utilization before the 1973 controversy. Eckstein and Fromm combined competitive and oligopolistic pricing mechanisms in their 1968 study, using quarterly observations for 1954Q1–1965Q4 and the Wharton Klein–Summers index with the Klein–Preston correction. With stable labour costs and materials prices and an unchanged unfilled-orders-to-sales relationship, one specification yielded approximately 82 percent utilization consistent with stable prices. The authors emphasized uncertainty across specifications and associated that figure with a Fed rate below 80 percent (1968, pp.1164–1172, 1181). The benchmark belonged to this combination of construction, pricing relation and maintained conditions. Corporate pricing practices were part of the explanation, so the difference from critical political economy cannot be reduced to their presence in one analysis and absence in the other. The question was how those practices and a utilization observation entered an account of economic adjustment. Inflation warnings already formed one possible use of capacity information within American Keynesianism; their later development did not require the crisis to invent that purpose.",
+      "before_sha256": "807c65a2b3eaf31408bb953ce81806e0c26d8a57bc4b98e9a4a3c994af4026de",
+      "after_sha256": "807c65a2b3eaf31408bb953ce81806e0c26d8a57bc4b98e9a4a3c994af4026de",
+      "citations_before": [
+        "(1968, pp.1164–1172, 1181)"
+      ],
+      "citations_after": [
+        "(1968, pp.1164–1172, 1181)"
+      ],
+      "visible_locator_decision": "retain_all_exactly",
+      "support": [
+        {
+          "source_id": "ecksteinfromm1968",
+          "claim": "Pricing mechanisms, sample, corrected index, conditional approximate rate, uncertainty and comparison with a Fed rate below 80 percent.",
+          "exact_claim_locator": "Printed pp.1164–1172, 1181",
+          "accessed_version": "JSTOR scan of the published article, with one cover sheet.",
+          "retained_source_locators": "Printed pp.1164–1172, 1181; PDF page = printed page −1157.",
+          "source_limits": "End page is 1183 on the original, irrespective of the different page range in McElhattan’s reference list.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        }
+      ],
+      "word_counts_whitespace_descriptive_only": {
+        "before": 168,
+        "after": 168
+      },
+      "status": "reviewed_and_retained_exactly",
+      "syntax_decision": "Retain the temporal opening, named authors, conditional specification and economic interpretation. They already develop the antecedent without mechanical variation.",
+      "reference_decision": "Keep the named-author account and terminal pinpoint for its bounded specification/uncertainty account. Do not shift the locator before the conditions or recast it as a grouped comparison.",
+      "claim_checks": [
+        "Pre-1973 inflation use remains an antecedent, not a crisis invention.",
+        "Quarterly 1954Q1–1965Q4 sample, Wharton Klein–Summers index and Klein–Preston correction remain exact.",
+        "Stable labour costs, materials prices and unfilled-orders-to-sales relationship remain conditions.",
+        "Approximately 82 percent, uncertainty across specifications and Fed below 80 comparison remain distinct.",
+        "Corporate pricing mechanisms remain present without being used to collapse mainstream and critical interpretations."
+      ],
+      "context": [
+        "AR-044-03",
+        "AR-045-02"
+      ],
+      "interpretation_boundary": "The discussion of what distinguishes critical political economy is the article’s interpretation, not a finding assigned wholesale to Eckstein and Fromm."
+    },
+    {
+      "paragraph": "AR-045-02",
+      "before": "McElhattan's 1978 analysis used Fed manufacturing utilization to ask how far expansion could proceed without an increase in inflation. Combining wage and price equations, she estimated a rate compatible with unchanged inflation from annual total-manufacturing observations, with principal samples for 1954–1973 and 1954–1977. The approximately 82 percent benchmark depended on a maintained constant-equilibrium assumption; inflation at that rate could remain positive (1978, pp.22–25, 28). In the circumstances of 1978, she judged the room for noninflationary expansion more narrowly than a comparison with the 1973 production peak would suggest (p.27). Her analysis therefore made a particular use of the official representation: the criterion governing the expansion judgment was the behavior of inflation, rather than simply the distance from a previous output peak. This was an analytical recommendation; adoption of the equation as a standing policy rule is not established. McElhattan herself noted that different price measures and revised series complicated comparison with Eckstein and Fromm (pp.29–30 n.18). Their similar rounded benchmarks identify neither the same price condition nor the same index or data vintage. Her exact CU release snapshot remains unrecovered.",
+      "after": "In her 1978 analysis, McElhattan used Fed manufacturing utilization to ask how far expansion could proceed without an increase in inflation. Combining wage and price equations, she estimated a rate compatible with unchanged inflation from annual total-manufacturing observations, with principal samples for 1954–1973 and 1954–1977. The approximately 82 percent benchmark depended on a maintained constant-equilibrium assumption; inflation at that rate could remain positive (1978, pp.22–25, 28). In the circumstances of 1978, she judged the room for noninflationary expansion more narrowly than a comparison with the 1973 production peak would suggest (p.27). Using the official representation in this way, she made the behavior of inflation, rather than simply the distance from a previous output peak, the criterion governing her expansion judgment. This was an analytical recommendation; adoption of the equation as a standing policy rule is not established. McElhattan herself noted that different price measures and revised series complicated comparison with Eckstein and Fromm (pp.29–30 n.18). Their similar rounded benchmarks identify neither the same price condition nor the same index or data vintage. Her exact CU release snapshot remains unrecovered.",
+      "before_sha256": "be5cc9dc1545c0f34a3b86d6fd538321b1adbe4077c6cf0e0c9537f733f34356",
+      "after_sha256": "1f65fa09af2368717835441e23d3ea69a1efd9df80dda86bdfb055f9c5581447",
+      "citations_before": [
+        "(1978, pp.22–25, 28)",
+        "(p.27)",
+        "(pp.29–30 n.18)"
+      ],
+      "citations_after": [
+        "(1978, pp.22–25, 28)",
+        "(p.27)",
+        "(pp.29–30 n.18)"
+      ],
+      "visible_locator_decision": "retain_all_exactly",
+      "support": [
+        {
+          "source_id": "mcelhattan1978",
+          "claim": "Annual manufacturing observations and samples; unchanged inflation, approximately 82 percent and maintained constant equilibrium.",
+          "exact_claim_locator": "Printed pp.22–25, 28",
+          "accessed_version": "Fall 1978 article extract with cover sheet.",
+          "retained_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+          "source_limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "mcelhattan1978",
+          "claim": "1978 expansion judgment compared with the 1973 production peak.",
+          "exact_claim_locator": "Printed p.27",
+          "accessed_version": "Fall 1978 article extract with cover sheet.",
+          "retained_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+          "source_limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "mcelhattan1978",
+          "claim": "Price measures and revised series complicate the comparison with Eckstein and Fromm.",
+          "exact_claim_locator": "Printed pp.29–30 n.18",
+          "accessed_version": "Fall 1978 article extract with cover sheet.",
+          "retained_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+          "source_limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        }
+      ],
+      "word_counts_whitespace_descriptive_only": {
+        "before": 180,
+        "after": 179
+      },
+      "status": "locally_revised_external_candidate",
+      "syntax_decision": "Make McElhattan the grammatical subject in the opening. Recast the criterion sentence around her use of the official representation, retaining the inflation/output-peak distinction and the explicit expansion judgment.",
+      "reference_decision": "Retain all three locators in their existing positions. The page-only references remain unambiguous within the named McElhattan account; do not turn the p.27 recommendation into adoption of a standing rule.",
+      "claim_checks": [
+        "Annual total-manufacturing observations and principal 1954–1973/1954–1977 samples unchanged.",
+        "Wage/price equations, maintained constant-equilibrium assumption and possible positive inflation unchanged.",
+        "Approximately 82 percent is consistent with unchanged inflation, not necessarily stable prices.",
+        "1978 expansion judgment versus 1973 peak remains explicit.",
+        "Analytical recommendation remains distinct from demonstrated standing-policy-rule adoption.",
+        "Different price measures and revised series remain obstacles to comparison; rounded equality does not establish common index, price condition or vintage.",
+        "Exact CU release snapshot remains unrecovered."
+      ],
+      "context": [
+        "AR-045-01",
+        "AR-045-03"
+      ],
+      "interpretation_boundary": "The sentence explains the analytical criterion documented in the paragraph. It does not assign political intentions or policy effects to McElhattan."
+    },
+    {
+      "paragraph": "AR-045-03",
+      "before": "The reconstructed manufacturing estimates also entered the critical profitability analysis developed in §4.1. Weisskopf's appendix identifies the Board's November 1976 revision as the closest available utilization proxy for the nonfinancial corporate sector. He divided sectoral output by the reported rate to obtain preliminary potential output, smoothed that estimate with a centered seven-quarter moving average, and recomputed utilization. His 90 percent overhead-labour planning benchmark was an assumption of the analysis (1979, pp.376–377). Here the relationship between public reconstruction and critical inquiry can be followed through a dated input and the operations performed on it. The Board's revision supplied material for examining profitability, but the sectoral proxy and subsequent transformations belonged to Weisskopf's explanation; official standing did not validate it. His identified November 1976 input also cannot supply the missing release date for McElhattan, and his planning assumption answers a different question from her inflation benchmark. The public series supported both inquiries through its availability, while each author assigned it an analytical role in a different account of the conditions governing expansion.",
+      "after": "The reconstructed manufacturing estimates also entered the critical profitability analysis developed in §4.1. Weisskopf's appendix identifies the Board's November 1976 revision as the closest available utilization proxy for the nonfinancial corporate sector. He divided sectoral output by the reported rate to obtain preliminary potential output, smoothed that estimate with a centered seven-quarter moving average, and recomputed utilization. His 90 percent overhead-labour planning benchmark was an assumption of the analysis (1979, pp.376–377). Through the dated manufacturing input and his subsequent transformations, Weisskopf brought the Board's reconstruction into his critical profitability inquiry. The Board's revision supplied material for examining profitability, but the sectoral proxy and subsequent transformations belonged to Weisskopf's explanation; official standing did not validate it. His identified November 1976 input also cannot supply the missing release date for McElhattan, and his planning assumption answers a different question from her inflation benchmark. The public series supported both inquiries through its availability, while each author assigned it an analytical role in a different account of the conditions governing expansion.",
+      "before_sha256": "d20e51301258222e824047c8e61f79cedc403bff9af3e7298c90c3511eb962f6",
+      "after_sha256": "e5daf3ee7c0c9982d2a082954eef3d8396854530a199025f0e5f3ce3e4ff2014",
+      "citations_before": [
+        "(1979, pp.376–377)"
+      ],
+      "citations_after": [
+        "(1979, pp.376–377)"
+      ],
+      "visible_locator_decision": "retain_all_exactly",
+      "support": [
+        {
+          "source_id": "weisskopf1979",
+          "claim": "November 1976 manufacturing proxy; output division, centered seven-quarter smoothing, recomputation and assumed 90 percent overhead-labour benchmark.",
+          "exact_claim_locator": "Printed pp.376–377",
+          "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+          "retained_source_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+          "source_limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        }
+      ],
+      "word_counts_whitespace_descriptive_only": {
+        "before": 170,
+        "after": 167
+      },
+      "status": "locally_revised_external_candidate",
+      "syntax_decision": "Replace the reader-directed phrase about following a relationship with Weisskopf bringing a dated manufacturing input and his transformations into a critical profitability inquiry. Keep the transformation sequence and later limits intact.",
+      "reference_decision": "Retain the exact appendix locator after the assumed planning benchmark, covering the preceding identified input and operations. The new connective sentence introduces no additional source or method.",
+      "claim_checks": [
+        "The opening callback to §4.1 remains.",
+        "November 1976 Board revision and nonfinancial corporate-sector proxy unchanged.",
+        "Output division, preliminary potential output, centered seven-quarter smoothing and recomputation unchanged and in order.",
+        "90 percent overhead-labour planning benchmark remains an assumption.",
+        "Official standing does not validate the sectoral proxy or the analytical transformations.",
+        "Weisskopf’s identified vintage does not recover McElhattan’s vintage; his planning assumption answers a different question.",
+        "The public series supports different inquiries without giving them equal institutional influence."
+      ],
+      "context": [
+        "AR-045-02",
+        "AR-045-04"
+      ],
+      "interpretation_boundary": "The connective sentence summarizes the dated input and operations already described. It does not attribute a new methodological declaration or intention to Weisskopf."
+    },
+    {
+      "paragraph": "AR-045-04",
+      "before": "The inflation sentinel was thus one analytical role within an infrastructure that also supplied material for critical inquiry. McElhattan evaluated the room for expansion under an inflation criterion; Weisskopf transformed official observations to investigate profitability and its relation to investment. Read alongside Baran and Sweezy's critical inquiry, these different uses pose a common problem for this history: what do productive possibilities imply for their realization through accumulation? The dispute remained open while the Board's organization of measurement persisted through changes in sources, coverage, historical estimates and publication. Corporate reports continued to enter public calculation, and public staff retained responsibility for making a revised representation available. During the crisis of American Keynesianism, this work sustained a means of judging expansion even as the economic relations on which employment and investment depended became more difficult to reproduce. The continuity belonged to an organized capacity to produce and revise knowledge; it did not settle the competing judgments about profitability, expenditure and inflation made with that knowledge.",
+      "after": "The inflation sentinel was thus one analytical role within an infrastructure that also supplied material for critical inquiry. McElhattan evaluated the room for expansion under an inflation criterion; Weisskopf transformed official observations to investigate profitability and its relation to investment. Read alongside Baran and Sweezy's critical inquiry, these different uses pose a common problem for this history: what do productive possibilities imply for their realization through accumulation? The dispute remained open while the Board's organization of measurement persisted through changes in sources, coverage, historical estimates and publication. Corporate reports continued to enter public calculation, and public staff retained responsibility for making a revised representation available. During the crisis of American Keynesianism, this work sustained a means of judging expansion even as the economic relations on which employment and investment depended became more difficult to reproduce. The continuity belonged to an organized capacity to produce and revise knowledge; it did not settle the competing judgments about profitability, expenditure and inflation made with that knowledge.",
+      "before_sha256": "f5d48cb01393ff902a2fe34101352cd66248cdc565cf4707a052ecd8e246deb0",
+      "after_sha256": "f5d48cb01393ff902a2fe34101352cd66248cdc565cf4707a052ecd8e246deb0",
+      "citations_before": [],
+      "citations_after": [],
+      "visible_locator_decision": "retain_all_exactly",
+      "support": [
+        {
+          "source_id": "mcelhattan1978",
+          "claim": "Inflation-criterion use and comparison limits, already developed in AR-045-02.",
+          "exact_claim_locator": "Printed pp.22–25, 27–30",
+          "accessed_version": "Fall 1978 article extract with cover sheet.",
+          "retained_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+          "source_limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "weisskopf1979",
+          "claim": "Construction in AR-045-03 and profitability explanation already developed in AR-041-02–03.",
+          "exact_claim_locator": "Printed pp.376–377; pp.354–357, 360–361, 368, 372–373",
+          "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+          "retained_source_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+          "source_limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "baransweezy1968",
+          "claim": "Critical comparison with productive possibilities and accumulation, already developed in AR-031-02–07.",
+          "exact_claim_locator": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14",
+          "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+          "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+          "source_limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "board2017",
+          "claim": "Continuing public construction and publication, already developed in AR-044-01–03.",
+          "exact_claim_locator": "Unpaginated paragraphs on 1973–1977 revisions/releases",
+          "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+          "retained_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+          "source_limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "raddockforest1976",
+          "claim": "Changed inputs, materials/manufacturing distinction and historical reconstruction in AR-044-01–03.",
+          "exact_claim_locator": "Printed pp.892, 894–897",
+          "accessed_version": "Original Bulletin article, 14-page extract; signed authors in note on p.892.",
+          "retained_source_locators": "Printed pp.892, 894–897; PDF page = printed page −891.",
+          "source_limits": "A source for reconstruction and history, not evidence of McElhattan’s exact input vintage.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "vidal2015",
+          "claim": "Fordist configuration and crisis background, already developed in AR-041-01.",
+          "exact_claim_locator": "Printed pp.284–285, 299–301",
+          "accessed_version": "Typeset 23-page chapter from author’s publication page; publisher book record gives December 2015.",
+          "retained_source_locators": "Printed pp.284–285, 299–301; PDF page = printed page −282.",
+          "source_limits": "Publisher catalog variants prepend “Industrialization”; retain the title printed on the accessed chapter. Do not substitute the distinct Jessop work referenced in its bibliography.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        }
+      ],
+      "word_counts_whitespace_descriptive_only": {
+        "before": 163,
+        "after": 163
+      },
+      "status": "reviewed_and_retained_exactly",
+      "syntax_decision": "Retain the parallel analytical uses, the explicit authorial comparison with Baran and Sweezy, and the movement back to continued public work during the crisis. The sustained synthesis already serves the argument.",
+      "reference_decision": "Retain the existing synthesis without adding a terminal citation cluster. Map its components to the preceding body and exact source locators in this log. No new source-specific assertion is added.",
+      "claim_checks": [
+        "Inflation sentinel remains one use alongside critical inquiry.",
+        "Comparison with Baran and Sweezy is explicitly the article’s reading, not documented influence or theoretical endorsement.",
+        "Sources, coverage, historical estimates, publication, corporate reporting and public responsibility remain explicit.",
+        "The relationship between crisis and continued statistical work remains differentiated, not a single institutional collapse or a new crisis-to-revision causal claim.",
+        "The closing distinction between organized production of knowledge and competing economic judgments remains."
+      ],
+      "context": [
+        "AR-045-03",
+        "AR-05-01"
+      ],
+      "body_crosswalk": [
+        "AR-031-02–07",
+        "AR-041-01–03",
+        "AR-044-01–03",
+        "AR-045-01–03"
+      ],
+      "interpretation_boundary": "The synthesis is the article’s argument. Supporting references are not presented as joint authors of the entire conclusion or evidence of a shared release vintage."
+    }
+  ]
+}

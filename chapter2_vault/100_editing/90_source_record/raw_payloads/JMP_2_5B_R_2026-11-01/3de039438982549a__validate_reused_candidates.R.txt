@@ -1,0 +1,61 @@
+# Validate immutable, hash-verified R results without regenerating stocks or fitting models.
+args<-commandArgs(trailingOnly=TRUE)
+stopifnot(length(args)==3L)
+phase<-normalizePath(args[1],winslash="/",mustWork=TRUE)
+repo<-normalizePath(args[2],winslash="/",mustWork=TRUE)
+dest<-normalizePath(args[3],winslash="/",mustWork=TRUE)
+stopifnot(dest!=phase,dest!=repo,!startsWith(paste0(dest,"/"),paste0(repo,"/")))
+rd<-function(name)read.csv(file.path(phase,"output",name),check.names=FALSE,stringsAsFactors=FALSE)
+emit<-function(x,name)write.csv(x,file.path(dest,"output",name),row.names=FALSE,na="")
+defs<-rd("candidate_definitions.csv")
+ag<-rd("NFC_operating_capital_candidates.csv")
+st<-rd("asset_operating_stock_candidates.csv")
+pr<-rd("asset_prices_and_investment_candidates.csv")
+su<-rd("price_survival_summary.csv")
+sv<-rd("survival_validation.csv")
+sm<-rd("source_mapping.csv"); sm<-sm[sm$sector=="NFC",]
+oldchecks<-rd("validation_checks.csv")
+source<-read.csv(file.path(repo,"output/US/S21_PROVIDER_V1_SOURCE_OF_TRUTH_INTAKE/csv/S21_source_panel_long_v1.csv"),check.names=FALSE)
+selected<-rd("NFC_selected_source_observations.csv")
+sourcekey<-paste(source$variable_id,source$year)
+selkey<-paste(selected$variable_id,selected$year)
+idx<-match(selkey,sourcekey)
+checks<-list()
+add<-function(id,pass,evidence,kind="ARITHMETIC_OR_SOURCE_INTEGRITY"){
+ checks[[length(checks)+1]]<<-data.frame(check_id=id,passed=isTRUE(pass),evidence=evidence,kind=kind)
+}
+add("phase_one_declared_checks",all(oldchecks$passed),paste(nrow(oldchecks),"retained checks pass; hashed producer outputs"))
+add("bounded_grid",nrow(defs)==11L&&nrow(defs)<=36L&&!anyDuplicated(defs$variant),paste(nrow(defs),"paired definitions; no new candidate"))
+add("selected_values_match_source",!anyNA(idx)&&all(selected$value==source$value[idx]),paste(nrow(selected),"selected source observations"))
+expecttable<-c(gross_investment_current_cost="FAAt407",net_stock_current_cost="FAAt401",net_stock_quantity_index="FAAt402",cfc_current_cost="FAAt404")
+add("sector_asset_tables",nrow(sm)==8L&&all(sm$source_line==ifelse(sm$asset=="ME",38,39))&&all(sm$source_table==unname(expecttable[sm$kind])),"NFC rows 38/39 across four source concepts")
+add("nominal_units",all(sm$unit[sm$kind!="net_stock_quantity_index"]=="Millions of current dollars"),"Nominal investment, net stocks and CFC share monetary unit")
+add("coverage_and_duplicates",setequal(unique(ag$variant),defs$variant)&&!anyDuplicated(paste(ag$variant,ag$year))&&all(vapply(split(ag$year,ag$variant),function(x)identical(sort(x),1931:2024),logical(1))),paste(nrow(ag),"paired year rows; all 1931-2024 retained"))
+scale<-max(abs(ag$K_operating))
+add("capital_asset_sum",max(abs(ag$K_operating-ag$K_ME-ag$K_NRC))/scale<1e-10,"Fixed reference-price physical inventory addition; no chain-volume additivity claim")
+add("positive_real_stocks_prices",all(st$K_operating_real_2017_millions>0)&all(pr$guardian_price_2017_100>0)&all(is.finite(st$K_operating_real_2017_millions))&all(is.finite(pr$guardian_price_2017_100)),"Numerical admissibility only")
+resids<-unlist(lapply(split(ag,ag$variant),function(z){z<-z[order(z$year),];diff(z$K_operating)-z$I_real_ME[-1]-z$I_real_NRC[-1]+z$withdrawals_ME[-1]+z$withdrawals_NRC[-1]}))
+add("paired_stock_flow_identity",max(abs(resids))/scale<1e-10,format(max(abs(resids))/scale,digits=12),"IDENTITY_BY_CONSTRUCTION")
+add("net_anchor_identity",all(su$max_relative_net_anchor_gap<1e-10),"Exact anchor recovery is not independent price validation","IDENTITY_BY_CONSTRUCTION")
+add("survival_definition",all(abs(sv$continuous_mean_life/sv$L-1)<1e-7)&&all(sv$S_Lplus1>0)&&all(sv$nonnegative_retirement),"Mean life is not a terminal retirement age","MATHEMATICAL_DEFINITION")
+add("reference_price_normalization",all(abs(su$price_2017-100)<1e-10),"2017=100; normalization does not identify price dynamics","IDENTITY_BY_CONSTRUCTION")
+emit(do.call(rbind,checks),"reuse_validation_checks.csv")
+if(!all(vapply(checks,function(x)x$passed,logical(1))))stop("Reuse validation failed")
+inventory<-do.call(rbind,lapply(split(ag,ag$variant),function(z)data.frame(variant=z$variant[1],start=min(z$year),end=max(z$year),n=nrow(z),candidate_role=defs$status[match(z$variant[1],defs$variant)],price_gate="HELD",parameter_gate="OPEN",final_preferred_estimate=FALSE)))
+emit(inventory,"candidate_inventory.csv")
+emit(sm,"verified_source_contract.csv")
+warm<-rd("initial_history_diagnostics.csv")
+warm$interpretation<-"Seed share refers to observed vintages with assumed prices; attenuation is not a bound on missing stock without its initial magnitude"
+warm$automatic_sample_exclusion<-FALSE
+emit(warm,"initialization_review.csv")
+sens<-rd("survival_fixed_price_sensitivity.csv")
+sens$comparison_type<-"SURVIVAL_ONLY_AT_C4_PRICES_NOT_JOINT_PRICE_KERNEL_VARIANT"
+emit(sens,"sensitivity_review.csv")
+gates<-data.frame(
+ gate=c("NFC source boundary","Reused code/input/result identity","Physical inventory arithmetic","Net anchor match","Investment-price evidence","Empirical NFC survival/composition","Conditional-versus-cohort valuation","Annual timing/CFC reconciliation","Initialization and unobserved prehistory","Fixed-price survival sensitivity","Productive efficiency and capacity mapping","Authorial baseline ratification"),
+ disposition=c("PASS_SOURCE_CONTRACT","PASS_HASH_VERIFICATION","PASS_ARITHMETIC_ONLY","PASS_IDENTITY_ONLY","HELD","OPEN","OPEN","OPEN","LIMITATION_NOT_EXCLUSION","DISCLOSED_MECHANICAL_COMPARISON","OPEN","PENDING"),
+ evidence=c("Rows 38/39; FAAt407/401/402/404","29 phase-one artifact hashes and five scientific input hashes checked before R","Coherent annual age-zero convention; paired stock-flow residual checked","Definition of recovered prices, not external confirmation","P1: no matched investment-price observations acquired","P2: inherited methodological choices, not fitted US NFC survival","P2: manual product assumption; source interpretation unresolved","Model CFC remains diagnostic; annual conventions require reconciliation","Keep early observations and candidates; no automatic 1947 cutoff","Existing separate fixed-price table retained; joint variants labeled separately","Operating inventory is an input to R1, not itself latent capacity","Technical comparison set only; no final preferred estimate adopted"),
+ allows_validated_capacity_claim=FALSE)
+emit(gates,"measurement_gates.csv")
+writeLines(c(R.version.string,paste("Checks passed:",length(checks)),"No reconstructions, regressions, inferential tests, capacity paths, utilization paths or plots generated"),file.path(dest,"reports/R_validation_runtime.txt"))
+cat("Reuse validator passed",length(checks),"checks;",nrow(defs),"paired candidates retained. Empirical gates remain open.\n")

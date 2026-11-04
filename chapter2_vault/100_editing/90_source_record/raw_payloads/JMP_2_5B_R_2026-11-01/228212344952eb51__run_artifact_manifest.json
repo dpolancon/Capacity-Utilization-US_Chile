@@ -1,0 +1,21 @@
+{
+  "codes/acquire_bea_price_evidence_xml.R": "937644a683e299e0e1bbd3f2288f0eb1f156e38171fe689264b88a3acb31efcd",
+  "codes/acquire_bea_price_evidence.R": "edabaa1f0b906b517ea377fcdce04c4934692ecad1aa61fe34f605c619e2e0c6",
+  "codes/check_parameter_definitions.R": "98fe00263c3379bce91a1258338213a43925284216c04bfbb7dcfaed51b3c852",
+  "output/parameter_definition_checks.csv": "1775691002db11dbaf3fc590c85b62577b97e6161d98de0dfec38f3bbb880720",
+  "output/raw_download_manifest.csv": "ea77e912d8dd4947f77e5776b989897075111dfb830940a0d11b7ad66b819365",
+  "raw/BEA_FAAt407_current_API_redacted.xml": "5f5b0178d2d6a2b11ac78aa971914ead2598165ca22c41141baeaf0c13372c62",
+  "raw/BEA_FAAt408_current_API_redacted.xml": "fd066dd635b49e1e6c82a362b9860753e6d4a16642899c0a46e116f54cb0d353",
+  "reports/package_validation.json": "5457e39bf21b3e4784c71f46cde6c69adf5311de301724e8e6d3d4b220a8939f",
+  "reports/parameter_runtime.txt": "29f1f6eca134323176f896cf22db5a5b6143f7285d0181b472ca9ce5ff5cc6f9",
+  "reports/PRICE_SOURCE_AND_VINTAGE_REVIEW.md": "4c8106ade6f6ff4c1fdb6c26c15ec4cb8c511d0486deddbd087941b7e504842e",
+  "reports/provenance_input_manifest.json": "4d52c042c2630d512f410dfd3a36fd88c3a296df475674b30b3fcef8b758ab37",
+  "reports/R_acquisition_stderr.txt": "c3c737ce4e0b8142d8d98e665a28a28739e85aff63855d4f7d947ef1372bbdb9",
+  "reports/R_acquisition_stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reports/R_XML_acquisition_stderr.txt": "83530547f16867a618cf05e8119145d3c04bf9a91548ab7c1b3aa2ac35fc0eb6",
+  "reports/R_XML_acquisition_stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reports/R_XML_network_acquisition_stderr.txt": "83530547f16867a618cf05e8119145d3c04bf9a91548ab7c1b3aa2ac35fc0eb6",
+  "reports/R_XML_network_acquisition_stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reports/runtime.txt": "c3de0b51c2e715d691273a152d0c051bdb0f408853c1244da3214ad047e46629",
+  "reports/SURVIVAL_AND_VALUATION_ASSUMPTIONS.md": "fd099d052c3af62ee0a3acc2d284ca88085fa0ea11eb71c3f5ceaca73d9099c4"
+}

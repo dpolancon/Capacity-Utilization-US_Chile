@@ -1,0 +1,1390 @@
+The Price Equation
+Author(s): Otto Eckstein and Gary Fromm
+Source: The American Economic Review , Dec., 1968, Vol. 58, No. 5 (Dec., 1968), pp. 1159-
+1183
+Published by: American Economic Association
+
+Stable URL: https://www.jstor.org/stable/1814023
+
+JSTOR is a not-for-profit service that helps scholars, researchers, and students discover, use, and build upon a wide
+range of content in a trusted digital archive. We use information technology and tools to increase productivity and
+facilitate new forms of scholarship. For more information about JSTOR, please contact support@jstor.org.
+
+Your use of the JSTOR archive indicates your acceptance of the Terms & Conditions of Use, available at
+https://about.jstor.org/terms
+
+
+
+
+            is collaborating with JSTOR to digitize, preserve and extend access to The American Economic
+            Review
+
+
+
+
+                                                    This content downloaded from
+                                  186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                                            All use subject to https://about.jstor.org/terms
+ The American Economic Review
+Volume LVIII DECEMBER 1968 Number 5, Part 1
+
+
+
+                             THE PRICE EQUATION
+
+                      By OTTO ECKSTEIN AND GARY FROMM*
+
+   Prices have occupied the center of the stage of economics for most of
+the last century. Yet they remain among the emptier boxes of economet-
+rics. Studies started in the 1920s, seeking to measure supply and
+demand curves, foundered on the identification problem. Thereafter,
+econometricians were preoccupied with other matters. Recently, Wilson
+[22], Kuh [12], Klein and Ball [11], Fromm [9], Schultze [20] and
+others started a new line of research on prices, seeking to explain
+changes in sectoral price indexes through cost and demand factors.'
+  The present paper presents some new, statistical results for U. S. man-
+ufacturing prices. The equations test the two dominant micro theories of
+pricing: (1) the supply-demand, competitive mechanism; and (2) the
+target return, full cost, oligopolistic pricing mechanism. They also pro-
+vide first approximations for the lag structures of demand and cost fac-
+tors on price, test for asymmetries in pricing, and serve as a framework
+for a historical review of recent inflations.
+   The equations are fitted to quarterly price indexes for all manufactur-
+ing, and for durables and nondurables. The study is part of a program to
+build a complete model of the price-wage-productivity-cost structure of
+U.S. industries.
+
+                     I. Theory of Price: Supply and Demand
+  In the classic, competitive market, price responds to the difference
+between demand and supply. In the limiting case, supply and demand
+stay in continuous balance through instantaneous price changes.
+  Continuous clearing is an efficient market mechanism only in certain
+  * The authors are professor of economics, Harvard University, and senior fellow, The Brook-
+ings Institution. This paper was prepared while the former was a fellow of the Center for Ad-
+vanced Studies in the Behavioral Sciences. The research was partially supported by grants
+from the National Science Foundation to Harvard University and to the Brookings Econo-
+metric Model project. We are grateful to James A. Craig, Michael D. McCarthy, Michael
+Hicks and Nancy Bower for skillful aid in preparing this paper. We also thank Stanley Blac
+Robert Dorfman, Marc Nerlove, Lester D. Taylor, and Thomas A. Wilson for helpful com-
+ments.
+  1 Other studies include Dow [6] ,Conrad [4], Levinson [13 ], our earlier paper on steel prices
+[8], Yordon [24], Neild [15], Perry [16], and Bodkin [2].
+
+
+
+
+                                This content downloaded from
+              186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                        All use subject to https://about.jstor.org/terms
+1160 THE AMERICAN ECONOMIC REVIEW
+
+
+situations where the cost of changing prices is negligible, transactions
+are sufficiently numerous for buyers and sellers to remain in communi-
+cation, and losses from failing to effect a transaction are high. In many
+other cases, continuous clearing is inefficient: goods with high inventory-
+carrying costs or with variations in design will be produced in response
+to orders; goods that are produced in batches will usually require main-
+tenance of an inventory sufficient to meet demand over an interval. The
+cost of price change may be too great, and where a product line is com-
+plicated, frequent price change may exceed managerial capabilities. In
+the case of companies with a large sales force, continuous clearing would
+require a decentralization of decision-making which would not be opti-
+mal from the firm's (or perhaps even the economy's) point of view. In-
+deed, the continuous-clearing case, where production equals supply and
+supply equals demand, is probably an exception. Disequilibrium is the
+more common situation.
+   Figure 1 portrays a more typical market which can still be character-
+ized as competitive. So is the short-run supply curve reflecting the short-
+run marginal costs of production. Do is the short-run demand curve, re-
+flecting the volume of active attempts to purchase at various prices. If
+there is excess demand at a price Po, the following reactions might occur:
+(1) Suppliers will reduce their inventories below preferred levels to
+meet their customers' demands. (2) Some of the demands will not be
+met, but purchasers might agree to take delivery later; their orders are
+put into the backlog of unfilled orders. (3) Some orders may be aban-
+doned because potential purchasers need early delivery. (4) Firms may
+increase prices to raise their profits, believing that purchasers cannot
+turn to alternative sources. (5) The price increases lead to larger
+short-run supply, reduced demand, and diminution of the disequilibriu
+  Figure 1 shows these reactions. The line Si shows the effective supply
+curve in the very short run, the "disequilibrium supply curve." It re-
+flects not only cost conditions, but also the extra supply obtained from
+the undesired drawdown of suppliers' inventories below their optimal
+level. D1 is the "disequilibrium demand curve," reflecting the orders
+that are either satisfied or added to the backlog. The distance ab reflects
+demand matched by current production; bc is the undesired inventory
+drawdown; cd is the buildup of unfilled orders, and de is the volume of
+abandoned orders. At the equilibrium point,f, supply is equal to demand
+in the short run. Each supplier holds his optimal stock of inventories;
+production matches orders and shipments; each purchaser obtains the
+full amount he wishes at the going price.
+  When supply exceeds demand, these processes go into reverse. Pro-
+duction, and hence short-run supply, exceeds short-run demand, as exist-
+ing order backlogs are satisfied. Producers' inventories may be restored
+
+
+
+
+                             This content downloaded from
+           186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                     All use subject to https://about.jstor.org/terms
+                 ECKSTEIN AND FROMM: PRICE EQUATION 1161
+
+
+
+
+                                          BUILD-UP OF
+                                        UNFILLED ORDERS
+                                             BACKLOG g \D
+
+                                  So ~~~~~~~~~~~~~Do
+
+
+
+                                                                          q
+
+                               FIGuRE 1. PRIcE DISEQUILIBRIUM
+
+
+to their optimal level, and there may be some undesired accumulation.
+As these stock adjustments proceed, the downward pressure on prices
+increases.
+  The supply-demand price mechanism, algebraically, is usually speci-
+fied as:
+                                       AP (d-x)
+    (1)                       p                s
+
+     where Ap/p
+     run supply
+     are not aba
+ (2) d-x = (d-d') + (d'-s) + (s-x),
+
+ where the first term measures abandone
+ change of unfilled orders, and the third
+ sions correspond to the segments of the
+ reason why the quantitative response of p
+ equilibrium should be the same, so differ
+ to the three terms in (3). Thus,
+                      AP d d-d' d'-s s-x
+  (3)         -      a,        +        a2          +       as
+                          p             S            S            S
+
+
+
+
+                               This content downloaded from
+             186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                       All use subject to https://about.jstor.org/terms
+1162 THE AMERICAN ECONOMIC REVIEW
+
+
+  This formulation relates price changes strictly to disequilibria among
+current flows of production, orders, shipments, and inventory invest-
+ment. However, prices could also be influenced by the previous history
+of these flows, which in some cases is reflected in current stocks. Thus
+the level of unfilled orders, the deviation of the stock of inventories from
+the desired level, and the relation between recent average production
+levels and capacity output could also have an influence.2
+  Statistical measures are available for several aspects of disequilibrium.
+Unfilled orders are reported for some industries and proxies can be de-
+vised for inventory disequilibrium. But coverage is incomplete, and the
+figures are defined for periods which may be relatively long in compari-
+son to the speed of change of the disequilibria. Further, in many markets
+there is almost continuous clearing so that disequilibrium phenomena do
+not emerge. In this situation, the movements of supply and demand
+curves directly determine price changes. Therefore, a full statistical
+treatment of the classical mechanism requires that the determinants of
+changes in supply and demand curves also be identified.
+  The traditional theory of the firm yields the necessary relationships.
+Setting aside the disequilibria among production, shipments, orders, and
+inventories, let the firm maximize its short-run gross return to capital,
+
+(4) Z = px - wL(x) - pmmx,
+
+where x is output, w the wage rate, L(x) total man hours, pm material
+prices, and m material inputs per unit of output.
+   Profit maximization requires that
+
+ (5) p = w(dL/dx) + pmm,
+
+and hence
+
+(6) aplaw = dL/dx; Op/Opm = m.
+More generally, short-run profit maximization results in the following
+formula for discrete price change, assuming the change in marginal cost
+to equal the change in unit variable costs, and omitting the second order
+interaction terms:
+
+(7) Ap = wA(L/x) + (L/x)Aw + pmAm + mApm.
+
+Thus the change in price in a period is the sum of changes in unit labor
+and material costs, which in turn depend on changes in the wage rate and
+
+  2 Samuelson [18, p. 268] and Clower and Bushaw [3] have explored the theoretical charac-
+teristics of such models.
+
+
+
+
+                                 This content downloaded from
+               186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                         All use subject to https://about.jstor.org/terms
+                ECKSTEIN AND FROMM: PRICE EQUATION 1163
+
+
+unit labor requirements, and changes in material prices and unit ma-
+terial requirements. Let us call unit labor costs ULC, and unit material
+costs UMC.3
+  The traditional version of the classical theory of the firm calls for no
+direct influence of the size of the capital stock on short-run, profit-
+maximizing, price-output decisions; the capital stock makes itself felt
+through the short-run cost curve.4 However, this particular dynamic
+sequence is highly specialized, and a more general formulation, still in
+the spirit of the classical system, would leave room for direct influence
+of the size of the capital stock on price. When the current rate of pro-
+duction is low in relation to the industry's capacity, i.e., when the in-
+dustrial operating rate is low, firms will reduce prices as they seek to
+boost sales and production to permit a better utilization of capacity and
+thereby to raise profits. Conversely, when production is very high, so
+that the operating rate of capacity is beyond the optimal, signalling the
+need for additional capacity, firms will increase price. In other words,
+the optimal contribution to overhead will vary with the operating rate;
+actual pricing behavior looks not only to the short-run cost curves, but
+also reflects the relationship between the existing capital stock and the
+current rate of production.
+   Industrial operating rates have proved to be a variable of importance
+in numerous econometric investigations. They reflect not only the im-
+balance between long-run productive capacity and current production
+but also other forces. When operating rates are high, disequilibrium in
+product markets will be more frequent and larger. Inevitably, high op-
+erating rates are associated with delivery delays, shortages, and changes
+in the nonprice terms of transactions, such as freight absorption and
+the provision of "extras." These phenomena, in time, are likely to lead
+to price change.
+   Pricing, in most situations, is conducted under conditions of uncer-
+tainty; the firm that takes the initiative, even in the competitive case,
+does not know whether other companies will promptly adopt the same
+price change. Since it does not know its demand curve, it cannot be cer-
+tain of the response of its sales to the price change. To be sure, these
+problems cannot arise for the price taker of perfect competition. But
+some elements of locational or product differentiation attach to the sales
+of most companies in sufficient degree to create some uncertainty in
+  ' In the case of monopolistic competition, where the firm faces a demand curve with finite
+elasticity, the right-hand expression in equation (5) is multiplied by the well-known markup
+factor derived from the elasticity of demand.
+   4Alternatively, short-run cost can be defined, to include the quasi-rent on capital, with the
+ quasi-rent varying with the rate of utilization. However, the traditional exposition does not
+ solve explicitly for the quasi-rents and hence leaves the influence of the utilization of capital
+ vague. Actual measures of short-run cost exclude quasi-rents on capital.
+
+
+
+
+                                This content downloaded from
+              186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                        All use subject to https://about.jstor.org/terms
+1164 THE AMERICAN ECONOMIC REVIEW
+
+pricing. When operating rates are high, a firm can feel more confident
+that an increase in price will not produce a serious loss in sales. Custom-
+ers will not be able to establish new supply connections and will there-
+fore be more likely to pay the higher prices.
+  Industrial operating rates also bear a close relation to costs. When the
+rates are high, the cost of purchased materials and supplies increases. A
+recent econometric study finds that the operating rate of manufacturing
+industries strongly affects the movements of input material prices.5
+Further, the operating rate also shows where the industry is operating
+on its short-run cost curve. Up to the optimum point, a rising operating
+rate should mean falling costs and therefore lower prices. Beyond that
+point, operating rates are associated with rising costs and higher prices.6
+  In summary, the classical model of price determination can be tested
+by an equation which contains three elements: (1) Disequilibrium phe-
+nomena such as changes in unfilled orders and disequilibrium of inven-
+tories; (2) factors influencing variable costs, such as unit material costs
+and unit labor costs; and (3) factors reflecting the balance between cur-
+rent production (or demand) and the industry's capital stock, such as
+industrial operating rates.
+
+          II. Theory of Price: Target Return and Full Cost Pricing
+
+   In oligopolistic industry, the pricing decision is subject to greater un-
+certainty because of interdependent reaction. If a price increase does not
+succeed, i.e., if the other companies do not follow, the loss in sales, prof-
+its, good will, and prestige can be great. The oligopolistic firm is likely
+to possess more discretion, and therefore to view the pricing decision in
+a longer-term perspective. Given the institutional character of modern
+corporate management, and the emphasis on long-run security and ex-
+pansion of the company, management is less likely to attempt to equili-
+brate supply and demand in the short run. It will not change prices fre-
+quently. When demand rises, more of the burden of market adjustment
+will fall on rationing and backlogs of orders, particularly since purchasers
+have fewer alternative sources of supply. When demand falls, more of
+  A Faith Halfter (Ando) [1].
+  6 In his comments on this paper at the December 1967 AEA meetings, Stanley Black sug-
+gested that equation (1) be reformulated to incorporate capacity used at its optimal level in-
+stead of production as the appropriate concept of flow supply. He also proposes that excess de-
+mand be defined as the difference between flow-demand plus unfilled orders and flow-supply
+plus inventories. He proposes that we write:
+
+   ' Ap (d+u)-(xK+h) (d-d') u d'-s s-x x - x *
+            p          s        s         s         s         s        s     sh
+
+   where  u is the stoc
+   h* is desired invent
+above, albeit in specialized form.
+
+
+
+
+                                  This content downloaded from
+                186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                          All use subject to https://about.jstor.org/terms
+                   ECKSTEIN AND FROMM: PRICE EQUATION 1165
+
+the adjustment will be on lower production, less cutting
+demand for each firm less elastic, profit maximization by itself would
+produce that result.
+    According to interview studies, a common principle of long-term
+pricing appears to be to set price to earn a target rate of return on capital
+at a standard volume of output.7 Price is altered if the cost of producing
+the standard output changes, either because of changes in the prices of
+the main inputs, or because of technological progress. However, price
+will not respond to cost changes caused by changing operating rates, nor
+to changes in demand. The target rate of return is based on market struc-
+ture and long-run economic conditions of the industry, including bar-
+riers to entry, international trade barriers, concentration, product dif-
+ferentiation, the necessary quantity and quality of managerial talent,
+long-run demand elasticities, the degree of risk attached to the profits,
+and the valuation placed on the firm's equity and debt instruments in
+the capital markets.
+  This pricing method has a number of advantages for the large firm.
+First, it provides a necessary, internal consistency with the target-return
+investment criterion. Second, it is particularly suitable for price leader-
+ship; the leader can either use his own costs, or apply a standard costing
+procedure which will provide an umbrella for higher cost producers.
+Third, the method calls for few price changes, a desirable characteristic
+from the point of view of customers who prefer their costs to be stable
+and predictable; this factor is particularly pertinent for intermediate
+goods that are major inputs for large customer companies. Finally, the
+method is particularly suitable for the long-term supply contracts which
+are common for materials in heavy industry; the prices in such contracts
+may reflect labor costs at a normal rate of operation, the target return
+on capital, and escalator clauses for variations in raw material prices.
+These escalators shift the risk of fluctuations in volatile raw material
+prices to the final product producer, who, in turn, will attempt to pass
+such cost increases forward.
+   Given the diverse goals of various levels of management of the large
+enterprise and the variety of market circumstances for different types of
+products, target-return pricing will rarely be found in pure form. The
+greater the decentralization of an enterprise, the more target-return
+prices will be modified by market conditions and special customer rela-
+tionships. Even the largest multiproduct companies price some products
+on a competitive short-run basis.
+   Target-return pricing can be expressed as follows:
+
+
+  I See Kaplan, Dirlam and Lanzilotti [10]. Also see Eckstein [7] for fuller discussion of
+these points.
+
+
+
+
+                                  This content downloaded from
+                186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                          All use subject to https://about.jstor.org/terms
+1166 THE AMERICAN ECONOMIC REVIEW
+
+
+                             #K L(XN)
+
+                      p xN + W XN + pmm(xN), or
+                            urK
+(8) p - + ULCN + UMCN,
+                             XN
+
+where #r is the target rate of return, K is the firm's capital stock, XN is
+standard output, ULCN is standard unit labor cost, and UMCN is
+standard unit material costs.
+   A variant of target-return pricing is "full cost" pricing. On this princi-
+ple, price equals standard unit variable cost multiplied by a markup, or
+
+(9) p = (1 + X)(ULCN + UMCN),
+
+where X is the markup factor. Its behavioral characteristics are similar
+to target-return pricing, except that changes in the ratio of capital to
+standard output do not enter the pricing computation; the firm's policy
+parameters are the markup percentage and the definition of standard
+volume. Which principle is more appropriate in a particular industry
+depends upon production and marketing processes: in industries such as
+steel, chemicals, or petroleum refining, where strategic decisions focus
+on physical capital, target-return pricing may be used. For consumer-
+oriented or technology-intensive goods, where profit depends mainly on
+the choice and design of products, full cost pricing would more likely be
+applied.
+  The hypothesis in (8) implies
+                      op L (xN) ap K Op
+ (10)       =    -     and           --       =      m        (XN).
+                     3w XN )9ja XN apm
+  The total discrete price change, omitting second order interactions, is:
+
+
+(11) p (XN + *A( +) ? AULCN + AUMCN.
+
+Price change under the hypothesis of (9) omits the first two term
+substituting changes in the markup factor.
+  In summary, the classical supply-demand mechanism suggests the
+following variables for an empirically derived price equation: (1) the
+backlog of unfilled orders (both level and change); (2) the deviation of
+inventories from their optimal level; (3) changes in unit labor costs;
+(4) changes in unit material costs; and (5) the industry operating rate.
+   Target-return or full cost pricing suggests the following variables:
+(1) changes in standard unit labor costs; (2) changes in standard unit
+material costs; (3) changes in the standard capital-output ratio; and (4)
+changes in target rates of return, standard markups or standard volume.
+
+
+
+
+                             This content downloaded from
+           186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                     All use subject to https://about.jstor.org/terms
+                ECKSTEIN AND FROMM: PRICE EQUATION 1167
+
+                               III. The Empirical Tests
+Variables
+
+   Prices (p): Quarterly wholesale prices for all manufacturing, and for
+durables and nondurables, are the dependent variables. They are com-
+puted from the regular monthly Bureau of Labor Statistics wholesale
+price indexes (WPIs). Because they are list prices they are not perfect
+measures of unit revenues. Transactions prices are more sensitive, and
+in some industries, changes in list prices ratify preceding changes of
+transactions prices. For this reason, the length of lags estimated here
+probably represents their upper limit.
+    Unit labor costs (ULC) are measured by total compensation paid
+divided by the U. S. Office of Business Economics (OBE) series for real
+product originating in constant dollars (quarterly interpolation by
+Brookings).
+   Average hourly earnings (AHE) are quarterly averages of monthly
+Bureau of Labor Statistics data on earnings of production workers in
+manufacturing establishments.
+    Unfilled orders (O.) is the Census Bureau series measured at the end
+of the period. The ratio of unfilled orders to sales (Os/S) is the ratio of
+orders at the end of the period to the average volume of sales during the
+period.
+  Inventory disequilibrium is measured by the deviation between the
+actual inventory-sales ratio at the end of a period and a twelve-quarter
+moving average of that ratio. The moving average reflects gradual
+changes in desired inventories because of improved inventory control
+procedures and other technological changes. If the actual inventory-
+sales ratio exceeds the trend ratio, inventories are assumed to be greater
+than desired levels, and therefore should exert a downward pressure on
+prices. Conversely, a low inventory-sales ratio should raise prices.
+   Material input prices(pm) are special indexes prepared by Dr. Faith
+Halfter Ando. These indexes are composed only of crude raw materials.8
+The published materials price indexes are not suitable for price equations
+because they include a considerable share of semifinished goods which
+are actually value added of manufacturing.9 No attempt has been made
+to normalize material costs, or to identify changes in unit material
+requirements.
+   Industrial operating rates (X/XK) are the Wharton School indexes pre-
+  8 [1 ] In the case of the durables and nondurables indexes, the output price index of the other
+sector was included with its input-output weight.
+  9 For example, the published index of materials for durable manufacturing has such a large
+component of what are in fact output prices (and hence the dependent variable), that correla-
+tions employing this index are virtually perfect and attach the wrong signs to most of the
+variables.
+
+
+
+
+                               This content downloaded from
+             186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                       All use subject to https://about.jstor.org/terms
+1168 THE AMERICAN ECONOMIC REVIEW
+
+pared by Klein and Summers, using the Klein-Preston correction.'0
+  Standard Unit Labor Costs: To estimate standard unit labor costs it is
+necessary to correct actual unit labor cost for short-run swings in pro-
+ductivity. Earlier studies [23] have found that short-run productivity
+is determined by: (1) the long-term productivity trend reflecting tech-
+nology and capital; (2) the level of utilization of the relatively fixed por-
+tions of the labor force; and (3) a lagged adjustment process of employ-
+ment to short-run movements in production reflecting imperfect fore-
+sight, partial adjustment to temporary output swings, and costs of hiring
+or firing. These conclusions can be expressed in the following equations
+for unit labor costs and productivity:
+
+              L(x)
+ (12) ULC= w - ;
+                                            x
+
+
+                            x FX 12 FX/XK 4%
+  (13)              a      =       X          I-           ea4I
+                          L(x) XK (X/XK)-1i
+Therefore
+                                                       w
+
+   (14)                  ULC   [   a
+                            X aa XIXK a3
+                                         a XK_ (XIXK)_-l a4
+
+   This equation was fitted in logarithmic form to seasonally adjusted
+data for all manufacturing and for durables and nondurables (see Table
+1). While these equations raise some questions for further study, they
+are of sufficient statistical quality to serve for their specific purpose
+here."
+   Estimates for standard unit labor costs can be derived from the above
+  10 Professor Klein kindly made these corrections available for all manufacturing. We dis-
+aggregated the adjustment for durable and nondurable manufacturing.
+  11 Because we use average hourly earnings rather than total compensation per manhour as
+our wage rate variable, the coefficient on wages was not constrained to equal one. An elasticity
+greater than one is to be expected since average hourly earnings are smaller and less volatil
+than total compensation. Nonetheless, the coefficient for durables is uncomfortably large and
+may be serving as a proxy for other cost factors.
+ According to this formulation, the adjustment process occurs in one quarter, rather than the
+distributed lag form of the productivity studies. But additional lags are not significant in the
+unit labor cost equations.
+  In nondurable manufacturing
+                                              X/XK
+
+                                            (XIXK)-1
+
+is not significant, suggesting that the adjustment process is a lesser factor in that sector.
+Michael D. McCarthy has fitted similar equations derived from a complete production
+function. The resultant equations are rather similar to ours. Our price equations are affected
+very little by substituting labor cost estimates of ULCN based on McCarthy's functions rather
+than those of Table 1.
+
+
+
+
+                                This content downloaded from
+              186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                        All use subject to https://about.jstor.org/terms
+                ECKSTEIN AND FROMM: PRICE EQUATION 1169
+
+                     TABLE 1-EQUAnONS FOR UNIT LABOR COSTSa
+                                 (1953:3 to 1965:4)
+
+
+ All Manufacturing X/XI X
+nU LC=-1.286+1.995 lnAHE-0.0140 -0.3611 nX/XK-0.198 in R2 = 0.976
+            (19.38) (-15.85) (-13.90) (-4.42) LX/XK)-1 D.W.= 1.04
+
+
+Durable Manufacturing r X/XI 1
+ln ULC= -1.590+2.402 ln AHE-0.0167 -0.306 ln X/XK -0.284 In JR2=0.962
+             (15.36) (-12.50)(-10.01) (-5.54) L(X/XK)X1 D.W.=0.81
+
+
+Nondurable Manufacturing
+ln ULC= -0.867+1.136 ln AHE-0.0077 -0.422 ln x/XK R2=0.972
+                 (17.52) (-14.03)(-13.07) D.W.= 1.30
+
+  a I-statistic in parentheses; R2=coefficient of determina
+D. W.=Durbin-Watson statistic.
+
+
+equations by setting [X/XK] equal to a constant standard value, and
+
+                                       -rXIXK1
+                                        L(X/XK)-l
+
+equal to one.
+Then
+                                                       w
+  (15)           ULCN                       as
+                                                      ea4t
+
+
+Evaluating ULCN for each period yields the standard unit labor cost
+estimates employed in our price equations; ULCN is affected only by
+changes in average hourly earnings and the time trend.
+  Deviation of Actualfrom Standard Unit Labor Cost: Both standard and
+actual unit labor costs may influence prices. To test for the independent
+effect of ULC, its deviation from ULCN is introduced. Under oligopoly
+pricing there should be no price impact of ULC- ULCN; under the
+supply-demand competitive pricing method, actual unit labor costs
+should yield superior price equations to those relying on standard unit
+labor costs. Under a mixed system, both ULCN and (ULC- ULCN)
+should appear in the equations, but with different coefficients.
+   The Target Return on Capital: In the absence of sufficient direct evi-
+dence on target rates of return, two approaches can be taken to the
+statistical testing of this component of the oligopoly theory of pricing.
+First, one can attempt to estimate a time series for the ratio of capital to
+standard output, and let the regression estimate the target ratio. How-
+ever, the available time series on capital are not sufficiently precise to
+reveal the inevitably small quarterly changes in this ratio, and so this
+
+
+
+
+                               This content downloaded from
+             186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                       All use subject to https://about.jstor.org/terms
+1170 THE AMERICAN ECONOMIC REVIEW
+
+
+approach could not be used. As an alternative, the response of price to
+the profit rate on capital can be taken as a reflection of target-return
+pricing; a particularly low (therefore probably below-target) rate of
+profit at normal operating rates may call for a price increase, i.e., there
+should be a negative relationship between profits and price change.
+Since the simple correlation between price change and the profit rate is
+positive, of course, identification of this factor requires that cost and
+demand factors be measured rather precisely by the other explanatory
+variables in the equations. The profit rate employed in this study is the
+after-tax rate of return on real capital (as estimated by the Office of
+Business Economics) corrected by the operating rate.
+
+Forms of the Equation
+   The equations are fitted to quarterly levels of the price indexes, to
+quarterly first differences, and to per cent changes for overlapping four-
+quarter intervals. Equations for price levels are vulnerable to multicol-
+linearity introduced by common time trends, and are uncomfortably
+close to the identity of value, that is, price equals the sum of unit costs
+and unit profits. One-quarter differences show less of these difficulties,
+but given the small changes in the variables which occur from one quar-
+ter to the next, the errors of measurement are large compared to the ac-
+tual price movements. Indeed, since the indexes are quoted to the nearest
+tenth of a point, rounding alone loses considerable quarterly variation.
+The four-quarter differences are a good compromise in these regards, but
+suffer from the autocorrelation induced by overlapping data. We analyze
+the results for all three kinds of equations.
+   As a further check on the structure of the equations and particularly
+of the dynamic processes, the equations have also been fitted with the
+dependent variable lagged by one interval. These equations can be in-
+terpreted as the result of a Koyck transformation, assuming exponen-
+tially declining weights on the lag coefficients, with the regression coeffi-
+cienton the lagged dependent variableindicating the speed of adjustment.
+
+Period of Analysis
+  The period 1954:1 to 1965:4 was used to fit the equations; 1966 and
+1967 were used as tests of stability of the coefficients. If the Korean War
+is included, the results are dominated by a few extreme observations.
+Although the results look stronger statistically, one cannot identify the
+price equation from the data for that period. Our equation assumes that
+cost- and demand-pressures act on manufacturing prices, and that the
+feedback through consumer prices to wages is weak, and delayed through
+the wage-round phenomenon. During the Korean War the feedbacks be-
+came much quicker, and the level of excess demand became so great that
+
+
+
+
+                             This content downloaded from
+           186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                     All use subject to https://about.jstor.org/terms
+              ECKSTEIN AND FROMM: PRICE EQUATION 1171
+
+
+expectational factors and nonlinearities became important; these were
+not felt to the same degree in more normal periods.
+
+Results
+
+  The equations generally correspond to economists' a priori expecta-
+tions. Cost- and demand-elements "explain" price levels; even in the
+one-quarter and four-quarter difference equations, they explain a
+large fraction of the total variance. The adjustment processes appear to
+be short, with much of the adjustment coming within three months,
+most of it within six months. While the different forms of the equations
+yield varying results on the relative importance of the competitive
+mechanism vis-a-vis oligopolistic pricing, there is pretty strong evidence
+that equations combining both mechanisms are superior to equations
+using either approach in isolation. Tests for asymmetries in pricing
+showed some evidence in support of the proposition that prices have a
+greater tendency to increase than to fall. Only small bits of evidence
+could be found to distinguish the target-return from the full-cost pricing
+methods. While the equations for all manufacturing, durables, and non-
+durables are similar in their overall structure, equations for all manu-
+facturing and durables were of higher statistical quality and yielded
+more conclusive results. A more detailed discussion of the results follows.
+
+All Manufacturing
+  Price Levels. Equations for the levels of prices (see Table 2) show the
+expected heavy weight attributed to cost factors. Standard unit labor
+costs in the current and preceding quarters have larger b and : coeffici-
+ents than the deviation between actual and standard labor costs, giving
+some preliminary support to the target-return hypothesis as a part of
+the pricing process. Material prices are highly significant. Two demand
+factors, the operating rate and the change in the ratio of unfilled orders
+to sales, are also significant, but, viewed in terms of beta coefficients,
+carry a smaller part of the explanation. Autocorrelation is very high,
+suggesting some misspecification. The coefficients on the cost variables
+are unrealistically large.
+  Conversion of the equation into dynamic form, with the dependent
+variable Jagged one quarter, is more revealing (see equation (2-(2)). The
+coefficient of the lagged price is highly significant and equal to .79, sug-
+gesting that the current price level is the result of a series of distributed
+lag adjustments to earlier cost and demand pressures. The influence of
+demand variables becomes greater, and is about equal to the weight of
+cost factors in terms of beta coefficients. However, the lagged dependent
+variable carries two-thirds of the total explanation.
+   Although comparison of statistical significance is difficult with an
+
+
+
+
+                             This content downloaded from
+           186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                     All use subject to https://about.jstor.org/terms
+1172 THE AMERICAN ECONOMIC REVIEW
+
+
+
+
+ NoteS,=sandrfim.
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          ULC
+                                                                                                                                                                                                                                                                                                                    AULC
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                      QUARTELYCHINGS
+
+
+
+
+                                                                                                                                                                                                                         FotuRQUATEPCNHGS
+
+
+
+
+                                                                                                                                                                                                                                                                          (1.69)(3.0)(5.72)(2.0)                                                                                                                                                                                                                                                                                                              (3.62)(4.29)(2.73)(5.82)(2.91)(2.46)
+
+                                                 ULC.44'I\S_, ._~~~~~~~-M2
+                    (0.51)67243                                                         (6.84)1375                                                                                                                                                                                                                                                      (2.70)51983                                                                                                                                                                      (26.14)389057
+
+
+
+
+                                                                             ULC-41Ou                                                                                 WPl-WPI_4ULNULCN-4~SULC-ULCNULC-ULCNPmipm41-414O
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           TABsu2-REGREsIoNRESuLTSFORPRCEs:ALMANuFACTuRiNG
+
+
+
+
+                                                                                                                                                                                                                                            (0.51)3429                                                                     (2.39)6157
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       (3.79)(4.89)(7.40)(2.70)(19.16)                                                          (3.2)049158
+
+
+
+
+                                                                                                                     WPI_ULCN-4mt0oKi\5S/e
+
+
+
+
+                                  2-(10).94567                                                       2-(9)0.143578
+                                                                                                                                             Equationa----2-u2SD.W.                                                                                      2-(8)0.9641537                            2-(7)0.4168539                       2-(6)0.153479                 2-(5)0.31864   EquationAWPIpmX~KS,D
+                                                                                                                                                                                                                                                                                                                                                                                                            EqUatiOnA\WPIaA\ULCNAULCN_lA(ULC-ULCN)APmxiA-SIPR2sD.W.                                                      2-(4)0.187965                   2-(3)0.1456897                       2-()0.9716853                                          2-(1)0.3495678
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      EquationWPIaULCNULCNX1ULC-ULCNPmX/A(5)WPIxR2S.D.W.
+
+
+                                                                                        This content downloaded from
+                                                                      186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                                                                                All use subject to https://about.jstor.org/terms
+                  ECKSTEIN AND FROMM: PRICE EQUATION 1173
+
+equation which includes the dependent variable in lagged form, we note
+that the IZ2 becomes very high and the standard error of estimate sub-
+stantially smaller. But, of course, it is not satisfactory to rest so much of
+the statistical explanation on the lagged dependent variable. The task is
+to identify the mechanism explicitly. These considerations suggest that
+the equation can be better identified from the analysis of price changes.
+Price levels appear to be the result of preceding price changes.
+   Quarterly Changes. Equations for quarterly changes are more powerful
+analytically even though the R2s are much lower of course. The standard
+errors of estimate are smaller, autocorrelation disappears, and the ex-
+planation no longer rests heavily on the lagged dependent variable.
+Changes in standard unit labor costs strongly influence prices, the co-
+efficient of AULCN is substantially greater than that of A(ULC- ULCN).
+Changes in material prices and the demand variables, X/XK and A(O.
+IS)-,, are highly significant. The sum of the beta coefficients of the cost
+variables slightly exceeds the sum for the demand variables (equation
+2-(5)).
+   The low coefficient on lagged price suggests that the lags in the other
+variables, A ULCN_1 and A(O.1/S)-1, account for most of the dynamics in
+the process. Thus this equation argues that prices adjust rather
+promptly to changes in demand and cost conditions, with the largest
+part of the adjustment occurring within a few months.
+  Comparison of equations 2-(5) and 2-(7) shows that the combined
+target-return and supply-demand equation provides a better statistical
+explanation than a purely competitive formulation. AULC, if used alone,
+is not statistically significant, while the combination of AULCN and
+A(ULC- ULCN) makes all the cost coefficients significant (again with
+larger coefficients on the standard cost concept). The simple correlation
+between Ap and AULC is close to zero because the large productivity
+gains during rapid economic advance offset other cost factors. The
+standard unit labor cost variable has sorted this element out of the
+equation, thereby letting the demand and cost factors play their proper
+economic role.12
+ - Per Cent Changes over Four Quarters. Equations for the overlapping
+four-quarter price changes generally confirm the quarterly results, ex-
+cept that unfilled orders play a lesser role. Equations using only ULC as
+the labor cost measure are clearly inferior. ULC takes on the wrong sign
+
+  12 Stanley Black suggested that ULCN should be corrected for changes in the industrial
+composition of employment. The equation for ULC was reestimated using the official mix-cor-
+rected series for ABHE, and the resultant estimates for ULCN were used in refitting (2-5). The
+results were affected as follows: k2 rose from .65 to .72; the coefficient on ULCN_1 rose sub-
+stantially and on A(ULC- ULCN) fell to a small, negative, insignificant value. Operating rates
+became more significant, orders less so. The coefficient on the preceding price change fell to .05
+
+
+
+
+                                 This content downloaded from
+               186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                         All use subject to https://about.jstor.org/terms
+1174 THE AMERICAN ECONOMIC REVIEW
+
+
+and is not significant; R2 is substantially lower, and autocorrelation is
+severe. If the dependent variable is added in lagged form, it is not signifi-
+cant and has a very small coefficient, again suggesting that the adjust-
+ment process occurs within the four quarters. Because of the overlapping
+of the data, autocorrelation of the error terms is introduced. The stan-
+dard error of estimate is larger than in the quarterly equations despite
+the higher R2, and since this form of the equation uses only one quarter
+of new data for each successive observation, it must be considered in-
+ferior to the quarterly form. These results suggest that despite the diffi-
+culties quarterly first differences are the preferred form of analysis for
+price equations.
+
+Results for Durable Manufacturing
+   Results for durables are generally similar in coefficients, statistical
+significance, and theoretical implication. (See Table 3.) Coefficients for
+standard unit labor costs are relatively larger, and equations using
+only actual unit labor costs are worse.
+   There is one intriguing novelty in these equations to which we would
+not wish to attach excessive weight. The profit rate (r) is statistically
+significant and has a negative sign (equation 3-(5)), which is evidence
+in support of the target-return pricing hypothesis. This variable appears
+even more strongly in the four-quarter form of the equation.
+
+Results for Nondurable Manufacturing
+   The equations for prices of nondurables "explain" a large part of the
+variation of nondurable prices, but show little distinction among com-
+peting price hypotheses (Table 4). Fewer variables were significant
+and R12's were lower. Raw material prices have larger coefficients, reflect-
+ing particularly the effects of volatile agricultural prices for foodstuffs
+and fibers. Substituting actual for standard unit labor costs leads to
+only small changes in the equations. Since the nondurable industries are
+less concentrated, one would expect less influence of full cost and target-
+return pricing. Further, the operating rates were more stable in this
+sector, and so the differences between ULC and ULCN were small.
+
+and became insignificant, suggesting that the lags of the adjustment process are very short.
+The resultant equation is
+
+2-(5)' AWPI =-0.03 + 0.259AULC' + 0.289AULC_1 + 0.05OApm + 0.0004x
+                              (2.71) (3.08) (2.60) (5.20)XK
+
+                   + 0.077A
+                     (1.65)
+            = 0,717; DW = 1.87
+
+
+
+
+                               This content downloaded from
+             186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                       All use subject to https://about.jstor.org/terms
+                                                                                                                                ECKSTEIN AND FRQMM: PRICE EQUATION 1175
+
+
+
+
+                                                                           ULCW4                                                                                                                                                                                                                                                                                                                                                                                                                             AULC
+
+
+
+
+                                                                                   ULC-ULC4
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ULCULC-l
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            LEVS
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           QUARTELYCHNGS
+
+
+
+
+                                                                                                                                                                                                                                                                                                                FoIJRQUATESPCNHG
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          (4.14)(2.46)(3.41)(3.17)(1.58)(2.23)
+
+
+
+
+(2.30)(6.35)(1.79)(4.13)                                                                       (8.42)(5.08)(6.07)(2.49)(2.04)
+                                                                                                                                                                                    WPL.4ULCN.LkULCN,ULCN)4jIm44OKtSi                                                                                                                                                                                                   (1.6)(1.79)(1.63)(3.96)(0.32)                                                                                                                                                                                                                                                                                                                                                                                                                                                                      (4.45)(1.96)(-2.16)(5.05)(-0.43)                                                                     (6.08)(3.9)(3.73)(1.92)(2.34)(2.35)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   TABLE3-REGRESIoNRESULTSFORPRIcEs:DURABLEMANUFACTURES
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    (2.61)(2.06)(2.82)(2.4)(1.45)(3.36)(1.47)(-2.69)
+
+
+                                                                                                                                                                                                                                                                                                                                   (-0.92)(1.13)(2.10)(1.0)(4.14)                                                                                                                                                                                                                                                                         (2.78)(1.8)(1.62)(1.27)(1.27)(4.34)
+
+
+
+
+                           3-(9)-0.09040.1020.3910.0080.1530.740.0100.52                                                        3-(8)-0.06320.4800.1540.2620.0070.050.9070.0640.9                                       EquationalCNLVUC)tUL2)JP;4g_R2SED.W. WPI-WPIl4ULCN-ULCN4OULC-ULCIVLC-ULCNPmPm41s4D.W.                                                       3-(7)-0.016-.0380.0560.0020.0400.5840.6080.0342.1                                   3-(6)-0.03140.0690.1050.0970.0040.0150.4740.0390.9                                                             3-(5)-0.02020.2430.180.130.140.0680.0040.070-2.9850.6780.0311.63                                         3-(4)-0.0890.1290.1890.0740.0010.0580.4850.6780.0312.26                                          3-(3)-0.01650.3670.1230.1420.1420.0780.0020.6270.031.6   EquationAWPIaAULCNAULCN_A(ULC-UWN)APMAPm-4XA(-)rAWPI_tR2S,D.W.                                                      3(2)-0.9070.9100.381--0.1570.041-0.0450.9650.0910.73                                                    3-(1)-0.0600.700.4500.3870.160.0100.1640.9850.0630.63   EquationWPIaULCNULCNULC-ULCNPm/XKA()R2SD.W.
+
+                                                                                                                This content downloaded from
+                                                                                              186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                                                                                                        All use subject to https://about.jstor.org/terms
+               1176 THE AMERICAN ECONOMIC REVIEW
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                     ULC
+
+
+
+                               ULC-4                                                                                                                                AULC
+
+
+
+
+                                       ULC-ULC4
+
+
+
+
+(3.05)(7.02)                                      (3.91)0                  WPI4ULCNm-
+
+
+
+
+                                                                                                         WPI-4ULCNpm
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               LEVELS
+                                                                                                                                                                                                                                                                             QUARTERLY
+
+
+                                                                                                                                                                                                                                                                                                                                                     (12.08)(7.28)(5.24)                                                                                                                             (12.6)(6.43)(1.10)
+                                                                                                                       FOURQATES
+
+
+
+
+                                                                                                                                                                           (0.43)561827                                                                                                  (3.41)5760                                                                                                                        (3.56)(3.21)(2.73)(5.67)
+
+
+
+
+                                                                                                                                   (1.30)5489726
+                                                                                                                                                                                                                                                             .,~~~~~~~~~~0
+                                                                                                                                                                                                         kS/-
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        TABLE4-REGRESIONRESULTSFORPRICES:NONDURABLEMANUFACTURING
+
+
+
+
+               4-(8)0.317926                                4-(7)0.13526
+                                                                                        EquationR2S.DW
+                                                                                                                                                   4-(6)0.5179283                         4-(5)0.31682
+                                                                                                                                                                                                                EquationAWPIaAULCN_lAPmAPm-lX/XKA)R2SeD.W.                                            4-(4)-0.1210.2630.120.0170.6740.9340.0421.15                         4-(3)0.0760.6590.2700.0250.8790.0570.56                                    4-(2)-0.0250.2870.130.0090.6480.9360.0411.15                        4-(1)0.2840.6830.2350.0050.880.050.57   .XIKW1D
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            EquationWPIaULCNpmX/XKWPR2SeD.W.
+                                                                              This content downloaded from
+                                                            186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                                                                      All use subject to https://about.jstor.org/terms
+              ECKSTEIN AND FROMM: PRICE EQUATION 1177
+
+Asymmetries in Pricing?
+  Slichter stressed that prices tended to rise in good times but failed to
+fall during slack periods. Schultze [19] [20] has added that prices rise in
+the more prosperous industries but fail to fall concurrently in the less
+prosperous.
+   Two tests for asymmetry were performed: First ULC- ULCN was
+separated into two variables depending on the sign. (See Table 5.) In the
+case of the equations for manufacturing price levels, the coefficient on
+the plusses was larger. The quarterly equations for durables show
+stronger evidence of the postulated asymmetry, but other equations
+show very mixed results. Thus this form of test does not indicate strong
+asymmetries.
+   A second test is a two-step procedure in which the quarterly price
+equation is fitted, and those quarters in which prices should have fallen
+according to the equation are identified. The equation is then reestima-
+ted for those quarters in which prices should have risen (equation 5-(4)).
+The resultant coefficients on costs are greater than in the comparable
+equation fitted to all quarters (equation 2-(5)), suggesting a bigger than
+average price response to cost increases. (The equation could not be
+fitted separately to quarters of estimated price decreases because there
+were too few of them.) While there is some evidence here of asymmetry,
+it appears to be a minor quantitative element. It should be recalled,
+however, that the influence of ULCN already contains a major element
+of downward price rigidity since it precludes any price effect from cycli-
+cal labor cost declines.
+
+Relative Significance of Different Demand Variables
+
+   Of the several demand variables, the industrial operating rate con-
+sistently accounts for the largest fraction of the variance and has the
+greatest statistical significance. For example, its beta weight is .36 in
+equation 2-(5), compared to .23 for the change in the order backlog. In-
+ventory disequilibrium, results for which are not reported separately
+here, is statistically significant in some of the equations if the operating
+rate is excluded. Multicollinearity between these two variables causes in-
+ventory disequilibrium to become insignificant, and sometimes to take
+on the wrong sign, when included in the equation with the operating rate.
+Thus while our conclusion is not necessarily inconsistent with the find-
+ings of Schultze [20] and Liu [14] who found greater significance for
+this factor, we cannot find an effect independent of the operating rate.
+   It is surprising that the operating rate, which reflects the relation be-
+tween production and capacity, plays a greater quantitative role than
+the direct measures of supply-demand disequilibrium. The disequilibria
+may be so transitory in many markets that quarterly statistics do not
+
+
+
+
+                              This content downloaded from
+            186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                      All use subject to https://about.jstor.org/terms
+1178 THE AMERICAN ECONOMIC REVIEW
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ALMAUFACTURING-LEVELS
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       ALMANUFACTURING-QUARTERLY
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              DURABLEMANUACTURING-QUARTERLY
+
+
+
+     Omitedquarters:3-54;4-54;2-58;3-58;4-59;3-60;1-61;2-61;2-62.Thisequationshouldbecomparedwith2-5.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        TABLx5-TESTSFORASymETRIESwPRICING
+
+
+
+                                                                                                         (2.81)(2.52)(2.49)(2.86)(4.12)(2.43)
+
+
+                                                                                                                                                                                                                                                                  ALMANUFACTURING-QUARTERLY:QUARTERSWITHESTImATEDPRicEDECLINEOMITED4
+
+
+
+                                                                                                                                                                                                                                                                                                                                       (3.62)(2.23)(2.93)(1.58)(2.16)(2.94)(1.0)                                                                                                                                              (2.68)(2.51)(1.34)(1.54)(2.91)(2.80)(2.19)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             (+)(-)o                               (3.30)(3.51)(1.47)(4.23)(5.72)(2.24)(13.30)
+
+
+
+
+                                                                                                                                                5-(4)-0.0370.2340.1840.1040.0680.00450.1710.680.022.04   EquationAWPIa_AULCNAULCN-A(ULC-ULCN)APmX/IxA(-RIS.D.W.                                                                                                                    S-(3)-0.020.390.140.1500.0970.1080.0030.05130.6120.0341.57   EquationAWPaAULCNAULCN(+[ULC-A-ApXA(A)sD.W.                                                                                5-(2)-0.0240.2420.1590.0730.1030.0650.0030.1420.6460.0241.61                                                                                                                                                          5-(1)-0.0910.2150.1940.1060.0730.010.1400.7900.950.0231.56
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          EquationAWPIaAULCNAULCN_lA(ULC-ULCN)A(ULC-ULCN)APmX/XKAV)RS.D.W.                                                                                                                                                    EquationWPIaULCN(+)[ULC-ULCNJ(-)[ULC-ULCN]PmX/XKA-WPI-iR2S5D.W.
+
+
+
+
+                                                                                                                          This content downloaded from
+                                                                                                        186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                                                                                                                  All use subject to https://about.jstor.org/terms
+                 ECKSTEIN AND FROMM: PRICE EQUATION 1179
+
+
+reflect them fully. Also, price change appears to be a "coincident" and
+perhaps even a slightly "lagging" indicator of the business cycle. The
+excess-demand measures are "leading" indicators, and thus even though
+they may presage price changes, their immediate mechanical correlation
+with price changes may be weaker, even after a crude estimation of lags,
+than direct correlations among coincident indicators. Finally, the list
+prices which compose our dependent variable may themselves lag
+slightly after the transactions prices; if transactions prices could actually
+be identified they might correlate more closely with the excess demand
+measures.
+
+                        IV. Comparison to Previous Results
+
+   The present study may be compared to the results of earlier investi-
+gations using generally similar techniques. Most of the early studies ex-
+plained price levels. Wilson [22 ] was the first to relate price changes to
+changes in unfilled orders and wage rates in his study of machinery in-
+dustries. Although he does not offer a detailed micro-economic founda-
+tion for his equation, the wage rate variable can be interpreted as a
+proxy for standard unit labor costs, with the productivity trend re-
+flected in the constant. Fromm [9 ] employed standard unit labor costs
+in price equations. Zarnowitz [25 ] analyzed orders and price changes as
+alternative adjustments to excess demand. Yordon [24 ] showed the im-
+pact of cost changes in various types of industries. Perry [16] and
+Schultze [20] [21] found that standard unit labor costs, deviations of
+actual from standard labor costs, material prices, operating rates and in-
+ventory disequilibria were significant variables, and also found some
+evidence of asymmetry. Schultze's estimation period includes the
+Korean War, resulting in somewhat different coefficients. Our study
+clearly builds on his findings, adding orders to the demand variables,
+using a more fully developed standard unit labor cost theory, and pro-
+viding a more explicit set of pricing hypotheses, including target-return
+pricing.
+  Neild's analysis [15] of British data corresponds with our findings in
+that standard labor costs are highly significant in contrast to actual labor
+costs. But Neild finds less influence for short-run demand factors. This
+can be explained by his use of equations in the price level form which
+give a heavier weight to cost elements because of their common trend
+values. Also he measures demand by an index of excess demand for the
+labor market, the Dicks-Mireaux index. If order figures, operating
+rates, or other evidence of demand pressures in product markets had
+been used, his regressions might have shown more evidence of short-run
+demand influences on pricing."3
+
+  13 Rushdy and Lund [17] have shown that Neild's data show greater influence for demand
+variables if used in quarterly-change form.
+
+
+
+
+                                This content downloaded from
+              186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                        All use subject to https://about.jstor.org/terms
+1180 THE AMERICAN ECONOMIC REVIEW
+
+
+  V. Recent Inflation and Price Stability as Seen Th
+  Price equations can be used to analyze recent history. Movements in
+the cost and demand factors combined to produce the price record.
+Using 2-(5) the quarterly equation without a lagged dependent vari-
+able, shows how these forces added up (See Table 7). It also compares
+the estimates with the actual record, including seven recent quarters
+byond the period of fit.
+  The period is divided into three intervals: the inflation of 1954:3 to
+1957:3; price stability from 1957:4 to 1964:2, and the inflation since
+then. Of the total price rise of 8.2 per cent in the mid-fifties, increases in
+unit labor costs account for 2.7 per cent. The excess of operating rates
+
+ TABLE 6-MEANS AND STANDARD DEVIATIONS OF VARIABLES USED IN PRICE EQUATIONS
+
+
+                           All Manufacturing Durables Nondurables
+
+          Variable Standard Standard Standard
+                           Means Deviations Means Deviations MeanS Deviations
+
+Levels
+   WPI 0.9912 0.0328 0.9925 0.0492 0.9898 0.0165
+   ULCN 0.6768 0.0298 0.7066 0.0396 0.6361 0.0172
+   ULC 0.6778 0.0358 0.7081 0.0482 0.6360 0.0205
+   ULC-ULCN 0.0011 0.0161 0.0015 0.0242 -0.0001 0.0076
+   Pm 0.9715 0.0272 0.9830 0.0244 0.9737 0.0292
+X/XK 85.6485 4.7345 81.4966 6.4905 91.7564 2.3816
+                          -0.0017 0.0066 -0.0028 0.0145 -0.0001 0.0012
+
+Quarterly
+A WPI 0.0026 0.0041 0.0040 0.0055 0.0011 0.0050
+A ULCN 0.0021 0.0070 0.0027 0.0112 0.0012 0.0024
+A ULC 0.0018 0.0098 0.0024 0.0147 0.0009 0.0061
+A (ULC-ULCN) -0.0004 0.0137 -0.0003 0.0227 -0.0003 0.0060
+A Pm 0.0005 0.0168 0.0016 0.0119 0.0008 0.0167
+   7r     0.0026          0.0005
+ Four        Quarters
+  WPI-WPI4
+                             0.0105 0.0140 0.0169 0.0213 0.0040 0.0128
+         WPI-4
+ULCN- ULCN4
+                             0.0125 0.0224 0.0163 0.0294 0.0073 0.0114
+     ULCN-4
+   ULC- ULC_4
+                             0.0118 0.0338 0.0154 0.0465 0.0064 0.0206
+         ULC 4
+   Pm-Pm-4
+                           -0.0011 0.0341 0.0062 0.0279 0.0004 0.0353
+         Pin-4
+ 1 4(02
+  -f {-I 0.1514 0.0323 0.2735 0.0517 0.0182 0.0031
+
+
+
+
+                                   This content downloaded from
+                 186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                           All use subject to https://about.jstor.org/terms
+                 ECKSTEIN AND FROMM: PRICE EQUATION 1181
+
+            TABLE 7-ANAYIsis OF RECENT PRICE HiSTORY: CONTRIBUTIONS OF
+                      COST AND DEMAND VARIABLES (EQUATION 2-(5))
+                                      (Percentage Points)
+
+
+            Estimate Actual A(ULC- Con- /ou
+ Period AWPI AWPI A ULCN AULC_1 ULC-) AP. stant A
+                                                                           +X/XK C
+
+
+55.1-57.3 7.340 8.200 1.821 1.088 -0.179 0.404 4.168 0.043
+57.4-64.2 2.410 1.500 0.443 0.425 0.061 -0.502 2.990 -0.981
+64.3-67.3 6.550 5.600 0.996 0.492 0.052 0.442 4.149 0.457
+
+
+
+over their price equilibrium level (see below) accounts for 4.2 per cent.
+The rest is mainly the unexplained residual, the equations underpredict-
+ing the total inflation by 0.9 per cent. Orders and materials prices added
+only fractions to the price rise.
+   During the seven years of virtual price stability, when prices rose
+only 2.4 per cent, labor costs rose only 0.9 per cent, while orders and ma-
+terial prices dampened price increases by 1.5 per cent. Despite the per-
+sistent slack in the economy, with operating rates far below normal, the
+net contribution of operating rates and the constant is positive by 3.0
+per cent.
+   The equation overpredicts the opening seven quarters of the recent in-
+flation by 1.0 per cent, an estimate of 6.6 per cent versus an actual price
+rise of 5.6 per cent. This overestimate can be interpreted as an improve-
+ment of the price component of the Phillips curve mechanism, thanks to
+guideposts and other factors. But clearly this is very limited, early evi-
+dence, and it appears that the record of 1968 is worse.
+
+                   VI. Equlilibrium Values for Price Stability
+   From a policy point of view, perhaps the most disturbing result of
+this study is the equilibrium solution implicit in our equation. Suppose
+labor costs and material prices are stable, and the backlog of unfilled
+orders rises only with sales. What industrial operating rate would leave
+prices stable, given the constant in the equation? Using equation 2-(5),
+X/XK= 82 per cent is the equilibrium solution. The standard error of this
+estimate is considerable, however, and different forms of the equation
+yield varying equilibrium values. The Klein-Summers indexes aver-
+age more than 2 points higher than the more widely reported in-
+dexes of the Federal Reserve Board, so that the equilibrium solution
+implies an FRB utilization rate below 80. According to the equation,
+which contains X/XK in linear form, every additional point of the operat-
+ing rate raises prices by .03 per cent a quarter. Higher utilization (say,
+10 points better), all other factors assumed (unrealistically) to remain
+stable, raises prices by .3 per cent a quarter, or 1.2 per cent a year.
+
+
+
+
+                                This content downloaded from
+              186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                        All use subject to https://about.jstor.org/terms
+1182 THE AMERICAN ECONOMIC REVIEW
+
+  This is not a full measure of the inflationary bias in our industrial
+price-setting mechanism, of course. On the one hand, the prices produce
+a profit rate which leads to above-productivity wage increases, and
+hence to rises in ULCN. On the other hand, the equation did overpredict
+the first seven quarters of the current inflation by 0.9 per cent, so per-
+haps the equilibrium values are somewhat better than they were in the
+mid-fifties.
+  Our equations imply a strategic importance for a relatively large
+capital stock in limiting an inflationary process. If full employment is
+achieved with a modest operating rate, say 86 per cent, price increases
+will be smaller than if it coincides with high operating rates. More
+modest price increases, in turn, yield lower profits, which dampen wage
+increases. This factor is of importance in assessing the long-term average
+Phillips curve of the economy.
+  The present paper reports on price equations at a rather high level of
+aggregation. The impact of market structure on pricing and the resul-
+tant extent of inflationary bias should be seen more clearly when equa-
+tions are fitted at a finer level of detail.
+
+                                         REFERENCES
+
+ 1. FAITH HALFTER (ANDO), The Cyclical Behavior of Materials Prices in
+     United States Industry, unpublished doctoral dissertation, Harvard
+    University, 1966.
+ 2. R. G. BODKIN, The Wage Price-Productivity Nexus. Philadelphia 1966.
+ 3. R. W. CLOWER AND D. W. BUSHAW, "Price Determination in a Stock-
+    flow Economy," Econometrica, July 1954, 328-43.
+ 4. A. H. CONRAD, "The Share of Wages and Salaries in Manufacturing
+    Incomes, 1947-56," Study Paper 9, U. S. Congress, Joint Economic
+    Committee, Study of Employment, Growth and Price Levels, Washington
+    1959.
+ 5. L. A. DICKS-MIREAUX, "The Interrelationship Between Cost and Price
+    Change," Oxford Econ. Papers, Oct. 1961, 13, 267-92.
+ 6. J. C. R. Dow, "The Analysis of the Generation of Price Inflation,"
+    Oxford Econ. Papers, 1956, 8.
+ 7. OTTO ECKSTE1N, "A Theory of the Wage-Price Process in Modern In-
+    dustry," Rev. Econ. Stud., Oct. 1964, 267-86.
+ 8. OTTO ECKSTEIN AND GARY FROMM, "Steel and the Postwar Inflation,"
+     Study Papers 2 and 3, U. S. Congress, Joint Economic Committee,
+    Study of Employment, Growth and Price Levels, Washington 1959.
+ 9. GARY FROMM, Prices, Profits and Productivity, doctoral dissertation,
+    Harvard University, 1960.
+10. A. D. N. KAPLAN, J. B. DIRLAM AND R. F. LANZILOTTI, Pricing in Big
+    Business-a Case Approach. Washington 1958.
+11. L. R. KLEIN AND R. J. BALL, "Some Econometrics of the Determina-
+    tion of Absolute Prices and Wages," Econ. Jour., Sept. 1959, 69, 465-
+    82.
+
+
+
+
+                                 This content downloaded from
+               186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                         All use subject to https://about.jstor.org/terms
+              ECKSTEIN AND FROMM: PRICE EQUATION 1183
+
+12. E. KUH, "Profits, Profit Markups and Productivity," Study Paper 15,
+   U. S. Congress, Joint Economic Committee, Study of Employment,
+   Growth and Price Levels, Washington 1959.
+13. H. M. LEVINSON, "Postwar Movements of Prices and Wages in Manu-
+    facturing Industries," Study Paper 21, U. S. Congress, Joint Economic
+   Committee, Study of Employment, Growth and Price Levels, Washington
+   1959.
+14. TA-CHUNG LiU, "An Exploratory Quarterly Econometric Model of
+    Effective Demand in the Postwar U. S. Economy," Econometrica, July
+    1963, 301-48.
+15. R. R. NEILD, Pricing and Employment in the Trade Cycle. Cambridge,
+    England 1963.
+16. G. L. PERRY, Unemployment, Money Wage Rates, and Inflation. Cam-
+    bridge, Mass. 1966.
+17. F. RUSHDY AND P. J. LUND, "The Effect of Demand on Prices in
+    British Manufacturing Industry," Rev. Econ. Stud., Oct. 1967, 361-73.
+18. P. A. SAMUELSON, Foundations of Economic Analysis. Cambridge,
+    Mass., 1947.
+19. C. L. SCIEULTZE, "Recent Inflation in the United States," Study Paper
+    1, U. S. Congress, Joint Economic Committee, Study of Employment,
+    Growth and Price Levels, Washington 1959.
+20. , "Uses of Capacity Measures for Short-Run Economic Analy-
+    sis," Am. Econ. Rev., Proc., May 1963, 293-308.
+21. C. L. SCHULTZE AND J. L. TRYON, "Prices and Wages," The Brookings
+    Quarterly Econometric Model of the United States. Chicago 1965.
+22. T. A. WILSON, "An Analysis of the Inflation in Machinery Prices,"
+    Study Paper 3, U. S. Congress, Joint Economic Committee, Study of
+    Employment, Growth and Price Levels, Washington 1959.
+23. T. A. WILSON AND OTTO ECKSTEIN, "Short-Run Productivity Behavior
+    in U.S. Manufacturing," Rev. Econ. Stat., Feb. 1964, 41-54.
+24. W. J. YORDON, "Industrial Concentration and Price Flexibility in In-
+    flation, Price Response Rates in Fourteen Industries, 1947-1958,"
+    Rev. Econ. Stat., Aug. 1961, 287-94.
+25. VICTOR ZARNOWITZ, "Unfilled Orders, Price Changes, and Business
+    Fluctuations," Rev. Econ. Stat., Nov. 1962, 367-94.
+
+
+
+
+                              This content downloaded from
+            186.104.165.68 on Sat, 31 Oct 2026 15:33:57 UTC
+                      All use subject to https://about.jstor.org/terms
+

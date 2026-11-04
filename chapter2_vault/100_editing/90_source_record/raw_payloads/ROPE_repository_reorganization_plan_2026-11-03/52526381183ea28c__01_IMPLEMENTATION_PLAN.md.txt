@@ -1,0 +1,259 @@
+# Reorganize ROPE for assisted academic writing
+
+3 November 2026 · Implementation plan only · No repository migration executed
+
+## Intended result
+
+One editable manuscript workspace; clearly identified immutable historical versions; one reproducible Markdown-to-LaTeX/BibTeX/PDF build; source notes connected to their evidence; and a pass register that keeps author decisions distinct from editorial checks. The repository remains the Obsidian vault. Reorganization changes location, navigation and tooling, not the article's explanatory claims.
+
+Current repository: `C:\ReposGitHub\ROPE_capacity_utilization`. Inspect the actual working tree, including uncommitted files, when executing. The accompanying file-level map is a planning observation, not permission to overwrite a changed file later.
+
+## 1. Resolve authority before moving files
+
+| Material | Role after migration |
+|---|---|
+| Exact `versions/2.0/source/review.md` | Immutable content baseline for the current working paper. Its source SHA-256 is `04f01311aa3d5e6611087b0c9633226c328af991ad4c1c70400625f1ae9aa5bd`. |
+| New `manuscripts/working/sections/` | Sole editable article prose, initialized by deterministic splitting of that baseline. Initializing the workspace does not assert author acceptance of the prose. |
+| `renderings/2.0-natbib/references_2_0.bib` | Basis of the sole working bibliography, with 19 reconciled identities. The older manuscript bibliography is historical. |
+| New citation bindings | The 59 reviewed substitutions, connected to paragraph IDs, source keys, exact locators and source-text hashes. These govern rendering, not substantive argument. |
+| New `workflow/CURRENT_STATE.md` and `STATE.json` | Current workspace, base version, hashes, selected rendering and open decisions. No older file remains advertised as the active writing source. |
+| `manuscript_staging/` | Archived earlier staging, not the source from which to initialize the current paper. |
+| `manuscript/AK_workingpaper.tex` | Historical post-HOPE manuscript and principal voice reference. Preserve the original file; record its new location in the voice profile. |
+| Numbered versions | Immutable captures. Neither their labels nor successful compilation imply author acceptance or manuscript promotion. |
+
+The last tidy-up left the registry calling the older TeX source active while 2.0 was the review candidate. Remove this ambiguity in the new live controls: **the new working Markdown workspace is the authoring location; AK remains the historical voice reference**. This is an organizational designation under the new plan, not a finding that the author has accepted 2.0's prose.
+
+Preserve the existing argument, §3.2's substance, all fuller versions, source editions and locators. Keep Jessop under the hood; Baran–Sweezy's critical inquiry central without theoretical endorsement; Hansen–Samuelson substantive. Compression, new evidence admission, Gate A adjudication and submission remain outside scope. The user has authorized LaTeX conversion and citation infrastructure; old hold statements do not undo those specific subsequent authorizations.
+
+## 2. Target structure
+
+```text
+ROPE_capacity_utilization/
+├── README.md
+├── AGENTS.md
+├── .gitattributes
+├── .obsidian/                       # Existing vault root and personal settings
+├── manuscripts/
+│   ├── working/
+│   │   ├── sections/
+│   │   │   ├── 00_front_matter.md
+│   │   │   ├── 01_introduction.md
+│   │   │   ├── 02_antecedents.md
+│   │   │   ├── 03_opening.md
+│   │   │   ├── 03_1_critical_inquiry.md
+│   │   │   ├── 03_2_infrastructure.md
+│   │   │   ├── 04_1_crisis.md
+│   │   │   ├── 04_2_reporting.md
+│   │   │   ├── 04_3_investment.md
+│   │   │   ├── 04_4_reconstruction.md
+│   │   │   ├── 04_5_analytical_uses.md
+│   │   │   └── 05_conclusion.md
+│   │   ├── references.bib
+│   │   ├── citation_bindings.json
+│   │   ├── assembly.json
+│   │   └── assets/
+│   ├── versions/
+│   │   ├── REGISTRY.json
+│   │   ├── README.md
+│   │   ├── 1.0-pre-HOPE/
+│   │   │   ├── README.md            # New navigable wrapper
+│   │   │   └── capture/            # Original 1.0 subtree, unchanged
+│   │   ├── 1.1-post-HOPE/
+│   │   │   ├── README.md
+│   │   │   └── capture/
+│   │   └── 2.0-reconstruction/
+│   │       ├── README.md
+│   │       └── capture/
+│   └── builds/
+│       ├── INDEX.md
+│       ├── LATEST.json
+│       ├── 2.0/                    # Preserved earlier renderings + provenance
+│       ├── comparisons/            # Regenerable version comparison views
+│       └── working/<run-id>/       # New generated MD, TeX, BBL, PDF and logs
+├── research/
+│   ├── SOURCE_REGISTRY.md
+│   ├── sources/                    # Original documents, unchanged bytes
+│   ├── source-notes/               # Evidence and exact locators
+│   ├── argument-notes/             # Conceptual connections and boundaries
+│   └── reserve/                    # Indexed material outside the current scope
+├── workflow/
+│   ├── HOME.md                     # Obsidian entry point
+│   ├── CURRENT_STATE.md
+│   ├── STATE.json
+│   ├── AUTHORIAL_CONTRACT.md
+│   ├── DECISIONS.md
+│   ├── PASS_REGISTER.md
+│   ├── voice/                      # Existing provisional profile + provenance
+│   ├── passes/<pass-id>/
+│   │   ├── brief.md
+│   │   ├── changes.md
+│   │   ├── checks.md
+│   │   └── handoff.md
+│   ├── templates/
+│   └── migrations/REORG-2026-11-03/
+│       ├── inventory_before.json
+│       ├── path_map.json
+│       ├── mutation_journal.jsonl
+│       ├── link_report.json
+│       ├── preservation.json
+│       └── rollback.ps1
+├── archive/
+│   ├── original-manuscripts/
+│   ├── editorial-history/
+│   ├── previous-staging/
+│   ├── historical-outputs/
+│   ├── research-intake/
+│   ├── former-vault-navigation/
+│   ├── former-versioning-setup/
+│   └── migration-originals/         # Original text for approved link-only edits
+└── tools/
+    ├── rope.py                     # Single documented command entry
+    ├── assemble/
+    ├── compare/
+    └── verify/
+```
+
+The wrapper/capture distinction is deliberate. It allows useful new version labels and links without modifying the original snapshot's metadata, manifests or captured reading copy. The capture's internal paths continue to describe its original capture context; they are not silently relabeled as portable runtime paths.
+
+No new nested Obsidian vault, mirrored active manuscript, symlink forest, duplicate source corpus or permanent compatibility folder is introduced. Selected immutable snapshots and the single mutable working copy are intentional, distinct roles.
+
+## 3. Actual relocation map
+
+`02_PATH_MAP_AND_INVENTORY.json` expands these rules to every observed file. More specific rules win. Unmapped files or destination collisions block only the affected operation until reconciled.
+
+| Existing location | Destination / treatment |
+|---|---|
+| `.git/`, `.gitattributes` | Keep in place and unchanged. No Git operations. |
+| `.obsidian/` | Keep vault root and personal settings; adjust only proven stale navigation paths if needed, with original backup. Do not replace workspace/theme/plugin settings wholesale. |
+| Root `README.md` | Preserve original, then replace with concise current entry point. Add scoped root `AGENTS.md`. |
+| `manuscript/` | `archive/original-manuscripts/`; preserve all original files, including the legacy bibliography and figures. |
+| `manuscript_staging/` | `archive/previous-staging/`; preserve fuller material and accepted-section history. Do not seed the new working sections from it. |
+| `editorial/` | `archive/editorial-history/`; retain the HOPE record and original control history. New current contract summarizes current author decisions with provenance. |
+| `outputs/` | `archive/historical-outputs/`; retain existing grouping and dates. No automatic reclassification of old recommendations as current instructions. |
+| `literature/notes/` | `research/source-notes/`, retaining hierarchy. |
+| `literature/concepts/` | `research/argument-notes/concepts/`. |
+| `literature/_inbox/` | `archive/research-intake/`; extract only explicit current references into navigation. Do not turn an intake launcher into a live instruction. |
+| `literature/SOURCE_REGISTRY.md` | `research/SOURCE_REGISTRY.md`; link-only path corrections allowed with original preserved. |
+| Remaining original documents in `literature/` | `research/sources/`, preserving relative subpaths and exact bytes. |
+| Other literature Markdown | `research/source-notes/legacy/`, preserving relative subpaths; review classifications rather than implying verification from location. |
+| `versions/1.0`, `1.1`, `2.0` | Respectively the three `manuscripts/versions/<label>/capture/` directories, unchanged internally. |
+| Other `versions/` files | `archive/former-versioning-setup/`; preserve old registry, decisions, comparator and reports. Create a new live registry and adapted tools. |
+| `renderings/2.0-latex/` and `2.0-natbib/` | `manuscripts/builds/2.0/legacy-latex/` and `natbib/`, initially byte-preserved as past build records. The new default renderer is natbib. |
+| Four current `vault/passes/*.md` notes | `workflow/passes/<id>/record.md`; keep as original retrospective records, not invented four-part completed reports. New register links these records. |
+| `vault/templates/PASS_TEMPLATE.md` | Current template basis; migrate and improve in `workflow/templates/`, preserving the original if changed. |
+| Remaining `vault/` material | `archive/former-vault-navigation/`; replace the live navigation with `workflow/HOME.md`. Old append-only decision history remains available. |
+
+The research corpus includes later-period sources. Preserve and index them as scope-excluded where appropriate; a move does not re-admit 1990s or coloniality material into the paper. Reserve notes link to originals rather than duplicating their PDFs.
+
+## 4. Execution phases
+
+### Phase A — Fresh baseline and migration rehearsal
+
+1. Read root instructions and the current state. Reconfirm source hashes, the latest natbib build, article locks and the current mapping log. Inspect actual files, hidden files and uncommitted outputs. Do not substitute remote GitHub content.
+2. Capture a fresh complete file inventory, hashes, permissions/readability, file sizes and path map. Record on-disk Git metadata separately. Inventory Obsidian Markdown, embeds, heading/block links, attachments, local PDF/TeX dependencies and runtime paths in live scripts.
+3. Run the existing frozen-version verifier before changing anything. Identify the baseline 64 tagged blocks, including 60 main paragraphs and the abstract; record protected §3.2/exhibit, figure and footnotes separately.
+4. Construct a rehearsal workspace outside the repository, preserving the new relative hierarchy. Generate the full proposed tree, collisions/unmapped-file list and a mutation allowlist. Build and check new tools there before cutover. Temporary rehearsal copies are not alternative authoring locations and are not imported back wholesale.
+
+Completion: every observed file has a known role and destination; no unresolved collision; source and frozen-version identities verified. A baseline mismatch is reconciled, not overwritten using this planning snapshot.
+
+### Phase B — Initialize the sole working manuscript
+
+1. Split `versions/2.0/source/review.md` at its existing headings into the 12 section files shown above. Preserve paragraph IDs, prose, full qualifiers, author metadata, abstract, keywords/JEL, footnotes, table and figure-source text. The front-matter split retains footnote definitions without making them body prose.
+2. Keep the exact captured review and its bibliography inside the frozen version. The new working `.bib` is copied from the reconciled natbib companion; original 19-source identities, edition notes and URL records remain. Do not import the old manuscript `.bib` as the authority.
+3. Initialize `citation_bindings.json` from the 59 actual substitutions and existing source overlay: paragraph ID, source-text hash, exact citation span, occurrence context, source key(s), locator and rendering command. Different speakers/containers and page-only follow-ups keep explicit bindings. Do not rewrite the Markdown's authorial presentation simply to adopt a citation engine.
+4. Build `assembly.json`: base version and hash; ordered section paths; expected IDs; asset map; bibliography path; and bindings path. No second editable assembled review or copied manual TeX file lives in working/.
+5. Reassemble the source. All tagged prose must match the captured baseline exactly before any path rebasing. Compare the entire article after documented removal of capture-only cover metadata and reference-list generation boundaries. A heading or newline normalization must be explicit, never used to hide prose loss.
+6. Rebase resource links through the path map, without changing captions, citations or page numbers. Keep Figure 1 exact. The unselected Hansen alternative stays outside the working reading copy with a clear decision reference.
+
+Completion: 64 original tagged blocks accounted for; all 60 main paragraphs unchanged; abstract 219 words and main text 8,187 words under the inherited counting convention; §3.2/exhibit exact apart from recorded path-only rebasing. No text from stale staging is mixed into 2.0.
+
+### Phase C — Establish a reproducible build and comparison system
+
+Implement a small standard-library command surface, for example:
+
+```text
+python tools/rope.py check
+python tools/rope.py build
+python tools/rope.py compare 1.1 2.0
+```
+
+These are deliverables to implement and verify, not commands claimed to exist today.
+
+- `check` reads live state, assembly and registry; checks IDs/order, source/binding freshness, paths, assets, bibliography keys, protected content and frozen payload hashes. It distinguishes mechanical results from voice or historical judgments.
+- `build` assembles Markdown into a new run directory, applies reviewed citation bindings, produces LaTeX with natbib and blue hyperref, runs LaTeX → BibTeX → LaTeX → LaTeX, and emits an assembled Markdown view, BBL, PDF, logs and build manifest. All outputs are generated under builds/. No compiled files are written into working/, sources or frozen captures.
+- A build manifest records base version, current working hash, bibliography and asset hashes, compiler sequence, tooling version/hash, binding version and output hashes. Once the working text differs from 2.0, label the build as working/unreleased rather than pretending it is an unchanged 2.0 snapshot.
+- `compare` resolves version IDs through registry paths rather than assuming that an ID is a directory name. Preserve both exact source differences and clearly qualified cross-format reading comparisons. Regenerate the comparison viewer at its new location.
+- Source citation bindings are checked against their source paragraphs. If an edit invalidates a binding or makes source ownership ambiguous, stop that build and report the affected ID; do not guess or silently apply stale substitutions. A subsequent scoped pass may review/update the binding without a routine author approval for every mechanical edit.
+- Provide a portable reading view for each frozen capture outside the immutable payload, under builds/comparisons/ or a clearly derived version view. Generate bibliography display from the working `.bib`; do not maintain a second editable `REFERENCES.md`.
+- Test the critical cases using real units: Hansen's reprint, Backhouse AAM pages and a/b labels, a Brookings speaker, a page-only McElhattan follow-up, the Figure 1 group and acquisitions exhibit. One temporary stale-binding probe must fail meaningfully, then be removed. Do not build an unrelated test framework.
+
+Completion: new tools successfully reconstruct the current 2.0 natbib rendering from the new working sources; 19 references and their destinations resolve; no undefined citations/references, missing glyphs or overfull text. A PDF need not have identical binary bytes or pagination after path/style changes, but its article content, locators and evidence limits must remain equivalent and its layout must be inspected.
+
+### Phase D — Install current governance and Obsidian organization
+
+Create concise, mutually consistent live entry points:
+
+- `README.md`: paper identity, working source, latest build, version history and start-here links. It must not still advertise archived AK as the active source.
+- `AGENTS.md`: required entry reading; exact source of authority; permission to perform only the user-scoped pass; protected material; allowed output paths; build/check commands; prohibition on editing generated or frozen content; and required handoff. No reviewer panel, agent delegation or broad rewrite is required by default.
+- `workflow/CURRENT_STATE.md` plus `STATE.json`: working path/hash, immutable base version, selected rendering, bibliography and binding paths, known evidence limits, unresolved Hansen choice and latest author decision. Human prose and machine fields are cross-checked. Neither merely points to an obsolete external session.
+- `AUTHORIAL_CONTRACT.md`: consolidated current scope/voice/preservation contract with provenance to actual decisions. Do not turn every preference into an irrevocable rule; §3.2's substance is protected, while future authorized prose work remains possible.
+- `DECISIONS.md`: append-only actual author decisions. Carry forward earlier decisions with date/provenance; do not invent acceptance or infer Gate A passage.
+- `PASS_REGISTER.md`: pass ID, type, state, parent input/hash, working candidate, result, author decision and handoff. Link original retrospective records for the four current passes. A historical report can remain historical; do not fabricate missing briefs, checks or approvals.
+- `workflow/voice/`: preserve the existing seven-trait provisional profile and AK excerpts/hashes, if the referenced external recovery records remain available. Import only those specific governing records with provenance, not the entire external editing center. If unavailable, record that limitation; do not invent a fresh certified voice profile.
+- New pass templates use the repeating cycle diagnose → map → revise/retain → voice/connective review → source/locator check → one repair or restoration → final integration → author handoff. Distinguish editorially checked, author accepted, new version capture and promotion.
+
+Obsidian remains rooted at the repository. Use native links, backlinks, properties and existing Templates support. Do not require Dataview or another community plugin. Preserve unique pass IDs and paragraph IDs. Source-note, argument-note, reserve and historical-record roles are explicit; source existence is not claim verification. Regenerate a complete note catalogue from the final paths, including new pass and governance notes, rather than reusing the stale 200-note list.
+
+Completion: an assistant and the author can independently identify where to read, edit, verify and record a pass from the root instructions. There is one live current-state register, one working prose set and one working bibliography.
+
+### Phase E — Physical cutover and link repair
+
+1. Recheck source hashes against the fresh baseline. Confirm target paths are absent or are exactly the migration's own partial results. Never overwrite unrelated content.
+2. Execute file/directory moves through one PowerShell workflow using literal paths. Resolve every source and destination against the repository root before recursive operations. Do not use Git reset/clean/checkout or compose moves/deletions across shells. Preserve `.git` and all existing uncommitted work.
+3. Write and flush a journal before/after each mutation: old/new path, operation, pre/post hash, whether content changed and permitted reason. Create parent directories only as needed; do not delete the original tree until its files are accounted for. On resume, verify the journal and current file state instead of repeating blind moves.
+4. Frozen capture subtrees move intact; their original MANIFEST.json bytes and each captured file hash remain unchanged. The new registry identifies each ID, wrapper path, capture path and original manifest hash. Preserve the previous registry and versioning setup in the archive. Update only the new live tools to use the new registry.
+5. For live notes and historical notes designated for navigable link repair, preserve their pre-edit bytes under migration-originals/, then change only parsed resource destinations. Record every changed span and prove that text outside those spans is identical. No global substitution through historical prompts, quotations or source text.
+6. Archive old executable launchers/scripts as historical. Do not silently repair them into runnable current instructions. Only new live tools and current controls receive updated runtime paths.
+7. Rewrite links according to their actual class: Markdown targets, Obsidian links/aliases, embeds and heading/block suffixes, HTML figure/table anchors, TeX includes and bibliography files, BibTeX local URLs, current JSON runtime fields and comparison-viewer resources. Resolve old targets relative to the old document location, then find their new mapped location. Preserve link labels and source locators.
+8. Distinguish runtime destinations from provenance: `source_path_at_capture`, old logs, quotations and original authorizations remain historical. Record their old→new lookup in the migration map; do not falsify original paths/dates.
+9. Frozen payload links are a documented preservation exception. Do not edit captures or create misleading directory aliases to force old paths to work. New version wrappers point readers to the portable views and the exact capture. The final link report lists each preserved historical path and its mapped target; these exceptions must not be reported as zero broken links across the entire archive.
+
+Completion: obsolete live roots `manuscript/`, `manuscript_staging/`, `literature/`, `editorial/`, `outputs/`, `renderings/`, `vault/` and `versions/` no longer compete at the root after their contents are reconciled. Empty legacy directories may be removed only after verifying their exact resolved paths and complete accounting. Keep archives and original source names, not duplicate active trees.
+
+### Phase F — Verification, receipt and stop
+
+Perform the checks once relevant changes are settled; repeat only affected checks after a repair.
+
+| Check | Required result |
+|---|---|
+| File accounting | Every original file maps to a preserved destination or a documented, backed-up link-only transformation. No unaccounted deletion, collision or unexpected addition outside the intended roots. |
+| Git and personal settings | No Git command changes; on-disk Git metadata matches the baseline. Existing Obsidian settings match unless a particular path-only amendment is separately recorded. |
+| Frozen captures | Original manifests and payload hashes match before/after; all three IDs resolve through the new registry. |
+| Working prose | Exact paragraph content/order against 2.0 after explicit resource-link rebasing; original argument and §3.2/exhibit preserved. |
+| Bibliography/citations | Same 19 identities, 59 reviewed locations, editions, a/b labels, locators and speaker ownership; no stale or unresolved binding. |
+| Links | Zero unresolved live navigation/build links; archive provenance exceptions enumerated with relocation lookup. External website availability is not newly certified. |
+| Build | New layout builds from the new working inputs with natbib/blue links; no dependence on obsolete root paths or temporary external folders. |
+| Visual PDF review | Inspect all rendered pages for clipping, missing glyphs, figure/caption separation, table and bibliography layout. |
+| Version comparison | 1.0→1.1, 1.1→2.0 and 1.0→2.0 views work at their new paths; cross-format limitations stay visible. |
+| Governance | README, AGENTS, state, assembly and Obsidian home agree; historical decisions not promoted into new authorizations. |
+| Resumption/rollback | Journal supports a stopped/restarted migration; rollback paths and restore hashes are verified without destructive rehearsal against the live repository. |
+
+Return: final tree, migration map, preservation and link reports, current Markdown/TeX/PDF reading locations, command guide, unresolved decisions and the completed structural pass. Stop before a new prose pass, compression, source admission, Git commit/tag/push or submission.
+
+## 5. Rollback and failure handling
+
+This is a file migration, not a Git branch operation. Prepare rollback before cutover:
+
+- Reverse verified moves in reverse journal order only if the destination still has the recorded hash and the old path is unoccupied. Refuse to overwrite work created after migration.
+- Restore root README, path-edited notes and explicitly edited settings from their original bytes. Preserve the new structural reports outside the rollback tree.
+- For new tools and derived outputs, record exactly which files were introduced. Remove or quarantine only those exact unchanged files; never recursively delete a computed or uncertain directory.
+- Frozen payloads and original sources must remain recoverable at every phase. Do not use destructive Git commands or recreate a clean checkout as a substitute for preserving the actual working tree.
+- If a source has changed since inventory or another process alters the repository, pause the affected move, compare the change and continue independent planning/checks. Never treat elapsed time as permission to resolve an authorial choice.
+
+## 6. Bounded execution and efficiency
+
+The implementation is sequential: baseline/rehearsal → working sources/build tools → live governance → physical cutover → checks/handoff. Routine steps may proceed under a later instruction to execute this complete plan; no repeated approval is needed. Use no new agent or reviewer panel by default.
+
+Reuse the existing source registry, voice profile, citation map and checks. Do not reread all primary literature or regenerate historical reports. Use filesystem checks for preservation and semantic review only for changed resource/citation handling. Do not create transport ZIPs. Rehearsal artifacts remain outside the repository; final archives preserve historical material without presenting it as another live manuscript.
+
+No migration is executed by creating this plan. The later launch prompt is a concrete authorization request for this defined structural work, not authority to rewrite the paper.

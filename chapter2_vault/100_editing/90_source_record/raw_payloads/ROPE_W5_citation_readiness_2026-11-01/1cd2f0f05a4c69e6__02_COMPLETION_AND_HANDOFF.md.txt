@@ -1,0 +1,36 @@
+# W5 — Completion and handoff
+
+Completed 1 November 2026. **Ready for author review in Markdown, with reconciled references.** Author acceptance, Gate A and LaTeX integration have not been performed.
+
+## Completed artifacts
+
+- [Assembled article and References](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md)
+- [Reconciled References](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/REFERENCES.md)
+- [Current citation register](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/CITATION_REGISTER.md)
+- [Structured citation ledger and bibliography crosswalk](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/CITATION_LEDGER.json)
+- [Assembly readiness](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLY_READINESS.md)
+- [Reconciliation and evidence report](01_RECONCILIATION_REPORT.md)
+
+The current article has 19 reference identities and 57 recorded citation occurrences. The reference list is generated from the ledger and included exactly once after the five-section argument. Older register entries remain in the external before-copy; discarded and reserved sources do not appear as active references.
+
+## Corrections
+
+W5 separates the two Backhouse 2015 works and their AAM locators, the English Baran–Sweezy edition, Hansen's accessed 1965 reprint, and Nerozzi's 2007 working paper. It corrects Pearce–Hoover's article identity, Vidal's end page, and Daria Pignalosa's given name. Trezzini–Pignalosa uses final issue year 2026 and final pagination while retaining the 2024 online date. Board and Munroe update dates, named discussion contributions and printed/PDF locator distinctions are recorded.
+
+The only active-prose alteration is the citation year in S01-P024. All other W1–W4 manuscript-region text and all paragraph IDs are unchanged. The approximate main text remains 7,685 words with a 199-word abstract.
+
+## Final checks
+
+The live assembler passed: eight active modules, 65 paragraph IDs, 19 reference identities, 57 recorded occurrences and 184 local-link checks. Four malformed citation-ledger cases were rejected as expected: duplicate identity, unknown paragraph, stale citation text and empty reference. The existing §3.2 protection and structural functions remain unchanged.
+
+The repository baseline covered 525 non-Git files, including uncommitted outputs. Five existing files changed: the introduction note, citation register, assembler, paper map and assembled review. Three staging files were added: CITATION_LEDGER.json, REFERENCES.md and ASSEMBLY_READINESS.md. The remaining **520 pre-existing files are byte-for-byte unchanged**; the repository now contains 528 non-Git files. No pre-existing file was deleted.
+
+The entire §3.2 note, historical accepted snapshot, TeX payload, revision record and baseline manifest are unchanged. Figures, literature notes, editorial controls, front matter and disclosure, all LaTeX files and the live manuscript/references.bib are unchanged. Git HEAD, branch, index and staged diff remain unchanged; new files are reflected in working-tree status. No commit or staging operation was performed.
+
+The [preservation receipt](checks/PRESERVATION_RECEIPT.json), [readiness checks](checks/READINESS_CHECK.json), [preflight record](checks/PREFLIGHT.json) and [evidence manifest](checks/EVIDENCE_MANIFEST.json) hold the verification. The five before-files are retained under before_repository/manuscript_staging in this external folder.
+
+## Remaining bounded work
+
+Author review can now use the complete Markdown reading copy and reconciled reference list. Before final submission, resolve the inherited Figure 1 p.229 provenance against its originating copy and review the unchanged disclosure against the documented assistance history. Hansen's actual reprint identity is resolved even though the original pamphlet was not accessible for collation. McElhattan's exact data release remains a stated research limit, not an unidentified article.
+
+A later authorized LaTeX transfer must apply the ledger's bibliography crosswalk instead of importing the old live bibliography unchanged. W5 does not authorize that transfer, pass Gate A, reopen the argument or add reserved historical cases.

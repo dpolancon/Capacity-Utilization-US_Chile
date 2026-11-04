@@ -1,0 +1,20 @@
+{
+  "codes/inspect_retained_inference_v1_schema_failure.R": "0b230cb65c63394ecede8852e41e86a8a74345403e92ef2ffee598cb0cb30bc1",
+  "codes/inspect_retained_inference.R": "95abca945b8644b88e8cb2028f98a196124836f1da8de7eaa4e99de17e6065b9",
+  "codes/verify_inventory_copy.R": "400b7161ec1f448222d55c44f59fa65daf6e0cd64038d7af480bd04c38c1f2cc",
+  "output/copied_coefficient_validation.csv": "d619bdf949932604e517748d667ef29e5c5f73f70099c744b9eb1317f9b6e8bc",
+  "output/inventory_summary.csv": "04ffecd2f182122a12497d0531c03a62caea2eec3a1e23fca3c7b9da59231ca7",
+  "output/retained_coefficients_unmodified.csv": "6fad353c84991b6886cf2d1ad16fad55c9fbf17f5d65413c920c5b811de54676",
+  "output/retained_matrix_payload_inventory.csv": "d7fdd9ee2da9aa7ff93f5ffeb625d2ac024b37afdba2b0f138bc44588c8064d3",
+  "output/retained_model_inference_inventory.csv": "b8f3408ec83595e15e6fd8e1d30fd6f43feb7d68533ae157a0f7e2897595fee2",
+  "reports/example_model_structure.txt": "3de24f2792c39e0617cdfffe10961cf6dc232cab958ff9e097bccd8450490f0c",
+  "reports/package_validation.json": "9a60ea73bc309fedaeb1abe98cdb8954aa9e58a3d070595c89699dcad505a659",
+  "reports/provenance_input_manifest.json": "16a0e4767490524290fbccdba9f02e52bb49c40b736f9d3e9dcfe792bef30b3e",
+  "reports/R_copy_validation_stderr.txt": "b3aad99a991f98252f3a0842635009f1fbec82b901a63d11a0168dadc69467cb",
+  "reports/R_copy_validation_stdout.txt": "013487be3bceae180ffdfccdd7ed925d2c5e46cd836006879d6a9a0b4092a811",
+  "reports/R_first_schema_failure.txt": "e162da192d22cd05420df5acd4536e523db19c3b06d1ce2e8f709935b31fcb7c",
+  "reports/R_runtime.txt": "301622b8ed7d7f6a32a13beefa0ffa02ed8ca012fec0c59903c9b38c86351528",
+  "reports/R_stderr.txt": "b3aad99a991f98252f3a0842635009f1fbec82b901a63d11a0168dadc69467cb",
+  "reports/R_stdout.txt": "11523ab999a9b4b3e86ee63887f1ed088a4c7cd744fd60a4a24f0ba68db9e446",
+  "reports/REESTIMATION_AND_INFERENCE_PROTOCOL.md": "eb3b16cc18474a91ab3969e52c6c93eceb0cb4d5b7b394880bb32d75233be472"
+}

@@ -1,0 +1,69 @@
+# W6 — Bounded clarification and preservation report
+
+1 November 2026 · W6-R01 · Markdown prose remains review-pending
+
+The author's instruction authorizes alignment of explanatory claims, clarification of strategic selectivity and McGraw–Hill's role, and a tighter conclusion. This pass follows the [whole-draft assessment](../ROPE_whole_draft_assessment_2026-11-01/01_WHOLE_DRAFT_ASSESSMENT.md). It retains the five-section architecture, the Hansen–Samuelson account, Baran–Sweezy's critical inquiry without theory endorsement, and the in-period crisis/reconstruction argument. No new historical case or source is introduced.
+
+## What changed
+
+Fifteen existing paragraphs change across five modules. Paragraph identities remain stable because their argumentative functions remain the same. The abstract is 197 words, previously 199; the conclusion is 608, previously 777. The complete changes are recorded in [REVISED_PARAGRAPHS.json](REVISED_PARAGRAPHS.json), and full prior notes are preserved in `before_repository/manuscript_staging/sections/`.
+
+| Location | Clarification | Retained evidence and limit |
+|---|---|---|
+| F00-P007 | States a trace of formation, reconstruction and analytical uses, with maintained, revisable statistical capability as the result. | Synthesizes the same body. No explanation of why the infrastructure survived or why a particular revision occurred is newly claimed. |
+| S01-P019 | Specifies official statistical authority and the history of documented operations and uses. | Board 2017 and Raddock–Forest 1976 citation strings unchanged. |
+| S01-P021 | Separates ownership history from the institutional relationship established by Fed incorporation; gives selectivity the consequence of regular analytical availability. | Same McGraw–Hill/Fed evidence in §3.2. No coordinated textbook–survey strategy, acquisition-caused uptake or single prescribed use. |
+| S01-P023 | Grounds routines and sedimentation in reporting, calculation, accumulated responsibilities and revision. | Crisis supplies the stakes and questions; causes of particular revisions remain separate. |
+| S032-P009 | Gives corporate expansion a positive role: locating control over information businesses alongside the demonstrated division of corporate/public work. | Munroe compilation, survey accounts and Fed construction remain distinct. All existing substantive qualifications retained; see below. |
+| S032-P010 | Explains the strategic dimension as information available for reasoning about possible action, including investment and expansion limits. | Klein's practical/basic distinction and the official publication routine remain the basis. No recovered selection motive, suppression or demonstrated exclusion of an economic strategy. |
+| S04-P026 | Connects disputed adequacy criteria to unequal institutional support and publicly maintained representations. | Named comments, general discussion locator and separation of debate from revision causation retained. |
+| S04-P029 | Makes continuity through revision the positive finding, with the subsequent uses providing the analytical consequence. | Seven-percentage-point revision, chronology, retained inputs, distinct materials construction and limits on displacement/causation retained. |
+| S04-P033 | Closes Section 4 on different analytical uses of maintained official information. | McElhattan's conditional warning and Weisskopf's transformation retain their distinct meanings; detailed vintage and adoption limits remain in P031/P032. |
+| S06-P006–P011 | Synthesizes the division of work, selective availability and contested interpretation; shortens the section-by-section recap and repeated evidentiary disclaimers. | Same formation, critical-inquiry, investment, profitability and revision findings. No new theory or case. Normal-utilization implications remain bounded. |
+
+## Explanatory claims and strategic selectivity
+
+The article now promises to trace the formation of an official statistical capability and its reconstruction and uses during crisis. It shows how corporate observations entered public calculations and how revised estimates remained available to analysts. The phrasing does not turn the existence of accumulated routines into an independently demonstrated explanation of survival or of the Board's revision decisions.
+
+Strategic selectivity receives a specified institutional consequence. A maintained, revised official estimate becomes a recurring resource for reasoning about expansion and investment, while proposals and individual research constructions occupy different positions. Official availability supports divergent arguments. It neither proves one intention behind selection nor establishes a policy effect. This develops the author's institutional interpretation; it is not a statistical contest among indicators or a new claim attributed to Jessop. Jessop remains an organizing orientation, without an invented citation or locator.
+
+McGraw–Hill's expansion remains part of the argument. Ownership centralization locates control over information businesses; the survey and Fed accounts demonstrate the distinct work through which corporate observations acquired official statistical standing. The revised prose does not use the acquisition table to infer an integrated survey network or acquisition-induced Fed dependence.
+
+## Section 3.2 substance preservation
+
+Only **P009 and P010** change. P001–P005, P007 and P011 remain verbatim from the pre-W6 note. The six paragraphs already preserved verbatim from the accepted snapshot remain unchanged, as does the entire acquisitions exhibit, including anchor, caption, seven rows and qualified source note.
+
+| Commitment | Preservation in W6 |
+|---|---|
+| Observation, concept, calculation and use are distinct | P001 unchanged. |
+| Survey questions, unspecified respondent definitions, classifications/weights and Greenwald's account | P002 unchanged. |
+| Cost-function qualifications, exploratory applications, aggregation/Manne distinction and separate Wharton method | P003 unchanged. |
+| Equipment intensity versus output/capacity; no automatic superiority or political-exclusion inference | P004 unchanged. |
+| Fed construction steps, chronology, materials distinction and limits of official authority | P005 unchanged. |
+| Corporate/public division of work and public responsibility | P009 retains collection/classification by McGraw–Hill and active construction/publication by the Board. |
+| Ownership centralization distinct from market concentration and survey integration | Explicitly retained in P009; table unchanged. |
+| Acquisition effects, timing and alternative sources | P009 retains unestablished survey-coverage and Board-reliance effects, later purchases versus earlier survey creation, alternative-source availability, and no acquisition-caused adoption. |
+| No indispensable corporate input or passive state | P009 retains no-indispensability qualification and explicitly states active public transformation. |
+| Critical inquiry without theory endorsement | P009 retains the critical question while declining to make Baran–Sweezy the theory of corporate expansion. The fuller position and examples in §3.1 remain verbatim. |
+| Shared-data counterexample and behavioral warrant | P007 unchanged. |
+| Practical/basic estimation distinction and official routine | P010 retains Klein pp.33–34 and differentiates research construction from recurring public responsibility. |
+| Selection motive and political-exclusion limits | P010 retains the unrecovered motive and no inference from non-adoption to suppression, adding clarity about the unestablished exclusion of a strategy. |
+| Contested adequacy and limits on conversion/discipline claims | P011 unchanged. |
+
+The original accepted Markdown snapshot, TeX payload and baseline manifest remain untouched. The current revision record retains the complete W2 record and adds the W6 identity, current-region hash, author authorization and revised-paragraph list. The assembler recognizes W6 as a review-pending revision while continuing to check the original accepted artifacts and the current region. These checks establish identity; the table above records the substantive review. Neither amounts to new author acceptance.
+
+## Conclusion and retained qualifications
+
+The conclusion now prioritizes the historical answer: recurring public work gave corporate observations official standing, and revised estimates remained available to analysts who drew conflicting conclusions about accumulation. Hansen and Samuelson retain their distinct contributions. Baran–Sweezy's replacement-demand inquiry remains central, while Perry and Weisskopf retain different explanatory tasks. The November 1976 revision's use in Weisskopf remains a concrete connection between infrastructure and analysis.
+
+The condensation removes repeated discussion of McElhattan's unidentified vintage, the absence of an adopted policy rule, completed survey displacement and the equality of rounded benchmarks from the conclusion. Those limitations remain explicitly in §4.4–§4.5. P009 of the conclusion retains the unresolved origins of Weisskopf's adverse relative-price movements. The final paragraph retains construction/vintage discipline and leaves theoretical determination of normal utilization open. This is a change in placement and emphasis, not relaxation of evidentiary standards.
+
+## Sources, voice and handoff
+
+W5's 19 source identities, editions, locators, reference list and 57 recorded citation occurrences remain unchanged. This pass rereads the existing argument and source-limit records; it does not freshly verify original sources. No bibliography admission, new literature claim or new causal evidence is implied.
+
+Prose checks target repeated disclaimers and generic interpretive framing within the changed passages. Existing technical terms and the article's academic register take precedence over a wholesale stylistic transformation. Unchanged passages are outside this bounded pass. No artificial fragments, invented specifics or detector claims are added to the article.
+
+The remaining author decisions and submission checks are unchanged: author review of the draft; original-copy collation for Figure 1's inherited attribution; review of the assistance disclosure; and an optional explicit conceptual attribution if the author chooses it. McElhattan's exact vintage remains a bounded research limit. LaTeX and the live bibliography remain on hold.
+
+Validation, final counts and the complete file/Git preservation result are recorded in [the completion note](02_COMPLETION_AND_HANDOFF.md).

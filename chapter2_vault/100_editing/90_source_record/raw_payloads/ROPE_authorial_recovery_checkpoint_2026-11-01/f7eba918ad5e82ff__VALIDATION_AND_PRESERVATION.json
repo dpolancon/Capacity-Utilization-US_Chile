@@ -1,0 +1,61 @@
+{
+  "repository": {
+    "files_before": 528,
+    "files_after": 528,
+    "unchanged": true,
+    "differences": []
+  },
+  "git": {
+    "files_before": 574,
+    "files_after": 574,
+    "unchanged": true,
+    "differences": []
+  },
+  "prior_external_files": {
+    "files_before": 77,
+    "files_after": 77,
+    "unchanged": true,
+    "differences": []
+  },
+  "connected_review": {
+    "paragraphs": 37,
+    "cumulative_changed_paragraphs": [
+      "AR-031-04",
+      "AR-044-01",
+      "AR-044-02",
+      "AR-044-03",
+      "AR-05-04"
+    ],
+    "unselected_paragraphs_unchanged": 32,
+    "new_changes_relative_to_immediate_inputs": [
+      "AR-031-04",
+      "AR-05-04",
+      "AR-044-01",
+      "AR-044-02"
+    ],
+    "section3_2_paragraphs_identical": 9,
+    "nonparagraph_content_including_acquisitions_exhibit_identical_except_status_banner": true,
+    "AR_044_03_identical_to_first_pilot": true,
+    "exact_citation_strings_preserved": 7
+  },
+  "diagnostic": {
+    "total_flags": 0,
+    "flag_counts": {},
+    "protected_terms_identified": 3
+  },
+  "scope": "External editing complete; no primary-source reverification, compression pass or active integration.",
+  "output_hashes": {
+    "00_BEFORE_CONNECTED_REVIEW.md": "09d6cc47fa8f32bc5857f29b8f0a26eb80c85f8312f401794d8c6a728658a9fc",
+    "00_BEFORE_PILOT_LOG.json": "ed30e5fb3aa986de34912a9d46144f74210b1d16a79b8924ece7e4e7a85b3569",
+    "01_BEFORE_AND_AFTER.md": "fda2bdbd9af41566c48074b7c4d339f1e818154def85914260a1b7f2c1be99b3",
+    "02_SECTION4_4_CONNECTED_REVIEW.md": "364309d44cb09850f9bc956bebefb83eb1af38081c899ff51d108d9a4e55fea4",
+    "03_CONNECTED_SECTIONS3_5_REVIEW.md": "1ce95223fb5e45985fd83ee9474370443952f7ec20e4a60a916629aa2256fa0b",
+    "04_REVIEW_AND_HANDOFF.md": "07be090098f6f44a75c7001f1a7e12246fb7e332d8b07684d61af82bae5c809b",
+    "BASELINE.json": "413fdbab06ec4155607cefb991fa33898e34122fb99220d875883a71aa28b333",
+    "PROSE_SCAN.json": "537448012d90aa015c9f66cfa5e2e9ae5496461ff0fbbe220cc9f29b39cb5ff2",
+    "PROSE_SCAN_INPUT.md": "997dfb3a2cf5c9682fa34cba38dfb8e8c94b31ce6277ef97821c343de4582a77",
+    "REFERENCING_DECISION_LOG.json": "e96708933df2fb7bbe73d2ab67585e430b516c99427a43f6f771523c788184b4",
+    "REFERENCING_DECISION_LOG.md": "d20ca5c8a21f1aa14ea6c349ecf918827bb8331fa9f8507e8e4c2773de10f11e",
+    "W5_CITATION_LEDGER_REFERENCE.json": "3f276500e5c9470d59518afeba9bc0268f10f1402548435359634bd292b9b480"
+  }
+}

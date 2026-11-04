@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "counts": {
+    "S032-P009": {
+      "fuller": 244,
+      "previous": 202,
+      "revised": 214
+    },
+    "S032-P010": {
+      "fuller": 228,
+      "previous": 190,
+      "revised": 190
+    },
+    "S06-P010": {
+      "fuller": 187,
+      "previous": 160,
+      "revised": 166
+    }
+  },
+  "totals": {
+    "fuller": 659,
+    "previous": 552,
+    "revised": 570
+  },
+  "fuller_authorial_copies": "exact",
+  "first_compression_and_authorial_artifacts_and_snapshots": "unchanged",
+  "existing_external_files_verified": 68,
+  "new_source_or_evidence_claims": "none",
+  "active_manuscript_installation": "none"
+}

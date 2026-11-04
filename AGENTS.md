@@ -26,8 +26,11 @@ Read this file before any task. These rules are binding across all sessions.
 
 ## Repo identity
 
-Chapter 2 dissertation pipeline: "Demand-Led Profitability and Structural Crisis of Capitalism
-in Chile and the United States during the Fordist Era."
+Chapter 2 dissertation pipeline: "The Internally Divided Firm and Market Anarchy: Distribution
+and Productive Capacity."
+
+*(Historical working title: "Demand-Led Profitability and Structural Crisis of Capitalism in Chile 
+and the United States during the Fordist Era" — retained for git and archive continuity).*
 
 Authority files:
 - `chapter2_vault/06_paper_facing/00N_Chapter2_PaperFacing_MAP.md` — **locked 6-section paper-facing map. Sole authority on chapter structure.**

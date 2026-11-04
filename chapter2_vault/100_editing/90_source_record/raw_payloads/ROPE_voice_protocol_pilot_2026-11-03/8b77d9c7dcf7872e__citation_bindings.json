@@ -1,0 +1,607 @@
+{
+  "source_keys": [
+    "backhouse2015a",
+    "backhouse2015b",
+    "baransweezy1968",
+    "board2017",
+    "ecksteinfromm1968",
+    "foss1963",
+    "hansen1965reprint",
+    "klein1958",
+    "klein1973",
+    "mcelhattan1978",
+    "munroe2007",
+    "nerozzi2007",
+    "nikiforos2016",
+    "nourse1934",
+    "pearcehoover1995",
+    "raddockforest1976",
+    "trezzinipignalosa2026",
+    "vidal2015",
+    "weisskopf1979"
+  ],
+  "changes": [
+    {
+      "paragraph_id": "S01-P019",
+      "before": "(Board of Governors 2017; Raddock and Forest 1976, pp.892, 894–897)",
+      "after": "\\citetext{\\citetalias{board2017}; \\citealp[pp.892, 894–897]{raddockforest1976}}",
+      "keys": [
+        "board2017",
+        "raddockforest1976"
+      ],
+      "reason": "Separate citation chunks: only Raddock–Forest receives these pages. Preserve the short Board display through an alias."
+    },
+    {
+      "paragraph_id": "S01-P020",
+      "before": "(Backhouse 2015b, accepted manuscript, pp.14–17)",
+      "after": "\\citep[accepted manuscript, pp.14–17]{backhouse2015b}",
+      "keys": [
+        "backhouse2015b"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "S01-P022",
+      "before": "(1968, pp.95–99, 246–247)",
+      "after": "\\citeyearpar[pp.95–99, 246–247]{baransweezy1968}",
+      "keys": [
+        "baransweezy1968"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "S01-P024",
+      "before": "(Trezzini and Pignalosa 2026; Nikiforos 2016)",
+      "after": "\\citep{trezzinipignalosa2026,nikiforos2016}",
+      "keys": [
+        "trezzinipignalosa2026",
+        "nikiforos2016"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "S02-P007",
+      "before": "(1934)",
+      "after": "\\citeyearpar{nourse1934}",
+      "keys": [
+        "nourse1934"
+      ],
+      "reason": "Book date becomes a linked year; not evidence of a new 1934 claim."
+    },
+    {
+      "paragraph_id": "S02-P007",
+      "before": "Klein (1958, p.3)",
+      "after": "\\citet[p.3]{klein1958}",
+      "keys": [
+        "klein1958"
+      ],
+      "reason": "Narrative author and date stay together."
+    },
+    {
+      "paragraph_id": "S02-P008",
+      "before": "Nourse et al. (1934, p.229)",
+      "after": "\\citet[p.229]{nourse1934}",
+      "keys": [
+        "nourse1934"
+      ],
+      "reason": "Figure source retained; original-page collation remains pending."
+    },
+    {
+      "paragraph_id": "S03P-P008",
+      "before": "(Hansen, in U.S. Senate 1965, pp.2081–2082)",
+      "after": "\\citetext{Hansen, in U.S. Senate \\citeyear{hansen1965reprint}, pp.2081–2082}",
+      "keys": [
+        "hansen1965reprint"
+      ],
+      "reason": "Preserve Hansen ownership, Senate reprint container and exact printed pages; no transfer to an original pamphlet edition."
+    },
+    {
+      "paragraph_id": "S03P-P009",
+      "before": "(Hansen, in U.S. Senate 1965, pp.2082–2085)",
+      "after": "\\citetext{Hansen, in U.S. Senate \\citeyear{hansen1965reprint}, pp.2082–2085}",
+      "keys": [
+        "hansen1965reprint"
+      ],
+      "reason": "Preserve Hansen ownership, Senate reprint container and exact printed pages; no transfer to an original pamphlet edition."
+    },
+    {
+      "paragraph_id": "S03P-P010",
+      "before": "(Hansen, in U.S. Senate 1965, pp.2085–2087)",
+      "after": "\\citetext{Hansen, in U.S. Senate \\citeyear{hansen1965reprint}, pp.2085–2087}",
+      "keys": [
+        "hansen1965reprint"
+      ],
+      "reason": "Preserve Hansen ownership, Senate reprint container and exact printed pages; no transfer to an original pamphlet edition."
+    },
+    {
+      "paragraph_id": "S03P-P011",
+      "before": "(Nerozzi 2007, pp.5–6)",
+      "after": "\\citep[pp.5–6]{nerozzi2007}",
+      "keys": [
+        "nerozzi2007"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "S03P-P012",
+      "before": "(Backhouse 2015b, accepted manuscript, pp.14–15)",
+      "after": "\\citep[accepted manuscript, pp.14–15]{backhouse2015b}",
+      "keys": [
+        "backhouse2015b"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "S03P-P013",
+      "before": "(Backhouse 2015a, accepted manuscript, pp.3, 21, 36–37)",
+      "after": "\\citep[accepted manuscript, pp.3, 21, 36–37]{backhouse2015a}",
+      "keys": [
+        "backhouse2015a"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "S03P-P014",
+      "before": "(Pearce and Hoover 1995, pp.184–185, 193, 210)",
+      "after": "\\citep[pp.184–185, 193, 210]{pearcehoover1995}",
+      "keys": [
+        "pearcehoover1995"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "S03P-P016",
+      "before": "(Backhouse 2015b, accepted manuscript, pp.15–17)",
+      "after": "\\citep[accepted manuscript, pp.15–17]{backhouse2015b}",
+      "keys": [
+        "backhouse2015b"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "S03P-P017",
+      "before": "(p.5)",
+      "after": "\\hyperlink{cite.klein1958}{(p.5)}",
+      "keys": [
+        "klein1958"
+      ],
+      "reason": "Page-only display retained with explicit bibliography destination; source/date already identified in this sentence."
+    },
+    {
+      "paragraph_id": "AR-031-01",
+      "before": "(Hansen, in U.S. Senate 1965, pp.2082–2085)",
+      "after": "\\citetext{Hansen, in U.S. Senate \\citeyear{hansen1965reprint}, pp.2082–2085}",
+      "keys": [
+        "hansen1965reprint"
+      ],
+      "reason": "Preserve Hansen ownership, Senate reprint container and exact printed pages; no transfer to an original pamphlet edition."
+    },
+    {
+      "paragraph_id": "AR-031-02",
+      "before": "(Baran and Sweezy 1968, pp.246–247 n.25 and Table 14)",
+      "after": "\\citep[pp.246–247 n.25 and Table 14]{baransweezy1968}",
+      "keys": [
+        "baransweezy1968"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-031-03",
+      "before": "(1968, pp.246–247 n.25)",
+      "after": "\\citeyearpar[pp.246–247 n.25]{baransweezy1968}",
+      "keys": [
+        "baransweezy1968"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-031-04",
+      "before": "(1968, pp.95–97, especially pp.96–97 n.19)",
+      "after": "\\citeyearpar[pp.95–97, especially pp.96–97 n.19]{baransweezy1968}",
+      "keys": [
+        "baransweezy1968"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-031-05",
+      "before": "(1968, pp.97–99)",
+      "after": "\\citeyearpar[pp.97–99]{baransweezy1968}",
+      "keys": [
+        "baransweezy1968"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-031-06",
+      "before": "(1958, p.34)",
+      "after": "\\citeyearpar[p.34]{klein1958}",
+      "keys": [
+        "klein1958"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-032-01",
+      "before": "(1958, pp.3–6)",
+      "after": "\\citeyearpar[pp.3–6]{klein1958}",
+      "keys": [
+        "klein1958"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-032-02",
+      "before": "(1958, p.5)",
+      "after": "\\citeyearpar[p.5]{klein1958}",
+      "keys": [
+        "klein1958"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-032-02",
+      "before": "(in Klein 1973, pp.759–760)",
+      "after": "\\citetext{in \\citealp[pp.759–760]{klein1973}}",
+      "keys": [
+        "klein1973"
+      ],
+      "reason": "The speaker remains in the unchanged prose; Klein is the container, not the owner of the comment."
+    },
+    {
+      "paragraph_id": "AR-032-03",
+      "before": "(Munroe 2007)",
+      "after": "\\citep{munroe2007}",
+      "keys": [
+        "munroe2007"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-032-03",
+      "before": "Munroe (2007)",
+      "after": "\\citet{munroe2007}",
+      "keys": [
+        "munroe2007"
+      ],
+      "reason": "Table source remains compilation evidence only."
+    },
+    {
+      "paragraph_id": "AR-032-04",
+      "before": "(Board of Governors of the Federal Reserve System 2017)",
+      "after": "\\citep{board2017}",
+      "keys": [
+        "board2017"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-032-05",
+      "before": "(1958, pp.8–15)",
+      "after": "\\citeyearpar[pp.8–15]{klein1958}",
+      "keys": [
+        "klein1958"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-032-05",
+      "before": "(pp.15–22)",
+      "after": "\\hyperlink{cite.klein1958}{(pp.15–22)}",
+      "keys": [
+        "klein1958"
+      ],
+      "reason": "Page-only follow-up retained; destination explicitly identifies Klein 1958."
+    },
+    {
+      "paragraph_id": "AR-032-05",
+      "before": "(pp.22–25, especially p.23)",
+      "after": "\\hyperlink{cite.klein1958}{(pp.22–25, especially p.23)}",
+      "keys": [
+        "klein1958"
+      ],
+      "reason": "Page-only follow-up retained; destination explicitly identifies Klein 1958."
+    },
+    {
+      "paragraph_id": "AR-032-05",
+      "before": "(Klein 1973, pp.744–745)",
+      "after": "\\citep[pp.744–745]{klein1973}",
+      "keys": [
+        "klein1973"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-032-06",
+      "before": "(1963, p.10)",
+      "after": "\\citeyearpar[p.10]{foss1963}",
+      "keys": [
+        "foss1963"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-032-07",
+      "before": "(1958, pp.26–29)",
+      "after": "\\citeyearpar[pp.26–29]{klein1958}",
+      "keys": [
+        "klein1958"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-032-07",
+      "before": "(p.34)",
+      "after": "\\hyperlink{cite.klein1958}{(p.34)}",
+      "keys": [
+        "klein1958"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-032-08",
+      "before": "(1958, pp.33–34)",
+      "after": "\\citeyearpar[pp.33–34]{klein1958}",
+      "keys": [
+        "klein1958"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-032-09",
+      "before": "(Klein 1973, pp.743–749, 757–763)",
+      "after": "\\citep[pp.743–749, 757–763]{klein1973}",
+      "keys": [
+        "klein1973"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-041-01",
+      "before": "(Vidal 2015, pp.284–285, 299–301)",
+      "after": "\\citep[pp.284–285, 299–301]{vidal2015}",
+      "keys": [
+        "vidal2015"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-041-02",
+      "before": "(1979, pp.357, 360–361, 368, 372–373)",
+      "after": "\\citeyearpar[pp.357, 360–361, 368, 372–373]{weisskopf1979}",
+      "keys": [
+        "weisskopf1979"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-041-03",
+      "before": "(1979, pp.354–357)",
+      "after": "\\citeyearpar[pp.354–357]{weisskopf1979}",
+      "keys": [
+        "weisskopf1979"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-041-03",
+      "before": "(p.373)",
+      "after": "\\hyperlink{cite.weisskopf1979}{(p.373)}",
+      "keys": [
+        "weisskopf1979"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-042-01",
+      "before": "(in Klein 1973, pp.759–760)",
+      "after": "\\citetext{in \\citealp[pp.759–760]{klein1973}}",
+      "keys": [
+        "klein1973"
+      ],
+      "reason": "The speaker remains in the unchanged prose; Klein is the container, not the owner of the comment."
+    },
+    {
+      "paragraph_id": "AR-042-02",
+      "before": "(in Klein 1973, pp.760–761)",
+      "after": "\\citetext{in \\citealp[pp.760–761]{klein1973}}",
+      "keys": [
+        "klein1973"
+      ],
+      "reason": "The speaker remains in the unchanged prose; Klein is the container, not the owner of the comment."
+    },
+    {
+      "paragraph_id": "AR-043-01",
+      "before": "(in Klein 1973, pp.757–759)",
+      "after": "\\citetext{in \\citealp[pp.757–759]{klein1973}}",
+      "keys": [
+        "klein1973"
+      ],
+      "reason": "The speaker remains in the unchanged prose; Klein is the container, not the owner of the comment."
+    },
+    {
+      "paragraph_id": "AR-043-01",
+      "before": "(1973, pp.744–749)",
+      "after": "\\citeyearpar[pp.744–749]{klein1973}",
+      "keys": [
+        "klein1973"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-043-02",
+      "before": "(in Klein 1973, pp.761–762)",
+      "after": "\\citetext{in \\citealp[pp.761–762]{klein1973}}",
+      "keys": [
+        "klein1973"
+      ],
+      "reason": "The speaker remains in the unchanged prose; Klein is the container, not the owner of the comment."
+    },
+    {
+      "paragraph_id": "AR-043-04",
+      "before": "(general discussion, in Klein 1973, pp.762–763)",
+      "after": "\\citetext{general discussion, in \\citealp[pp.762–763]{klein1973}}",
+      "keys": [
+        "klein1973"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-044-01",
+      "before": "(Board of Governors 2017)",
+      "after": "\\citepalias{board2017}",
+      "keys": [
+        "board2017"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-044-01",
+      "before": "(1976, pp.894–895)",
+      "after": "\\citeyearpar[pp.894–895]{raddockforest1976}",
+      "keys": [
+        "raddockforest1976"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-044-02",
+      "before": "(1976, pp.894–896)",
+      "after": "\\citeyearpar[pp.894–896]{raddockforest1976}",
+      "keys": [
+        "raddockforest1976"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-044-03",
+      "before": "(Raddock and Forest 1976, pp.892, 897)",
+      "after": "\\citep[pp.892, 897]{raddockforest1976}",
+      "keys": [
+        "raddockforest1976"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-045-01",
+      "before": "(1968, pp.1164–1172, 1181)",
+      "after": "\\citeyearpar[pp.1164–1172, 1181]{ecksteinfromm1968}",
+      "keys": [
+        "ecksteinfromm1968"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-045-02",
+      "before": "(1978, pp.22–25, 28)",
+      "after": "\\citeyearpar[pp.22–25, 28]{mcelhattan1978}",
+      "keys": [
+        "mcelhattan1978"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-045-02",
+      "before": "(p.27)",
+      "after": "\\hyperlink{cite.mcelhattan1978}{(p.27)}",
+      "keys": [
+        "mcelhattan1978"
+      ],
+      "reason": "Page-only follow-up explicitly linked to McElhattan, not the nearby Eckstein–Fromm reference."
+    },
+    {
+      "paragraph_id": "AR-045-02",
+      "before": "(pp.29–30 n.18)",
+      "after": "\\hyperlink{cite.mcelhattan1978}{(pp.29–30 n.18)}",
+      "keys": [
+        "mcelhattan1978"
+      ],
+      "reason": "Page-only follow-up explicitly linked to McElhattan, not the nearby Eckstein–Fromm reference."
+    },
+    {
+      "paragraph_id": "AR-045-03",
+      "before": "(1979, pp.376–377)",
+      "after": "\\citeyearpar[pp.376–377]{weisskopf1979}",
+      "keys": [
+        "weisskopf1979"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-05-03",
+      "before": "(1968, pp.95–99, 246–247)",
+      "after": "\\citeyearpar[pp.95–99, 246–247]{baransweezy1968}",
+      "keys": [
+        "baransweezy1968"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-05-04",
+      "before": "Weisskopf (1979, pp.376–377)",
+      "after": "\\citet[pp.376–377]{weisskopf1979}",
+      "keys": [
+        "weisskopf1979"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    },
+    {
+      "paragraph_id": "AR-05-04",
+      "before": "McElhattan (1978, pp.22–25, 27)",
+      "after": "\\citet[pp.22–25, 27]{mcelhattan1978}",
+      "keys": [
+        "mcelhattan1978"
+      ],
+      "reason": "Citation syntax only; same source and locator."
+    }
+  ],
+  "scope_hashes": {
+    "S03P-P008": "fbda2437625a4632c8b20188b6c2ed5228b54eea49b5ed7fe23ae2dc347217e0",
+    "AR-031-04": "dc0f986aceeff7dda1ff4aae224a398097ec7c89fa1e4d31525629a26bb6b64a",
+    "AR-042-01": "37fce6cb5a4a3104d346e75b2c8e1c35bbf6bee8affbc5798175a1a6d71fdbb7",
+    "AR-031-02": "20efe40f9d033ca4b90d9052e599c3fffbcc9491d6a63dc323b4d2148434955c",
+    "S03P-P011": "af9b142fd07002331641b69b49413e0837ef326a2a16aa7e50d909ce1d1da6be",
+    "S01-P022": "8e80638165e872112b032c8ce24d5f34b041d92fe629ed7f7d9a0e55ccd59bff",
+    "AR-05-04": "051ea23b9264a0156b61495d5dbc0ba4380beb3e4e0f6d648307d0a0ce148852",
+    "AR-032-04": "a53613cd734da529f3de8af79d8a84914b4c0ed5083f2a5869035dd039d60b0a",
+    "AR-031-01": "89e157997e67a1c9ae9319d31f6bf674ca13c6c0ef8aecd700196f23144a1f1c",
+    "S03P-P016": "ce41c3a89c02b727178778789253ba97dea8dfd049a235cb658ee62d7a2d37e2",
+    "S03P-P017": "ccf63578978e61a2df9497ce3fb89547965c1423f2a72a1001effbd6f3df4dc2",
+    "AR-032-03": "efa042e35c58776c1554c684eb581c2cdfd486f1e67f66dae458c45edfcb788f",
+    "AR-044-01": "e57fc40ed3044713cd868ff81d2439f17948112424e01eb7838956b28efbbd2f",
+    "AR-031-03": "f96c811893160f0b863cc694fae87ae787f35f84661cb4a9871a3415de7fbe4b",
+    "AR-043-04": "26430ac058ea82c861851782df7e331533b0be00b6486369a6c00b781d3e7fad",
+    "AR-032-02": "b3b062da6fce686d8445781ecf935c5367047dc69c8382d73e4ed4be60888b1f",
+    "AR-044-02": "6e7899901c5ad232f69d6cf9dc50d182eeab229674016e2bd18a76b24ed3bcda",
+    "AR-041-02": "2e99a958a1bc6e0652349e95f93b6daddcad19b11a760eba2aa6faf09edbedf8",
+    "AR-043-02": "2f708990ca10c5ac035eb24b36a376aa7c14066e1ab43b7a46edcbfedde76a40",
+    "S03P-P010": "12f86862196d7467f33d9d850a5fb0a99572f6bff8878e85594ee6a2fbeb48cf",
+    "AR-045-03": "ecefdfdacc3892f7cf8eeb49d8bbb08972f62515d0534c4affa87a79e3e7badc",
+    "AR-032-07": "9399cbccb30dd7bdc97ab23ec37e822391f1c900c9140c8a371de8e24e52f363",
+    "S03P-P014": "d4341d7b47cfe195cdb26b61f58c01c26f716df6cc537e648860028a17e05434",
+    "AR-042-02": "d7d591211e4c6ead1a569c886214a10f9f41faf559f8b02c19f486fd06856f5f",
+    "AR-032-01": "fabce1717afe7833c0cb425d26772ba547f4095d53cb67b907edcd1b6c4dac88",
+    "AR-045-02": "94548a802c3e750c328e782a6c9dbff10952c4dd93f62966bae181196c58709d",
+    "AR-032-09": "8b1359b1ef44befffc8ba9345eaf1d382507477e09d0c59618e11a064224f75c",
+    "S02-P008": "c56ebbb9b7d40889c3662d13103660fc5d339f06f74957087a8efd0f63eb647c",
+    "S01-P024": "cdcb7cc6df0f60f13260f09d261640f486f59a74cbe99406e33ba81538b2454c",
+    "AR-032-06": "7b698b2c5f33599892abf961be3148ea623d3a4becbb81ea5042c5060d41c887",
+    "S01-P019": "d874b1c758a07e3a96b3042ec2e80b711409416916ba81979035df6688382c48",
+    "S03P-P013": "808465bbac2193594c06b2e573cab699b2188ee4e4a3e14a87d1c465368ed144",
+    "S01-P020": "78d1be5992ee52a378ce5d4ef8d816f2f2efb075ec415f8f5b3a0d8994b57346",
+    "S03P-P009": "75f94152ddfcb31b8a4f92ecf6e6df1b418fd88573e864cd1558d2ddfc4369eb",
+    "AR-031-05": "e4fda3ed16eed81938c0672ebfa3bd03dd18bddedac8aefdc5ddb80389709113",
+    "AR-041-01": "7d484968d14f9085658c9d45bf732fab4f5e6e3348c8100b40effad63289717a",
+    "AR-043-01": "74cf0edbab8dc447c002621c2bc61194ea7a5c908d7adedc9e04f7fcf592c952",
+    "S02-P007": "ec082e59382d9ee5769c917677d6efdd4d3c8d6e99d07709bee74c4934a91e41",
+    "AR-045-01": "8ab5c8dbac0b20d8bd6a1f999742d8fbf592cbce72d00e2872a616154d22ea39",
+    "AR-044-03": "b402af0052453a2383dfcb00c6b9364d74a5ab2e50324818b89a55f42eab89a5",
+    "AR-05-03": "f2e800312955ed5ce404030a75ed4cee977f2370de9ac5cd0c68dec934d74120",
+    "AR-041-03": "d5dc087d1bdd1d08ca82f4556d6974a439064d38066cd6df620fa5c23c2cdec4",
+    "AR-032-08": "1c127b35bfaed6d1622674caf833dffb6350cde09a673092d94cbc27d6a63047",
+    "AR-031-06": "e2224f698008d3ca5cb1a82ca8ba39c957838d3036c17efa8880b7ec6b00c552",
+    "AR-032-05": "705b4c23e7ef4be4a50c79a7d73ae9d31208d6b24614b37c7b35f10bc2593346",
+    "S03P-P012": "54653c0a470774788e7b8fa222fd52f5398bc46c4c6be7eb15107c2fb63a3cc3"
+  },
+  "verification": "Inherited 59 reviewed citation locations; edits require binding freshness reconciliation. Original mapping remains in the historical natbib build record."
+}

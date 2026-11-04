@@ -1,0 +1,113 @@
+% Reconciled 19 identities from the immutable 2.0 reference list.
+% Locators in the text govern accessed editions; not imported from the legacy .bib.
+@article{backhouse2015a,
+ author={Backhouse, Roger E.}, year={2015},
+ title={Revisiting {Samuelson's Foundations of Economic Analysis}},
+ journal={Journal of Economic Literature}, volume={53}, number={2}, pages={326--350},
+ url={https://doi.org/10.1257/jel.53.2.326},
+ note={Cited locators refer to the accepted manuscript, version 3, rather than journal pagination. Accepted manuscript: \url{https://pure-oai.bham.ac.uk/ws/files/20456636/Backhouse_Foundations_version_3_.pdf}}
+}
+@article{backhouse2015b,
+ author={Backhouse, Roger E.}, year={2015},
+ title={{Samuelson, Keynes} and the Search for a General Theory of Economics},
+ journal={Italian Economic Journal}, volume={1}, number={1}, pages={139--153},
+ url={https://doi.org/10.1007/s40797-015-0009-4},
+ note={Cited locators refer to the accepted manuscript, version 2. Accepted manuscript: \url{https://pure-oai.bham.ac.uk/ws/files/22175659/Backhouse_Keynes_Samuelson_and_generality_version_2_.pdf}}
+}
+@book{baransweezy1968,
+ author={Baran, Paul A. and Sweezy, Paul M.}, year={1968},
+ title={Monopoly Capital: An Essay on the American Economic and Social Order},
+ edition={First Modern Reader Paperback}, publisher={Monthly Review Press}, address={New York and London},
+ note={Originally published 1966. English edition; cited page locators do not refer to the Spanish 1988 edition}
+}
+@misc{board2017,
+ author={{Board of Governors of the Federal Reserve System}}, year={2017},
+ title={History of the Capacity and Capacity Utilization Index},
+ howpublished={Industrial Production and Capacity Utilization (G.17)},
+ url={https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm},
+ note={Last updated June 30, 2017. Accessed November 1, 2026. Unpaginated}
+}
+@article{ecksteinfromm1968,
+ author={Eckstein, Otto and Fromm, Gary}, year={1968}, title={The Price Equation},
+ journal={American Economic Review}, volume={58}, number={5}, pages={1159--1183},
+ url={https://www.jstor.org/stable/1814023}
+}
+@article{foss1963,
+ author={Foss, Murray F.}, year={1963}, title={The Utilization of Capital Equipment: Postwar Compared with Prewar},
+ journal={Survey of Current Business}, volume={43}, number={6}, pages={8--16},
+ url={https://fraser.stlouisfed.org/files/docs/publications/SCB/pages/1960-1964/6621_1960-1964.pdf}
+}
+@incollection{hansen1965reprint,
+ author={Hansen, Alvin H.}, year={1965}, title={After the War---Full Employment},
+ booktitle={History of Employment and Manpower Policy in the United States, Parts III and IV},
+ series={Selected Readings in Employment and Manpower}, volume={6}, pages={2081--2092},
+ publisher={U.S. Government Printing Office}, address={Washington, DC},
+ note={Reprinted in U.S. Senate, Subcommittee on Employment and Manpower of the Committee on Labor and Public Welfare. Reprint heading identifies a National Resources Planning Board pamphlet, 1943},
+ url={https://files.eric.ed.gov/fulltext/ED020385.pdf}
+}
+@techreport{klein1958,
+ author={Klein, Lawrence R.}, year={1958}, title={The Measurement of Capacity},
+ institution={Cowles Foundation}, type={Discussion Paper}, number={49},
+ note={With the assistance of M. David. January 17},
+ url={../../literature/Klein-TheMeasurementofCapacity-1958.pdf}
+}
+@article{klein1973,
+ author={Klein, Lawrence R.}, year={1973}, title={Capacity Utilization: Concept, Measurement, and Recent Estimates},
+ journal={Brookings Papers on Economic Activity}, volume={1973}, number={3}, pages={743--763},
+ note={Assisted by Virginia Long. Includes comments by Alan Greenspan, Douglas Greenwald, Nathan Edmonson and George Perry, and general discussion; their contributions are distinguished in the text},
+ url={https://www.jstor.org/stable/2534206}
+}
+@article{mcelhattan1978,
+ author={McElhattan, Rose}, year={1978}, title={Estimating a Stable-Inflation Capacity-Utilization Rate},
+ journal={Federal Reserve Bank of San Francisco Economic Review}, pages={20--30},
+ note={Fall}, url={../../literature/McElhattan1978_Stable_Inflation_CU.pdf}
+}
+@misc{munroe2007,
+ author={Munroe, Mary H.}, year={2007}, title={The {McGraw-Hill Companies} Timeline},
+ howpublished={The Academic Publishing Industry: A Story of Merger and Acquisition. Northern Illinois University Libraries},
+ note={Project last updated March 13, 2007. Accessed November 1, 2026. Project attribution: \url{https://ulib.niu.edu/publishers/}},
+ url={https://ulib.niu.edu/publishers/McGraw-Hill.htm}
+}
+@techreport{nerozzi2007,
+ author={Nerozzi, Sebastiano}, year={2007}, title={Building Up a Multilateral Strategy for the {United States}: {Alvin Hansen, Jacob Viner} and the {Council on Foreign Relations} (1939--1945)},
+ type={Working Paper}, number={08/2007}, institution={Dipartimento di Scienze Economiche, Universit\`a degli Studi di Firenze},
+ note={November}, url={https://www.disei.unifi.it/upload/sub/pubblicazioni/repec/pdf/wp08_2007.pdf}
+}
+@article{nikiforos2016,
+ author={Nikiforos, Michalis}, year={2016}, title={On the `Utilisation Controversy': A Theoretical and Empirical Discussion of the {Kaleckian} Model of Growth and Distribution},
+ journal={Cambridge Journal of Economics}, volume={40}, number={2}, pages={437--467},
+ note={First published online January 22, 2015}, url={https://doi.org/10.1093/cje/beu076}
+}
+@book{nourse1934,
+ author={Nourse, Edwin G. and others}, year={1934}, title={America's Capacity to Produce},
+ publisher={The Brookings Institution}, address={Washington, DC},
+ series={The Distribution of Wealth and Income in Relation to Economic Progress}, volume={1},
+ url={https://www.loc.gov/item/39015233/}
+}
+@article{pearcehoover1995,
+ author={Pearce, Kerry A. and Hoover, Kevin D.}, year={1995}, title={After the Revolution: {Paul Samuelson} and the Textbook {Keynesian} Model},
+ journal={History of Political Economy}, volume={27}, number={Supplement}, pages={183--216},
+ url={https://doi.org/10.1215/00182702-27-Supplement-183}
+}
+@article{raddockforest1976,
+ author={Raddock, Richard D. and Forest, Lawrence R.}, year={1976}, title={New Estimates of Capacity Utilization: Manufacturing and Materials},
+ journal={Federal Reserve Bulletin}, volume={62}, pages={892--905},
+ note={November}, url={../../literature/RaddockForest1976_NewEstimates_CU.pdf}
+}
+@article{trezzinipignalosa2026,
+ author={Trezzini, Attilio and Pignalosa, Daria}, year={2026}, title={Determining the Normal Degree of Capacity Utilisation: Insights from the History of Economic Thought},
+ journal={Review of Political Economy}, volume={38}, number={3}, pages={1031--1056},
+ note={First published online April 8, 2024}, url={https://doi.org/10.1080/09538259.2024.2332289}
+}
+@incollection{vidal2015,
+ author={Vidal, Matt}, year={2015}, title={Fordism and the Golden Age of Atlantic Capitalism},
+ booktitle={The SAGE Handbook of the Sociology of Work and Employment},
+ editor={Edgell, Stephen and Gottfried, Heidi and Granter, Edward}, pages={283--305},
+ publisher={SAGE}, address={London},
+ url={https://www.sagepub.com/shop/buy-a-book/the-sage-handbook-of-the-sociology-of-work-and-employment-1-241928}
+}
+@article{weisskopf1979,
+ author={Weisskopf, Thomas E.}, year={1979}, title={{Marxian} Crisis Theory and the Rate of Profit in the Postwar {U.S.} Economy},
+ journal={Cambridge Journal of Economics}, volume={3}, number={4}, pages={341--378},
+ url={https://doi.org/10.1093/oxfordjournals.cje.a035429}
+}

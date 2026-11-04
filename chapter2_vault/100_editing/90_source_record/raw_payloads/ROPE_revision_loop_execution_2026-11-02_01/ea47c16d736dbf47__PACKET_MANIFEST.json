@@ -1,0 +1,133 @@
+{
+  "files": [
+    {
+      "name": "00_BASELINE_WHOLE_PAPER.md",
+      "sha256": "e1cb6de022f68caab94382a0d02b6fade5cbb2ed75baedc022b73fe9aae3371a"
+    },
+    {
+      "name": "00_READ_ME_AND_ASSESSMENT.md",
+      "sha256": "127ee78771424874d6c1dee8424c679193dd1daf707733288ad32d8835d69857"
+    },
+    {
+      "name": "00_SCOPE_AND_PASS_RECORD.md",
+      "sha256": "d92659ef2eeec00bce2184a078e1497409e45b98e8f691b6c5ec90b179235ad0"
+    },
+    {
+      "name": "01_INTEGRATED_WHOLE_PAPER_REVIEW.md",
+      "sha256": "04f01311aa3d5e6611087b0c9633226c328af991ad4c1c70400625f1ae9aa5bd"
+    },
+    {
+      "name": "02_CHANGES_AND_RETENTIONS.md",
+      "sha256": "8022c7f0195b44d7afd93f785e8c0c5e9e86656cfa00ead269f670924fac1f8a"
+    },
+    {
+      "name": "03_AUTHORIAL_ALTERNATIVE.md",
+      "sha256": "e864e0e05388f0aebba81f2b8c9393678339f9ed649f61195920e34663c6e2a5"
+    },
+    {
+      "name": "04_PASS_AND_INTEGRATION_LOG.md",
+      "sha256": "771e298fb9bf89bffbe3a1fa5bd61e4559cd19f303953978a0a0416b98cb25db"
+    },
+    {
+      "name": "ALTERNATIVE_PARAGRAPHS.json",
+      "sha256": "687ec07567285068818eb3d887df0151a36c353e29f1017d9ecafe27d59a20b1"
+    },
+    {
+      "name": "ALTERNATIVE_REFERENCE_OVERLAY.json",
+      "sha256": "49fd6bcde093f0e9905d303d3e5a49f1f6c5d09d8c49958ef4ad6d3fb1b53b6c"
+    },
+    {
+      "name": "ALTERNATIVE_SCOPE_INPUT.json",
+      "sha256": "db6fa2c01039d29781e7573f7cce3c72941d8ed4400dd028d3e1a05d59747d15"
+    },
+    {
+      "name": "ALTERNATIVE_SCOPE_RESULT.json",
+      "sha256": "d45aa449a8d5c34c3a7a53c057c8af02b38d5d2f7fe3c2f4ae238af7028b9a9f"
+    },
+    {
+      "name": "BASELINE.json",
+      "sha256": "04bc4e566442193c2f850912b98f3e83b9dadbea8f49a3e7883554ff27a5a960"
+    },
+    {
+      "name": "BASELINE_REFERENCE_OVERLAY.json",
+      "sha256": "34fb0117baf992dd0e450ffd7c1a3ebfa82a1986d3b3af3fc66f394d7d08d3e3"
+    },
+    {
+      "name": "bootstrap.py",
+      "sha256": "bbe4cccf09634666363a08e3c2b223934dbd3dd15d408d61d4a69aebee15c532"
+    },
+    {
+      "name": "CLAIM_AUDIT.json",
+      "sha256": "44e175a18c047f5d1002019a889b0ad0a1633750f6735b3f1275fa64571e5f98"
+    },
+    {
+      "name": "CUMULATIVE_CANDIDATE.md",
+      "sha256": "04f01311aa3d5e6611087b0c9633226c328af991ad4c1c70400625f1ae9aa5bd"
+    },
+    {
+      "name": "CURRENT_CHECKPOINT.json",
+      "sha256": "9dc53d3f63b86e9bdba247f1b6bde467527a3fa572704c34c4de0a6338c5a09b"
+    },
+    {
+      "name": "execute_passes.py",
+      "sha256": "9726ea1bebbcf4ee6f4d03fd4552d81fb46b6db543b8ad45b6cda881c01fec9d"
+    },
+    {
+      "name": "finalize_packet.py",
+      "sha256": "5e0b4c8f4fb2872f5a78f1e0baa286e4ff48dac7c45212311547e08d9c29e4b8"
+    },
+    {
+      "name": "integrate_and_audit.py",
+      "sha256": "29dea254e074bc84a15822a60c739e1c6e46be43bf7ef16da71599abce9c5f5c"
+    },
+    {
+      "name": "INTEGRATED_SCOPE_INPUT.json",
+      "sha256": "d08f8bdaac3ecc9775d32187da04980b8dd71a9318de3a7ea39437369dfa1086"
+    },
+    {
+      "name": "INTEGRATED_SCOPE_RESULT.json",
+      "sha256": "e502f093e5e0fa0bbcb92d7908d249b3456e1a9aa08bafa1f214cf9a676114da"
+    },
+    {
+      "name": "PASS_1_ALTERNATIVE_BEFORE_REPAIR.json",
+      "sha256": "8e84b2d5ae1550649bbb8c318c92e0f396aeb0f44d4dca5acf8d6a05dc631b33"
+    },
+    {
+      "name": "PASS_1_RECORD.json",
+      "sha256": "da8c4ea44d086e45afd03d776ba051ede9239eabf5609a8396a3e3257633eea9"
+    },
+    {
+      "name": "PASS_2_RECORD.json",
+      "sha256": "e6538c31c8b1d1b9f24027f72ebe846c48cd621dc058b33fa00d604ac2236381"
+    },
+    {
+      "name": "PASS_3_RECORD.json",
+      "sha256": "ccc282f908a97e0ec69decca20b0e2cf7baa45ac5e1cd6e8e319729ec06d4e9e"
+    },
+    {
+      "name": "PASS_4_RECORD.json",
+      "sha256": "59991805440c9423f9dea8129179a62e2dc52f0d5e4e8a244c5e0592c0f02f76"
+    },
+    {
+      "name": "PASS_5_INTEGRATION_RECORD.json",
+      "sha256": "e166981740d845bbcac6f1931e5a33b8c5f53e1a5287f210fc94c4dbe50bdabd"
+    },
+    {
+      "name": "PROPORTIONS.json",
+      "sha256": "3df9b28dd2c216a154307a560d85de46717625dd1258fad8da775858f4792c07"
+    },
+    {
+      "name": "PROVISIONAL_ABSTRACT.json",
+      "sha256": "ace5e1c0403f2ec6a1b12bf6890249a1b2371b4728c911c112cc0c4e7d34d84c"
+    },
+    {
+      "name": "REFERENCE_OVERLAY.json",
+      "sha256": "14a47a603004e4b04f93a11760053267d61923d88bd91f5dc4d66496f4de1d8c"
+    },
+    {
+      "name": "VALIDATION_AND_PRESERVATION.json",
+      "sha256": "01fa6730c87965fcfab1fe491d63e65a5847efc19d2321225e25bc9f24710ad0"
+    }
+  ],
+  "note": "Hash manifest covers completed artifacts and reproducibility helpers, not its own bytes."
+}

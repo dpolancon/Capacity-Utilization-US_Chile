@@ -7,8 +7,8 @@ depends_on:
   - chapter2_vault/02_analyitical_foundation/A04_PeripheralTransformationElasticity.md
 stage_scope: all_stages
 country: US_CL
-last_updated: 2026-07-26
-updated_by: SYMBOLOGY_AND_NOTATION_LOCK
+last_updated: 2026-11-03
+updated_by: PIPELINE_ORCHESTRATION_TRACK1_LOCK
 layer: governance_constraint
 role: paper_symbology_lock
 scope: chapter2
@@ -36,6 +36,12 @@ blocks: []
 | **Capacity Utilization** | $\mu_t$ | $\mu_t = Y_t / Y_t^p$ — **Never use $u$ or $u_t$** (reserved strictly for residual error terms). |
 | **Recapitalization Rate** | $\chi_t$ | $\chi_t = I_t / \Pi_t$ — **Never use $\beta_t$**. |
 | **Intensive-Margin Accumulation Param.** | $\chi^{\text{ME}}$ | Sensitivity of intensive-margin capital growth to the effective profit share. |
+| **Output Growth Rate** | $g_Y$ or $\dot{y}$ | Proportional growth rate of real output $\Delta \ln Y_t$. In empirical text and regression tables, $g_Y$ is preferred over dot notation. |
+| **Capital Growth Rate** | $g_K$ or $\dot{k}$ | Proportional growth rate of productive capital stock $\Delta \ln K_t^{\text{cap}}$. In empirical text and regression tables, $g_K$ is preferred over dot notation. |
+| **Labor Productivity & Growth** | $A$ / $a$ | Level $A = Y/L$; proportional growth rate $a = \Delta \ln A$. |
+| **Capital Productivity & Growth** | $B$ / $b$ | Level $B = Y/K^{\text{cap}}$; proportional growth rate $b = \Delta \ln B$. |
+| **Mechanization & Growth** | $Q$ / $q$ | Level $Q = K^{\text{ME}}/L$; proportional growth rate $q = \Delta \ln Q$. (Never use $m$, reserved for import propensity). |
+| **Wage-Pressure Index** | $C_t$ | $C_t = \omega_t \cdot s_{P,t}$, where $s_{P,t} = \frac{I_{t}^{\text{ME}} + I_{t}^{\text{NRC}}}{I_{t}^{\text{total}}}$ is the productive investment share of nonresidential investment. Raw wage share $\omega_t$ remains reported alongside $C_t$. |
 | **Mechanization Growth Rate** | $q$ | $q = \Delta \ln(K^{\text{ME}}/L)$ — **Never use $m$** (reserved for import share/propensity). |
 | **Constant Intercept** | $\alpha$ | Cointegrating regression intercept (stands outside the transformation derivative $\frac{d Y^p}{d K} = \theta$). |
 | **Transformation Elasticity Terms** | $\theta_j$ | All parameters governing capital variables or capital interacted with distribution/composition that enter the derivative $\frac{d Y^p}{d K} = \theta$: $\theta_K, \theta_{\text{NRC}}, \theta_{\kappa}, \theta_{\omega K}, \theta_{\omega \kappa}, \theta_{\kappa p^{\kappa}}$. |

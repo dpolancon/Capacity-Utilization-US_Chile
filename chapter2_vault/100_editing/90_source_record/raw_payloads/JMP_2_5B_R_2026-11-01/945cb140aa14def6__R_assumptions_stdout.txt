@@ -1,0 +1,69 @@
+Core candidate comparison:
+ asset             variant price_1931 price_2024 benchmark_price_2024
+    ME      C0_SOURCE_ONLY  0.1869161  147.17693             118.6651
+    ME  C1_FULL_NET_KERNEL  0.5524715  136.92210             118.6651
+    ME     C2_FULL_HISTORY  0.5524715  136.92210             118.6651
+    ME C3_COHORT_GEOMETRIC 30.7035550   99.69947             118.6651
+    ME  C4_EARLIEST_ANCHOR  0.5524715  136.92210             118.6651
+   NRC      C0_SOURCE_ONLY  0.1167641  174.74797             135.5040
+   NRC  C1_FULL_NET_KERNEL  0.3758904  158.36080             135.5040
+   NRC     C2_FULL_HISTORY  0.3758904  158.36080             135.5040
+   NRC C3_COHORT_GEOMETRIC  4.2033261  128.82608             135.5040
+   NRC  C4_EARLIEST_ANCHOR  0.3595157  158.36047             135.5040
+ median_model_to_BEA_CFC median_abs_relative_CFC_gap   K_2024
+               1.3501415                  0.35014146 10802178
+               1.2770640                  0.27706397 10565186
+               1.2770640                  0.27706397 10565186
+               0.9025256                  0.09747438 10214646
+               1.2770640                  0.27706397 10565186
+               2.1479067                  1.14790669 17594763
+               1.7804555                  0.78045553 13834880
+               1.7804555                  0.78045553 13899111
+               0.8249539                  0.17504611  9774548
+               1.7804016                  0.78040159 13899227
+
+Initial history diagnostics:
+ asset year seed_priced_vintage_share unobserved_pre1901_cohort_attenuation
+    ME 1931              5.673493e-01                          4.149659e-02
+    ME 1947              1.310931e-01                          1.570886e-03
+    ME 1973              5.220946e-04                          1.182923e-06
+    ME 2024              1.675286e-11                          2.580192e-15
+   NRC 1931              7.687489e-01                          4.127314e-01
+   NRC 1947              5.392543e-01                          1.786606e-01
+   NRC 1973              1.406088e-01                          3.068874e-02
+   NRC 2024              2.768362e-03                          2.938621e-04
+ gross_history_start recovery_start
+                1901           1925
+                1901           1925
+                1901           1925
+                1901           1925
+                1901           1925
+                1901           1925
+                1901           1925
+                1901           1925
+
+Survival-only sensitivity, prices held fixed, 2024:
+ asset      scenario ratio_to_base
+    ME          BASE     1.0000000
+    ME  L_MINUS20PCT     0.8185335
+    ME   L_PLUS20PCT     1.1728061
+    ME ALPHA_MINUS03     0.9882921
+    ME  ALPHA_PLUS03     1.0070551
+   NRC          BASE     1.0000000
+   NRC  L_MINUS20PCT     0.7745459
+   NRC   L_PLUS20PCT     1.2310159
+   NRC ALPHA_MINUS03     1.0129201
+   NRC  ALPHA_PLUS03     0.9916233
+
+Baseline survival schedule:
+ asset  L alpha   lambda continuous_mean_life       S_L  S_Lplus1         S200
+    ME 14   1.7 15.69077                   14 0.4387605 0.3960092 1.316320e-33
+   NRC 30   1.6 33.46070                   30 0.4318285 0.4127314 2.577173e-08
+          S600
+ 1.456700e-213
+  9.729193e-45
+
+Independent stock-price benchmark in 1931 (diagnostic, not an investment deflator):
+ asset benchmark_price_1931 benchmark_price_2024
+    ME             9.309381             118.6651
+   NRC             2.804826             135.5040

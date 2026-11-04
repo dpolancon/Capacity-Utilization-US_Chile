@@ -1,0 +1,60 @@
+{
+  "pass_id": "VOICE-PILOT-2026-11-03-01",
+  "status": "PASS",
+  "date": "2026-11-03",
+  "preexisting_files_checked": 1380,
+  "preexisting_files_unchanged": 1379,
+  "modified_existing_files": [
+    "workflow/PASS_REGISTER.md"
+  ],
+  "register_change": "One navigation row only; removing exact row recovers original bytes.",
+  "missing_files": [],
+  "unexpected_new_paths": [],
+  "new_files_at_check": 34,
+  "section_3_2_unchanged": true,
+  "git_metadata_files_unchanged": 574,
+  "all_canonical_manuscripts_bibliography_bindings_frozen_versions_builds_unchanged": true,
+  "repository_check": {
+    "status": "PASS",
+    "frozen_payload_files": 27,
+    "tagged_blocks": 64,
+    "sources": 19,
+    "citation_locations": 59,
+    "working_text_sha256": "fb98d32c0577bf3623bf0bc5ebafb4e1188504cb9b504bbe7bde708d73f3ffeb",
+    "errors": [],
+    "semantic_limits": "Mechanical checks do not certify authorial voice, source truth or author acceptance."
+  },
+  "paragraph_metrics": {
+    "S03P-P009": {
+      "path": "manuscripts/working/sections/03_opening.md",
+      "before_sha256": "ca082139dc47d65a5038ca85d97e52f75e4858934a1a587c03a541a35da20f60",
+      "proposal_sha256": "347620cc8a53055fdac1f23578a9fe117c2634307a3d6cdd2a47ab801a0a4e54",
+      "before_words": 111,
+      "proposal_words": 127
+    },
+    "AR-031-04": {
+      "path": "manuscripts/working/sections/03_1_critical_inquiry.md",
+      "before_sha256": "9c072b33d7f3d45bedbffb0b8fc7802f313a41644bd5fc999e25e891493fd16a",
+      "proposal_sha256": "45d96cc4c8dfa92e590f4b5351d5a4a0f71a297063205cc920d4ab2294a6bbef",
+      "before_words": 132,
+      "proposal_words": 143
+    },
+    "AR-044-01": {
+      "path": "manuscripts/working/sections/04_4_reconstruction.md",
+      "before_sha256": "262de9f3e892f30c9895a1782218980a4bcf5209568b62951f9496b22cf37b85",
+      "proposal_sha256": "1d280bf1d8cb0b24439318e92e36460b310b285b208dc49d9c4a063aa7f62179",
+      "before_words": 169,
+      "proposal_words": 192
+    }
+  },
+  "parenthetical_citations_and_numeric_tokens": "Identical in each original/proposal pair; checked during preparation.",
+  "literal_punctuation_scan": {
+    "em_dashes": 0,
+    "semicolons": 0
+  },
+  "semantic_check": "See 04_AUDIT.md; editorial judgment only, not a machine certificate of meaning or authorial voice.",
+  "new_primary_source_verification": false,
+  "author_accepted": false,
+  "integration_authorized": false,
+  "compression_authorized": false
+}

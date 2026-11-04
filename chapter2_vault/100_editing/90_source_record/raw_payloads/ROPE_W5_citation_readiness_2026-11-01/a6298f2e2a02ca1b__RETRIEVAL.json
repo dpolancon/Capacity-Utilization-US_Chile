@@ -1,0 +1,32 @@
+[
+  {
+    "file": "Foss1963.pdf",
+    "url": "https://fraser.stlouisfed.org/files/docs/publications/SCB/pages/1960-1964/6621_1960-1964.pdf",
+    "status": "unavailable",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "file": "Board2017_history.html",
+    "url": "https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm",
+    "status": "unavailable",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "file": "Munroe_timeline.html",
+    "url": "https://ulib.niu.edu/publishers/McGraw-Hill.htm",
+    "status": "unavailable",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "file": "Munroe_project.html",
+    "url": "https://ulib.niu.edu/publishers/",
+    "status": "unavailable",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "file": "Hansen_original.pdf",
+    "url": "https://digitalcommons.fau.edu/cgi/viewcontent.cgi?article=2240&context=prism",
+    "status": "unavailable",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  }
+]

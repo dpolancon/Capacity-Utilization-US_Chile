@@ -1,0 +1,54 @@
+# Verified source-routing manifest — JMP 2.5B
+
+## Repository and source authority
+
+**Sole active standalone JMP manuscript:** `dpolancon/phd-dissertation`, commit `6e382857f8cb7725dec0b6cdcdf6a06cebb5aca2`, under `jobmkt_paper/`. The GitHub connector returned these seven text source files at this exact commit (not a claim about any newer branch state):
+
+| File | Git blob SHA | Use |
+|---|---|---|
+| `jobmkt_paper/main.tex` | `dacd2f4e45c5c7897690dd6d266a5a8a403be4a8` | Author block, abstract, macros, manuscript assembly |
+| `jobmkt_paper/section1.tex` | `9c1fcdc38aed0a37126b3bef2d1f9a9f6caade61` | Claim framing and empirical promises |
+| `jobmkt_paper/section2.tex` | `1557bc5684ecfae3703ee5e33a02dfe636cfb1a3` | Vidal–Okishio integration, market anarchy, internally divided firm |
+| `jobmkt_paper/section3.tex` | `545dda055247fbbc7d967ce25020759bbb6cc362` | **Primary mathematical audit**: three models, assumptions, FOCs, propositions, theta |
+| `jobmkt_paper/section4.tex` | `1cfa07f24b22b9cc98a3819b22ada195a0845a55` | Estimating equations, empirical crosswalk, theta and capacity recovery |
+| `jobmkt_paper/section5.tex` | `0a6ba7c64aa64de917dce912470674ecaf614de2` | Comparative claim ceiling |
+| `jobmkt_paper/section6.tex` | `74795bb8bef7b2f57d41edd41fc693b402beeab8` | Conclusion's claims and proposed theoretical increment |
+
+GitHub tree: https://github.com/dpolancon/phd-dissertation/tree/6e382857f8cb7725dec0b6cdcdf6a06cebb5aca2/jobmkt_paper
+
+Exact source URL template: `https://raw.githubusercontent.com/dpolancon/phd-dissertation/6e382857f8cb7725dec0b6cdcdf6a06cebb5aca2/jobmkt_paper/<filename>`.
+
+**Instructions for the next session:** access the exact committed files via the GitHub connector, preferably `fetch_file` with `repository_full_name="dpolancon/phd-dissertation"` and the pinned SHA. Do not substitute frozen dissertation `Chapter2/`, the historical `Capacity-Utilization-US_Chile/chapter2_paper/Chapter2_4.0/`, or `origin/main` for the active JMP. The repo path remains the authority if a Markdown audit cites an older path.
+
+## Supporting four-repository roles (2.3 contract)
+
+- `phd-dissertation/jobmkt_paper/` — sole manuscript authority.
+- `Capacity-Utilization-US_Chile` — numerical, GPIM, modeling, IM-OLS, threshold, result-generation authority; reference baseline `0032b65bc69512e9875b06c7f7d81091d706ffb9`.
+- `US-BEA-Income-FixedAssets-Dataset` — original US BEA source provider; reference baseline `af67374e28232d02d65765d3836dc2ab3e3da8eb`.
+- `K-Stock-Harmonization` — Chilean historical capital and price harmonization; reference baseline `54800133bb9cb47ed0e060009f5a5d5c9f5af995`, **dirty working tree**. Its unpublished local `CODEBOOK.md` and `harmonized_master_dataset_2003CLP_1900_2024.csv` are NOT contained in this handoff and cannot be inferred from GitHub.
+
+The 2.5B mathematical pass can proceed on manuscript and audit files. Exact local data-state investigation belongs to 2.5A in Work/AG, under its separate read-only scope.
+
+## Bundled October 30 intellectual audit
+
+Source input: exact user-provided `jmp_intellectual_audit.zip` (32 entries) extracted verbatim into `audit_2026-10-30/`. Useful paths:
+
+- `00_Executive_and_Decisions.md`
+- `02_Contribution_and_Model_Audit.md`
+- `03_Advisor_Reconciliation.md`, `.csv`, `.json`
+- `04_Data_and_Econometric_Audit.md`
+- `05_Architecture_and_Revision_Queue.md`
+- `06_ARS_and_Authorial_Integrity.md`
+- `reviews/` and `evidence/` for corroboration and limitations.
+
+The archive may contain historical Windows absolute paths. They are evidence pointers, **not** paths this environment has accessed. The audit can be read from bundled Markdown without Windows access.
+
+## Source-quality warning: Checkpoint 2.3 snapshots
+
+Two previously uploaded 2.3 ZIP snapshots were inspected. The `jmp_checkpoint_2-3.zip` snapshot still contains superseded `2_5A_MEASUREMENT_PROVENANCE_REPORT.md` and incorrect changelog IDs `OBJ-BEA-08` and `OBJ-CL-08`. The `jmp_checkpoint_2_3.zip` variant also lacks the later amendment changelog. Both are **excluded from this bundle** to prevent accidentally overruling AG's later accepted closure report. User-provided AG closure report (2026-10-31) confirms the corrected canonical `2_5A_MEASUREMENT_PROVENANCE.md`, identifiers `OBJ-US-08` and `OBJ-CL-07`, and K-Stock dirty tree (15 tracked modified, 16 top-level untracked). That report has not independently established the bytes of a refreshed final 2.3 ZIP in this container.
+
+The closure was accepted for workflow purposes; no new repository implementation authorization follows.
+
+## General limits
+
+This bundle does not include every original raw dataset, every local script, or Windows-private advisor vault file. The October 30 audit reports diagnostics, and the 2.5B authorial audit must perform independent mathematical verification instead of treating diagnostic conclusions as a substitute for proof. No empirical re-estimation is authorized.

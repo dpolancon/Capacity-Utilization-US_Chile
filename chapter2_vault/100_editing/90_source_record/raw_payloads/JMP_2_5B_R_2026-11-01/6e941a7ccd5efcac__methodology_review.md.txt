@@ -1,0 +1,259 @@
+# Independent methodology review
+
+Audit date: 2026-10-30. Reviewer role: ARS methodology focus. Contract: `reviewer/reviewer_methodology_focus/v1`, baseline v3.6.2. This is diagnostic scholarly evidence, not a manuscript revision or a prediction of employment outcomes.
+
+## Dimension Scores
+
+| Dimension | Score | Reason |
+|---|---|---|
+| D1 — methodology_rigor, mandatory | **block** | Saved model inputs contradict the central capital measurement definitions in both countries. Chile additionally conflates nonresidential total with structures and double-counts machinery in the recovery aggregate. Coefficient selection, derivative recovery, capacity construction, and inference are not a single reconciled chain. These are demonstrated consequential inconsistencies, not a penalty for unavailable code. |
+| D2 — writing_and_structure, normal | **warn** | The empirical architecture is recoverable, and descriptive figures and extensive appendices are useful. However, preferred-model labels, coefficients, sample descriptions, units, threshold values, and utilization narratives disagree across the paper. Readers cannot reliably connect a headline result to one specification. |
+
+## Failure Condition Checks
+
+| Condition | Fired | Reviewer-local application |
+|---|---|---|
+| F1, severity 90: any D1 block | **true** | This review scores D1 block; required action is `reject_or_major_revision`. |
+| F2, severity 70: any D1 warn | **false** | This review scores D1 block, not warn. |
+| F0, severity 10: all D1 pass | **false** | This review does not pass D1. |
+
+These are this reviewer's checks. They do not invent the second reviewer's score or substitute for the orchestrator's cross-reviewer aggregation. The supplied contract's baseline lag and prior schema validation are recorded, not silently corrected.
+
+## Review Body
+
+### Scope, evidence standard, and limits
+
+I read the launcher, the entire `jobmkt_paper/main.tex`, Sections 1–6, Appendices A–F, and included tables; the authorial Constitution and Model; the methodology contract and role instructions; and relevant saved scripts, data dictionaries, CSVs, and preferred-model RDS objects in the sibling repositories. I did not read another reviewer report from this audit. I did not estimate or simulate any model, change a dataset, edit manuscript sources, or commit anything. Computation was limited to reading saved objects, hashes, equality comparisons, and explicitly labelled arithmetic using already-saved coefficients. The only new files are this review and its audit evidence.
+
+**VERIFIED** means directly observed in the inspected source/artifact, or a checkable algebraic/numerical implication of it. **SUPPORTED** means a plausible interpretation with a documented chain but incomplete execution provenance or identification. **HYPOTHESIS** means a mechanism or explanation consistent with evidence but not established. **UNVERIFIED** means the necessary evidence was not located or does not establish the claim. These labels distinguish an observed discrepancy from an inference about why it arose. None implies misconduct.
+
+The authorial standards consulted in full were [AUTHORIAL_CONSTITUTION.md](C:/ReposGitHub/paper-k-stock/paper-k-stock_vault/120_authorial_style/AUTHORIAL_CONSTITUTION.md) and [AUTHORIAL_MODEL.md](C:/ReposGitHub/paper-k-stock/paper-k-stock_vault/120_authorial_style/AUTHORIAL_MODEL.md). Their priority for meaning, evidence, technical precision, and bounded causal language is appropriate here. The UMass protocol was used to require visual grounding, explicit measurement boundaries, complementary stochastic diagnostics, and specification verdicts, not to impose arbitrary correlation or bootstrap thresholds as universal econometric laws.
+
+Path shorthand in the prose below: **JMP** = `C:/ReposGitHub/phd-dissertation/jobmkt_paper`; **CUC** = `C:/ReposGitHub/Capacity-Utilization-US_Chile`; **KSH** = `C:/ReposGitHub/K-Stock-Harmonization`. Clickable evidence links use complete paths.
+
+The main strengths should survive any repair: the center–periphery comparison poses a substantive political-economic question; the paper distinguishes survival from depreciation in its intended measurement theory; it displays long historical paths before estimates; it explores multiple distributive definitions and break specifications; and substantial research artifacts exist. The audit therefore recommends reconstruction of the empirical argument, not abandonment of either country or replacement by a generic production-function paper.
+
+### 1. Decisive measurement findings
+
+#### 1.1 United States: the saved preferred models use current-cost net capital
+
+**VERIFIED.** The manuscript explicitly assigns **gross real GPIM stock** to capacity estimation, differentiating it from net capital and monetary valuation ([Section 4](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:23), also lines 180–202). The saved estimation design is different:
+
+1. `CUC/output/gpim_specB_components_long.csv` contains `K_ME` and `K_NRC` matching the corresponding columns of `data/processed/us_s20/us_s20_capital_distribution_frontier_panel.csv`: **101 common year rows, 100 complete numerical pairs for each asset**, with maximum absolute difference zero for both. The complete-pair count was clarified by coordinator corroboration; the saved preferred-model samples below remain N=94.
+2. The [S20 construction ledger](C:/ReposGitHub/Capacity-Utilization-US_Chile/data/processed/us_s20/us_s20_construction_ledger.csv:2) identifies those columns as `NFC__ME__net_stock_current_cost` and `NFC__NRC__net_stock_current_cost`. The [construction script](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_S20_build_capital_distribution_frontier.R:253) and [S10 source panel](C:/ReposGitHub/Capacity-Utilization-US_Chile/data/processed/us_s10/us_s10_source_panel_long.csv) document NFC, current-cost, net-stock observations, in millions of current dollars: BEA **FAAt401 lines 38/39**, series **k1nnofi2eq00/k1nnofi2st00**, cached in the provider's **2026-06-09** snapshot.
+3. This is connected to the actual preferred saved model matrices. For Spec A **M2.11b**, the stored capital column equals `log(K_ME+K_NRC)` to maximum absolute difference **4.974e-14**. For Spec B **M2.44b**, the stored centered structures column equals centered `log(K_NRC)` to **7.638e-14**, and its centered composition column equals centered `log(K_ME)-log(K_NRC)` to **1.208e-13**. Both RDS samples are **1931–2024, N=94**.
+4. The saved coefficients agree with the preferred printed table values, and relevant JMP figures are byte-identical to CUC's publication artifacts. This ties the issue to the reported empirical applications, not merely to a newer repository's policy.
+
+Examples of the underlying saved values are ME/NRC = **21,030/63,993 in 1931**, **388,805/632,896 in 1973**, and **6,772,307/13,571,366 in 2024**. The names `gpim` and `tau_real` do not change their documented price and stock concepts.
+
+**Implication, VERIFIED as a measurement mismatch:** the reported association is not an estimate using the paper's described survival-weighted gross real capital measure. Inflation, revaluation, and net depreciation enter the regressors. A real output–nominal net capital elasticity cannot simply be relabelled the transformation of physical accumulation into capacity. Whether the substantive sign or historical conclusion survives on the intended stocks is **UNVERIFIED**; no such model was rerun.
+
+#### 1.2 Chile: net stock, a total labelled as structures, and machinery counted twice
+
+**VERIFIED.** In the effective 68-year sample, staged `K_ME` matches KSH asset **ME, column Kn** to maximum relative difference **2.693e-16**. Staged `K_NR` matches KSH asset **NR, column Kn** to **3.109e-16**. KSH defines **NR = ME + NRC**; it does not mean structures. Its [codebook](C:/ReposGitHub/K-Stock-Harmonization/CODEBOOK.md:17) distinguishes `NRC` from `NR` and gross `Kg` from net `Kn`.
+
+The exact assembly error is visible in [10_data_assembly.py](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/legacy/CL/10_data_assembly.py:14): it selects assets `ME` and `NR`, selects `Kn`, and renames `NR` to `K_NR`. [CL_S40_price_proxy_integration.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/CL_S40_price_proxy_integration.R:21) consumes that raw panel. The saved final estimation panel retains the same capital values.
+
+| Year | Saved `K_ME` = ME net | True NRC net in KSH | Saved `K_NR` = NR net |
+|---|---:|---:|---:|
+| 1943 | 6,093,246 | 17,557,066 | 23,650,312 |
+| 1994 | 47,521,011 | 92,173,752 | 139,694,763 |
+| 2010 | 261,690,399 | 203,193,050 | 464,883,449 |
+
+Values above are rounded only for display; comparisons used saved numerical precision. Consequently the empirical composition variable is
+
+\[
+\kappa=\log K^{N}_{ME}-\log(K^{N}_{ME}+K^{N}_{NRC}),
+\]
+
+not the machinery-to-structures log ratio used in the theory. The [capacity-recovery script](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/CL_S60_capacity_utilization_recovery.R:31) then sets `K_tot=K_ME+K_NR` and `s_ME=K_ME/(K_ME+K_NR)`. These are respectively **2 ME + NRC** and **ME/(2 ME + NRC)**, using net real stocks. The script's subsequent growth rate, aggregate elasticity, capacity integration, and utilization all inherit this mismatch.
+
+This is a central blocking defect, not a stylistic ambiguity between “NR” and “NRC.” Restoring gross versus net and correcting the asset boundary changes the data and therefore requires an explicitly authorized later empirical pass. Existing estimates cannot be repaired by changing the table labels alone.
+
+#### 1.3 Data provenance: what the neighboring projects do and do not establish
+
+**VERIFIED:** the current US BEA project is a source-variable provider; its [README](C:/ReposGitHub/US-BEA-Income-FixedAssets-Dataset/README.md) assigns final GPIM construction, distributions, interactions, and utilization to CUC. Its newer locked menu is not evidence that the JMP's saved preferred designs already use reconstructed gross capital. The comparisons above establish that they do not.
+
+**VERIFIED:** KSH supplies the exact Chile stock values presently consumed. Its stock-flow identities and additive checks are useful accounting tests. Identities enforced in construction are not independent validation of economic capacity. The 1994/95 bridge and large asset-specific valuation adjustments require explicit sensitivity; they should not be described as proving that official BCCh stocks understate physical truth.
+
+**VERIFIED:** `paper-k-stock` now has a separate, accounting-decomposition scope and immutable-provider architecture, with an active Exercise 1 and deferred econometric exercises ([README](C:/ReposGitHub/paper-k-stock/README.md)). `Paper_VidalOkishio` is a theoretical proposal ([README](C:/ReposGitHub/Paper_VidalOkishio/README.md)). Neither supplies retrospective validation of these JMP estimates. `Empirical_CPR_Okishio` contains later theoretical and calibration work whose status remains partly open; its [validation walkthrough](C:/ReposGitHub/Empirical_CPR_Okishio/03B_econometrics_validation/bridges/i2-trap-validation-walkthrough.md) is a research asset, not proof that the older empirical implementation is valid. I have not imported those projects' conclusions as new JMP results.
+
+The US output series in `gpim_specB_components_long.csv` agrees with the saved S34R repaired panel to **4.974e-14**. The intake script contains a synthetic fallback, `y=.9 log K+1.2`, but the inspected output is not that fallback. Its presence is a reproducibility hazard, not evidence that these preferred results used fabricated output. Some alternative wage construction branches also contain proxy formulas; each comparative measure needs its own source mapping. In particular, [COMMON_S30_gpim_baseline_capital_intake.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/COMMON_S30_gpim_baseline_capital_intake.R:70) defines one `omega_CORP_NVA` alternative as `omega_ST_Tier1_NVA*.985`; it should not be presented as an independently measured corporate distribution series.
+
+### 2. The three empirical applications, reconstructed
+
+All equations below describe the intended regressor geometry; actual measurement exceptions are those in Section 1. Write `y=log Y`, `k=log K`, `n=log K_NRC`, `q=log K_ME-log K_NRC`, `C=w_(t-1)(1-iota_(t-1))`, and `p=log(P_ME/P_NRC)`. “Residualized” means the actual auxiliary projection described below, not an economically invariant primitive.
+
+#### Application A: US aggregate capital and distribution
+
+**VERIFIED design.** The preferred saved model M2.11b uses
+
+\[
+y_t=\alpha+b k_t+d r_t+\sum_j\delta_jD_{jt}+u_t,\qquad
+r=M_{[1,k,D]}\{k_t(C_t-C_{first})\}.
+\]
+
+It uses annual **1931–2024, N=94**, a constant and steps at **1944, 1967, 1982, 2010**. The two-pass script first fits without breaks, applies `breakpoints(u.plus ~ 1,h=.15)` to partial-sum residuals, then refits with steps. Set 1 uses wage shares; Set 2 uses the IPP-adjusted effective share. The IPP variable is the **stock share** `IPP_share_capital_plus_IPP`, not an investment share. The lag and complete-case construction determine the start date. Sources: [US_S50](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_S50_section31_imols_estimation.R:88), [results CSV](C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S50_SECTION31_IMOLS/csv/s50_section31_results.csv), and `.../rds/s50_fitted_models.rds`.
+
+The saved coefficients are **b=.6458809174, SE .0567841220; d=-.3013708420, SE .0585836741**. This explains the main table's **.65 (.06), -.30 (.06)**. The reconstruction prose instead assigns **.58 (.02)** to the baseline and uses `.58-.30 C` ([Section 4](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1171)). Those are different coefficient vectors.
+
+**VERIFIED derivative issue.** If the auxiliary projection is `k(C-C0)=a0+a_k k+a_D D+r`, the derivative of the original fitted relation at fixed C is `b-d a_k+d(C-C0)`, not `b+dC`. FWL can be an exact reparameterization if the full nuisance basis is retained; it does not license dropping the back-transformation. Low VIF after residualization does not establish stochastic rank or causal identification.
+
+**VERIFIED capacity-code conflict.** [US_S60_section4312_dual_plot.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_S60_section4312_dual_plot.R:53) loads the saved .64588/-.30137 vector, applies `theta=b+dC` without reversing FWL/centering, and sets
+
+\[
+y^p_t=y^{GDP}_{1973}+\theta_t(k_t-k_{1973}),\quad
+\mu_t=100\exp(y^{GDP}_t-y^p_t).
+\]
+
+This is **pointwise anchored capacity**, not the manuscript's recursion `Delta y^p_t=theta_t Delta k_t`. When theta changes, the pointwise formula adds `(k_(t-1)-k_anchor) Delta theta_t` to the recursion's change. It also switches the estimation output boundary from NFC to economy-wide GDP for utilization.
+
+Pure arithmetic using that saved coefficient/input chain produces **theta_2024=.4700751**, **mu_2024=93.7526%**, with **C_2024=.5833537**; these are not the prose's theta .429 and C .504. The roughly 93.8% utilization endpoint can therefore match while its stated coefficient/elasticity derivation does not. No regression was rerun to establish this.
+
+#### Application B: US disaggregated capital and composition
+
+**VERIFIED design.** Preferred M2.44b, taxonomy B3e, uses
+
+\[
+y_t=\alpha+a\,n^c_t+b\,q^c_t+d\,r^w_t+e\,r^p_t+\delta'D_t+u_t,
+\]
+
+where `r^w=M_[1,n^c,q^c,D]{q^c(C-C_first)}`, `r^p=M_[1,n^c,q^c,D]{q^c(p-p_first)}`, and the superscript c denotes first-observation centering. Sample: **1931–2024, N=94**; constant and steps **1944, 1977, 2001**. Saved coefficients are **a=.59831324 (.08435683), b=.38661133 (.29368454), d=-7.92642575 (2.95932908), e=1.40868908 (.75135597)**. Sources: [US_S61](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_S61_section32_imols_specB.R:89), [results CSV](C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S61_SECTION32_IMOLS/csv/s61_section32_results.csv), and its preferred RDS object.
+
+**VERIFIED state-variable mismatch.** The [aggregate-elasticity script](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_S60_section432_aggregate_elasticity.R) and [dual plot script](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_S60_section432_dual_plot_specB.R:68) choose `omega_ST_Tier1_NVA_lag1` whenever the model label contains “Tier 1”. That condition also matches the selected **Clean Corporate Tier 1** model. They reconstruct the FWL projections with the ST measure, not the selected clean corporate measure. The curves therefore combine coefficients and a different distributive variable. They also reconstruct the IPP lag after restricting the sample and fill its first value differently.
+
+The plotted elasticity is `a_struct+s_ME MP_q`, after attempted coefficient back-transformation. Its saved range is **.32454–.85603**. The supposed Spec A comparison is separately hardcoded `.58-.30 C`, yielding **.34308–.41296**, not the text's .37–.75. See [saved aggregate-elasticity CSV](C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S60_CAPACITY_RECOVERY/csv/s60_specB_aggregate_elasticity.csv).
+
+**VERIFIED different capacity construction.** The B dual-plot script, lines 116–140, does **not** integrate the plotted elasticity. It anchors the full fitted level relation to 1973 and includes coefficient-weighted differences in the saved regressors and break dummies:
+
+\[
+y^p_t=y^{NFC}_{1973}+\hat\beta'(X_t-X_{1973})+
+\hat\delta'(D_t-D_{1973}),\qquad
+\mu_t=100\exp(y^{NFC}_t-y^p_t).
+\]
+
+Thus a B curve described as arising from the same elasticity-integration rule as A or Chile would be incorrect. [Saved B utilization](C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S60_CAPACITY_RECOVERY/csv/us_mu_m244b.csv) gives **81.481% in 1982** and **72.328% in 2024**. [S60_section5_comparative_mu.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/S60_section5_comparative_mu.R) uses this B series for the comparison. Prose combining the A endpoint 93.8% with the B comparative curve mixes applications.
+
+#### Application C: Chile threshold interaction
+
+**VERIFIED intended design.** The main table presents, with no price control,
+
+\[
+y_t=\alpha+a n_t+bq_t+cw_{t-1}q_t+dq_tD_t+ew_{t-1}q_tD_t+u_t,
+\quad D_t=1\{Z_t\le\gamma\}.
+\]
+
+The full version adds a relative-price control residualized against the base capital variables. The effective sample is **1943–2010, N=68**; recovery filters 1942–2010 and then lags the distribution series. The selected gross wage share comes from the Astorga-based distribution input, while net wage shares incorporate the constructed CFC adjustment. “Gross wage share” does not mean gross capital.
+
+The [main table, column 2](C:/ReposGitHub/phd-dissertation/jobmkt_paper/tables/table_specCL_main.tex:13) reports `(a,b,c,d,e)=(.82,-1.48,3.29,1.52,-3.15)`, SE `(.08,.54,1.07,.45,1.04)`, no price control. The [recovery prose](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1526) instead uses `(.6970,-.1293,.9583,.6645,-.9518)`, close to **Appendix D's full price-control column 7**, while calling it main column 2. The [recovery code](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/CL_S60_capacity_utilization_recovery.R:58) confirms inclusion of the price control. This audit did not rerun that code, which would re-estimate the model.
+
+The preferred table implies `MP_slack=-1.48+3.29w`, `MP_bind=.04+.14w`. The recovery prose instead implies `MP_slack=-.1293+.9583w`, `MP_bind=.5352+.0065w`. These are materially different functions. A collapse in the wage slope does not itself imply a fall in the MP level: at w=.5 the second pair gives .34985 versus .53845. Therefore the proposition that the binding regime necessarily reduces aggregate theta is not established by slope cancellation.
+
+The saved recovery applies `theta=a+s_ME MP`, `Delta y^p=theta Delta log(K_ME+K_NR)`, and anchors `mu_1981=1`. **This is an actual growth recursion**, unlike either US plotting construction. It produces saved theta **.76027–.89068** and utilization **.73566–1.15382**. Regime counts are **47 binding, 21 slack**, in three contiguous periods: 1943–84, 1985–2005, 2006–10. In 1997 saved utilization is **1.11313**, inconsistent with prose placing the relevant recovery within .85–.98 through 1997. These remain outputs of the disputed input/model chain, not validated economic capacity estimates.
+
+### 3. Threshold construction and alternatives
+
+**VERIFIED source construction:** [CL_S40_price_proxy_integration.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/CL_S40_price_proxy_integration.R:31) builds solvency from ClioLab's exchange rate, gross international reserves, and monetary base, `S=e IR/M0`. Machinery imbalance is `M=log(I_ME)-log(ToT*X_FOB)`. The preferred composite `Z=.2 standardize(M)+.8 standardize(S)` uses these inputs. WBOP variables are read and offered as alternatives, but the presence of a WBOP workbook does not make it the source of this particular composite.
+
+**VERIFIED sign/domain problem:** at fixed reserves, larger import requirements relative to import capacity increase M and hence Z; with `D=1{Z<=gamma}`, this moves the observation toward **slack**, although the narrative says a wider import-financing gap tightens the constraint. An additive weighted index also does not enforce the prose's claim that **both** conditions must hold. The binding direction needs an economic definition and sign audit before its historical periods are interpreted.
+
+**VERIFIED conflicting thresholds/calibrations:** the main table and recovery use **.425**; the text also describes a parsimonious optimum **.379**; the LR discussion/figure uses approximately **.383**, with reported intervals **[.383,.521]** and elsewhere **[.380,.472]**. [CL_S60_threshold_profile_lr.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/CL_S60_threshold_profile_lr.R) holds p=.2 fixed, profiles the full price-control model over unique observed Z values, and uses the 7.35 cutoff. Recovery hardcodes .425. These are not one frozen threshold exercise.
+
+**VERIFIED saved alternative, relevance SUPPORTED:** [chile_massive_grid_results.csv](C:/ReposGitHub/Capacity-Utilization-US_Chile/output/chile_massive_grid_results.csv) has its smallest SSR at **p=.4, gamma=.4720106753 for all four distribution definitions**. For gross wages the saved minimum SSR is **.2769796591**, with coefficients `(.78118401,-.89109626,2.28636417,1.16389639,-2.23229838)`. I did not locate the exact producing script for that export in the searched code. This file therefore documents an unresolved alternative; it does not authorize substituting a new preferred model. Its row identity, controls, objective function, and export version must be reconciled before claiming a unique global minimum.
+
+The located [Chile S52 Monte Carlo script](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/CL_S52_cmpr_montecarlo_critical_values.R:37) is also **not** a demonstrated calibration of the reported N=68 composite-search specification. It fixes **T=104**, simulates independent random walks, searches a single `M_cap` threshold, and uses an augmented-regression residual objective. It does not repeat the p-weight search over the two-component standardized composite. Its 100,000-draw output reports `CT_IM_95=.0429626` and triple-interaction t95 **3.69704**; the manuscript's CT statistics around 8–15 and its 10,000-draw table notes belong to a different, unreconciled statistic/export chain. This is not a comparison of like-scaled tests.
+
+A lower in-sample SSR than a calendar-break model does not identify a balance-of-payments mechanism. The candidate families have different searches and restrictions, and the realized threshold here produces only two switches. Threshold and weight uncertainty, standardization-window sensitivity, source-regime changes, price-control choice, and alternative regime definitions need a common specification ledger. Hansen's threshold results do not automatically certify an integrated polynomial regression with an additionally selected composite weight; the applicable assumptions and adjustment must be shown ([Hansen, 2000, author page](https://users.ssc.wisc.edu/~behansen/papers/ecnmt_00.html)).
+
+### 4. Estimation and inference: what is implemented and what remains unvalidated
+
+**VERIFIED implementation:** [cpr_imols_estimator.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/.agents/skills/cpr-im-ols/scripts/cpr_imols_estimator.R:6) regresses cumulative y on cumulative deterministics, cumulative regressors, and `x_base`. It separately constructs a type-2 augmentation. Its conditional long-run variance uses **level-OLS residuals plus differences of x_base**, Bartlett kernel with a bandwidth choice. It returns both the level-OLS residual and partial-sum residual. It is not enough to call every resulting diagnostic “the IM-OLS residual test.” The paper's account of an adjusted-residual covariance must be reconciled with this code.
+
+The preferred A script passes **k alone** as `x_base`. B passes **n and q**, omitting the wage/IPP and price processes. Chile recovery also passes **n and q**. Yet the paper and simulations characterize several of those conditioning processes as integrated. The CMPR framework's partial-sum augmentation is based on the underlying integrated drivers, not simply whichever capital variables are labelled “base.” This is a specific code-to-theorem gap, not a claim that CMPR is unavailable. The actual stochastic branch and complete driver vector need to be stated and justified. The primary CMPR paper explicitly treats products of integrated processes and shows augmentation by the underlying integrated variables ([Vogelsang and Wagner, 2024](https://www.aau.at/wp-content/uploads/2024/04/VogelsangWagner_IMOLS-CMPR.pdf)).
+
+**VERIFIED contradictory integration evidence:** Section 4 describes all core variables as strictly I(1), but Appendix F contains conflicting ADF/KPSS results, including first-difference KPSS rejections for Chile capital and composition and a level ADF rejection for a Chile wage share. US diagnostics use 1929–2024 while the preferred models have 1931–2024. The appendix's S/M labels do not consistently match the actual solvency/imbalance definitions. Complementary tests should yield an adjudicated branch or an inconclusive verdict, not a blanket I(1) declaration. Products of integrated processes are not automatically ordinary I(1), or ordinary I(2); the paper's simulation and empirical stochastic claims must use the same branch.
+
+**VERIFIED inference/export conflicts:**
+
+| Evidence | Consequence |
+|---|---|
+| [Spec B exporter](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/export_specB_paper_tables.py:52) uses t cutoffs **1.75, 2.40, 3.50**, while its own table note claims exact 100,000-pass DGP-matched stars. | Printed significance is not generated by the described lookup. |
+| Saved Spec B set2-break MC bounds: wage-interaction t95 **2.50709**, price-interaction t90 **2.09292**. Preferred price t = 1.408689/.751356 = **1.8749**. | The printed price star fails even that located MC 10% cutoff. This does not establish that the located MC itself is the correct calibration. |
+| Appendix C's preferred three-break interaction t95 is **2.745**, while preferred wage absolute t is approximately **2.678** and is marked with two stars. | The printed significance also conflicts with the appendix's own advertised bound. |
+| The B Monte Carlo CSV is indexed by set and break variant, not each realized break count, and does not supply the base-NRC t statistic as described by some appendix columns. | The appendix requires a traceable source/export mapping. |
+| [A Monte Carlo](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_S52_section31_cmpr_montecarlo_critical_values.R) and [B Monte Carlo](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_S62_section32_imols_montecarlo.R) have break-selection and transformed-design details that differ from the empirical helper; their CT partial-sum statistic is not the same as the generic VW type-2 Wald statistic. | A large simulation count does not resolve design mismatch. |
+| [COMMON_VW_fixedb_critical_values.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/COMMON_VW_fixedb_critical_values.R) interpolates generic tabulated bounds; the Shin helper hardcodes .095/.121/.184. | Break selection, polynomial degree, driver count, and bandwidth treatment require an explicit applicability argument. |
+
+The A saved row has **EG -4.07469**, Shin **.0289034**, VW **9.05946**, b **.165270**. B has **EG -4.59914**, Shin **.0252529**, VW **6.37464**, b **.180925**. These are distinct statistics with distinct nulls and calibrations. Conventional residual-ADF tables, selected breaks, and polynomial interaction designs cannot be reconciled by counting ordinary regressors alone. Failure to reject a cointegration null is not proof of cointegration; failure to reject an EG unit-root null is not proof of no relation. The audit does not adjudicate a replacement p-value.
+
+Inference for `theta_t`, regime slope sums, capacity paths, and utilization also needs joint coefficient covariance and uncertainty from state variables, threshold/weight/break selection, stock construction, and anchors. Testing individual coefficients is insufficient. No verified simultaneous uncertainty band for the headline reconstructed paths was located. Those paths should be treated as conditional reconstructions pending this work, not precisely measured capacity.
+
+### 5. The coefficient → theta → capacity → utilization bridge needs an explicit estimand
+
+**VERIFIED algebraic gap.** With fixed states, a level relation `y^p=a n+b q`, `q=k_ME-n`, and an aggregate `K=K_ME+K_NRC`, the derivative along a path is
+
+\[
+\frac{dy^p}{d\log K}=\frac{a+b(dq/dn)}{1+s_{ME}(dq/dn)}.
+\]
+
+The paper subsequently substitutes `a+s_ME b` as a “structural” elasticity. That is a **new definition or closure**, not an algebraic simplification. Under a proportional expansion of both assets, `dq=0`, so the original relation gives a, not `a+s_ME b`. If the shifters change, their differentials and regime effects also enter the level relation. The text must specify whether it wants a partial elasticity, a path derivative, or an accumulation-only index, and show how the chosen capacity law follows. See [Section 3](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:399) and [Section 4](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1330).
+
+The stated denominator problem also has a straightforward correction: `1+s_ME(dq/dn)` equals **1** when `dq/dn=0`; it vanishes at `dq/dn=-1/s_ME`. Crossing zero in the composition derivative is not itself a Divisia singularity. This should not be used as a mathematical justification for replacing the elasticity definition.
+
+**SUPPORTED identification ceiling:** cointegration among observed output, capital, and distribution can support a conditional long-run association if the statistical specification is admissible. It does not by itself identify latent productive capacity. The paper needs the economic restriction connecting the observed-output relation to potential output, including how demand and utilization enter the cointegrating error. Labelling observed NFC output “log real capacity” in a table note does not supply that restriction.
+
+**VERIFIED distinction:** a coefficient on `w*q` in an output equation is a change in the output–composition slope with distribution. It is not directly `dq/dw`, the firm's mechanization response to wages. The Chile **+3.29 to +.14** narrative repeatedly treats it as the latter. Connecting the interaction to cost-minimizing technique choice requires an additional behavioral equation or explicit maintained restriction. Lagging wages alone does not establish that causal direction.
+
+The firm optimization needs a separate sign and domain audit before it can provide that restriction: the displayed substituted “cost” function reverses the sign of the original cost objective; the curvature and optimization labels then differ. In the heterogeneous model, the net marginal expression is zero at the interior optimum, and the move from its integration to the capacity equation drops a quadratic term without an explicit approximation. These are checkable derivational gaps in [Section 3](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:273), not grounds to reject the political-economic question. In addition, `a=g(Y/L)` and `q=g(K/L)` imply `a-q=g(Y/K)` for actual output; replacing this with potential capital productivity requires a utilization restriction.
+
+**VERIFIED logical limit:** theta below one describes less-than-proportional capacity growth relative to capital under the chosen definition. It does not imply persistent idle capacity without a demand/output law or a measured utilization comparison. The statement that classical attenuation makes theta below one conservative is also reversed in the elementary attenuation case: downward bias can make a true coefficient at or above one appear below one. Cointegrating measurement error needs its own analysis, not that generic assurance.
+
+**HYPOTHESIS, not established mechanism:** shop-floor control, defensive labor substitution, foreign-exchange rationing, markup protection, and rentier drainage may help explain the patterns. The current aggregate equations do not separately identify them. The later Chile discussion correctly admits that distinguishing monetary-regime mechanisms requires a specification it does not estimate; that limitation should govern the headline causal language too.
+
+### 6. Comparability and a specification-verdict ledger
+
+Both countries can remain in the paper. The comparative claim currently exceeds measurement comparability: US A estimates NFC output then normalizes aggregate GDP utilization; B uses NFC throughout; Chile uses GDP and the mis-specified asset total. The anchors force US 1973 and Chile 1981 to 100 independently. They establish scales, not common externally observed full-capacity levels. Values above 100 can be understood under peak normalization, but cannot simultaneously be treated as violations of a proven physical ceiling. Anchor and numerator sensitivity are part of the estimand audit.
+
+The manuscript also describes capital shares alternately as real, current-price, physical, stock, and investment shares. Valued aggregates are not direct physical ratios simply because common prices are used. This is especially material given the confirmed US nominal-net and Chile net-total inputs. Source-regime transitions, vintage coverage, the interpretation of a Weibull mean versus a hard maximum lifetime, and the role of price recovery identities deserve a documented measurement appendix. They should not be hidden by a very long methods narrative.
+
+| Candidate/claim | Verdict | Evidence and next admissible step |
+|---|---|---|
+| US A saved association M2.11b as descriptive result with documented nominal-net inputs | **Held** | Artifact and coefficients are traceable; statistical admissibility remains unresolved. |
+| US A as gross-real physical-capacity elasticity and its stated theta/mu chain | **Blocked** | Capital concept, FWL derivative, coefficients, and pointwise-versus-recursive recovery conflict. |
+| US B saved disaggregated association M2.44b | **Held** | Traceable model object; driver augmentation and inference require validation. |
+| US B published theta and its interpretation as the derivative generating published capacity | **Blocked** | Wrong distribution measure in reconstruction, changed elasticity definition, and capacity from a different fitted-level rule. |
+| Chile preferred table and recovery as the same gross-real machinery/structures model | **Blocked** | Net NR-total used as structures, machinery double-counted, and different coefficient/control vectors. |
+| Chile threshold as an identified external-rationing mechanism | **Blocked** | Sign orientation, p/gamma/model choice, stochastic calibration, and causal interpretation unresolved. |
+| Saved p=.4/gamma=.472 alternatives as a replacement preferred model | **Held** | Existing numerical artifact; producer and full specification not verified. |
+| Claim that theta<1 establishes chronic underutilization | **Rejected as stated** | Does not follow without an output/demand/utilization restriction. |
+| Historical descriptive comparison with transparent normalization and measurement caveats | **Held** | Potentially valuable, but must first use internally consistent source objects and series. |
+| Additional nonlinear/threshold extensions beyond the current candidates | **Not promoted** | Resolve measurement, stochastic branch, transformed design, and inference before expanding specifications. |
+
+This ledger is a diagnostic decision, not authorization to run new estimates. The first repair package should freeze variable definitions and one preferred model per application, reconcile source-to-estimate-to-export lineage, and produce one coefficient-to-capacity derivation. Only then should a separately authorized validation pass assess the intended gross-real specifications, deterministics, driver completeness, break/threshold search, and uncertainty propagation. An authorial choice is needed where the intended estimand itself changes; mechanical relabelling would conceal the problem.
+
+### 7. Inspectable evidence and audit handoff
+
+The [machine-readable evidence](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/evidence/methodology_evidence.json) records source paths, input MD5 fingerprints, Chile asset/stock comparisons, exact US saved-design comparisons, preferred coefficients and samples, source metadata, selected saved utilization values, and SHA-256 comparisons. The [read-only audit script](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/evidence/methodology_saved_artifact_audit.R) performs CSV comparisons and reads RDS objects; it contains no model-estimation or simulation call. The JSON's figure SHA-256 section was added by native PowerShell `Get-FileHash`; it was not inferred from file names.
+
+Four JMP PNGs are byte-identical to the same-named CUC `chapter2_paper/Chapter2_3.0/figures/` files:
+
+| Figure | SHA-256 |
+|---|---|
+| `fig_us_specA_dual_theta_mu.png` | `ED94269333BEDB158216D2953A7442D6254D57B2E67A094106D51B43C0B31013` |
+| `fig_us_specB_aggregate_elasticity.png` | `B3B90204E2383ED0A6B4716A53948E09F96572A75E34B742D0406AD994441F5D` |
+| `fig_us_specB_dual_theta_mu.png` | `0D2FBF5FD0D766459DA772B5D0C1B70E48B250E478FA97DE264034FCCFEDB46D` |
+| `fig_cl_results_dual_theta_mu.png` | `1C183134B79FE6CD328303104BA6356C313B45DB029CFA0B7AA2F4F9A550D7BF` |
+
+Hash equality verifies artifact identity. It does not independently prove which code revision generated a file. Generation scripts' destinations, saved coefficients/designs, and saved series support the reconstruction given above; absent immutable execution manifests remain explicitly unresolved. No claim in this report relies solely on a suggestive file name.
+
+## Editorial Decision
+
+**reject_or_major_revision — major revision is the recommended route.** The present manuscript does not meet the methodological bar for its quantitative capacity and utilization claims. The decisive reason is the verified mismatch between theoretical measurement objects and the saved preferred empirical designs, compounded by incompatible reconstruction and inference chains. The center–periphery research question, historical material, and substantial existing data work justify a staged repair rather than discarding the project. The current numerical conclusions should not be promoted while those dependencies remain unresolved.
+
+### Appendix: retained Phase 1 commitment
+
+This is a **reconstructed summary of the frozen earlier paper-blind commitment**, not a verbatim transcript. The exact earlier wording was not retained through context compaction. No threshold was changed after reading the paper.
+
+**D1:** Assess design–question alignment, comparable measurement, sources and transformations, exclusions/missingness, estimator assumptions and inference, uncertainty, relevant endogeneity and alternative explanations, claim ceilings, and reproducibility through existing artifacts without reruns. A block requires a demonstrated consequential central design, measurement, analytical, or logical defect preventing support for the central claim. A warning covers substantive but repairable uncertainty, missing documentation, robustness, or alternatives. A missing artifact alone is not proof that a result is false.
+
+**D2:** Assess organization, clarity, notation, and traceability from method and evidence to claims. Block only for pervasive ambiguity or contradiction making the central method uninterpretable; warn for material but recoverable presentation and organization problems. Cosmetic preferences alone do not trigger a warning.

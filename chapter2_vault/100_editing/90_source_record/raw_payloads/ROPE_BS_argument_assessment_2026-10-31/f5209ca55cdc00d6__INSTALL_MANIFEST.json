@@ -1,0 +1,27 @@
+{
+  "repository": "C:/ReposGitHub/ROPE_capacity_utilization",
+  "baselineFileCount": 482,
+  "operations": [
+    {
+      "path": "literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+      "operation": "create-new",
+      "sha256": "D13EC6AF8ABBDEA577CDA1719EA5AB6A904EAB20DD5E0F153B527C0C14DF3827"
+    },
+    {
+      "path": "literature/arguments/SHARED_DATA_AND_DIVERGENT_ECONOMIC_JUDGMENTS.md",
+      "operation": "create-new",
+      "sha256": "E8E8AF0F13BB08FB525261B0DB14DD85F1485BECF1D89DA2FCDA6CC03710D61D"
+    },
+    {
+      "path": "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "operation": "create-new",
+      "sha256": "636074ED7556FD7AC8FF369D9F7A149D7F9C97FFAFDDD12AB5D1FC3DF9536590"
+    },
+    {
+      "path": "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "operation": "add-three-navigation-links",
+      "sha256": "40B9970AADC01C7C408BD8C4128999544C7902E78BC15EB51C22E710BD23D6F2",
+      "expectedOriginalSha256": "090AED995D557E7729DDF0F94FB0F451A1EAD1A325FAD5402518A87273FE4340"
+    }
+  ]
+}

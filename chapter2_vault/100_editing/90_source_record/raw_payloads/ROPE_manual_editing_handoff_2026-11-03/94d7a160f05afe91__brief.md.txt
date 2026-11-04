@@ -1,0 +1,20 @@
+---
+type: closing-assessment-and-handoff
+pass_id: MANUAL-HANDOFF-2026-11-03-01
+state: delivered-for-author-review
+parent_version: "2.0"
+author_accepted: false
+manual_mode_activated: false
+promotion_authorized: false
+---
+# Closing assessment authorization and scope
+
+On 3 November 2026 the user instructed “execute the prompt,” referring to the immediately preceding ROPE authorial-recovery synthesis and handoff prompt. It authorizes synthesis, a narrative-spine map, a retention/decision ledger, a finite manual workflow, an assistant-support brief and a closing checklist in a new external pass directory. It explicitly prohibits rewriting, integration, compression, promotion and automatic application of proposed governance changes.
+
+All prose IDs are read-only. The working comparison remains 2.0; AK is the voice reference. Input hashes and baseline comparisons are recorded in INPUT_MANIFEST.json. Existing assessments supply editorial findings and inherited source status, not proof of author acceptance or new primary verification.
+
+This brief records the authorized pass locally. The central pass register is deliberately unchanged, together with current-state and author-decision files, because the specific launch prompt calls for proposed workflow changes rather than their application. The only repository writes are new files inside this directory.
+
+No outside skill, agent panel or new delegation is needed for this synthesis of the established project record. No source research, reconstruction or manual editing has begun. The deliverable is a handoff for the author to use and choose, not an enforced workflow switch.
+
+Outputs: 00_START_HERE.md is the single entry. Five supporting pages hold findings/spine, the ledger, manual sequence, assistant support and outstanding work/governance proposals. Machine checks distinguish file preservation from substantive/editorial judgment. Prior pilot, assessments, protected §3.2, canonical Markdown, bibliography, bindings, builds and Git state are preserved.

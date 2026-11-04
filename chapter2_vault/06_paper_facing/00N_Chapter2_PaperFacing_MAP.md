@@ -5,7 +5,8 @@ depends_on:
   - chapter2_vault/06_paper_facing/others/Ch2_Outline_DEFINITIVE.md
 stage_scope: all_stages
 country: US_CL
-last_updated: 2026-07-23
+last_updated: 2026-11-03
+updated_by: PIPELINE_ORCHESTRATION_TRACK1_LOCK
 layer: design
 design_role: chapter_map
 scope: chapter2
@@ -14,6 +15,21 @@ blocks: []
 ---
 
 # Paper-facing Chapter 2 — section map
+
+## Section Title Harmonization & Functional Mapping
+
+The 6-section structure locked below governs both the functional burdens and the reader-facing manuscript headings:
+
+| Constitutional Section (`00N`) | Functional Burden | Reader-Facing Manuscript Heading (P9 / `main.tex`) |
+|:---|:---|:---|
+| **Section 1** | The unresolved problem | **Section 1 — Introduction** |
+| **Section 2** | The reconstruction across levels | **Section 2 — The Internally Divided Firm and Productive Capacity** |
+| **Section 3** | The hinge object: $\theta$ | **Section 3 — Measurement and Empirical Construction** |
+| **Section 4** | Empirical reconstruction logic | **Section 4 — Capacity Utilization in the United States and Chile** |
+| **Section 5** | Comparative determination: center & periphery | **Section 5 — Unbalanced Growth and Historical Realization** |
+| **Section 6** | Bounded conclusion | **Section 6 — Conclusion** |
+
+*Rule:* Every section must strictly discharge its functional burden as defined below. Sub-headings and paragraph letter counters (`\paragraph{A}`) must reset at each subsection boundary.
 
 ## Section 1 — The unresolved problem
 

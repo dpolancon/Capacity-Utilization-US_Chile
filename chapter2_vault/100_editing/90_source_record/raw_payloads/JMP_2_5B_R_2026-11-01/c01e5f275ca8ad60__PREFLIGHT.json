@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "phase_one_artifacts_checked": 29,
+  "critical_frozen_inputs_checked": 3,
+  "phase_one_source_preservation_record": {
+    "files_checked": 9194,
+    "all_unchanged": true,
+    "changed_files": [],
+    "scope": "Pre-existing files in empirical, provider and dissertation repositories plus the consolidated audit; Git/internal caches excluded"
+  },
+  "authorization": {
+    "measurement_reconstruction": true,
+    "validation": true,
+    "candidate_nomination": true,
+    "documentation_editing_proposals": true,
+    "econometric_fitting": false,
+    "manuscript_edits": false,
+    "commit": false,
+    "push": false
+  },
+  "scientific_runtime": "R",
+  "orchestration_runtime": "Python and app scheduled follow-up",
+  "created_at_utc": "2026-11-01T15:34:31.755715+00:00"
+}

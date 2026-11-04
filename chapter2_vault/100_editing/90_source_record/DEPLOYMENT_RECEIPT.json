@@ -1,0 +1,36 @@
+{
+  "deployment_date": "2026-11-03",
+  "event": "EDITING_CENTER_VAULT_DEPLOYMENT_2026_11_03",
+  "source_root": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center",
+  "vault_root": "C:\\ReposGitHub\\Capacity-Utilization-US_Chile\\chapter2_vault",
+  "target": "C:\\ReposGitHub\\Capacity-Utilization-US_Chile\\chapter2_vault\\100_editing",
+  "observed_files": 4121,
+  "selected_unique_payloads": 928,
+  "duplicate_selected_paths": 114,
+  "external_absolute_path_references": 9665,
+  "active_notes_created": 54,
+  "projects_observed": 36,
+  "constraints": {
+    "existing_vault_files_modified": false,
+    "manuscript_modified": false,
+    "data_modified": false,
+    "econometric_code_modified": false,
+    "commit_or_push": false
+  },
+  "project_normalization": {
+    "top_level_file_projects_consolidated": [
+      "ROPE_1990_retrieve.py",
+      "ROPE_Q4_setup.py",
+      "ROPE_Q5_setup.py",
+      "ROPE_markdown_plan_setup.py",
+      "ROPE_writing_setup.py",
+      "build_ars_protections.py",
+      "build_conclusion_syntax.py",
+      "build_section44_syntax.py",
+      "build_section45_syntax.py",
+      "build_syntax_pilot.py"
+    ],
+    "consolidated_project": "_Editing_Center_root",
+    "backup_directory": "C:\\ReposGitHub\\Capacity-Utilization-US_Chile\\chapter2_vault\\100_editing\\90_source_record\\native_before_project_normalization"
+  }
+}

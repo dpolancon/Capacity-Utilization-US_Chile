@@ -1,0 +1,36 @@
+# W7 application and preservation
+
+1 November 2026 · W7-R01 · Three author-authorized Markdown replacements
+
+The installed text is exactly the `revised` field for S032-P009, S032-P010 and S06-P010 in [compression pilot revision 2](../ROPE_authorial_voice_preservation_2026-11-01/compression_pilot_02/01_REVISED_COMPRESSION_EXAMPLES.md). No further prose revision is made during application.
+
+**Locked editorial principle:** Repeated interpretation may be compressed, but explicit historical process and the object of a connective claim receive greater protection. Word savings alone do not justify their removal.
+
+| Passage | Pre-application W6 | Fuller authorial | Applied revised compression |
+|---|---:|---:|---:|
+| S032-P009 | 199 | 244 | 214 |
+| S032-P010 | 165 | 228 | 190 |
+| S06-P010 | 103 | 187 | 166 |
+| Total | 467 | 659 | 570 |
+
+The draft gains 103 words relative to W6, while saving 89 against the fuller authorial proposals. Main-text prose is 7,624 words; the conclusion is 671. The abstract remains 197. Counts use the existing tagged-prose convention, not a journal-inclusive count or model-token measurement.
+
+## Fuller material and provenance
+
+The authorial proposals, first compression and revised compression remain unchanged in their original packet. Additional exact copies are preserved in `fuller_and_pilot_reserve/`, with [RESERVE_MANIFEST.json](RESERVE_MANIFEST.json) identifying original paths and hashes. All applied files have full pre-change copies in `before_repository/`. The active notes link to this reserve; reserved prose is outside manuscript regions and is not assembled.
+
+The current §3.2 revision record retains the complete W6 record, including W2 lineage, and adds the W7 hash and explicit locked principle. The assembler recognizes the W7 review-pending identity while retaining original accepted snapshot/payload checks and current-region identity checking. Authorization to apply these proposals is recorded without declaring whole-paper acceptance or Gate A passage.
+
+## Substance and scope
+
+Only three tagged paragraphs change; the other 62 remain identical. §3.2 P001–P005, P007 and P011 and the complete acquisitions exhibit remain unchanged. The six paragraphs verbatim from the accepted snapshot remain so, and original accepted Markdown, TeX payload and baseline manifest remain untouched.
+
+P009 retains corporate collection/classification and active Board transformation/calculation/publication, restores accumulation of control and the political-economic significance sentence, and preserves all limits on ownership/concentration/network, coverage/reliance effects, acquisition timing, alternatives, indispensability and adoption causation. The selected Munroe compilation and critical-inquiry/no-theory-endorsement position remain.
+
+P010 preserves Klein's exact recommendation and citation, purpose/work distinctions, recurring official responsibility, revision/republication and unequal institutional support. Availability supports reasoning about possible action and conflicting judgments; no statistical ranking, dictated strategy, recovered selection motive, suppression or exclusion is inferred.
+
+S06-P010 explicitly names the maintained statistical capability as the object connecting infrastructure to analytical appropriation. It retains manufacturing/materials differences, accumulated procedures and responsibilities, the November 1976 Weisskopf transformation, McElhattan's conditional use and unknown vintage, no established standing-rule adoption, and no completed survey displacement. These local qualifications already occur in the body; no new source or finding is introduced.
+
+The Hansen–Samuelson opening, §3.1, other conclusion paragraphs, historical scope, figures, bibliography, literature and original editorial controls remain outside this change. W5's 19 references and 57 recorded citation occurrences retain their existing identity, edition and locator discipline. The assistance disclosure and Figure 1 provenance checks remain author-review items. LaTeX remains on hold.
+
+Final assembly and file/Git comparison are recorded in [the completion note](02_COMPLETION_AND_HANDOFF.md).

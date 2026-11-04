@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-01",
+  "root": "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/measurement_repair/us_nfc_source_price_survival_2026-11-01",
+  "report": "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/measurement_repair/us_nfc_source_price_survival_2026-11-01/reports/NFC_SOURCE_CORRECTION_AND_VALIDATION_REPORT.md",
+  "status": "NFC_SOURCE_CORRECTED_PRICE_AND_PARAMETER_IDENTIFICATION_OPEN",
+  "preferred_implementation_candidate": "C4_EARLIEST_ANCHOR, not promoted for estimation",
+  "NFC_candidates": 11,
+  "asset_candidates_including_fin": 24,
+  "preserved_files": 9194,
+  "regressions": 0,
+  "manuscript_edits": 0,
+  "commits": 0,
+  "pushes": 0
+}

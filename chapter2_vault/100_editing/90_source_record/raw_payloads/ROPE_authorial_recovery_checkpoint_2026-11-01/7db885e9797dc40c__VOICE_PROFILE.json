@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "primary_reference": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+  "primary_reference_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+  "provenance": "Author-selected current local manuscript as voice reference, not certified wholly unedited original prose. Facts are governed by the current evidence record.",
+  "traits": [
+    {
+      "id": "V01",
+      "description": "Historical actors lead into institutional operations and economic consequences.",
+      "source_path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+      "source_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+      "line": 110,
+      "exact_excerpt": "He combined Keynesian analysis with the data-minded habits of his early work and pursued an institution-building agenda \\citep{musgrave1976}.",
+      "line_sha256": "2b583bf0781d788376faf8875bfb317387c68d09871980fa82b4b058829dd5b1",
+      "application": "Use identifiable actors and operations to carry a causal or interpretive sequence; do not replace them with generic process labels.",
+      "possible_conflict": "A documented operation need not prove the motive or effect; evidence boundaries override a tempting narrative.",
+      "confidence": "provisional_editorial_observation_from_author_selected_reference",
+      "limits": "One current manuscript, not multiple independent samples; prior editing may be present. No untouched-original authorship claim."
+    },
+    {
+      "id": "V02",
+      "description": "Sustained explanatory sentences carry qualifications and temporal connections.",
+      "source_path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+      "source_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+      "line": 106,
+      "exact_excerpt": "Observing that the United States' dynamism, once driven by technological progress and territorial expansion, was dying down, he anticipated his later thesis on secular stagnation \\citep{hansen1938}.",
+      "line_sha256": "efd77115f77bb4c4a698f106b319f89411b2ac92c582ba3f5fc43d90005a4cd4",
+      "application": "Preserve clauses that explain conditions and sequence when they remain readable; vary length by argumentative function.",
+      "possible_conflict": "This is not a mandate for long sentences, and the historical claims in a voice sample are not fresh evidence.",
+      "confidence": "provisional_editorial_observation_from_author_selected_reference",
+      "limits": "One current manuscript, not multiple independent samples; prior editing may be present. No untouched-original authorship claim."
+    },
+    {
+      "id": "V03",
+      "description": "Parallel comparison distinguishes different functions within a connected account.",
+      "source_path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+      "source_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+      "line": 114,
+      "exact_excerpt": "By contrast, his \\emph{Economics: An Introductory Analysis} (1948) carried the undergraduate classroom, standardizing national-income accounting, the 45-degree Keynesian cross, and the Hicks--Hansen IS--LM reading \\citep{samuelson1948,dimand2010,pearcehoover1995}.",
+      "line_sha256": "d414fc3424f24c4e350261c1f1ad3e169c6445586ef0b18cc8b0153e1b5f676f",
+      "application": "Keep useful parallel structures when comparing analytical actors or constructions; let differences in objects and verbs carry distinctions.",
+      "possible_conflict": "Do not impose asymmetry merely to create variety, or imply equivalence from grammatical parallelism.",
+      "confidence": "provisional_editorial_observation_from_author_selected_reference",
+      "limits": "One current manuscript, not multiple independent samples; prior editing may be present. No untouched-original authorship claim."
+    },
+    {
+      "id": "V04",
+      "description": "Narrative attribution and parenthetical support serve different rhetorical functions.",
+      "source_path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+      "source_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+      "line": 106,
+      "exact_excerpt": "As \\citet{barber1987} emphasizes, Hansen's interwar work treated cyclical movements as endogenous adjustments within a capital accumulation process rather than as exogenous weather-like disturbances, a reading that helps explain his receptivity to policy design once a coherent stabilization framework became available after Keynes' \\emph{General Theory} was published and widely debated across the world.",
+      "line_sha256": "efd77115f77bb4c4a698f106b319f89411b2ac92c582ba3f5fc43d90005a4cd4",
+      "application": "Name an author when their intervention is at issue; retain claim-adjacent parenthetical support for historical operations.",
+      "possible_conflict": "No narrative-citation ratio is prescribed. Do not move a precise locator away from the passage it supports just to vary style.",
+      "confidence": "provisional_editorial_observation_from_author_selected_reference",
+      "limits": "One current manuscript, not multiple independent samples; prior editing may be present. No untouched-original authorship claim."
+    },
+    {
+      "id": "V05",
+      "description": "Connectives name the objects being joined.",
+      "source_path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+      "source_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+      "line": 114,
+      "exact_excerpt": "Together, \\emph{Foundations} and \\emph{Economics} provided the architecture and the pedagogical vehicle of what became the neoclassical--Keynesian synthesis, with Samuelson as its principal architect and diffuser \\citep{davidson2006}.",
+      "line_sha256": "d414fc3424f24c4e350261c1f1ad3e169c6445586ef0b18cc8b0153e1b5f676f",
+      "application": "Keep the actual objects behind this, those or their visible across paragraph boundaries.",
+      "possible_conflict": "The style reference’s book roles are not permission to import older claims into the current draft.",
+      "confidence": "provisional_editorial_observation_from_author_selected_reference",
+      "limits": "One current manuscript, not multiple independent samples; prior editing may be present. No untouched-original authorship claim."
+    },
+    {
+      "id": "V06",
+      "description": "Qualifications delimit what a historical observation can establish.",
+      "source_path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+      "source_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+      "line": 195,
+      "exact_excerpt": "continued production of CU estimates cannot establish unchanged policy objectives.",
+      "line_sha256": "50b53356cd22777279061d9047b9cf9f2100b14d824e820faaa1697fc55b4691",
+      "application": "Keep qualifications beside the inference they limit, with a precise object rather than an undifferentiated caveat.",
+      "possible_conflict": "Do not convert a qualified account into a claim of no possible effect or no historical change.",
+      "confidence": "provisional_editorial_observation_from_author_selected_reference",
+      "limits": "One current manuscript, not multiple independent samples; prior editing may be present. No untouched-original authorship claim."
+    },
+    {
+      "id": "V07",
+      "description": "The conclusion moves from the historical construction to the problem an indicator can answer.",
+      "source_path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+      "source_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+      "line": 208,
+      "exact_excerpt": "Before an official series can bear on those debates, its denominator, source observations and revisions need to be understood.",
+      "line_sha256": "8f73850db48d9d284d86fbf535a2861b76e596c1d971d651fa7e0d35ef819c70",
+      "application": "Use the conclusion’s more interpretive register to connect historical construction to the empirical/theoretical question.",
+      "possible_conflict": "Do not turn an implication into a new result, contemporary econometric test or broad policy prescription.",
+      "confidence": "provisional_editorial_observation_from_author_selected_reference",
+      "limits": "One current manuscript, not multiple independent samples; prior editing may be present. No untouched-original authorship claim."
+    }
+  ],
+  "authorial_locks": "AUTHORIAL_LOCKS.json",
+  "counterexample": {
+    "type": "editorial_example_not_authentic_voice_sample",
+    "record_path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_section44_01\\REFERENCING_DECISION_LOG.json",
+    "paragraph": "AR-05-04",
+    "before_sha256": "8a9145963d0f582539c4897abbde2fb6fa1b6f8809bbe0d0eac18baf60aa536c",
+    "after_sha256": "6755228e6c780ead65fe5a66d03992a66c273c31050194e9cb21f7d991337369",
+    "lesson": "The first syntax pilot replaced balanced analytical actors with an abstract relation and an asymmetrical McElhattan clause. The repair restored explicit statistical material and parallel active actors.",
+    "author_acceptance": "not_inferred"
+  },
+  "no_quantitative_style_score": true
+}

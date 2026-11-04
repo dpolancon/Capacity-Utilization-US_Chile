@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-03",
+  "event": "EDITING_CENTER_VAULT_DEPLOYMENT_2026_11_03",
+  "files": [
+    {
+      "path": "C:\\ReposGitHub\\Capacity-Utilization-US_Chile\\chapter2_vault\\_INDEX.md",
+      "backup": "C:\\ReposGitHub\\Capacity-Utilization-US_Chile\\chapter2_vault\\100_editing\\90_source_record\\native_before_navigation\\_INDEX.md.txt",
+      "before_sha256": "a893a7a639123ab538922db4f1db1d7ad14e9a29ef98935157a29b89f812d682",
+      "after_sha256": "1dccc37d3f65cabc6dc34b6b3d4fece53d057806f596a3b79486c9be6f753e5d"
+    },
+    {
+      "path": "C:\\ReposGitHub\\Capacity-Utilization-US_Chile\\chapter2_vault\\DEPENDENCY_MANIFEST.md",
+      "backup": "C:\\ReposGitHub\\Capacity-Utilization-US_Chile\\chapter2_vault\\100_editing\\90_source_record\\native_before_navigation\\DEPENDENCY_MANIFEST.md.txt",
+      "before_sha256": "564108e4d4a598dd4c1619adc4e933c60b1a8703ddf27739474cd9966637aab9",
+      "after_sha256": "b8c1f19e41a43ec3f0e43f3f0c5590fad415975921bad890a7863697b0f148d8"
+    }
+  ]
+}

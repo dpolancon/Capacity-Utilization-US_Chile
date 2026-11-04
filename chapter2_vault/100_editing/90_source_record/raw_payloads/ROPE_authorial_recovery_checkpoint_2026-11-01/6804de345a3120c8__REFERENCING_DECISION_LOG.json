@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "checkpoint": "AR-SYNTAX-CONCLUSION-01",
+  "date": "2026-11-01",
+  "source_draft": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_section45_01\\03_CONNECTED_SECTIONS3_5_REVIEW.md",
+  "source_draft_sha256": "6a8060fdfd2e24648e5f4524ced443a73ecfcef45c7ebcb7208f2c748f9cc558",
+  "source_register": "W5_CITATION_LEDGER_REFERENCE.json",
+  "provenance": "Current editing agent; no new Astra run.",
+  "status": "external_candidate_for_author_review_not_installed",
+  "verification_boundary": "Editorial comparison and inherited source mapping; no primary-source reverification.",
+  "records": [
+    {
+      "paragraph": "AR-05-01",
+      "status": "reviewed_and_retained_exactly",
+      "before": "Capacity-utilization measurement acquired its public significance within an American Keynesianism that joined responsibility for employment to an economy organized through private production and investment. Hansen's program included public expenditure and services as well as support for purchasing power; Samuelson's methodological and pedagogical reformulations gave stabilization a place within confidence in private economic activity. Their contributions made productive possibilities consequential to the practice of economic management. Judging those possibilities required information about firms and industries, and the history of CU shows how such information acquired a recurring public form. Government by numbers developed through the work of organizations whose responsibilities for producing knowledge differed from their responsibilities for expenditure and production.",
+      "after": "Capacity-utilization measurement acquired its public significance within an American Keynesianism that joined responsibility for employment to an economy organized through private production and investment. Hansen's program included public expenditure and services as well as support for purchasing power; Samuelson's methodological and pedagogical reformulations gave stabilization a place within confidence in private economic activity. Their contributions made productive possibilities consequential to the practice of economic management. Judging those possibilities required information about firms and industries, and the history of CU shows how such information acquired a recurring public form. Government by numbers developed through the work of organizations whose responsibilities for producing knowledge differed from their responsibilities for expenditure and production.",
+      "before_sha256": "8084e5e77852992b032d47fffbc22bc567a48a7f8b22978e6bd6d010f866dc43",
+      "after_sha256": "8084e5e77852992b032d47fffbc22bc567a48a7f8b22978e6bd6d010f866dc43",
+      "citations_before": [],
+      "citations_after": [],
+      "syntax_decision": "Retain the distinct Hansen and Samuelson contributions, the movement from productive possibilities to information, and the final distinction among organizational responsibilities. No syntax obstacle requires repair.",
+      "reference_decision": "Retain body synthesis without an added terminal citation group. Exact inherited sources and locators remain in the log.",
+      "meaning_checks": [
+        "Public employment responsibility and private production/investment remain connected.",
+        "Hansen retains public expenditure, services and purchasing-power support; Samuelson retains methodological and pedagogical roles.",
+        "Information about firms and industries and recurring public form remain the transition to government by numbers."
+      ],
+      "support": [
+        {
+          "source_id": "hansen1965reprint",
+          "accessed_version": "1965 Senate committee-print reprint, pp.2081–2092; title leaf inspected. Pamphlet heading reads 1943.",
+          "claim_locator": "Printed pp.2081–2087",
+          "preserved_source_locators": "Retained pp.2081–2082, 2082–2085, 2085–2087. PDF page = printed page −2045.",
+          "source_limits": "The 1942 catalog record is evidence of an earlier pamphlet, not an interchangeable edition. W5 confirmed the reprint ends at 2092 (next item begins 2093). Original-pamphlet PDF access returned 403; no textual identity or revision content is assumed.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "backhouse2015a",
+          "accessed_version": "Birmingham peer-reviewed accepted manuscript, version 3; source cover separately identifies final journal article.",
+          "claim_locator": "AAM pp.3, 21, 36–37",
+          "preserved_source_locators": "AAM pp.3, 21, 36–37; PDF pp.4, 22, 37–38.",
+          "source_limits": "Do not substitute journal pp.326–350 for AAM pinpoints without passage collation. The suffix a follows title order.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "backhouse2015b",
+          "accessed_version": "Birmingham peer-reviewed accepted manuscript, version 2.",
+          "claim_locator": "AAM pp.14–17",
+          "preserved_source_locators": "AAM pp.14–15 and 15–17; PDF pp.15–18.",
+          "source_limits": "Final-article metadata and AAM locators are explicitly distinguished.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "pearcehoover1995",
+          "accessed_version": "Published article scan from Kevin Hoover’s Duke faculty site; publisher-deposited Crossref metadata checked.",
+          "claim_locator": "Printed pp.184–185, 193, 210",
+          "preserved_source_locators": "Printed pp.184–185, 193, 210; PDF page = printed page −182.",
+          "source_limits": "The existing Principles of Economics entry is not a variant of this source.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        }
+      ],
+      "body_crosswalk": [
+        "S03P-P008–P016",
+        "AR-031-01"
+      ],
+      "source_record_origin": "C01",
+      "word_counts_whitespace_descriptive_only": {
+        "before": 110,
+        "after": 110
+      }
+    },
+    {
+      "paragraph": "AR-05-02",
+      "status": "locally_revised_external_candidate",
+      "before": "McGraw–Hill's organization of managerial assessments and the Federal Reserve's construction of capacity estimates connected these different responsibilities. The company's expansion locates the accumulation of ownership over information businesses; the survey and statistical records establish how corporate observations entered public calculation. Public staff transformed the inputs and maintained an official denominator, giving the resulting comparison a standing that an analytical proposal alone did not acquire. This relationship depended on continued reporting, calculation and publication, while leaving the original selection motive and the effects of particular acquisitions unresolved. Privately assembled knowledge became material for public judgments about expansion through work for which the Board assumed responsibility. Corporate provenance and official authority consequently occupied different places in the construction of the measure, and neither fixed its economic interpretation.",
+      "after": "McGraw–Hill's organization of managerial assessments and the Federal Reserve's construction of capacity estimates connected these different responsibilities. The company's expansion locates the accumulation of ownership over information businesses; the survey and statistical records establish how corporate observations entered public calculation. Public staff transformed the inputs and maintained an official denominator, giving the resulting comparison a standing that an analytical proposal alone did not acquire. Continued reporting, calculation and publication sustained this relationship; the original selection motive and the effects of particular acquisitions remain unresolved. Privately assembled knowledge became material for public judgments about expansion through work for which the Board assumed responsibility. Corporate provenance and official authority consequently occupied different places in the construction of the measure, and neither fixed its economic interpretation.",
+      "before_sha256": "2fa304e36dfbf1015948ecd6183e5be9d53b21a4f84a4a8193272df4e463bfd8",
+      "after_sha256": "63d71fb2cb1b0faaf751810d61a6f35216f2aecfdb6358ce7c7e7e26a59a0e73",
+      "citations_before": [],
+      "citations_after": [],
+      "syntax_decision": "Make reporting, calculation and publication the grammatical subject sustaining the relationship. Separate that historical statement from the unresolved selection and acquisition questions with a semicolon.",
+      "reference_decision": "Retain the existing synthesis and body crosswalk. No additional acquisition mechanism or source claim is introduced.",
+      "meaning_checks": [
+        "Ownership over information businesses remains distinct from survey observations entering public calculation.",
+        "Public staff actively transform and maintain the denominator.",
+        "Original selection motive and acquisition effects remain unresolved.",
+        "Corporate provenance and official authority occupy distinct places and neither determines interpretation."
+      ],
+      "support": [
+        {
+          "source_id": "munroe2007",
+          "accessed_version": "NIU timeline plus project home page crediting Mary H. Munroe and update date.",
+          "claim_locator": "Selected timeline rows 1953–1972",
+          "preserved_source_locators": "Timeline heading “1930–1980”; retained event rows 1953, 1954, 1961, 1965, 1966 (two), 1972. No invented page number.",
+          "source_limits": "W5 checked cited compilation rows; this does not independently authenticate transactions or causal effects. The original table wording remains unchanged.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "klein1958",
+          "accessed_version": "Cowles DP49 original scan, 53 PDF pages; printed narrative through p.34 with inserted exhibits.",
+          "claim_locator": "Printed p.5; pp.33–34",
+          "preserved_source_locators": "Printed pp.3–6, 8–15, 15–22, 22–25 (especially 23), 26–29, 33–34. Verified mappings: p.3/PDF4, p.5/PDF6, pp.33–34/PDF52–53; there is no single global PDF offset.",
+          "source_limits": "Title leaf verified in W5. Pinpoint support inherits accepted §3.2 and W1/W2 checks; no new full reading is claimed.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "board2017",
+          "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+          "claim_locator": "Unpaginated manufacturing construction and publication paragraphs",
+          "preserved_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+          "source_limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        }
+      ],
+      "body_crosswalk": [
+        "AR-032-02–04",
+        "AR-032-08"
+      ],
+      "source_record_origin": "C02",
+      "word_counts_whitespace_descriptive_only": {
+        "before": 125,
+        "after": 123
+      }
+    },
+    {
+      "paragraph": "AR-05-03",
+      "status": "reviewed_and_retained_exactly",
+      "before": "Baran and Sweezy's critical appropriation exposed what remained to be explained within this field of information. They used corporate and public observations to investigate productive possibilities while disputing the inference from technically obsolete equipment to effective investment demand (1968, pp.95–99, 246–247). Their inquiry gives the distinction between productive improvement and expenditure a place within the history of American capitalism and its Keynesian governance, without making monopoly-capital theory the explanatory premise of this paper. The crisis-era investment discussion sharpened a related problem: unused facilities in one industry could coexist with a need for capacity elsewhere, while the required expenditure remained conditional on demand and profitability. Public employment responsibilities confronted those economic relations alongside the availability of resources. Critical inquiry mattered because it examined the conditions through which measured possibilities might be realized, rather than accepting their calculation as an explanation of accumulation.",
+      "after": "Baran and Sweezy's critical appropriation exposed what remained to be explained within this field of information. They used corporate and public observations to investigate productive possibilities while disputing the inference from technically obsolete equipment to effective investment demand (1968, pp.95–99, 246–247). Their inquiry gives the distinction between productive improvement and expenditure a place within the history of American capitalism and its Keynesian governance, without making monopoly-capital theory the explanatory premise of this paper. The crisis-era investment discussion sharpened a related problem: unused facilities in one industry could coexist with a need for capacity elsewhere, while the required expenditure remained conditional on demand and profitability. Public employment responsibilities confronted those economic relations alongside the availability of resources. Critical inquiry mattered because it examined the conditions through which measured possibilities might be realized, rather than accepting their calculation as an explanation of accumulation.",
+      "before_sha256": "57317fa084a48f792e9c5363bc70b0611edbcf02f7f6ca87aace782d39a317f7",
+      "after_sha256": "57317fa084a48f792e9c5363bc70b0611edbcf02f7f6ca87aace782d39a317f7",
+      "citations_before": [
+        "(1968, pp.95–99, 246–247)"
+      ],
+      "citations_after": [
+        "(1968, pp.95–99, 246–247)"
+      ],
+      "syntax_decision": "Retain the critical inquiry, the expenditure distinction and the related crisis investment problem as a connected argument. The existing longer clauses carry necessary relations.",
+      "reference_decision": "Keep the exact Baran–Sweezy pinpoint adjacent to the specific appropriation/investment claim. Do not let it appear to assign the later synthesis to those authors.",
+      "meaning_checks": [
+        "Critical inquiry remains central without endorsing monopoly-capital theory.",
+        "Technical obsolescence is not an explanation of effective investment demand.",
+        "Unused facilities and a need for capacity elsewhere can coexist; expenditure remains conditional on demand and profitability.",
+        "Public employment responsibility and realization through accumulation remain explicit."
+      ],
+      "support": [
+        {
+          "source_id": "baransweezy1968",
+          "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+          "claim_locator": "Printed pp.95–99, 246–247",
+          "preserved_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+          "source_limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "klein1973",
+          "accessed_version": "Published paper with comments/discussion; JSTOR cover metadata lists contributors together.",
+          "claim_locator": "Perry pp.761–762; article synthesis in AR-043-02–03",
+          "preserved_source_locators": "Klein pp.743–749; Greenspan 757–759; Greenwald 759–760; Edmonson 760–761; Perry 761–762; general discussion 762–763. PDF page = printed page −741.",
+          "source_limits": "Comments remain attributed to their speakers, not silently reassigned to Klein. Virginia Long is assisted-by on the article title page.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        }
+      ],
+      "body_crosswalk": [
+        "AR-031-02–07",
+        "AR-043-02–03"
+      ],
+      "source_record_origin": "C03",
+      "word_counts_whitespace_descriptive_only": {
+        "before": 141,
+        "after": 141
+      }
+    },
+    {
+      "paragraph": "AR-05-04",
+      "status": "reviewed_and_retained_exactly_from_repaired_pilot",
+      "before": "The crisis strained these relations while statistical work continued through reconstruction. During 1973–1977, the Board changed coverage, revised historical estimates and extended publication; manufacturing retained McGraw–Hill inputs, while materials followed partly different sources and adjustments. Accumulated procedures and responsibilities sustained the ability to revise the representation of productive conditions. Analysts drew on the publicly maintained manufacturing estimates to address different economic questions. Weisskopf (1979, pp.376–377) transformed the November 1976 manufacturing estimates for his profitability inquiry, while McElhattan (1978, pp.22–25, 27) used Fed manufacturing utilization to judge the room for expansion under a specified inflation criterion. These were different analytical uses, not evidence of a common release vintage or of a standing policy rule. The inflation sentinel formed one use of a statistical capability also available to critical reconstruction. Institutional continuity therefore involved changed measurements and contested judgments during the crisis, with survey inputs still present in public calculation.",
+      "after": "The crisis strained these relations while statistical work continued through reconstruction. During 1973–1977, the Board changed coverage, revised historical estimates and extended publication; manufacturing retained McGraw–Hill inputs, while materials followed partly different sources and adjustments. Accumulated procedures and responsibilities sustained the ability to revise the representation of productive conditions. Analysts drew on the publicly maintained manufacturing estimates to address different economic questions. Weisskopf (1979, pp.376–377) transformed the November 1976 manufacturing estimates for his profitability inquiry, while McElhattan (1978, pp.22–25, 27) used Fed manufacturing utilization to judge the room for expansion under a specified inflation criterion. These were different analytical uses, not evidence of a common release vintage or of a standing policy rule. The inflation sentinel formed one use of a statistical capability also available to critical reconstruction. Institutional continuity therefore involved changed measurements and contested judgments during the crisis, with survey inputs still present in public calculation.",
+      "before_sha256": "6755228e6c780ead65fe5a66d03992a66c273c31050194e9cb21f7d991337369",
+      "after_sha256": "6755228e6c780ead65fe5a66d03992a66c273c31050194e9cb21f7d991337369",
+      "citations_before": [
+        "(1979, pp.376–377)",
+        "(1978, pp.22–25, 27)"
+      ],
+      "citations_after": [
+        "(1979, pp.376–377)",
+        "(1978, pp.22–25, 27)"
+      ],
+      "syntax_decision": "Retain the repaired paragraph exactly. Its incoming relation and outgoing indicator question remain clear in this conclusion; no boundary issue justifies reopening it.",
+      "reference_decision": "Keep separate exact locators for Weisskopf and McElhattan. Broader reconstruction synthesis remains mapped to the body.",
+      "meaning_checks": [
+        "1973–1977 reconstruction, retained manufacturing survey inputs and distinct materials sources remain.",
+        "Weisskopf and McElhattan remain direct parallel analytical actors with different purposes.",
+        "November 1976 is assigned to Weisskopf only; common vintage and standing policy rule remain unestablished.",
+        "Inflation sentinel remains one use alongside critical reconstruction."
+      ],
+      "support": [
+        {
+          "source_id": "board2017",
+          "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+          "claim_locator": "Unpaginated 1973–1977 chronology",
+          "preserved_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+          "source_limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "raddockforest1976",
+          "accessed_version": "Original Bulletin article, 14-page extract; signed authors in note on p.892.",
+          "claim_locator": "Printed pp.894–897",
+          "preserved_source_locators": "Printed pp.892, 894–897; PDF page = printed page −891.",
+          "source_limits": "A source for reconstruction and history, not evidence of McElhattan’s exact input vintage.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "weisskopf1979",
+          "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+          "claim_locator": "Printed pp.376–377",
+          "preserved_source_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+          "source_limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "mcelhattan1978",
+          "accessed_version": "Fall 1978 article extract with cover sheet.",
+          "claim_locator": "Printed pp.22–25, 27",
+          "preserved_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+          "source_limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        }
+      ],
+      "body_crosswalk": [
+        "AR-044-01–03",
+        "AR-045-02–04"
+      ],
+      "source_record_origin": "C04",
+      "word_counts_whitespace_descriptive_only": {
+        "before": 148,
+        "after": 148
+      }
+    },
+    {
+      "paragraph": "AR-05-05",
+      "status": "locally_revised_external_candidate",
+      "before": "This history makes the construction of a utilization measure part of the economic question posed to it. An official ratio, a firm's desired rate, a conditional inflation benchmark and an index assembled for a historical argument represent different relationships. Their use in contemporary debates about normal utilization requires an account of how the chosen observation corresponds to the theoretical proposition being examined; official standing cannot supply that correspondence on its own. The historical contribution lies in the relationship between public authority and economic interpretation. As the conditions sustaining American Keynesianism came under strain, corporate information and public statistical work continued to provide a basis for judgments about expansion. That capacity to produce and revise knowledge persisted within an economy whose productive possibilities remained subject to disputed explanations of investment, profitability and employment.",
+      "after": "This history makes the construction of a utilization measure part of the economic question posed to it. An official ratio, a firm's desired rate, a conditional inflation benchmark and an index assembled for a historical argument represent different relationships. To use these different indicators in contemporary debates about normal utilization, researchers need to explain how the chosen observation corresponds to the theoretical proposition being examined; official standing cannot supply that correspondence on its own. The historical contribution lies in the relationship between public authority and economic interpretation. As the conditions sustaining American Keynesianism came under strain, corporate information and public statistical work continued to provide a basis for judgments about expansion. That capacity to produce and revise knowledge persisted within an economy whose productive possibilities remained subject to disputed explanations of investment, profitability and employment.",
+      "before_sha256": "4cc2d8f407f43377dc15839c15f8d1c2c1013008b7ea7a059cd8ebbdc237b2a2",
+      "after_sha256": "f309fc539832ae49d20ddf8f0b3e71a97e50550009e5dbcf086bd9c184437918",
+      "citations_before": [],
+      "citations_after": [],
+      "syntax_decision": "Replace the pronoun-led use requirement with an explicit action by researchers using the different indicators. Preserve the indicator/theoretical-proposition correspondence and the historical ending.",
+      "reference_decision": "Retain authorial synthesis without a new source-specific assertion or citation cluster. Exact supporting body locators remain in the log.",
+      "meaning_checks": [
+        "Official ratio, desired rate, conditional benchmark and constructed historical index remain differentiated.",
+        "The chosen observation must correspond to the theoretical proposition; official standing alone cannot supply that relation.",
+        "Public authority, interpretation, corporate information and public statistical work remain connected.",
+        "Final investment, profitability and employment questions remain unresolved by mere measurement."
+      ],
+      "support": [
+        {
+          "source_id": "baransweezy1968",
+          "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+          "claim_locator": "Index distinction at printed pp.246–247",
+          "preserved_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+          "source_limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "mcelhattan1978",
+          "accessed_version": "Fall 1978 article extract with cover sheet.",
+          "claim_locator": "Printed pp.22–25, 28",
+          "preserved_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+          "source_limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        },
+        {
+          "source_id": "board2017",
+          "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+          "claim_locator": "Unpaginated construction account",
+          "preserved_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+          "source_limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+        }
+      ],
+      "body_crosswalk": [
+        "AR-031-02",
+        "AR-032-01–08",
+        "AR-045-01–04",
+        "S06-P011 historical comparison"
+      ],
+      "source_record_origin": "C05",
+      "word_counts_whitespace_descriptive_only": {
+        "before": 132,
+        "after": 135
+      }
+    }
+  ]
+}

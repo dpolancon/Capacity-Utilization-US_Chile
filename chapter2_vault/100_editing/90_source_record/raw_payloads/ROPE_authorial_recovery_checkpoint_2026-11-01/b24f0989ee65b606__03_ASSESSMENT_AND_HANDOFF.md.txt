@@ -1,0 +1,51 @@
+# Syntax and referencing pilot: assessment and handoff
+
+1 November 2026 · External editorial checkpoint
+
+## Assessment
+
+The three alternatives are suitable for author review. They vary syntax where a relationship benefits from being expressed within a sentence, and vary attribution according to what the passage is explaining. They retain the historical sequence, the economic conditions and the limits on inference. This is a bounded editorial judgment, not a claim that an automated check has established fidelity to the author's voice.
+
+The principal reference for cadence remains `AK_workingpaper.tex`. Its connected Hansen–Samuelson account moves from a historical actor or development through an explanatory clause into an economic implication. The pilot preserves that movement: acceptance and disagreement in the first paragraph, revision and historical representation in the second, and statistical construction and differentiated interpretation in the third. Longer sentences remain where they carry those relations. The older manuscript supplies a stylistic reference only; it does not restore superseded claims or theoretical commitments.
+
+| Passage | Editorial result | Meaning protected | Remaining tradeoff |
+|---|---|---|---|
+| AR-031-04 | A concessive sentence connects acceptance of the observation to disagreement over investment demand. Narrative attribution introduces the bounded account. | Unchanged demand, continued equipment use, replacement timing, competing investment opportunities and mediated survey attribution. | The early pinpoint interrupts a sustained sentence. Retaining it is preferable here because the passage interprets a specific argument. |
+| AR-044-03 | Temporal and process-led openings replace the three consecutive openings with “The.” The numerical citation stays where it was. | Approximately seven percentage points in an estimated rate; historical revision, institutional work, distinct materials construction and continued survey inputs. | The paragraph remains long, and “revision” recurs. Those repetitions keep the historical operation and its consequences identifiable. |
+| AR-05-04 | An explicit relation between statistical construction and economic judgment replaces the editorial lead-in. Separate author-linked locators distinguish the inquiries. | Weisskopf's November 1976 input and profitability question; McElhattan's specified inflation criterion; unresolved common vintage and absence of demonstrated policy-rule adoption. | The bridge is fuller. It does not claim that the crisis caused either use or that both authors used the same revised series. |
+
+No material loss of meaning was identified in the comparison against the inherited claim map. That judgment is bounded to these transformations; it does not reverify the primary sources or certify the rest of the paper.
+
+## Continuity with neighboring paragraphs
+
+- **§3.1:** AR-031-03 ends with the dispute over the economic conclusions drawn from observations. The unchanged opening of AR-031-04 takes up that dispute. Its unchanged final sentence names the economic decision between an improvable facility and an investment outlet, preserving the two objects to which AR-031-05 refers. Joining acceptance and disagreement does not erase the distinction between source evidence and the article's interpretation.
+- **§4.4–4.5:** AR-044-02 establishes the partly different materials construction. The pilot retains that distinction and the manufacturing survey inputs. Its last sentence still leads from revised history to judgments about expansion, before AR-045-01 introduces the earlier inflation analysis. No chronology has become a claim that one debate caused a revision.
+- **Conclusion:** AR-05-03 establishes critical inquiry into the realization of productive possibilities. AR-05-04 keeps its opening connection to those relations, and its new bridge identifies the economic judgments made using statistical constructions. The closing reference to survey inputs and public calculation still prepares AR-05-05's distinction among empirical objects and theoretical propositions. “Inflation sentinel” remains one use, not a complete description of the infrastructure.
+
+Jessop remains an explanatory influence beneath the historical account: no new theoretical exposition or terminology has been inserted. Baran and Sweezy remain historical critical interlocutors, without endorsement of monopoly-capital theory. §3.2 is outside the edit set and is unchanged.
+
+## Referencing decisions
+
+All four displayed citation strings remain exact, including their page and note locators. Only their positions change in AR-031-04 and AR-05-04. The Raddock and Forest citation remains adjacent to the numerical finding. The first paragraph demonstrates attribution across a bounded run of sentences; the second retains event-led parenthetical support; the third distinguishes analytical users rather than grouping them into one terminal citation.
+
+No passage is a suitable test of removing visible pages: each involves a distinctive argument, a numerical finding or a specific construction. No block quotation has been added because the pilot concerns the historical reasoning rather than interpretation of exact quoted wording. The log preserves the accessed editions, printed/PDF page mappings, source limitations and the unpaginated Board-history locator. Its internal records do not replace visible attribution where that is needed.
+
+The log is an overlay for these external candidates. It preserves the previous R03 and C04 records for the conclusion rather than silently treating two records about the same paragraph as two independent evidentiary checks. The live W5 ledger remains unchanged; its occurrence counts are not claimed to reconcile this external revision.
+
+## Skills and diagnostic review
+
+This pass follows the selection already documented in the preceding checkpoint: [ARS econ-write](C:/ReposGitHub/academic-research-skills/econ-write/SKILL.md), the [prose-register-critic redirect](C:/ReposGitHub/academic-research-skills/prose-register-critic/SKILL.md) to [ARS shared prose discipline](C:/ReposGitHub/academic-research-skills/shared/protocols/prose_discipline_protocol.md), and the relevant prose and institutional-interpretation guidance in the [user-specified UMass skill](C:/Users/User/.codex/skills/umass-applied-econometrics/SKILL.md). The author's voice and no-compression instructions govern over generic shortening prescriptions. No methods pipeline, new econometric analysis or fresh Astra run is implied.
+
+The canonical ARS checker returned zero pattern flags for the three proposed paragraphs. This is a diagnostic result only. Manual review supplies the semantic and neighboring-paragraph assessment above; citation-string equality alone cannot establish source coverage. The checker was not used to infer authorship or automatically rewrite prose.
+
+Whitespace-based counts are descriptive: AR-031-04 moves from 131 to 132 words; AR-044-03 from 187 to 191; AR-05-04 from 142 to 150. No word-saving target was applied. The earlier fuller versions remain available intact.
+
+## Files and next checkpoint
+
+- `01_BEFORE_AND_AFTER.md`: complete original and proposed paragraphs, followed by reasons and tradeoffs.
+- `02_PROPOSED_PASSAGES.md`: the three alternatives without commentary.
+- `REFERENCING_DECISION_LOG.md` and `.json`: exact locators, attribution scope, decisions, full text and paragraph hashes.
+- `00_BEFORE_CONNECTED_REVIEW.md` and `00_BEFORE_REFERENCING_LOG.json`: unchanged copies of the prior checkpoint.
+- `VALIDATION_AND_PRESERVATION.json`: file-level preservation and bounded comparison results.
+
+The next checkpoint is the author's assessment of cadence and attribution in these three alternatives. An acceptable result may retain an original passage. These proposals have not been installed into the connected draft or active notes; compression, manuscript editing and LaTeX integration remain on hold. No whole-paper pass follows automatically.

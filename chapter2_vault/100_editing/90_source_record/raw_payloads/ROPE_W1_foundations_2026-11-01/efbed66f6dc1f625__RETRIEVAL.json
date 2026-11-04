@@ -1,0 +1,35 @@
+[
+  {
+    "name": "PearceHoover1995.pdf",
+    "url": "https://public.econ.duke.edu/~kdh9/Source%20Materials/Research/After%20the%20Revolution.pdf",
+    "bytes": 2155043,
+    "sha256": "8249707ad746d27f175146ed41150f7923874d3734477020d942d8bf9b9c29d7",
+    "status": "downloaded"
+  },
+  {
+    "name": "Backhouse2015_Foundations.pdf",
+    "url": "https://pure.eur.nl/files/47679970/jel_2E53_2E2_2E326.pdf",
+    "status": "unavailable",
+    "reason": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "Nerozzi2007_WP08.pdf",
+    "url": "https://www.disei.unifi.it/upload/sub/pubblicazioni/repec/pdf/wp08_2007.pdf",
+    "bytes": 203577,
+    "sha256": "949d277e5af0c9facd36cad697a46cef37c4725e44776146430bc30dc59b61a4",
+    "status": "downloaded"
+  },
+  {
+    "name": "Hansen1938.pdf",
+    "url": "https://fll.law.cu.edu.eg/fulltext/bks/B13-00985.pdf",
+    "status": "unavailable",
+    "reason": "Not a PDF"
+  },
+  {
+    "name": "Backhouse2015_Generality_AAM.pdf",
+    "url": "https://pure-oai.bham.ac.uk/ws/files/22175659/Backhouse_Keynes_Samuelson_and_generality_version_2_.pdf",
+    "bytes": 210324,
+    "sha256": "a80971835eae8ba6a28fd7b55d164047773200fff2141575c8016ba41c0419c7",
+    "status": "downloaded"
+  }
+]

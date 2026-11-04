@@ -1,0 +1,58 @@
+# Partial review gate — finite deadline reached
+
+**The unattended workflow stopped at its deadline. P8 is complete; P9 and full P10 completion are unfinished.** The automation `nfc-repair-and-editing-consolidation` has been deleted, with confirmation saved in `automation_stop_receipt.json`. This checkpoint records the work already completed and its remaining dependencies. It does not extend the six-hour authorization window or mark the whole queue complete.
+
+The stop condition was the deadline, not exhaustion of independent work. The authorial editing package was ready to start when the last completed run ended; it was not produced before this continuation. No P9 passage revisions, new independent review, or manuscript edits are claimed.
+
+## Completed evidence and artifacts
+
+Paths below are relative to the loop's `runs/` directory. The complete file-level inventory and hashes are in this checkpoint's `new_file_manifest.json`.
+
+| Package | Review artifact | Result |
+|---|---|---|
+| P0 | `000_preflight/PREFLIGHT.json` | Starting-state and authorization checks recorded |
+| P1 | `001_price_sources_and_assumptions/reports/PRICE_SOURCE_AND_VINTAGE_REVIEW.md` | Held after bounded evidence routes; no valid matched investment-price observations acquired; final API responses reject the configured UserId |
+| P2 | `001_price_sources_and_assumptions/reports/SURVIVAL_AND_VALUATION_ASSUMPTIONS.md` | Inherited survival/value parameters traced; mathematical definitions separated from empirical NFC validation |
+| P3 | `002_candidate_reuse_and_validation/reports/CANDIDATE_REUSE_AND_REPRODUCTION.md` | Unchanged R construction reused after artifact/input/code/definition hash checks; no redundant stock reconstruction |
+| P4 | `002_candidate_reuse_and_validation/reports/MEASUREMENT_VALIDATION_MATRIX.md` | Twelve saved-R source/arithmetic checks pass; empirical price/parameter and interpretation gates remain open |
+| P5 | `004_nfc_accounting_distribution_corrected_scope/reports/NFC_ACCOUNTING_AND_DISTRIBUTION_REVIEW.md` | Corrected isolated NFC accounts, productive reinvestment ratios and investment-weighted wage pressure; failed first accounting attempt preserved in run 003 |
+| P6 | `005_inference_protocol/reports/REESTIMATION_AND_INFERENCE_PROTOCOL.md` | Existing model payloads inspected; later estimand, covariance and calibration requirements specified without fitting |
+| P7 | `006_result_document_impact/reports/RESULT_AND_DOCUMENT_IMPACT_MAP.md` | All 34 gross-stock objects, five named legacy capacity exports and 21 checkpoint artifacts mapped separately |
+| P8 | `007_candidate_readiness/reports/CANDIDATE_SHORTLIST_FOR_REESTIMATION.md` | Conditional core C4 versus C2; six C2 sensitivities; three held diagnostics. No candidate currently eligible for fitting or adopted as preferred estimate |
+
+## Findings to carry forward
+
+1. The gross-survival D12 route inherits FIN-sector inputs through D05/D06/D09/D10. It is distinct from the older S50/S61 route, whose retained staged capital components match NFC net current-cost stock observations. Neither family becomes a repaired NFC capacity estimate through relabeling.
+2. The corrected isolated measurement candidates retain physical survival and observed history, but independent investment prices, empirical survival/composition support, valuation interpretation and annual timing remain open. Warm-up remains a limitation rather than an exclusion. Initialization attenuation alone does not bound missing stock without its initial magnitude.
+3. Productive investment is equipment plus structures within NFC nonresidential investment. The new measure C=omega times its investment share differs from the old IPP-stock-weighted pressure. Historical coefficients cannot be transferred to C. Raw NFC wage share and explicit timing variants remain available.
+4. The direct NFC accounting correction separates production/import taxes at Table 1.14 row 23 from income taxes at row 28. It also exposes staged NFC_PBT/PAT/RETAINED as whole-corporate addenda at rows 32–34. Correct NFC unadjusted profits use rows 37/38; unadjusted NFC undistributed profits are separately derived from row 38 minus dividends at row 30.
+5. The 1959–1960 nominal investment/surplus example survives the source checks and has an explicit numerator/denominator decomposition. It remains an intuitive accounting example. No validated NFC capacity magnitude is attributed to the earlier 0.34/0.36 example.
+6. The D12 interaction sum, E10V composition interaction, conditional output elasticity and R1 total capacity response are different targets. Full covariance and exact design/calibration are needed for later inference. Stale common-file thresholds, FWL governance conflicts and generated-variable feedback remain explicit review items.
+
+## Open dependencies and authorial decisions
+
+- Independent matched investment-price evidence and release-vintage reconciliation. The fixed-asset series record June 9 snapshots; P4 corrects the earlier P1 date shorthand. A secure valid API setup or official exported pair could supply genuinely new evidence later; unchanged failed requests should not be repeated.
+- Defensible NFC survival/composition assumptions and interpretation of the manual product value rule versus cohort-value diagnostic; annual timing and initialization limitations.
+- The exact empirical target: proportional aggregate expansion, composition-mediated response, or the total R1 response allowing productive reinvestment to change. Capacity recovery must also respect the differential closure rather than substituting a generally inequivalent time-varying level formula.
+- The surplus concept attached to normal chi and its relation to physical capital growth. Historical nominal investment ratios and undistributed profits remain separately defined.
+- Estimator/theory implementation reconciliation, common trends, generated C, deterministic/break design, full covariance and valid calibration before any later authorized re-estimation.
+- The missing corrected 2.5A package remains pinned. Chile remains exploratory. No authorial choice on those unresolved matters was silently adopted.
+
+R1 remains principal; normal utilization is a constructed counterfactual, not an asserted realized path. The title, abstract, six-section structure, notation and authorial Constitution remain preserved. The existing firm's before-after pair remains a bounded adopted example; historical independent verdicts apply only to the versions and passages reviewed.
+
+## Exact next editing work, if a new work window is authorized
+
+1. Start P9 from the 21-entry `006_result_document_impact/output/document_impact_map.csv`, not from a generalized rewrite of the paper. Read the authorial Constitution, locked structure/micro-outline, appendix allocation, adopted firm-to-R1 pair and ARS econ-write guidance before drafting.
+2. Prepare a restrained measurement-passage comparison that scopes the older net-stock US family and separately states the gross-route source/price/survival obligations. Keep the original and its prior independent review intact.
+3. Prepare the direct productive-investment/distribution example and claim-to-evidence map in documentation. Preserve the backbone: internally divided firm → distributive conflict → technique choice and reinvestment → capacity formation → realization through effective demand.
+4. Test each section and appendix assignment against that backbone. Keep essential assumptions and derivations in the main discussion; flag any unsupported empirical payload in the locked abstract for author review rather than silently changing the lock.
+5. Label the writer's own checks as self-checks. A genuinely independent review would require separately authorized review; this finite loop authorized no new subagents or messages to other tasks.
+6. Complete P10 only after P9 is actually delivered: verify links, source preservation, all artifacts and scope; present a combined review gate. Re-estimation and manuscript edits remain separate later authorizations.
+
+## Preservation and scope of this stop checkpoint
+
+`final_preservation.json` records the closure comparison against the phase-one baseline of pre-existing empirical/provider/dissertation and consolidated-audit files. `artifact_integrity.json` separately records the retained phase-one/loop artifact checks and declared-artifact existence. Read their actual dispositions; this document does not substitute for a failed or unavailable check. `new_file_manifest.json` inventories the files in the loop's run folders, including preserved unsuccessful attempts and this partial checkpoint.
+
+Closure verification passed: all **9,194** pre-existing baseline files are unchanged and present; all **29** phase-one artifacts checked against their delivered ledger are unchanged; and **127** artifacts covered by seven prior run manifests are unchanged. Every declared completed-package artifact exists. These preservation results do not complete the unfinished authorial editing work.
+
+No regression, auxiliary unit-root regression, cointegration model, bootstrap, replacement inference, capacity/utilization reconstruction or plot regeneration was performed by this stop checkpoint. No manuscript edit, commit, push, merge or PR occurred. The full P9/P10 workflow remains incomplete.

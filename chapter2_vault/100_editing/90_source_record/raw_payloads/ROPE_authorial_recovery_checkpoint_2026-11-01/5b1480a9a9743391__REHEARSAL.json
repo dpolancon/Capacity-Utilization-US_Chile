@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "record_type": "retrospective_read_only_rehearsal",
+  "paragraph_id": "AR-05-04",
+  "input": {
+    "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_section44_01\\REFERENCING_DECISION_LOG.json",
+    "record_field": "before",
+    "paragraph_sha256": "8a9145963d0f582539c4897abbde2fb6fa1b6f8809bbe0d0eac18baf60aa536c"
+  },
+  "output": {
+    "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_section44_01\\REFERENCING_DECISION_LOG.json",
+    "record_field": "after",
+    "paragraph_sha256": "6755228e6c780ead65fe5a66d03992a66c273c31050194e9cb21f7d991337369"
+  },
+  "diagnosed_problem": "Abstract bridge and asymmetrical presentation of McElhattan weakened the direct comparison.",
+  "operation": "syntax",
+  "allowed_operations": [
+    "syntax",
+    "rhythm",
+    "citation_placement",
+    "paragraph_flow"
+  ],
+  "before": "The crisis strained these relations while statistical work continued through reconstruction. During 1973–1977, the Board changed coverage, revised historical estimates and extended publication; manufacturing retained McGraw–Hill inputs, while materials followed partly different sources and adjustments. Accumulated procedures and responsibilities sustained the ability to revise the representation of productive conditions. The relation between statistical construction and economic judgment also took different forms in analysis. Weisskopf (1979, pp.376–377) transformed the November 1976 manufacturing estimates for his profitability inquiry; in McElhattan's analysis (1978, pp.22–25, 27), Fed manufacturing utilization served to judge the room for expansion under a specified inflation criterion. These were different analytical uses, not evidence of a common release vintage or of a standing policy rule. The inflation sentinel formed one use of a statistical capability also available to critical reconstruction. Institutional continuity therefore involved changed measurements and contested judgments during the crisis, with survey inputs still present in public calculation.",
+  "after": "The crisis strained these relations while statistical work continued through reconstruction. During 1973–1977, the Board changed coverage, revised historical estimates and extended publication; manufacturing retained McGraw–Hill inputs, while materials followed partly different sources and adjustments. Accumulated procedures and responsibilities sustained the ability to revise the representation of productive conditions. Analysts drew on the publicly maintained manufacturing estimates to address different economic questions. Weisskopf (1979, pp.376–377) transformed the November 1976 manufacturing estimates for his profitability inquiry, while McElhattan (1978, pp.22–25, 27) used Fed manufacturing utilization to judge the room for expansion under a specified inflation criterion. These were different analytical uses, not evidence of a common release vintage or of a standing policy rule. The inflation sentinel formed one use of a statistical capability also available to critical reconstruction. Institutional continuity therefore involved changed measurements and contested judgments during the crisis, with survey inputs still present in public calculation.",
+  "claim_checks": {
+    "causal_direction": {
+      "verdict": "preserved",
+      "reason": "No crisis-to-revision or policy-adoption causal claim added.",
+      "evidence_span": "Full exact pair in before/after; relevant statements retained or grammatically recast."
+    },
+    "scope": {
+      "verdict": "preserved",
+      "reason": "1973–1977 reconstruction and two distinct analytical uses remain.",
+      "evidence_span": "Full exact pair in before/after; relevant statements retained or grammatically recast."
+    },
+    "quantity": {
+      "verdict": "preserved",
+      "reason": "Dates and sectoral objects unchanged; November 1976 remains Weisskopf’s input.",
+      "evidence_span": "Full exact pair in before/after; relevant statements retained or grammatically recast."
+    },
+    "qualification": {
+      "verdict": "preserved",
+      "reason": "Common-vintage and standing-rule limits remain verbatim.",
+      "evidence_span": "Full exact pair in before/after; relevant statements retained or grammatically recast."
+    },
+    "agency": {
+      "verdict": "preserved",
+      "reason": "Weisskopf transforms; McElhattan uses. Both remain explicit analytical actors.",
+      "evidence_span": "Full exact pair in before/after; relevant statements retained or grammatically recast."
+    },
+    "attribution": {
+      "verdict": "preserved",
+      "reason": "The two exact citation strings remain attached separately to their uses.",
+      "evidence_span": "Full exact pair in before/after; relevant statements retained or grammatically recast."
+    },
+    "concept_ownership": {
+      "verdict": "preserved",
+      "reason": "The synthesis remains the article’s framing; no shared theory or source-owned consensus is claimed.",
+      "evidence_span": "Full exact pair in before/after; relevant statements retained or grammatically recast."
+    }
+  },
+  "locators": {
+    "before": [
+      "(1979, pp.376–377)",
+      "(1978, pp.22–25, 27)"
+    ],
+    "after": [
+      "(1979, pp.376–377)",
+      "(1978, pp.22–25, 27)"
+    ],
+    "placement_reason": "Exact separate author-linked locators retained; no grouped citation."
+  },
+  "connective_check": {
+    "incoming_object": "Reconstruction and maintained manufacturing estimates.",
+    "outgoing_object": "Different empirical objects and their theoretical uses.",
+    "neighbors": [
+      "AR-05-03",
+      "AR-05-05"
+    ],
+    "result": "preserved_in_current_connected_draft"
+  },
+  "voice_traits_used": [
+    "V01",
+    "V03",
+    "V05",
+    "V06"
+  ],
+  "remaining_preference": "Parallel active actors are editorially preferable here; this is not a universal active-voice rule.",
+  "editorial_outcome": "historical_pair_passes_current_bounded_semantic_comparison",
+  "action_taken": "read_only_assessment_no_new_edit",
+  "authorization": {
+    "scope": "Protection setup and read-only rehearsal only.",
+    "human_instruction_reference": "Current user instruction to execute the protection plan and stop before the next prose pass.",
+    "status": "authorized_setup_only"
+  },
+  "author_acceptance": {
+    "status": "not_inferred",
+    "evidence": null
+  },
+  "repair_count": 0,
+  "retained_or_restored": "No mutation; both historical versions are read from the stored record.",
+  "preexisting_issue": "McElhattan’s exact release vintage remains unresolved.",
+  "source_verification": "not_newly_performed",
+  "historical_edit_record_status": "repaired_external_pilot",
+  "source_support": [
+    {
+      "source_id": "board2017",
+      "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+      "claim_locator": "Unpaginated paragraphs on 1973–1977 revisions/releases",
+      "preserved_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+      "source_limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+      "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+    },
+    {
+      "source_id": "raddockforest1976",
+      "accessed_version": "Original Bulletin article, 14-page extract; signed authors in note on p.892.",
+      "claim_locator": "Printed pp.894–897",
+      "preserved_source_locators": "Printed pp.892, 894–897; PDF page = printed page −891.",
+      "source_limits": "A source for reconstruction and history, not evidence of McElhattan’s exact input vintage.",
+      "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+    },
+    {
+      "source_id": "weisskopf1979",
+      "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+      "claim_locator": "Printed pp.376–377",
+      "preserved_source_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+      "source_limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+      "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+    },
+    {
+      "source_id": "mcelhattan1978",
+      "accessed_version": "Fall 1978 article extract with cover sheet.",
+      "claim_locator": "Printed pp.22–25, 27",
+      "preserved_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+      "source_limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+      "verification_status": "inherited_W5_and_project_findings_not_reverified_here"
+    }
+  ]
+}

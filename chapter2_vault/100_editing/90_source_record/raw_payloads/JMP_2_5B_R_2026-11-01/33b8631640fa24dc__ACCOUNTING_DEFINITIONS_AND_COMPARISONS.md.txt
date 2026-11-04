@@ -1,0 +1,26 @@
+# P5 — Definitions declared before calculation
+
+This is a descriptive accounting review. Use the frozen direct NFC observations, retain all available annual levels, and present 1931–2024 as the comparison window with prior audits. Compare annual changes over 1932–2024 and the already used 1932–1973 / 1974–2024 windows. These windows organize the existing record; no window is selected by its results.
+
+Define nominal productive investment I_P = I_ME + I_NRC. Within FAAt407's NFC **nonresidential** investment boundary, I_total = I_ME + I_NRC + I_IPP, subject to source rounding. Let s_P = I_P/I_total. This is the author's productive-capital classification, not a claim that IP contributes nothing to production. Use current-dollar investment shares. Real shares require independently reconciled asset-specific prices.
+
+Raw NFC wage share is omega = employee compensation / gross value added. It includes employer supplements, not just cash wages. The author-selected weighted measure is C = omega*s_P. Retain omega alongside C; do not call C a directly observed wage share in a separately measured productive subsector.
+
+Timing comparisons, fixed in advance:
+
+- C_current(t) = omega(t)*s_P(t): principal descriptive construction.
+- C_lag_allocation(t) = omega(t)*s_P(t-1): checks sensitivity to current investment allocation.
+- C_lag_both(t) = omega(t-1)*s_P(t-1): one-year lag of the whole measure.
+- C_lag_wage(t) = omega(t-1)*s_P(t): isolates wage timing but retains current investment allocation.
+
+Lagging an ingredient does not establish exogeneity or resolve structural identification. Do not insert any C variant into existing fitted coefficients.
+
+For each positive surplus denominator Pi, compute chi_P = I_P/Pi and chi_total = I_total/Pi. The identity chi_P = s_P*chi_total separates total investment relative to surplus from its productive allocation. Inspect same-year Pi and one-year lagged Pi for NOS, GOS, adjusted undistributed profits, and unadjusted retained profits. Keep their names and scopes distinct. A nonpositive denominator receives a flag and no positive-surplus ratio; retain its underlying observation. Ratios may exceed one and are not literal tracing of financing sources.
+
+GOS = direct NOS + CFC. Use direct raw NIPA Table 1.14 row 23 to verify taxes on production/imports less subsidies; row 28 is taxes on corporate income. Verify the income ladder with and without IVA/CCAdj, preserving adjusted and unadjusted undistributed profits separately. Do not equate gross investment less economic depreciation with net additions to physical capital in operation. Keep CFC, productive-asset CFC and physical withdrawals distinct.
+
+Decompose changes in C exactly using midpoint weights: Delta C = mean(s_P)*Delta omega + mean(omega)*Delta s_P. For positive investment and surplus, Delta ln(chi_P) = Delta ln(I_P) - Delta ln(Pi). These are accounting decompositions, not causal effects.
+
+Scientific preparation and every quantitative result will be produced by the saved `codes/accounting_review.R`. Source identity comparisons use exact values where retained snapshots match. NIPA/FA component balances allow up to five million current dollars for source rounding across several integer-valued components; the maximum actual residual will be reported, not concealed by the tolerance. This is an accounting-resolution check, not statistical inference.
+
+No regressions, investment-function fits, auxiliary unit-root regressions, p-values, bootstrap, capacity reconstruction, plot regeneration or manuscript edits are authorized. R1 remains principal and its normal path remains a constructed counterfactual. Nominal historical ratios do not identify the normal real reinvestment response.

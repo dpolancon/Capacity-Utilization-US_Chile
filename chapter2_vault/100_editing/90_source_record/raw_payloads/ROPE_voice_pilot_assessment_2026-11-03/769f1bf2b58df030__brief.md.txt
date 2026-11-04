@@ -1,0 +1,27 @@
+---
+type: editing-pass
+pass_id: VOICE-ASSESS-2026-11-03-01
+state: author-review
+parent_version: "2.0"
+author_accepted: false
+promotion_authorized: false
+---
+# Comparative assessment brief
+
+On 3 November 2026 the user said “proceed” to the preceding comprehensive assessment prompt. Authorized work: compare three external proposals with 2.0 and AK, assess meaning, voice and connected reasoning, scrutinize the Fed opening, recommend bounded repairs and extension scope, and save a separate external assessment record. No prose revision, integration, compression or extension is authorized.
+
+Inputs: actual local working tree and the complete VOICE-PILOT-2026-11-03-01 package. Current authority comes from the user, AGENTS.md and the authorial contract. INPUT_CHECK.json records file hashes, exact original/proposal pairs and discrepancies from the prior input manifest. Archived AK line references use its unchanged actual local source, not stale profile links.
+
+Assessed IDs: S03P-P009, AR-031-04 and AR-044-01. Read containing Section 3 opening, §3.1 and §4.4, plus AR-043-04 and AR-045-01 boundaries. No IDs are editable during this pass. §3.2 and all fuller pilot files are protected.
+
+Method: comparative judgment recorded before reopening the old audit in this turn; then tested against that audit and citation log. This remains a same-assistant assessment, not blinded independent review. Project protocol used directly; no new agents, reviewer panels, detector targets or generic rewriting skill. Source verification is inherited; no new primary-source authentication.
+
+Outputs: comparative assessment, repair/extension recommendation, initial judgment, input checks and preservation record. Only this new external pass directory and one pass-register navigation row may be written in the repository. No changes to manuscript, voice reference, bibliography, bindings, generated builds, frozen versions or previous pilot.
+
+## Event record
+
+- Authorization: assessment prompt followed by user's “proceed.”
+- Inputs verified against pilot hashes, frozen 2.0 and current paragraphs.
+- Initial judgment recorded, then compared with prior audit.
+- Final verdict: prefer Hansen original; recommend bounded Baran–Sweezy ending and Fed opening repairs; no section extension yet.
+- Author acceptance and permission for any next prose pass remain pending.

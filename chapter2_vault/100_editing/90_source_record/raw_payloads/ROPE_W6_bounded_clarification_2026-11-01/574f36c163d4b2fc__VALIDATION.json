@@ -1,0 +1,42 @@
+{
+  "paragraphs_changed": [
+    "F00-P007",
+    "S01-P019",
+    "S01-P021",
+    "S01-P023",
+    "S032-P009",
+    "S032-P010",
+    "S04-P026",
+    "S04-P029",
+    "S04-P033",
+    "S06-P006",
+    "S06-P007",
+    "S06-P008",
+    "S06-P009",
+    "S06-P010",
+    "S06-P011"
+  ],
+  "unchanged_paragraphs": 50,
+  "main_words": 7521,
+  "abstract_words": 197,
+  "module_counts": {
+    "F00": 223,
+    "S01": 778,
+    "S02": 489,
+    "S03P": 1131,
+    "S031": 755,
+    "S032": 1518,
+    "S04": 2242,
+    "S06": 608
+  },
+  "files_to_install": 10,
+  "six_accepted_paragraphs": "verbatim",
+  "section32_exhibit": "unchanged",
+  "citation_ledger_register_and_references": "unchanged",
+  "preservation_rejection_checks": [
+    "unrecorded_prose_change",
+    "wrong_revision_status",
+    "changed_historical_payload"
+  ],
+  "new_source_claims": "none"
+}

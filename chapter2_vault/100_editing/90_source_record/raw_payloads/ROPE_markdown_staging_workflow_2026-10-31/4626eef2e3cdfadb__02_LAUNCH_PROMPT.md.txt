@@ -1,0 +1,53 @@
+# Launch the ROPE Markdown staging and reconciliation pass
+
+Execute the plan at:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_markdown_staging_workflow_2026-10-31\01_WORKFLOW_ASSESSMENT_AND_IMPLEMENTATION_PLAN.md`
+
+Read it completely before starting. Apply it to the actual local working tree at:
+
+`C:\ReposGitHub\ROPE_capacity_utilization`
+
+## Objective and authorized action
+
+Create a section-based Markdown authoring workspace in `manuscript_staging/` inside the existing repository/Obsidian vault. Populate it with the current earlier sections, a protected reading mirror of accepted 3.2, and the external drafts of Sections 4–5 and the conclusion. Incorporate the applicable reconciliation decisions, evidence links and open work into each section note. Generate one complete Markdown reading copy and a clear module map for future editing and eventual LaTeX assembly.
+
+This invocation authorizes the creation of that staging workspace and its minimal assembler/validator. It authorizes importing and organizing existing content and recording reconciliation, not substantive rewriting of earlier sections. Complete the authorized work without reconfirming settled choices or replaying the planning discussion.
+
+Use the actual checkout, including uncommitted and untracked material. A remote GitHub version, older candidate or clean worktree cannot substitute for the current text. Inspect an existing staging folder before writing, preserve human edits and avoid creating parallel editing masters.
+
+## Read these inputs
+
+1. The complete implementation plan, applicable AGENTS guidance, README and editorial/00–07. Read later author decisions before treating older status language as current.
+2. `manuscript/AK_workingpaper.tex`, `manuscript/references.bib` and the accepted 3.2 fragment/author closure under `outputs/phase2a_r1_2026-10-30_01/`.
+3. `execution_06/RECONSTRUCTION_BRIEF.md` under `C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_section4_reconstruction_2026-10-31`.
+4. All five content artifacts and the preservation receipt in that root's `writing_01/`, particularly `04_SOURCE_AND_HANDOFF.md` and `05_REPOSITORY_AND_ASSEMBLY_MAP.md`.
+5. Relevant section-specific material in `outputs/architecture_reconciliation_2026-10-30_01/`, `outputs/cu_reinterpretation_architecture_2026-10-30_01/` and `outputs/whole_manuscript_independent_ars_review_2026-10-30_01/`, alongside current source notes and argument hubs.
+
+The independent assessment remains useful editorial evidence with its recorded validation limits. It is not a new formal ARS verdict. Historical reports stating that originals were unavailable must be read alongside the later verified source notes.
+
+## Execute in order
+
+1. Record the preservation baseline outside the repository: pre-existing file hashes, external input hashes, HEAD, branch, index, staged changes and full status. Use read-only Git with optional index writes disabled. Confirm local untracked outputs explicitly.
+2. Create the exact workspace described in the plan. Use nine stable modules: F00, S01, S02, S03P, S031, S032, S04, S05 and S06. Keep assembly order in one JSON definition. Status belongs to each note; navigation and the full-paper view are derived.
+3. Seed F00 through S031 from the actual current LaTeX, converting presentation to readable Markdown while preserving content, citations/locators, notes, figures and cross-references. Preserve current disclosure and front matter. S031 is imported baseline text with a pending redesign, not a newly completed Baran–Sweezy section.
+4. Copy accepted 3.2's exact bytes to `_preserved/S03_2_ACCEPTED.tex` and create its read-only Markdown mirror. Expected accepted-block SHA-256: `91891D8B532F6E1647A3FBFF24960C73355923F04CDBEA6A8FEF064E0AE8F7CD`. Re-detect boundaries and compare with the accepted standalone fragment. Preserve its acquisition table and outgoing seam. Investigate differences without overwriting or restoring another actor's work.
+5. Import S04, S05 and S06 from the three `writing_01` prose files. Preserve their wording, headings, citation strings and qualifications. Add only the note wrapper, stable paragraph IDs and separate working notes. Treat them as review-pending drafts, never author-accepted text.
+6. Integrate reconciliation into the working notes: affected paragraph, action/disposition, source or author-decision link, status and neighboring-section dependency. Apply the latest authority and verification state while preserving earlier records. Carry the 4–6 source map and map surviving earlier repair items to the earlier modules. Record unresolved work instead of silently executing a new rewrite or claiming it is complete.
+7. Create the citation register from exact live BibTeX keys and actual source identities, including proposed additions. Preserve editions and locators. Readable author–date prose may remain during this pass; do not guess keys or change the active bibliography.
+8. Implement the small local assembler/validator, generate `00_PAPER_MAP.md` and `ASSEMBLED_REVIEW.md`, and check the result. Extract only the manuscript regions. Working notes, properties and paragraph IDs must not leak into the reading copy. Preserve headings, footnotes, citations and figure captions, and prefix converted footnote IDs by module. Rebase section-relative links and images for the generated file and verify them in both locations. Detect changes to the protected mirror and raw TeX payload. Validate repeatable assembly without installing plugins or building a LaTeX pipeline.
+9. Complete the plan's content, source, link, structure and preservation checks. Record actual before/after results. Expected changes are new staging files only. Deliver the staging map, reading copy, citation register, module links and external run report/receipt.
+
+## Governing argument and limits
+
+Preserve CU-REINTERPRETATION-01, the substantive Fordist crisis, Baran–Sweezy's critical interpretation, public mediation of corporate information, Perry's M01 distinction and the normal-utilization implication. Accepted 3.2 stays protected. The older freeze of Section 4's presentation does not override the author's later reconstruction instruction.
+
+Keep the verified distinctions: Baran–Sweezy's index is 1950=100; Weisskopf's crisis interpretation differs from surplus absorption; McElhattan's exact vintage remains unrecovered; the FOMC records establish a related benchmark's use without author-specific adoption; the 1990 level/trend adjustments establish constructed continuity without numerical identity or proof of stationarity. DRI remains conditional on a CU connection. Do not restore unsupported policy-conversion, labor-discipline or distributive-effect claims.
+
+## Preservation and stop
+
+Write only inside the new staging workspace and a new external execution directory under this workflow folder. Preserve all pre-existing manuscript, bibliography, source notes, editorial controls, prior outputs, external drafts and Obsidian settings. Do not stage, commit, push, reset, clean, rename old candidates, create a worktree, or mark Gate A passed. Do not install tools or plugins, launch new source research, rewrite Sections 1–3.1, or export/integrate LaTeX.
+
+If a destination is unavailable, complete the validated external package and report the exact installation limit. Do not pretend that local installation or a conversion succeeded. Use one editor and a direct review.
+
+**Stop after the Markdown staging workspace, assembled review, reconciliation record and preservation checks are complete. Return the remaining section-specific writing decisions for author review.**

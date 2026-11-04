@@ -1,0 +1,55 @@
+# Review and handoff: repaired pilot and connected §4.4
+
+1 November 2026 · External candidate for author review
+
+## Result
+
+The two assessed repairs are complete. The Baran–Sweezy paragraph retains its concessive syntax but returns the exact locator to the replacement example. The conclusion now connects publicly maintained manufacturing estimates to the analysts who used them, with Weisskopf and McElhattan again acting as parallel subjects. Their separate purposes, transformations and locators remain explicit.
+
+The pass through §4.4 makes two small additional changes and carries forward its already-reviewed final paragraph without further editing. The first paragraph now connects a retained estimation approach to the revised inputs entering the calculation more directly. The second joins the materials adjustment and manufacturing exception within one sentence. It required no wholesale rephrasing or change of citation mode.
+
+The full external connected review incorporates these five cumulative alternatives relative to the pre-pilot review. Four paragraphs change in this turn relative to their immediate inputs; AR-044-03 is carried forward exactly from the first pilot. The other 32 paragraphs of the 37-paragraph review are unchanged relative to the pre-pilot connected draft. This reading copy does not install anything into the active Markdown notes or manuscript.
+
+## What the repairs recover
+
+**Baran and Sweezy:** “Although … accepted … they challenged” retains the close relation between an observation they accepted and an interpretation they disputed. Moving the parenthesis back to the monopolist example removes an interruption between the authors' names and their action. The unchanged-demand condition, normal replacement timing and alternative opportunities still develop within a sustained explanatory sentence. The final economic distinction and the mediated attribution remain untouched. AR-031-05 can still refer to “those two objects” because the preceding sentence continues to name them.
+
+**Conclusion:** “Analysts drew on the publicly maintained manufacturing estimates to address different economic questions” supplies the connecting actors, material and purpose. The following parallel clauses specify those differences: Weisskopf transformed estimates for a profitability inquiry, while McElhattan used utilization under a specified inflation criterion. The sentence does not imply that the two authors used identical releases. The existing common-vintage and standing-rule qualifications remain directly after their examples. The bridge has an identifiable historical object without introducing a theoretical definition or a new claim of policy adoption.
+
+The two inquiries remain intentionally parallel in syntax. Their distinction is carried by the verbs, objects and purposes, rather than by artificial grammatical asymmetry. This is consistent with the lesson of the assessment: variation serves a relation; it is not an independent objective.
+
+## §4.4 as a connected sequence
+
+The subsection continues to develop three related operations:
+
+1. **Retained manufacturing construction and revised inputs.** The dated revisions and publication remain followed by an explanation of the calculation, the earlier-period extrapolation and the corporate/public division of work. “For the years since 1955” remains a description of the estimation coverage; it has not become a date of official adoption. The year-end 1954 survey boundary still explains the earlier-period exception.
+2. **A partly different materials construction.** The nine published series, 96 detailed series, trade-association and Census inputs remain. Joining the adjustment and its manufacturing exception makes their contrast readable within one sentence while retaining the precise qualifier “had not yet been made.” The passage still shows differentiated constructions within a maintained public system.
+3. **A reconstructed statistical past.** The retained pilot paragraph connects the revised rate to the historical comparison it changes. The about-seven-percentage-point difference remains a change in estimated utilization, not additional physical capacity. Survey inputs, Board responsibilities and materials distinctions persist through the explanation.
+
+The incoming paragraph distinguishes the Brookings disagreement from the Board's continuing operations. The new subsection still follows those operations without making the debate their demonstrated cause. The outgoing paragraph begins with inflation analysis before 1973; it preserves the qualification that the crisis did not invent that use. Neither boundary required rewriting.
+
+The final sentence of §4.4 still connects reconstruction to later judgments and user transformations. The conclusion's repaired comparison then recalls two distinct analytical uses. This is a connection across the argument, not a claim that all users adopted the same revised series.
+
+## Voice and source responsibility
+
+The check against `AK_workingpaper.tex` concerns the author's movement from actors and operations to their economic implications. The pass retains sustained sentences, meaningful repetition and explicit historical referents. It does not import superseded claims from the voice reference. Jessop remains beneath the account of differentiated responsibilities and institutional continuity; no theoretical exposition has been added. Baran and Sweezy's critical inquiry remains central without endorsement of their theory.
+
+All seven visible citation strings in the five reviewed paragraphs are retained exactly. Only the Baran–Sweezy locator moves in this pass. The conclusion keeps the distinct author-linked locators introduced by the pilot. The Board chronology remains unpaginated; no page number is invented. The Raddock–Forest locators stay beside the earlier-period exception, materials/manufacturing distinction and numerical revision respectively.
+
+The decision log preserves full before/after text, paragraph hashes, the input version for each paragraph, source identities, accessed versions, printed/PDF locator systems, limits and semantic checks. It includes the earlier pilot records for the three inherited candidates. The active W5 ledger is not rewritten, and no fresh primary-source verification is claimed.
+
+The pass uses the same bounded selection as the earlier checkpoint: [ARS econ-write](C:/ReposGitHub/academic-research-skills/econ-write/SKILL.md), [shared prose discipline](C:/ReposGitHub/academic-research-skills/shared/protocols/prose_discipline_protocol.md) reached through the [prose-register-critic redirect](C:/ReposGitHub/academic-research-skills/prose-register-critic/SKILL.md), and relevant guidance in the [user-specified UMass skill](C:/Users/User/.codex/skills/umass-applied-econometrics/SKILL.md). Authorial cadence and the no-compression instruction govern over generic shortening prescriptions. This is the current assistant's bounded editing pass, not a newly delegated Astra run.
+
+## Checks and limits
+
+The canonical prose checker returned zero pattern flags for the five reviewed paragraphs. Manual review checked the economic conditions, temporal boundaries, source responsibility and adjoining transitions described above. The diagnostic result does not establish source truth or certify authorial voice.
+
+Whitespace counts are descriptive, with no reduction target: Baran–Sweezy remains 132 words; the conclusion moves from 150 to 148; §4.4's first paragraph from 163 to 169; its second remains 139; its retained third remains 191. The five passages together are four words longer than their immediate inputs. The conclusion's small difference follows the syntax repair; no proposition or qualification was removed to save words. Full previous versions are preserved.
+
+The preservation receipt verifies the repository, Git files, previous external files, unchanged §3.2 paragraphs and acquisitions exhibit, exact carryover of AR-044-03, and the bounded set of differences in the connected review.
+
+## Reading order and stop point
+
+Start with `02_SECTION4_4_CONNECTED_REVIEW.md` for the subsection and unchanged boundary passages. Use `01_BEFORE_AND_AFTER.md` for the two pilot repairs and the decisions across §4.4. `03_CONNECTED_SECTIONS3_5_REVIEW.md` provides the cumulative external reading copy. The source details are in `REFERENCING_DECISION_LOG.md` and `.json`.
+
+The external candidates are ready for author review. No broader syntax pass, installation, compression or LaTeX integration follows automatically. §3.2's substance and text, earlier fuller versions and active repository files remain preserved.

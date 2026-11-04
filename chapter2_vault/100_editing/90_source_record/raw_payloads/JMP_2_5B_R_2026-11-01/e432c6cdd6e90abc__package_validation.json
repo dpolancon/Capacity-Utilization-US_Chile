@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "gross_models_mapped": 34,
+  "checkpoint_artifacts_mapped": 21,
+  "all_checkpoint_anchors_exist": true,
+  "named_legacy_capacity_exports": 5,
+  "gross_stock_exports_inventoried": 11,
+  "selected_legacy_payloads": 2,
+  "source_hashes": 301,
+  "inputs_compared_to_phase_one": 300,
+  "changed_inputs": [],
+  "new_fits": 0,
+  "new_covariances": 0,
+  "new_probabilities": 0,
+  "capacity_reconstructions": 0,
+  "utilization_reconstructions": 0,
+  "plots": 0,
+  "manuscript_edits": 0,
+  "original_checkpoints_edited": 0,
+  "commits": 0,
+  "pushes": 0,
+  "script_repair": "Empty imported payload cells explicitly classified as missing; initial code/error log retained"
+}

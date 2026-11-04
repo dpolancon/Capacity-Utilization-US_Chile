@@ -1,0 +1,31 @@
+# W3 — Completion and handoff
+
+Completed 1 November 2026. Draft status: **W3 review pending**. This records execution, not author acceptance.
+
+## Deliverables
+
+- [Revised Section 4 Markdown note](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/04_CRISIS.md): 2,268 prose words across five subsections, with argument/source map and paragraph lineage outside the manuscript region.
+- [Assembled review](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md): regenerated from the eight active modules.
+- [Paper map](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/00_PAPER_MAP.md): current W3 status and pending W4 alignment.
+- [Citation register](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/CITATION_REGISTER.md): current S04 locations and inferential limits.
+- [Change and source report](01_CHANGE_AND_SOURCE_REPORT.md): argument, source-reading scope, word allocation and remaining boundaries.
+
+## Verification
+
+The baseline included all 525 non-Git working-tree files, including uncommitted outputs. Before installation, the live tree still matched that baseline. Exactly five existing files changed: Section 4, the citation register, three descriptive strings in the assembler, and the two derived views. The remaining **520 files are byte-for-byte unchanged**; no repository file was added or removed.
+
+The live assembly check passed: eight modules, 62 unique paragraph IDs, and 195 local links checked. The accepted §3.2 payload and historical snapshot are unchanged; the current W2 §3.2 draft still matches its preserved revision record. The entire §3.2 note, its preservation files and protection logic remain unchanged. W1 and §3.1 are unchanged. The assembler's executable structure is unchanged; the three line replacements update descriptive text only.
+
+Git HEAD, branch, index bytes and staged diff are unchanged. The working-tree status listing also matches the baseline; the content-level hashes, rather than that listing alone, identify the five W3 changes. No commit or staging operation was performed.
+
+Figures, bibliography, literature notes, editorial controls and all LaTeX files remain unchanged. Gate A was not passed and no bibliography admission or LaTeX integration was performed.
+
+The [preservation receipt](checks/PRESERVATION_RECEIPT.json), [preflight record](checks/PREFLIGHT.json) and [word counts](checks/WORD_COUNTS.json) contain the machine-readable results. Before-copies of the five edited files are retained under `before_repository/manuscript_staging` in this external folder.
+
+## Next bounded pass
+
+W4 can align the conclusion, introduction and abstract with the developed body. Its central result should connect the Hansen–Samuelson formation, corporate/public informational work, Baran and Sweezy's critical inquiry, selective institutional authority and the documented reconstruction during crisis.
+
+Preserve the distinction between upstream investment needs and realized expenditure; between profitability explanation and the causes of statistical revision; and between reconstruction with retained survey inputs and a demonstrated completed displacement of surveys. The inflation benchmark is a documented analytical use, not an established standing policy rule. No monopoly-capital theory endorsement is implied.
+
+No W4 writing was undertaken here. The optional 1978 political bridge remains unselected; coloniality and the later survey-closure/1990s material remain reserved. W5 citation normalization and any LaTeX integration require their separate authorization.

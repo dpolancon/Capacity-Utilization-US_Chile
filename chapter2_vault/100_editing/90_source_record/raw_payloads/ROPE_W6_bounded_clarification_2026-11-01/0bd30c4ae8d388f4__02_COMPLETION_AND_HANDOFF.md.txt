@@ -1,0 +1,34 @@
+# W6 completion and handoff
+
+1 November 2026 · W6-R01 · Installed and verified in the actual local working tree
+
+The bounded clarification is complete. The [assembled review](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md) now includes the revised abstract, introduction, two §3.2 paragraphs, three Section 4 paragraphs and tightened conclusion. The [change and preservation report](01_CHANGE_AND_PRESERVATION_REPORT.md) explains each change and maps retained §3.2 commitments.
+
+## Result
+
+- 15 of 65 tagged paragraphs revised; 50 unchanged.
+- Main-text prose: **7,521 words**, previously 7,685.
+- Abstract: **197 words**, previously 199. Conclusion: **608 words**, previously 777.
+- Five-section architecture retained. Hansen–Samuelson opening and §3.1 remain byte-identical.
+- §3.2 P009/P010 clarified; P001–P005, P007 and P011 remain verbatim from pre-W6. Its six verbatim accepted paragraphs and acquisitions exhibit remain intact.
+- W5 citation identities, editions, locators, ledger/register and reference list unchanged. No new historical sources or causal claims introduced.
+
+## Validation and preservation
+
+The prepared package and live assembled review passed the existing module, paragraph, citation and link checks: **8 modules, 65 paragraph IDs, 19 reference identities, 57 recorded citation occurrences and 194 local links**. The small assembler change permits the explicitly recorded W6 review-pending identity. Checks rejected an unrecorded prose change, an incorrect acceptance status and a changed historical TeX payload. These tests protect revision provenance; the separate substantive comparison is in the change report.
+
+The repository still contains **528 non-Git files**: **10 existing staging files changed**, and the other **518 remain byte-identical**. No repository file was added or deleted. The changes comprise five section notes, current §3.2 provenance, the assembler's revision recognition/status text, two derived reading views and the readiness note. The historical accepted artifacts, all LaTeX, live bibliography, figures, literature and original editorial controls remain unchanged. Git HEAD, branch, index and staged diff are unchanged; nothing was staged or committed.
+
+- [Live assembly check](LIVE_ASSEMBLY_CHECK.json)
+- [Preservation receipt](PRESERVATION_RECEIPT.json)
+- [Paragraph and word-count validation](VALIDATION.json)
+- [Exact file-change manifest](CHANGE_MANIFEST.json)
+- [Review diff](REVIEW.diff)
+
+The complete pre-change versions of all ten installed files are retained in `before_repository/`. The §3.2 revision record also retains the complete W2 record. The prepared package is an external execution artifact; the repository notes are the current editable source.
+
+## Handoff
+
+Read the [assembled article](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md) for the clarified argument. It remains review-pending. This pass does not mark author acceptance or Gate A and does not integrate LaTeX.
+
+Remaining submission checks are unchanged: Figure 1's original-page provenance and review of the assistance disclosure. An explicit conceptual attribution for strategic selectivity remains an author choice requiring a verified source. McElhattan's exact vintage and stronger causal histories remain bounded research limits. No new case or further rewriting is scheduled by this handoff.

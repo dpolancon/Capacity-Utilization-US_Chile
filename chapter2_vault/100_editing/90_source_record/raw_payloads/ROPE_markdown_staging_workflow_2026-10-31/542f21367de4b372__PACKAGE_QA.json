@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "modules": 9,
+  "paragraph_ids": 57,
+  "local_links_checked": 244,
+  "abstract_words": 190,
+  "introduction_words": 749,
+  "paragraph_word_counts": {
+    "F00-P005": 190,
+    "S01-P007": 108,
+    "S01-P008": 141,
+    "S01-P009": 149,
+    "S01-P010": 128,
+    "S01-P011": 148,
+    "S01-P012": 75
+  },
+  "front_matter_outside_abstract": "unchanged",
+  "all_Section_2_to_6_notes": "unchanged",
+  "accepted_S032_entire_note_and_TeX_payload": "unchanged",
+  "citation_location_rows_updated": [
+    "`kleinetal1973`",
+    "`nikiforos2016`",
+    "`trezzinipignalosa2024`",
+    "`vidal2015`",
+    "`weisskopf1979`",
+    "`PROPOSED_BS_EN1968` / Baran and Sweezy 1968",
+    "`PROPOSED_EcksteinFromm1968` / Eckstein and Fromm 1968",
+    "`PROPOSED_McElhattan1978` / McElhattan 1978",
+    "`PROPOSED_Raddock1990` / Raddock 1990",
+    "`PROPOSED_FOMC19950523` / FOMC 1995",
+    "`PROPOSED_FOMC19960820` / FOMC 1996"
+  ],
+  "source_identities_and_admission": "unchanged",
+  "reading_view_deterministic": true,
+  "alignment_notice_states_checked": 2,
+  "internal_label_scan_hits": [],
+  "prose_register_review": "manual; skill helper absent",
+  "native_Obsidian_UI_rendered": false
+}

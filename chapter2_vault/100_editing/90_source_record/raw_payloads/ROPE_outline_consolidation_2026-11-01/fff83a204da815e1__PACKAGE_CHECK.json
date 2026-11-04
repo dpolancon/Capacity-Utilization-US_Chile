@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "planning_functions": 41,
+  "section_words": {
+    "1": 800,
+    "2": 560,
+    "3": 3360,
+    "4": 2480,
+    "5": 800
+  },
+  "total_words": 8000,
+  "active_body_paragraphs_mapped": 49,
+  "front_matter_ids_separately_disposed": 4,
+  "local_document_links_checked": 4,
+  "original_revision2_sha256": "F115E57D5EDF02E399583358D656DBDB8290F35DE689B4C0CA0B21D1D79AD11D",
+  "interactive_sha256": "60505E566F60B109F47FE28B0605A98CCCB61293C8B085380E975F326299F9FD",
+  "working_tree_status_entries_at_start": 514,
+  "counting_limit": "Whitespace-token prose baseline excludes untagged lists and exhibit text; not a final journal word count."
+}

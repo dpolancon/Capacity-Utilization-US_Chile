@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "modules": 9,
+  "paragraph_ids": 57,
+  "local_links_checked": 235,
+  "S031_paragraph_word_counts": {
+    "S031-P006": 106,
+    "S031-P007": 147,
+    "S031-P008": 185
+  },
+  "S031_total_words": 438,
+  "bounded_later_prose_checks": {
+    "sections/04_CRISIS.md": [
+      "S04-P003"
+    ],
+    "sections/06_CONCLUSION.md": [
+      "S06-P001"
+    ],
+    "sections/05_LATER_PRACTICES.md": "manuscript region unchanged"
+  },
+  "protected_payload_and_entire_S032_note": "unchanged",
+  "reading_view_deterministic": true,
+  "status_notice_branches_checked": 2,
+  "native_Obsidian_UI_rendered": false
+}

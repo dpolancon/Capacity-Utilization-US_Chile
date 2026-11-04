@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "paragraphs": [
+    {
+      "paragraph": "S032-P009",
+      "fuller_exact": true,
+      "fuller_words": 244,
+      "compressed_words": 202,
+      "saved": 42
+    },
+    {
+      "paragraph": "S032-P010",
+      "fuller_exact": true,
+      "fuller_words": 228,
+      "compressed_words": 190,
+      "saved": 38
+    },
+    {
+      "paragraph": "S06-P010",
+      "fuller_exact": true,
+      "fuller_words": 187,
+      "compressed_words": 160,
+      "saved": 27
+    }
+  ],
+  "fuller_total": 659,
+  "compressed_total": 552,
+  "authorial_artifacts_unchanged": true,
+  "parent_semantic_review": "All three candidates read; connective reasoning and local evidence boundaries retained with stated cadence costs.",
+  "model_token_savings": "not_measured; manuscript word savings only"
+}

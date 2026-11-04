@@ -1,0 +1,48 @@
+# Restore the paper's historical scope
+
+2026-10-31. This records the author's correction after F01-R01. It supersedes the assumption in the recent staging passes that the paper should extend its historical argument through 1995–1996. Earlier plans and drafts remain historical records. This note prepares a structural correction; it does not claim that the staged prose has already been corrected.
+
+## The error
+
+The title identifies the subject: **Capacity Utilization and the Political Economy of Macroeconomic Measurement during American Keynesianism**. The later evidence was promoted from research findings into a second historical subject. Section 5 developed survey cessation, the 1990 reconstruction and mid-1990s forecast review. Section 4's ending and the conclusion then depended on those cases. F01-R01 aligned the abstract and introduction to this expanded body instead of checking the body's scope against the paper's historical question.
+
+The abstract/introduction alignment was internally consistent but wrong for the author's intended paper. Changing the title to accommodate that drift would preserve the error. Successful source verification and file-preservation checks do not establish argumentative relevance.
+
+## Restored historical question
+
+How did corporate information and public statistical work make capacity utilization an institutionalized means of judging production and accumulation during American Keynesianism, and how did the crisis of that configuration expose disputes over what those measurements could warrant?
+
+The working historical center is postwar development and the crisis of the 1970s, with earlier antecedents where they explain that development. This does not impose an arbitrary publication-year cutoff. A later historical account can document earlier practices; a study of a 1990s event introduces a different episode. The author's objection concerns the episode and explanatory purpose.
+
+Operational routines and sedimentation remain central. Their argument should be developed through corporate reporting, classification, public estimation and recurring publication during the period under investigation. The coexistence of crisis and statistical work can be examined through the 1973–1977 reconstructions already documented. It need not be demonstrated through a second case twenty years later.
+
+Baran and Sweezy remain substantive: they selected corporate and official information while disputing the passage from replacement requirements to effective investment demand. Their critical interpretation connects accumulation to measurement without erasing the distinct profitability mechanism discussed through Weisskopf or Perry's upstream-investment problem.
+
+## Disposition of the present material
+
+| Current location | Required correction | Preserve |
+|---|---|---|
+| Abstract F00-P005; introduction S01-P007/P010/P012 and related phrasing | Withdraw the aftermath/1995–1996 endpoint from the article's promise. Redraft only after the corrected body and ending are specified. | The institutional question, critical interpretation, concise method and normal-utilization relevance. |
+| S031 | Keep the critical-appropriation argument; review only links or phrases that assume the removed aftermath section. | Baran–Sweezy's source distinctions and conditional investment argument. |
+| Accepted S032 | No rewriting. | Entire accepted Markdown note and exact TeX payload. Its brief April 1990 G.17 naming clarification prevents an anachronism; it does not constitute a 1990s historical case. Do not delete dates mechanically. |
+| S04-P001–P010 | Retain as the main reconstruction base. Assess its argument within the period, rather than importing later evidence to complete it. | Specified crisis mechanism, operational routines, materials/aggregation questions, Perry/M01 and the 1973–1977 statistical changes. |
+| S04-P011/P012 | Remove dependence on the 1990 comparison and the promised forecast-review sequel. Close the crisis-era argument using the in-period operations and disagreements already developed. | The question of how statistical practices persisted and changed while the broader configuration entered crisis. |
+| S05-P001/P002 | Retain Eckstein–Fromm 1968 and McElhattan 1978 as candidate material for the interpretation of utilization within the period and its crisis. Their precise argumentative role should determine the length. | Different indexes and stability conditions; no direct adoption claim. |
+| S05-P003 | Separate Weisskopf's 1979 analytical use from Gittings's 1989 reception. The former can illuminate interpretation of the crisis-era data; the latter belongs with the later findings. | The distinct transformation of official observations for a profitability question. |
+| S05-P004–P007 | Set aside as a separate aftermath research dossier, outside this article's main argument. Preserve existing notes and original drafts. | Survey cessation, 1990 continuity adjustments and 1995–1996 forecast scrutiny, including their limits. |
+| S06-P001/P002 | Retain the institutional and crisis questions, adjusting the synthesis to the corrected body. | Distinct critical arguments and Perry/M01. |
+| S06-P003; continuity-dependent sentences in P004 | Replace the 1990s-dependent conclusion. End on what the in-period history establishes about institutional measurement and economic judgment, then state the bounded implication for normal utilization. | The conceptual distinction between a constructed ratio, desired operation and an inflation benchmark. |
+
+The 1990s material may support future work on persistence or unintended consequences. It should not become a new finding promised by this article's abstract, an indispensable premise of its conclusion, or an obligation to extend its chronology. Moving it out of the argument does not invalidate the documentary work.
+
+## Proposed structure and next writing boundary
+
+Do not preserve six sections merely because the expanded draft has six. One way to recover the structure is to fold the relevant 1968–1979 analytical comparison into the closing part of Section 4 and return to a five-section article ending with the conclusion. A separate section is justified only if the in-period comparison performs a substantial independent task. This is a structural recommendation, not an executed renumbering or a claim of author approval.
+
+The next writing pass should correct the body before the opening: first delimit the in-period comparison and remove the aftermath dependencies in Section 4; then reconstruct the conclusion from that argument; finally redo the abstract, introduction and roadmap. Keep the title fixed. Preserve accepted §3.2, the source library and all earlier drafts. Update the reading map and citation locations only after those decisions are embodied in the corrected notes. LaTeX integration remains on hold.
+
+The scope check must ask of every historical claim: does this explain measurement during American Keynesianism and its crisis, or does it require a separate later history? Source publication dates alone cannot answer that question. Evidence of institutional persistence also does not, by itself, establish an unintended consequence or its distributive effects.
+
+## Status
+
+This pass read the current staging map, scope design, Section 5, conclusion and the affected Section 4 passages. It created this external correction note only. No repository file, manuscript prose, bibliography, control, Git state or accepted §3.2 material was changed. F01-R01 and the current assembled review still contain the identified scope error and should not be treated as an endorsed article architecture.

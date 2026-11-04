@@ -1,0 +1,21 @@
+\begin{table}[h!]
+\centering
+\caption{Physical Operating Capital Candidate Readiness and Pre-1925 Warm-Up Audit (1931--2024)}
+\label{tab:candidate_readiness_audit}
+\footnotesize
+\begin{tabular}{p{4.3cm}p{1.2cm}p{1.2cm}p{1.2cm}p{1.8cm}p{1.8cm}p{1.1cm}p{1.6cm}}
+\toprule
+Candidate Architecture & $K^{\text{NRC}}_{1931}$ & $K^{\text{NRC}}_{1964}$ & $K^{\text{NRC}}_{2024}$ & Non-Contraction & $\hat{\theta}_{\text{NRC}}$ (SE) & $t_{\text{ADF}}$ & Gate Verdict \\
+\midrule
+C4-Warmup (Weibull, 1925 Anchor, Repaired Baseline) & 1.42 & 2.09 & 9.77 & Pass & 1.59 (0.42) & -4.61 & \textbf{Admissible} \\
+C2-Warmup (Weibull, Implicit BEA Deflator) & 2.15 & 3.04 & 10.63 & Pass & 1.26 (0.43) & -4.67 & \textbf{Admissible} \\
+C6-Warmup (Lognormal Kernel Sensitivity) & 1.44 & 2.12 & 9.92 & Pass & 1.65 (0.38) & -4.75 & \textbf{Admissible} \\
+C3 (Cohort-Geometric Guardian) & 1.61 & 2.18 & 9.77 & Pass & 1.83 (0.51) & -4.69 & \textbf{Admissible} \\
+C4-Raw (Un-Warmed 1925 Anchor) & 23.67 & 16.53 & 13.90 & Fail (Contracts) & -5.01 (0.63) & -4.74 & Rejected \\
+C2-Raw (Un-Warmed 1931 Anchor) & 21.51 & 16.27 & 13.90 & Fail (Contracts) & -5.82 (0.88) & -4.53 & Rejected \\
+C1-Raw (Double-Counted Net/Survival Kernel) & 0.52 & 10.68 & 13.83 & Pass & 2.53 (0.26) & -5.49 & Diagnostic Only \\
+\bottomrule
+\multicolumn{8}{p{15.4cm}}{\footnotesize \textbf{Note:} Stocks $K^{\text{NRC}}_t$ reported in trillions of constant 2017 dollars. Un-warmed raw candidates (C4-Raw and C2-Raw) initialize the 1925/1931 structures stock as a single point-mass without a pre-1901 vintage age distribution; as the point-mass retires along the Weibull survival curve ($L_{\text{NRC}}=30$), physical structures contract artificially from 1931 to 1964 ($23.67\text{T} \to 16.53\text{T}$), inverting $\hat{\theta}_{\text{NRC}}$ to $-5.01$. Populating pre-1901 vintage cohorts via the steady-state warm-up schedule (C4-Warmup, C2-Warmup, C6-Warmup) restores monotonic structures expansion ($1.42\text{T} \to 2.09\text{T} \to 9.77\text{T}$) and positive, statistically significant cointegrating elasticities across all survival kernels.} \\
+\end{tabular}
+\end{table}
+

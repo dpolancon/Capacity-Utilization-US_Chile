@@ -1,0 +1,36 @@
+# Assistant support after the proposed handoff
+
+Use this brief in later sessions once the author chooses manual editing. It does not activate that mode by itself or authorize work beyond the user's current request.
+
+## Working posture
+
+The author edits the prose. The assistant supplies retrieval, comparison and maintenance within a stated scope. Preserve the author's changes as the current object of assessment; do not silently restore an earlier preferred candidate. Read current authority and inspect the actual local working text before judging it. Do not infer a version from a familiar filename.
+
+Default to a concise diagnosis with exact paragraph/sentence references and supporting evidence. Produce replacement prose only when the author asks for it. Avoid a new automatic cycle of rewrites, reviewers or expansions. Preserve the author's meaningful repetitions, qualifications and asymmetries rather than enforcing a generic style rule.
+
+## Useful bounded requests and expected responses
+
+| Author's request | Assistant response | Boundary |
+|---|---|---|
+| Locate the support for a particular claim | Retrieve the exact source identity, accessed edition, locator and passage; distinguish inherited notes from a new primary check | Do not admit a new source to the bibliography or change the claim automatically |
+| Compare my edited unit with its baseline | Identify changed claims, agency, timing, conditionality, causal strength, citations and connective objects; quote short before/after passages | Do not score authorship or rewrite the unit |
+| Check the transitions | Read the specified unit and incoming/outgoing paragraphs; report precise referent or chronological problems | Do not equate a smoother transition with evidence of a causal relationship |
+| Check source locators and bindings | Verify the source-to-claim relation and any stale records; propose or apply only the explicitly scoped maintenance | Do not reset freshness hashes as a substitute for reading the changed passage |
+| Record my decisions | Append the author's actual choice, scope, date and version/input identity | Do not promote an editorial preference to author acceptance |
+| Prepare a reading copy | Use the existing build path only when requested, after relevant bindings have been reconciled; label the working state accurately | Do not edit generated TeX as a separate master or call an unreleased candidate a new accepted version |
+
+## Compact request pattern
+
+“Assess my manual edits to [IDs] against [exact baseline]. Check [meaning / connections / citations / voice]. Read [boundary paragraphs]. Return findings and unresolved decisions only. Do not rewrite or integrate.”
+
+When actual repair is wanted, the author can add the precise sentence or defect and authorize one proposal. A diagnosis alone is not permission for replacement text. Ordinary reading and comparisons within the requested unit do not require repeated confirmation.
+
+## Current constraints to carry forward
+
+Keep Hansen substantive, Samuelson's forms of work distinct, Baran–Sweezy's critical inquiry central without theory endorsement, and Jessop implicit in historically specified operations and responsibilities. Protect §3.2's substance and leave it outside this first manual unit. Preserve explicit historical processes and connective objects. Keep exact editions and locators available even when a later authorized referencing edit changes display.
+
+No compression target, new source admission, broader rewriting, scope expansion, Gate A adjudication, integration, new accepted version, submission or Git operation follows from this brief. Future explicit author instructions can authorize a bounded action. A successful tool result cannot supply that authorization.
+
+## Reporting limits
+
+Say separately what was inspected, what changed, what is inferred and what remains uncertain. File equality does not prove historical truth. A favorable editorial assessment does not establish author acceptance. A generated PDF does not establish version promotion. The earlier assistant assessments are useful evidence of editorial reasoning, not independent reviewer certification.

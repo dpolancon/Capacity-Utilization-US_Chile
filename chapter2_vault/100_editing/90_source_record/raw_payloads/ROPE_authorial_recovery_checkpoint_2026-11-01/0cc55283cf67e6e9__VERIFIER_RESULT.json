@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "verifier_version": "1.0.0",
+  "governance_id": "ROPE-OPENING-03",
+  "assurance_scope": "CHANGE_CONTROL",
+  "release_certified": false,
+  "release_policy": "optional",
+  "overall": "PASS",
+  "verdict": "PASS",
+  "passport_summary": {
+    "governance_id": "ROPE-OPENING-03",
+    "verification_verdict": "PASS",
+    "active_decision_count": 1,
+    "unresolved_decision_count": 0,
+    "source_hash": "2a827056b9432c52b47946cea5fffa63c432df700bdad9c81e8f95641222e5da"
+  },
+  "summary": {
+    "governance_id": "ROPE-OPENING-03",
+    "verification_verdict": "PASS",
+    "active_decision_count": 1,
+    "unresolved_decision_count": 0,
+    "source_hash": "2a827056b9432c52b47946cea5fffa63c432df700bdad9c81e8f95641222e5da"
+  },
+  "freshness": "NOT_EVALUATED",
+  "bindings": {
+    "governance": "706d29c691f6d2db4f57f5becec9505a4df4ad3862c71b6e15922299078d29af",
+    "baseline_source_hash": "2a827056b9432c52b47946cea5fffa63c432df700bdad9c81e8f95641222e5da",
+    "current_source_hash": "7bd0613f1d3dfc05be0ccaabc8158a4ec6cf67a11c80bb1c2f61243dbed657a3"
+  },
+  "active_invariant_ids": [],
+  "unresolved_decisions": [],
+  "checks": [
+    {
+      "check_id": "change_control",
+      "status": "PASS",
+      "detail": "All change-control conditions satisfied."
+    }
+  ],
+  "evidence": []
+}

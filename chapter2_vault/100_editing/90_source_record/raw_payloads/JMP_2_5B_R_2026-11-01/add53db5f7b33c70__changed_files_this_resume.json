@@ -1,0 +1,34 @@
+{
+  "scope": "Human-authorized resume on2026-11-03",
+  "added_files": [
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/output/authorial_locks_snapshot.json",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/output/claim_to_evidence_map.csv",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/output/measurement_after.txt",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/output/measurement_original_tex.txt",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/output/productive_reinvestment_after.txt",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/output/prose_number_trace.csv",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/proposals/MEASUREMENT_BEFORE_AFTER.md",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/proposals/PRODUCTIVE_REINVESTMENT_BEFORE_AFTER.md",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/reports/EDITING_READINESS_PACKAGE.md",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/reports/measurement_after.txt.register_check.txt",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/reports/productive_reinvestment_after.txt.register_check.txt",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/reports/provenance_input_manifest.json",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/reports/run_artifact_manifest.json",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/009_authorial_editing_2026-11-03/reports/SELF_CHECK_AND_REVIEW_REQUIREMENTS.md",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/010_final_review_2026-11-03/artifact_integrity.json",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/010_final_review_2026-11-03/changed_files_this_resume.json",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/010_final_review_2026-11-03/documentation_validation.json",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/010_final_review_2026-11-03/final_preservation.json",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/010_final_review_2026-11-03/FINAL_REVIEW_GATE.md",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/010_final_review_2026-11-03/new_file_manifest.json",
+    "C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs/010_final_review_2026-11-03/verify_documentation.py"
+  ],
+  "updated_control_files": [
+    "work_queue.json",
+    "loop_state.json",
+    "PROGRESS.md"
+  ],
+  "protected_originals_changed": [],
+  "full_inventory": "new_file_manifest.json",
+  "note": "Prior run008 partial checkpoint preserved; this later final gate supersedes its completion status without modifying it"
+}

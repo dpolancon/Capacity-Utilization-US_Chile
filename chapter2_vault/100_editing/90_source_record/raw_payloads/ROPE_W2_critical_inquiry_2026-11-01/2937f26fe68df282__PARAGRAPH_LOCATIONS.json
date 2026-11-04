@@ -1,0 +1,394 @@
+[
+  {
+    "id": "F00-P001",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\00_FRONT_MATTER.md",
+    "line": 15,
+    "words": 10,
+    "text": "Diego Polanco[^F00-fn2]  \nDepartment of Economics, University of Massachusetts Amherst  \n`dpolanconeco@umass.edu`"
+  },
+  {
+    "id": "F00-P006",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\00_FRONT_MATTER.md",
+    "line": 22,
+    "words": 189,
+    "text": "This article examines how capacity-utilization measurement organized knowledge about accumulation during American Keynesianism and its crisis. Through conceptual history and institutional analysis, it reconstructs the division of informational work connecting McGraw–Hill's managerial surveys to Federal Reserve capacity estimates. Public statisticians transformed corporate observations into recurring estimates whose economic interpretation remained contested. Baran and Sweezy's selective use of corporate and official information supplies a critical comparison: they defended particular measurements while questioning the inference from replacement requirements to investment demand. The Fordist crisis sharpened the problem of relating unused facilities to profitable investment and constraints across industries. Reporting, classification and estimation continued within these strained relationships, with the statistical reconstructions of 1973–1977 changing both coverage and historical observations. Analyses of prices, inflation and profitability related utilization measures to distinct economic concepts and assumptions. The article locates sedimentation in the accumulated procedures and organizational responsibilities sustaining this work, while distinguishing their continuity from agreement over the conditions of expansion. Its contribution to contemporary heterodox debates is to show why official utilization ratios, firms' desired operating rates and estimated inflation benchmarks require different interpretations when used as evidence about theoretical normal utilization."
+  },
+  {
+    "id": "F00-P003",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\00_FRONT_MATTER.md",
+    "line": 25,
+    "words": 9,
+    "text": "**Keywords:** Capacity Utilization; American Keynesianism; Fordism; Macroeconomic Measurement; Ideology."
+  },
+  {
+    "id": "F00-P004",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\00_FRONT_MATTER.md",
+    "line": 28,
+    "words": 7,
+    "text": "**JEL Codes:** E01; E32; B22; N12; P16."
+  },
+  {
+    "id": "S01-P013",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+    "line": 15,
+    "words": 101,
+    "text": "Capacity-utilization estimates enter judgments about how far production can expand, which investments are needed and whether higher output will raise prices. Relating these judgments to a measured ratio requires specifying what counts as capacity and how observations have been made comparable. This requirement matters for debates over normal utilization in heterodox macroeconomics (Trezzini and Pignalosa 2024; Nikiforos 2016). A published utilization rate, a firm's desired operating rate and an estimated inflation benchmark answer different questions. This article examines how corporate observations became public capacity estimates and how their construction and interpretation were situated within the development and crisis of American Keynesianism."
+  },
+  {
+    "id": "S01-P014",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+    "line": 18,
+    "words": 130,
+    "text": "The central historical finding concerns the division of informational work through which privately organized knowledge became available for public economic judgment. McGraw–Hill gathered and classified managerial assessments, while Federal Reserve staff constructed and maintained estimates through their own statistical procedures. Recurring publication gave corporate observations a public role whose form depended on that transformation. I interpret this relationship through monopoly-capital analysis, locating corporate informational capabilities within the institutions of accumulation. Baran and Sweezy's own use supplies a distinct critical comparison. They combined Fed production with McGraw–Hill capacity estimates and defended selected official measures, while questioning the inference from replacement requirements to effective investment demand under unchanged demand (1968, pp.95–99, especially pp.96–97 n.19; 246–247). Their inquiry into surplus absorption made the investment interpretation of corporate observations itself a subject of criticism."
+  },
+  {
+    "id": "S01-P015",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+    "line": 21,
+    "words": 137,
+    "text": "The Fordist–Keynesian configuration connected the corporate organization of production and investment to public commitments to employment and expansion. Its crisis strained the relationship between growth, profitability and income distribution (Vidal 2015, pp.284–285, 299–301). Weisskopf's retrospective account identifies one longer-run mechanism in the US nonfinancial corporate sector: adverse sectoral relative prices reduced real income, while workers' defense of purchasing power transmitted part of that loss to profits (1979, pp.368, 372–373). This distributional explanation remains distinct from Baran and Sweezy's surplus-absorption argument. Capacity estimation continued within these strained relations. In the 1973 discussion, Perry showed why idle plant in an industry facing input shortages did not settle the investment question: relieving the constraint could require investment upstream (in Klein 1973, pp.761–762). The controversy connected disputes over measurement to the interdependence of productive activities and the economic conditions for expansion."
+  },
+  {
+    "id": "S01-P016",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+    "line": 24,
+    "words": 133,
+    "text": "Operational routines give this relationship an institutional history. Repeated reporting, classification and estimation made corporate observations available beyond the reporting firm. Their incorporation into public statistics accumulated procedures and organizational responsibilities, while the reconstructions of 1973–1977 altered coverage, publication and the representation of earlier conditions (Board of Governors 2017; Raddock and Forest 1976, pp.892, 894–897). Sedimentation refers here to that accumulated work and its reproduction through revision. The inquiry follows its development within American Keynesianism and the strains of the 1970s. The analytical comparisons reach McElhattan's 1978 study of inflation and Weisskopf's 1979 interpretation of profitability, whose uses of crisis-era observations illuminate different questions asked of the established measurements. This chronology connects institutional construction to economic judgment without requiring the statistical routines and the broader configuration to share a single date of breakdown."
+  },
+  {
+    "id": "S01-P017",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+    "line": 27,
+    "words": 142,
+    "text": "The inquiry combines conceptual history with institutional analysis of corporate and public statistical accounts and published economic arguments. Producer accounts identify reported procedures and rationales; analytical studies show how definitions and assumptions enter judgments about accumulation. Their comparison distinguishes the authors' interpretations from independent validation of the observations or evidence of policy effects. Eckstein and Fromm's roughly 82 percent concerned stable prices on a corrected Klein–Summers index, whereas McElhattan's similar value concerned unchanged inflation on the Fed index (1968, p.1181; 1978, pp.22–25). The numerical proximity therefore leaves the economic meaning of the benchmark to be explained. The contemporary contribution concerns this relation between theory and measurement. Arguments about normal utilization must justify their choice of ratio, its construction and its bearing on the behavior being explained; the historical inquiry does not adjudicate the endogenous or exogenous determination of a theoretical normal rate."
+  },
+  {
+    "id": "S01-P018",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+    "line": 30,
+    "words": 67,
+    "text": "Section 2 examines the Brookings inquiries as antecedents to postwar measurement. Section 3 situates American Keynesianism, develops the critical interpretation and reconstructs corporate surveys and public statistical construction. Section 4 relates the structural crisis to productive constraints, investment judgments and statistical reconstruction, then compares analytical uses of utilization within the period. Section 5 draws together the historical findings and their implications for interpreting evidence about normal utilization.\n"
+  },
+  {
+    "id": "S02-P007",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\02_ANTECEDENTS.md",
+    "line": 13,
+    "words": 106,
+    "text": "The Brookings inquiry into *America's Capacity to Produce* (1934) provides an empirical antecedent to the later institutionalization of capacity utilization. Its historical interest lies in the effort to represent productive possibilities during the Depression, when actual production furnished a poor guide to what existing resources might support. Looking back on the inquiry, Klein (1958, p.3) described an ambitious study across major sectors, assembled from trade sources where available and from the investigators' estimates elsewhere. The observations brought together under the heading of capacity were consequently heterogeneous. Their combination made a larger productive economy visible while leaving the meaning and comparability of its parts open to judgment."
+  },
+  {
+    "id": "S02-P008",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\02_ANTECEDENTS.md",
+    "line": 16,
+    "words": 104,
+    "text": "The automobile exhibit makes this problem concrete. Figure [1](#fig-automobile-capacity) distinguishes production from both practical and theoretical capacity. At the end of the series, production turns downward while the two capacity estimates remain above it. The distance between these curves gives empirical form to the distinction between activity and productive possibility. The separate capacity curves also show why the latter cannot be treated as a directly observed quantity with a single, self-evident meaning. Observed production and two estimates of potential were represented as different objects. The exhibit establishes that distinction for automobiles; it does not by itself establish a common procedure across the Brookings study."
+  },
+  {
+    "id": "S02-P009",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\02_ANTECEDENTS.md",
+    "line": 27,
+    "words": 108,
+    "text": "Read in this way, the figure raises a question that recurs throughout the history of capacity measurement: under which conditions is potential output being represented? The answer determines what can be inferred from the distance between capacity and production. A gap can make unused possibilities visible without identifying why they remain unused, whether they can be mobilized together, or what would induce additional investment. Moving from the exhibit to an account of the economy therefore requires interpretation as well as aggregation. This is the analytical problem carried forward here from the early inquiry, rather than a claim that it already supplied the procedures of the postwar Federal Reserve."
+  },
+  {
+    "id": "S02-P010",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\02_ANTECEDENTS.md",
+    "line": 30,
+    "words": 77,
+    "text": "The antecedent also matters institutionally. Klein's account locates the production of estimates among a research institution, industry sources and investigators exercising judgment. Public knowledge of productive possibilities could draw on observations organized beyond government, while the act of combining those observations introduced further decisions. In the later CU infrastructure examined below, these relations would acquire recurring survey and statistical forms. Their earlier appearance helps identify the problem those routines addressed, without making their eventual official organization inevitable."
+  },
+  {
+    "id": "S02-P011",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\02_ANTECEDENTS.md",
+    "line": 33,
+    "words": 94,
+    "text": "The transition to American Keynesianism concerns the political and intellectual significance of these unused possibilities. Once employment and expansion became objects of public responsibility, the relationship between existing resources and achievable output acquired a different practical urgency. Hansen's contribution belongs at this point: he connected the prospect of idle resources to a program for sustaining employment, investment and purchasing power. His program gives the following account its governing problem. Samuelson's reformulations then help explain how such questions entered economic training, while the history of CU shows how usable observations were organized for their investigation.\n"
+  },
+  {
+    "id": "S03P-P008",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+    "line": 13,
+    "words": 102,
+    "text": "Alvin Hansen's contribution to American Keynesianism was to give the problem of unused resources a sustained public purpose. His wartime pamphlet *After the War—Full Employment* asked how the productive capabilities mobilized for war could support civilian prosperity after demobilization. The danger was that a fall in expenditure would leave available equipment and labor unused despite the continuing need for their products. He treated the prevention of another depression as a responsibility requiring preparation before the military emergency ended. Full employment thus connected the organization of production to a political commitment about the conditions of postwar life (Hansen, in U.S. Senate 1965, pp.2081–2082)."
+  },
+  {
+    "id": "S03P-P009",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+    "line": 16,
+    "words": 111,
+    "text": "Hansen specified the relationship between public action and private production within that commitment. Private business would supply goods, while government had a responsibility to help sustain the purchasing power on which continued production depended. His program included public improvements, housing, health and other social services alongside opportunities for private investment. Fiscal responsibility depended on economic conditions: reducing expenditure and retiring debt during a contraction could deepen unemployment, while expansionary finance during an inflationary boom could also be irresponsible. These were proposed responsibilities of economic management, with expenditure and taxation judged by their effects on activity rather than by an invariant requirement to balance the budget (Hansen, in U.S. Senate 1965, pp.2082–2085)."
+  },
+  {
+    "id": "S03P-P010",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+    "line": 19,
+    "words": 113,
+    "text": "This program also made productive potential a problem of calculation. Hansen estimated available labor by reference to earlier employment peaks, adjusted for changes in the population and its participation in employment. He connected the absorption of labor to productivity and fuller use of equipment, while allowing for the time needed to bring workers into production. His illustrative national-income projection explicitly recognized possible shortages of metals and transportation. The numerical exercise made an expansion program discussable in relation to resources and constraints (Hansen, in U.S. Senate 1965, pp.2085–2087). Here government by numbers had a concrete purpose: to judge what level of activity could be sustained and what expenditure might be needed to sustain it."
+  },
+  {
+    "id": "S03P-P011",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+    "line": 22,
+    "words": 102,
+    "text": "The institutional setting of this work extended across public agencies and private organizations. Nerozzi's account of the Council on Foreign Relations' War and Peace Studies locates Hansen alongside Jacob Viner in the leadership of its Economic and Financial Group. It documents exchanges of reports and information with the State Department and the contribution of foundation funding to the project's research resources (Nerozzi 2007, pp.5–6). This setting places Hansen within an organized production of policy knowledge. It also gives the public–private relation a historical location before the later survey infrastructure: the resources for developing governmental strategies were distributed across institutions with different responsibilities."
+  },
+  {
+    "id": "S03P-P012",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+    "line": 25,
+    "words": 94,
+    "text": "Samuelson's connection to Hansen involved the reformulation of economic reasoning within this policy environment. Backhouse traces Samuelson's multiplier–accelerator articles to his algebraic treatment of Hansen's numerical examples, followed by wartime fiscal-policy discussions and a joint report in 1947. He interprets the relationship through Hansen's institutionalist account of investment and the cycle, into which Keynesian elements were incorporated (Backhouse 2015b, accepted manuscript, pp.14–15). This reading preserves Hansen's intellectual work within the connection. Formalization selected relationships that could be expressed and investigated in a new form; it did not make the substantive problem of investment disappear."
+  },
+  {
+    "id": "S03P-P013",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+    "line": 28,
+    "words": 107,
+    "text": "Samuelson's *Foundations of Economic Analysis* (1947), published by Harvard University Press, provided a different vehicle from an introductory exposition of demand management. It organized methods across fields through optimization, stability and comparative statics, and subsequently became a central graduate text. Backhouse's reconstruction emphasizes both its methodological reach and the variety of its early reception (Backhouse 2015a, accepted manuscript, pp.3, 21, 36–37). For the present argument, this advanced formation matters because it helped define the work expected of an economic explanation: stating relations precisely, making assumptions explicit and examining the consequences of changes. That professional language could travel across problems, even where the historical institutions supplying observations differed."
+  },
+  {
+    "id": "S03P-P014",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+    "line": 31,
+    "words": 103,
+    "text": "*Economics: An Introductory Analysis*, first published by McGraw–Hill in 1948, addressed another audience. Its account of income determination organized a teachable approach around the relation between expenditure and output, prominently represented by the 45-degree diagram. Pearce and Hoover place the textbook within the formation of an American interpretive tradition through which students encountered Keynesian economics. Its successive editions also revised that presentation: the IS–LM diagram first appeared in an appendix to the third edition in 1955, attributed to Hicks and Hansen (Pearce and Hoover 1995, pp.184–185, 193, 210). The chronology shows pedagogy taking shape through revision, rather than arriving fully formed in 1948."
+  },
+  {
+    "id": "S03P-P015",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+    "line": 34,
+    "words": 103,
+    "text": "Introductory dissemination and advanced training therefore contributed different forms of continuity. A widely used introductory text could make aggregate employment and expenditure familiar objects of economic reasoning; graduate methods supplied ways of constructing and evaluating analytical claims. Their connection helps explain how public management could be taught as a continuing field of economic competence. It also identifies an informational requirement. To apply a language of expansion, investment and constraint, economists needed judgments about the economy's productive possibilities. Neither a diagram nor a general method determined which establishments would be observed, how their answers would be classified, or which estimate would acquire official standing."
+  },
+  {
+    "id": "S03P-P016",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+    "line": 37,
+    "words": 102,
+    "text": "The political content of this formation was consequential. Backhouse reads Samuelson's neoclassical synthesis as connecting monetary and fiscal stabilization to the conditions under which established propositions about allocation could hold. He also locates the more confident formulation of the third edition within a changed political and economic setting (Backhouse 2015b, accepted manuscript, pp.15–17). In this interpretation, public responsibility for employment could be articulated with confidence in privately organized economic activity. The resulting questions concerned both the means of sustaining expansion and the limits to which it could be carried. Those questions left room for disputes over what information about productive capacity warranted."
+  },
+  {
+    "id": "S03P-P017",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+    "line": 40,
+    "words": 97,
+    "text": "McGraw–Hill occupied a further position in this organization of economic knowledge. Alongside its publication of *Economics*, its Economics Department collected information from firms on investment plans and capacity, as Klein described in 1958 (p.5). The shared corporate location brings educational circulation and business information into the same historical field. Each activity nevertheless requires its own institutional account. The survey responses, their public statistical transformation and the company's expansion are examined in §3.2. They give substance to the relationship between privately organized observations and public responsibilities, where recurring procedures could confer authority on particular representations of the economy."
+  },
+  {
+    "id": "S03P-P018",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+    "line": 43,
+    "words": 97,
+    "text": "This relationship supplies the setting for Baran and Sweezy's critical inquiry. Hansen's public-management program asked how productive resources could sustain employment and civilian prosperity; the critical appropriation examined next asked what organized information revealed about the realization of productive possibilities through accumulation. Bringing these questions together preserves their different explanatory commitments. It also shifts the inquiry toward the institutions that made the same economic world available to divergent judgments. The authority of CU then concerns how observations became usable and recurrent, as well as what economists believed they could establish about the possibilities and limits of expansion.\n"
+  },
+  {
+    "id": "S031-P006",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_1_FRAMING.md",
+    "line": 17,
+    "words": 106,
+    "text": "Public responsibility for employment and expansion depended partly on knowledge assembled within firms. McGraw–Hill's surveys and their incorporation into Federal Reserve estimates connected managerial assessments of productive conditions to aggregate economic judgment. The division of work examined in the following subsection gave privately organized observations a recurring public form. Baran and Sweezy approached corporate and public information through the problem of surplus absorption: whether the development of productive capabilities also supplied outlets for investment under monopoly capitalism. Their critical interpretation proceeded through the selection of measurements and an examination of the investment arguments built upon them. Shared observations could sustain disagreement about the conditions of accumulation."
+  },
+  {
+    "id": "S031-P007",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_1_FRAMING.md",
+    "line": 20,
+    "words": 147,
+    "text": "To trace underutilization, Baran and Sweezy combined the Federal Reserve's industrial production index with McGraw–Hill's industrial capacity index. They favored the latter's sensitivity to technological and organizational improvements in the productive effectiveness of plant and equipment, while acknowledging the weaknesses of questionnaires. Agreement between the decline in their utilization series and the Fed's largely engineering-based estimates for seventeen materials supplied a further reason for their preference (1968, pp.246–247 n.25). These were arguments for selecting and defending particular measurements. Table 14 reports the resulting utilization index with 1950 = 100; its 1963 entry of 83 expresses relative movement from that base, rather than an operating rate of 83 percent (p.247). Their combination of production and capacity indexes also differs from the Board's construction of implied capacity from industrial production and reported operating rates. Critical analysis and official estimation each involved choices about how observations would represent productive possibilities."
+  },
+  {
+    "id": "S031-P008",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_1_FRAMING.md",
+    "line": 23,
+    "words": 185,
+    "text": "The investment question emerges directly in their treatment of obsolete equipment. Baran and Sweezy accepted McGraw–Hill's observations while disputing the inference that replacement requirements would generate effective demand for investment. Under unchanged demand, they argued, a monopolist could retain existing equipment until replacement became necessary, introducing improved techniques without undertaking the additional expenditure implied by an inventory of technical obsolescence (1968, pp.95–97, especially pp.96–97 n.19). Their concern was the availability of investment outlets capable of absorbing surplus. They allowed for innovations requiring little new investment and qualified their treatment of new products, making the relationship between technical change and expenditure conditional (pp.97–99). Klein supplied a different reason for attending to corporate responses: entrepreneurs' beliefs about capacity could matter for investment behavior even when their technical accuracy was uncertain (1958, p.34). The comparison locates disagreement in the economic relationship being explained. Baran and Sweezy questioned the passage from productive improvement to investment demand; Klein identified the behavioral relevance of a respondent's judgment. Examining how such observations became recurring public estimates supplies the institutional basis for following these different uses through the crisis and subsequent economic analysis.\n"
+  },
+  {
+    "id": "S032-P001",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_2_ACCEPTED_INFRASTRUCTURE.md",
+    "line": 15,
+    "words": 159,
+    "text": "Capacity utilization acquired a form of institutional authority through its construction and recurrent publication as an official estimate. Explaining this process requires distinguishing the observations supplied by businesses from the concepts and operations through which they became public statistics. A respondent's assessment of available capacity supplies an observation; an economic definition specifies the output against which actual production should be compared; an estimation procedure constructs that comparison across firms or industries; and a policy or investment question gives the resulting measure a use. They need not coincide. In his discussion of Brookings, Klein (1958, pp. 3–6) criticized reliance on trade sources and investigators' judgments while identifying problems of comparability and aggregation. His criticism concerns how estimates were assembled, rather than establishing that every Brookings estimate embodied a single engineering definition. The postwar problem was consequently more specific than choosing between corporate opinion and objective measurement: it concerned how heterogeneous observations could be made into recurring estimates of productive capacity."
+  },
+  {
+    "id": "S032-P002",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_2_ACCEPTED_INFRASTRUCTURE.md",
+    "line": 18,
+    "words": 146,
+    "text": "McGraw–Hill's Economics Department organized one source of those observations. Klein described its investment-planning surveys as asking about capacity, actual output as a fraction of capacity, and desired output, while leaving respondents' definitions of capacity unspecified (Klein 1958, p. 5). He also reported that the data followed the major industrial classifications and weights used in the Federal Reserve's production index. This compatibility connected private compilation to public statistical categories without establishing why the Board selected the survey. In the 1973 Brookings discussion, Douglas Greenwald described a survey package covering utilization and investment and discussed difficulties of industrial classification and diversified firms (Klein 1973, pp. 759–760). His account documents the producer's explanation of its survey organization, not an independent validation of its responses. The survey made managerial assessments available in an organized form, but their incorporation into a public measure still required decisions about comparison, aggregation, and estimation."
+  },
+  {
+    "id": "S032-P003",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_2_ACCEPTED_INFRASTRUCTURE.md",
+    "line": 21,
+    "words": 225,
+    "text": "Economic and interindustry approaches addressed related problems without dispensing with all survey information. In *The Measurement of Capacity*, prepared with the assistance of M. David, Klein related economic capacity to minimum average cost and explored its estimation through sectoral cost functions (Klein 1958, pp. 8–15). The criterion was qualified: prices affected the relevant cost relationships, minima could be flat or absent, and empirical estimation posed difficulties. The electricity and steel exercises were exploratory applications, not evidence that a complete national system had been implemented (Klein 1958, pp. 15–22). His treatment of aggregation also contained distinct proposals. Constrained adjustment of sectoral estimates through input–output relations differed from the sequential expansion procedure he credited to A. Manne. Klein explicitly acknowledged a tension between linear input–output costs and capacities derived from U-shaped cost curves (Klein 1958, pp. 22–25, especially p. 23). These qualifications limit a description of the proposals as a seamless, internally consistent alternative. Nor should the later Wharton peak-interpolation approach be folded into the same construction: it estimated a capacity path from observed production peaks, rather than directly estimating an average-cost minimum (Klein 1973, pp. 744–745). The distinctions concern the capacity concept and the method of estimation. They do not establish that one procedure necessarily delivers the correct long-run behavior of utilization, or that a method's greater formal elaboration makes its data independent of managerial assessments."
+  },
+  {
+    "id": "S032-P004",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_2_ACCEPTED_INFRASTRUCTURE.md",
+    "line": 24,
+    "words": 132,
+    "text": "Measures of the intensity of capital use introduce a further distinction. Foss (1963, p. 10) separated the intensity with which equipment is operated from output relative to productive capacity. More shifts or longer operating hours can increase the services obtained from a stock of equipment, but an index designed to register that use need not answer the same question as a survey-based output-to-capacity ratio. The comparison is therefore not settled by identifying which series reports the higher level. Its interpretation depends on the operating conditions and denominator represented by each measure. This distinction preserves the importance of physical-use measures without treating them as an automatically superior representation of all capacity questions. It also prevents differences among indices from serving, by themselves, as evidence that statistical agencies excluded alternatives for exclusively political reasons."
+  },
+  {
+    "id": "S032-P005",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_2_ACCEPTED_INFRASTRUCTURE.md",
+    "line": 27,
+    "words": 221,
+    "text": "Federal Reserve practice shows how the survey entered an official calculation. According to the Board's retrospective history, staff divided December industrial production indexes by McGraw–Hill's end-of-year operating rates to obtain implied capacity indexes. They smoothed and extrapolated these using regressions involving capacity-expansion indicators, then interpolated them to a quarterly frequency (Board of Governors of the Federal Reserve System 2017). Dividing production by the resulting capacity estimates yielded quarterly utilization rates. The manufacturing estimates appeared in the 1966 Council of Economic Advisers report, and the Board issued quarterly manufacturing series in its E.5 release. This sequence gave the observations a specific institutional consequence: they became inputs to recurrent official estimates whose construction was the Board's responsibility. Authority here means incorporation into a public statistical routine; it does not establish user acceptance, policy effects, or superior accuracy. The Board's materials estimates had a distinct history involving physical-volume data. Its November 1976 manufacturing revision reestimated the pre-existing series back to 1948, while the G.17 designation dates from April 1990. Neither retrospective coverage nor a later release name dates initial adoption. This history establishes construction and circulation more directly than the original selection rationale. It also shows why administrative usability and corporate information production belong in the same explanation: the survey supplied observations, while public statistical work made them part of a regularly available measure."
+  },
+  {
+    "id": "S032-P006",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_2_ACCEPTED_INFRASTRUCTURE.md",
+    "line": 30,
+    "words": 255,
+    "text": "The corporate organization of this information matters because public estimation drew on observations assembled under private ownership. Table [1](#tab-mcgrawhill-acquisitions) selects the dated acquisitions reported in Munroe's compilation for 1953–1972 to locate survey activity within the expansion of McGraw–Hill's corporate portfolio (Munroe 2007). The entries document centralization of ownership across acquired businesses; they do not measure concentration in a defined market or show that these businesses operated as an integrated survey network. I interpret the relationship between this corporate organization and public measurement through monopoly-capital analysis (Baran and Sweezy 1988). The relevant structural relation is the division of informational work: a corporate department gathered and classified managerial assessments, and the Board used those assessments in constructing a public capacity denominator. Thus the firm's organization of information mattered beyond its original business audience, while the Board retained responsibility for transforming it. Public estimation relied on privately organized knowledge without surrendering all control over its interpretation. This is the author's application of monopoly-capital analysis to the documented survey and statistical practices, not a historical mechanism attributed to Baran and Sweezy. Centralized ownership identifies where control over the acquired informational businesses accumulated. Whether particular acquisitions enlarged the survey's reach or strengthened the Board's reliance on it remains unestablished; later purchases cannot explain earlier survey creation. The narrower finding concerns the organization of public knowledge through corporate information production. It makes the conditions under which managerial judgments enter an official measure an explicit political-economic issue, without treating the state as a passive recipient or inferring that corporate inputs were indispensable."
+  },
+  {
+    "id": "S032-P007",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_2_ACCEPTED_INFRASTRUCTURE.md",
+    "line": 49,
+    "words": 169,
+    "text": "The use of corporate observations nevertheless did not determine a single analytical interpretation. Klein's numerical aggregation example for the end of 1956 used McGraw–Hill capacity data even as his broader inquiry criticized difficulties of definition and aggregation (Klein 1958, pp. 26–29). At the end of the paper, he also recognized the usefulness of businessmen's subjective estimates for studying investment behavior (Klein 1958, p. 34). These passages complicate an opposition between survey information and analytically rigorous alternatives. A researcher could question the concept behind reported capacity, use the resulting observations in a calculation, and judge their usefulness in relation to a particular problem. Klein's example and the Board's procedure locate the significance of private information in particular calculations, rather than in a uniform interpretation imposed on all users. Their reliance on these observations does not establish that alternative sources were unavailable. It does establish why the production of information and its analytical transformation must be studied together: disagreement over capacity concepts could persist within calculations drawing on common corporate observations."
+  },
+  {
+    "id": "S032-P008",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_2_ACCEPTED_INFRASTRUCTURE.md",
+    "line": 52,
+    "words": 97,
+    "text": "This combination of shared inputs and contested criteria provides the starting point for the 1973 debate. The Brookings exchange brought together arguments about bottlenecks, aggregation, investment, and price pressures, with disagreement over what would count as a satisfactory estimate (Klein 1973, pp. 743–749, 757–763). Institutional incorporation did not settle those questions. The debate can therefore illuminate competing uses of capacity measures without itself demonstrating a completed conversion from slack measurement to inflation constraint. The following section takes up that controversy; the existence of the measurement infrastructure alone does not establish its deliberate use to discipline distributive conflict.\n"
+  },
+  {
+    "id": "S04-P001",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 17,
+    "words": 150,
+    "text": "American Keynesianism connected public responsibility for employment and expansion to production and investment organized through capitalist firms. Within the American Fordist configuration, the reproduction of growth depended on relations among productive organization, income formation and public economic management. The institutional arrangements sustaining these relations developed at different levels and faced pressures that could not be resolved within an individual enterprise (Vidal 2015, pp.284–285, 299–301). Capacity measurement occupied a specific position in this configuration. Firms reported operating conditions, McGraw–Hill assembled their observations, and public statisticians produced estimates usable beyond the reporting firm. This division of work made privately organized knowledge available for judgments about aggregate expansion. Maintaining employment through expansion required assessing both the facilities available and the conditions under which further production and investment could proceed. The regularity of the estimates gave those judgments a recurring informational basis, while the investment and distributional conditions supporting expansion remained subject to conflict."
+  },
+  {
+    "id": "S04-P002",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 20,
+    "words": 148,
+    "text": "The profitability problem specifies one relationship through which this configuration entered crisis. Weisskopf's retrospective analysis of the US nonfinancial corporate sector distinguishes cyclical offensive wage gains from a predominantly defensive longer-run pressure on profits. Adverse sectoral terms of trade reduced the sector's real income, while workers defended part of their purchasing power and transmitted part of the loss to profits. These terms of trade concern the sector's relations with domestic and foreign activities, rather than foreign trade alone. Weisskopf leaves the underlying causes of the adverse relative-price movement unresolved (1979, pp.357, 360–361, 368, 372–373). His interpretation identifies a tension among income distribution, profitability and the conditions for investment within the broader configuration described by Vidal. Public commitments to expansion depended on accumulation whose reproduction had become more difficult. Continuing public provision formed part of the uneven institutional response, as Moos's account of social reproduction also suggests (2021, pp.67–72)."
+  },
+  {
+    "id": "S04-P003",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 23,
+    "words": 112,
+    "text": "Under these conditions, unused productive facilities, profitable investment outlets and the ability to expand production became sharply different questions. The replacement-demand problem developed in Section 3.1 gives this distinction an earlier critical formulation (Baran and Sweezy 1968, pp.95–97, especially pp.96–97 n.19). Weisskopf's explanation of profitability assigns a different role to distributional pressure. These accounts direct attention to the economic relationships required to infer an investment response from observed productive conditions. Whether investment will be undertaken, or expansion can proceed across interdependent industries, depends on those relationships. The crisis sharpened this problem for Keynesian management because employment, investment and price pressures could no longer be related through a single reading of industrial slack."
+  },
+  {
+    "id": "S04-P004",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 28,
+    "words": 130,
+    "text": "The Federal Reserve approached productive conditions through an established estimation procedure. Reported operating rates entered a calculation of implied capacity with industrial production indexes. Further estimation refined annual capacity movements, and interpolation made estimates available between survey observations. Public staff thereby organized managerial responses into a recurring representation of industrial conditions (Raddock and Forest 1976, pp.894–895). A ratio produced through these operations answered a different question from a direct count of idle machines or a firm's investment plan. Its denominator depended on the treatment of reported operating conditions and on the relationship between survey responses and measured output. The political-economic significance of the procedure lay partly in this public mediation: observations gathered within a corporate information system acquired a wider role through statistical work that selected their form and comparability."
+  },
+  {
+    "id": "S04-P005",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 31,
+    "words": 154,
+    "text": "Industrial classification affected what could be learned from those observations. In the 1973 discussion, McGraw–Hill's Douglas Greenwald described a survey that combined investment and utilization questions and contained more detailed information on its worksheets than appeared in the published aggregates. Diversified firms created difficulties in assigning reported conditions to industry categories (Greenwald, in Klein 1973, pp.759–760). Such difficulties mattered when an analyst sought to relate utilization to investment. The reported circumstances of a company spanning several activities had to be classified before they could enter an industry estimate. The resulting categories organized comparisons among productive activities while compressing differences within reporting units. A combined questionnaire could bring investment plans and operating conditions into one information product, while leaving the relationship between them to be investigated. The informational capability of the corporate compiler therefore included questionnaire design, classification and the assembly of responses. These operations shaped what public statisticians and other analysts could subsequently compare."
+  },
+  {
+    "id": "S04-P006",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 34,
+    "words": 136,
+    "text": "The Federal Reserve's Nathan Edmonson addressed a further problem: how a measure should register constraints across related materials industries. High utilization throughout a strategic materials group, with little dispersion, would leave limited scope for relief through substitution within that group. This rationale connected the construction of the major-materials measure to a specified expansion problem. Edmonson also proposed that changes in product mix could affect the value-added-weighted production index differently from firms' operating-rate responses, helping explain cyclical movement in implied capacity (in Klein 1973, pp.760–761). That explanation remained a conjecture about a statistical effect. The problem illustrates why reporting and estimation required judgment even when both concerned the same industries. Baran and Sweezy's earlier favorable reference to engineering-based Fed estimates for materials further complicates any alignment of critical interpretation with rejection of official information (1968, pp.246–247 n.25)."
+  },
+  {
+    "id": "S04-P007",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 39,
+    "words": 140,
+    "text": "The 1973 controversy brought these operations into contact with competing accounts of productive limits. Klein's paper, prepared with Virginia Long's assistance, considered the usefulness of utilization measures in equations for investment, trade and prices. His proposal to combine sectoral capacities through input–output relations recognized that expansion in one industry depended on inputs from others (Klein 1973, pp.744–749). Greenspan likewise treated unavailable goods and lengthening deliveries as evidence that a capacity concept should register operative constraints. His qualifications concerned substitution, aggregation, seasonality and declining industries, and he considered both input–output and linear-programming approaches (Greenspan, in Klein 1973, pp.757–759). These arguments made productive interdependence central to the controversy. Under conditions in which shortages and price pressures coexisted with unused facilities, measuring room for expansion required a judgment about which constraint the estimate should represent and how adjustments across industries could change it."
+  },
+  {
+    "id": "S04-P008",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 42,
+    "words": 166,
+    "text": "Investment made the choice consequential. Perry's automobile example distinguished idle plant in a user industry from a shortage of intermediate inputs. A plant unable to obtain steel could have unused fixed facilities while being unable to raise output. Calling it fully utilized might register the immediate supply constraint, yet give a misleading signal about the need for additional automobile capacity in an investment equation. Perry consequently recommended considering utilization alongside labor and materials conditions (in Klein 1973, pp.761–762). The distinction concerns the location of investment within an interdependent production system. Relieving the shortage may require additional capacity upstream even when the constrained user industry has spare plant. The same constraint could therefore indicate a need to expand one industry's productive facilities while leaving the case for investment in another unresolved. Baran and Sweezy's replacement-demand objection asks a different question about the conditions under which investment becomes effective demand. Together, these arguments show why neither a constraint nor an unused facility supplies a sufficient account of accumulation."
+  },
+  {
+    "id": "S04-P009",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 45,
+    "words": 136,
+    "text": "The discussion also exposed competing standards for deciding whether a measure was adequate. Branson questioned selection according to performance in equations for prices, investment or trade, while Krause defended choosing a measure for a specified problem. Other interventions questioned the distinction between inflationary and noninflationary production peaks and the relation between utilization levels and price changes (general discussion, in Klein 1973, pp.762–763). Klein's earlier recognition that businessmen's subjective estimates could inform investment analysis supplied another warrant, based on the judgments expressed by respondents (1958, p.34). Adequacy thus involved productive detail, behavioral interpretation and equation performance. The structural crisis gave these differences practical significance because public assessment of expansion had to relate constraints, investment responses and price pressures. The published exchange makes that interpretive work visible while preserving disagreement over which economic relationship an index should explain."
+  },
+  {
+    "id": "S04-P010",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 50,
+    "words": 131,
+    "text": "Public statistical work changed during the same period. The Board reconstructed its major-materials measure in 1973 and expanded its coverage in 1974. The 1976 revision greatly enlarged the materials system and increased manufacturing detail, while a monthly capacity-utilization release began in January 1977 (Board of Governors 2017). Raddock and Forest describe how the reconstruction revised earlier manufacturing observations as well as the representation of recent conditions. The revised manufacturing rate for the third quarter of 1976 was about seven percentage points above the previously published rate (1976, pp.892, 894–897). This difference arose from revision of the estimate. It demonstrates the importance of the construction through which productive conditions became available for historical comparison. The public capability consisted of maintaining and reconstructing a series, including its past, as sources and methods changed."
+  },
+  {
+    "id": "S04-P013",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 53,
+    "words": 117,
+    "text": "These revisions continued an established division of informational work. McGraw–Hill operating rates remained inputs to public capacity estimation, while Federal Reserve staff changed coverage, estimation and publication (Raddock and Forest 1976, pp.894–897). The relation between corporate reporting and public calculation carried forward even as the representation of industrial conditions was reconstructed. Sedimentation here describes the accumulation of procedures and organizational responsibilities that made recurring measurement possible. Its history runs through successive observations and estimates, including revisions of the past. Within the crisis of American Keynesianism, this statistical capability continued to supply information about expansion while the relations among profitability, income distribution and investment were under strain. Maintaining an estimate left its economic interpretation open to competing arguments."
+  },
+  {
+    "id": "S04-P014",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 58,
+    "words": 140,
+    "text": "The relation between utilization and price formation was already an analytical problem before the 1973 controversy. Eckstein and Fromm's 1968 investigation combined competitive and oligopolistic pricing mechanisms in manufacturing price equations, using quarterly observations for 1954Q1–1965Q4 and later observations to examine coefficient stability. Their operating-rate measure was the Wharton Klein–Summers index with the Klein–Preston correction. With stable labor costs and materials prices and an unchanged relationship between unfilled orders and sales, one specification yielded approximately 82 percent utilization consistent with stable prices. They emphasized uncertainty across specifications and stated that this value implied a Federal Reserve rate below 80 percent (1968, pp.1164–1172, 1181). The benchmark depended on a specified price relationship and a particular index. Corporate pricing practices entered that relationship. The comparison with critical political economy therefore concerns the economic relationships assigned to those practices and to utilization measures."
+  },
+  {
+    "id": "S04-P015",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 61,
+    "words": 140,
+    "text": "McElhattan's 1978 study reconsidered room for expansion through the relationship between utilization and the change in inflation. She combined wage and price equations using annual Federal Reserve total-manufacturing observations, with principal estimates covering 1954–1973 and 1954–1977. The reported benchmark was approximately 82 percent, conditional on a model in which constancy of the equilibrium rate was maintained (1978, pp.22–25, 28). Inflation could remain positive at that rate while ceasing to accelerate. The criterion therefore differed from Eckstein and Fromm's stable-price condition, as did the utilization index. McElhattan acknowledged the predecessor and the obstacles to strict comparison created by different prices and revised series (pp.29–30 n.18). Her assessment of the scope for expansion followed from the estimated inflation relationship rather than the production peak reached in 1973 (p.27). A maintained public estimate thus entered an argument about expansion through additional economic assumptions."
+  },
+  {
+    "id": "S04-P016",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 64,
+    "words": 126,
+    "text": "Weisskopf used official measurements for a different account of the crisis. His profitability study took the Board's November 1976 manufacturing revision as a proxy for the nonfinancial corporate sector and reconstructed utilization by smoothing sectoral potential output with a centered seven-quarter moving average. An assumed 90 percent planning benchmark entered the adjustment for overhead labor (1979, pp.376–377). This transformation served the distributional inquiry already discussed, while McElhattan's estimate served an inflation question. The two analyses gave different roles to their benchmarks and to the relationships imposed on observed utilization. Baran and Sweezy's earlier selection of public and corporate measurements likewise belonged to a specified problem of accumulation. Critical interpretation involved working upon organized information, with the transformation and its economic warrant requiring explanation in each case."
+  },
+  {
+    "id": "S04-P017",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\04_CRISIS.md",
+    "line": 67,
+    "words": 100,
+    "text": "Capacity measurement consequently formed part of the practical work through which economists interpreted the crisis of American Keynesianism. Corporate reports and public estimation supplied recurring observations, while the choice of denominator, treatment of interindustry constraints and economic relationship determined what those observations could show about expansion. The statistical reconstructions of the 1970s and the different analytical uses of the estimates belong within this history of strained accumulation. They establish the continued organization of measurement alongside disagreement about investment, profitability and prices. A common statistical infrastructure could sustain that disagreement without resolving which account of productive possibilities should guide economic judgment.\n"
+  },
+  {
+    "id": "S06-P001",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\06_CONCLUSION.md",
+    "line": 15,
+    "words": 140,
+    "text": "Capacity-utilization measurement became a means of organizing knowledge about accumulation through the interaction of corporate information production and public statistical work. Managerial observations assembled by McGraw–Hill acquired a broader role when Federal Reserve staff transformed them into recurring estimates of productive capacity. Public authority depended on operations of classification, estimation and revision that gave the observations a form usable beyond the reporting enterprise. The monopoly-capital interpretation developed here locates corporate informational capabilities within that organization of economic knowledge. Baran and Sweezy's selective construction and investment-demand critique show how the same sources also sustained critical inquiry into the conditions of accumulation (1968, pp.95–97, especially pp.96–97 n.19; 246–247). Their use of the information depended on an economic argument about surplus absorption. Organized information thus supported judgments whose grounds remained open to dispute, including disagreement with the interpretations offered by its corporate producers."
+  },
+  {
+    "id": "S06-P002",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\06_CONCLUSION.md",
+    "line": 18,
+    "words": 145,
+    "text": "The crisis of American Keynesianism unsettled the relationship between the expansion of production and the reproduction of profitable accumulation. Weisskopf's relative-price and distributional interpretation gives one specified account of that strain, distinct from Baran and Sweezy's surplus-absorption problem. Within the strained configuration, unused plant could coexist with shortages, and an apparent productive limit could call for different investment responses. The 1973 controversy made these differences explicit. Perry's example separated spare fixed facilities in a user industry from unavailable intermediate inputs, while leaving investment upstream as a possible response. The dispute concerned the economic relationships represented by a measure and the decisions an analyst could infer from it. Statistical routines supplied recurring observations within these conflicts. Their maintenance and reconstruction belonged to the history of public economic management as officials and analysts assessed the possibilities of expansion under changed conditions of profitability, distribution and productive interdependence."
+  },
+  {
+    "id": "S06-P005",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\06_CONCLUSION.md",
+    "line": 21,
+    "words": 125,
+    "text": "Institutionalization in this history took the form of recurrent reporting, public estimation and publication. The reconstructions of 1973–1977 changed industrial coverage and revised historical observations while maintaining the capacity to produce estimates. The roughly seven-percentage-point revision of the 1976 third-quarter manufacturing rate makes the distinction concrete: the published representation changed through statistical work (Raddock and Forest 1976, pp.892, 894–897). Sedimentation describes the accumulated procedures and responsibilities through which such work could recur. Its persistence within the crisis supplied information for different accounts of accumulation, including inflation analysis and critical studies of profitability. The historical result concerns the organization and interpretation of measurement during American Keynesianism. The evidence establishes these practices more directly than the policy decisions or distributive effects that might have followed from them."
+  },
+  {
+    "id": "S06-P004",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\06_CONCLUSION.md",
+    "line": 24,
+    "words": 174,
+    "text": "For contemporary debates over normal utilization, this history makes the correspondence between theoretical propositions and empirical measures a substantive research problem. An official output-to-capacity ratio, a firm's desired operating rate and a model-derived inflation threshold embody different criteria. Baran and Sweezy's utilization index, rebased to 1950 = 100, also differs from an operating-rate percentage. The recurring 82 percent in inflation research illustrates the need to preserve these distinctions: Eckstein and Fromm's value used a different index and stability condition from McElhattan's estimate. Revisions to historical observations add a further consideration when comparing a published series across vintages. Evidence about firms' desired operating rates must specify the investment or planning behavior being explained, while an inflation threshold remains conditional on its price relationship. The historical findings do not settle the endogenous or exogenous determination of theoretical normal utilization. They establish why empirical arguments must justify the relation between the economic proposition and the constructed ratio used to test it. Public explanation of those choices would make the grounds of macroeconomic judgment more open to scrutiny.\n"
+  }
+]

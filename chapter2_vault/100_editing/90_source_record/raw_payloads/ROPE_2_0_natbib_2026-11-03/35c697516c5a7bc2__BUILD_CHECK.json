@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "compile_sequence": [
+    {
+      "step": 1,
+      "tool": "pdflatex.exe",
+      "exit_code": 0
+    },
+    {
+      "step": 2,
+      "tool": "bibtex.exe",
+      "exit_code": 0
+    },
+    {
+      "step": 3,
+      "tool": "pdflatex.exe",
+      "exit_code": 0
+    },
+    {
+      "step": 4,
+      "tool": "pdflatex.exe",
+      "exit_code": 0
+    }
+  ],
+  "unresolved_citations_or_references": [],
+  "bibtex_warnings": [],
+  "bibliography_entries": 19,
+  "backhouse_suffix_check": "2015a Revisiting; 2015b Samuelson, Keynes",
+  "pdf_sha256": "012e62d133cf516beea32a0d59a329e4e1ac4b45444d6dccdf50567013978ba3"
+}

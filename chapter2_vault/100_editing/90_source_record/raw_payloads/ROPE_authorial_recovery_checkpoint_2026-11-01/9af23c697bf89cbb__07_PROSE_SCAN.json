@@ -1,0 +1,27 @@
+{
+  "status": "REVIEW",
+  "summary": {
+    "total_flags": 1,
+    "flag_counts": {
+      "sentence_start_repetition": 1
+    },
+    "protected_terms_identified": 5
+  },
+  "flags": [
+    {
+      "family": "sentence_start_repetition",
+      "severity": "REVIEW",
+      "line": 1,
+      "matched_text": "'The' repeated 3 times",
+      "pattern_label": "mechanical_sentence_openings",
+      "message": "3 consecutive sentences start with 'The'. Vary sentence openings using conditional clauses or substantive nouns."
+    }
+  ],
+  "protected_terms": [
+    "capacity utilization",
+    "input–output",
+    "overhead labour",
+    "profitability",
+    "surplus absorption"
+  ]
+}

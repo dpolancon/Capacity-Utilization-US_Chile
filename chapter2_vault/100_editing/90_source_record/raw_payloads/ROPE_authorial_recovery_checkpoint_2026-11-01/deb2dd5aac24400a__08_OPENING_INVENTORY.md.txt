@@ -1,0 +1,36 @@
+# Missing components and whole-paper integration map
+
+The missing components are identifiable in the actual local working tree. They are active staging notes, not an unseen newer reconstruction. Their authority as the current staging source follows ASSEMBLY_ORDER and recorded revision status, not timestamps. Their role in a future assembled candidate still requires alignment with the recovered external body. No manuscript assembly or rewriting was performed.
+
+| Component | Current status | Paragraphs | Prose words |
+|---|---|---:|---:|
+| [00_FRONT_MATTER.md](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/00_FRONT_MATTER.md) | W6_review_pending | 4 | 197 |
+| [01_INTRODUCTION.md](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/01_INTRODUCTION.md) | W6_review_pending | 7 | 778 |
+| [02_ANTECEDENTS.md](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/02_ANTECEDENTS.md) | W1_review_pending | 5 | 489 |
+| [03_SECTION_OPENING.md](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/03_SECTION_OPENING.md) | W1_review_pending | 11 | 1131 |
+
+The abstract count is for F00-P007 alone; its four IDs include author/keywords/JEL material. The three main-text modules supply 23 paragraphs not present in the 37-paragraph external reading copy. Copies of all four complete notes are preserved in opening_inventory for bounded future work; they are not inserted into the candidate.
+
+The W6 abstract and revised introduction paragraphs exactly match the recorded W6 replacements. Prepared and before-copies from W1/W4/W6 were compared by paragraph identity and text. They remain provenance/comparison material. AK_workingpaper.tex remains the voice reference, not a replacement for repaired evidence. The legacy TeX remains secondary and was not substituted. The W7 assembled review and its readiness declaration describe the active staging revision, not this recovered external sequence.
+
+## Alignment findings
+
+**F00-P007 and S01-P021:** both explicitly define strategic selectivity. The recovered body instead explains institutional authority through reporting, construction, revision and publication. These are real register mismatches with the author’s under-the-hood direction. They should be addressed in a separately bounded external opening-alignment pass, not silently imported unchanged. The matched W6 records show that this is inherited wording, not a new defect from this batch.
+
+**S01-P023:** the compact definitions of operational routines and sedimentation are more programmatic than the recovered body. The concepts remain essential. A later pass should decide how much explicit methodological signposting the introduction needs while keeping the historical operations and accumulated responsibilities clear. This is calibration of presentation, not permission to remove the conceptual relation.
+
+**S03P-P008–P018:** the developed Hansen–Samuelson account remains available. Hansen has four paragraphs on public purpose, concrete expenditure/services, numerical resource judgments and institutional work; the connection to Samuelson then develops formalization, advanced training, introductory teaching and the synthesis’s political content. Preserve these distinct contributions. The shorter body callbacks are not a substitute. Harvard’s 1947 Foundations and McGraw–Hill’s 1948 Economics remain correctly distinct; the 1955 IS–LM chronology is not replaced by the older voice reference.
+
+**S03P-P017–P018 → AR-031-01:** the handoff already identifies corporate information and critical inquiry. Both sides recap Hansen/public management. That repetition can be assessed for voice in a future connected opening pass, but it is not a reason to cut the developed Hansen material now.
+
+**S02-P007–P011:** the empirical antecedent has a coherent route from heterogeneous observations and the automobile exhibit to the public employment question. Its qualification against a single Brookings procedure should stay. Figure 1’s original Nourse p.229 provenance is a recorded pre-submission collation item; no new verification of that original was performed.
+
+**Existing assistance disclosure:** the inherited front-matter note names Qwen3.6 Plus. It has not been updated to reflect the later work history and is not certified for publication. Author review remains necessary before submission; no disclosure was silently rewritten.
+
+## Prospective proportions, without assembly
+
+The missing main-text modules contain 2,398 tagged prose words. Adding them arithmetically to the external body gives **8,172 main-text words**, plus the **197-word abstract**. This is a planning estimate, not an assembled draft or target. It excludes exhibit captions, notes and references.
+
+The 1,131-word Section 3 opening would occupy approximately 13.8% of that total; Section 4 would occupy approximately 33.8%. The recovered body therefore need not crowd Hansen out. No compression follows from these counts.
+
+The remaining architecture task is external alignment of the identified opening modules with the recovered body, followed by a full-paper read. The current batch deliberately stops at identifying and assessing those inputs.

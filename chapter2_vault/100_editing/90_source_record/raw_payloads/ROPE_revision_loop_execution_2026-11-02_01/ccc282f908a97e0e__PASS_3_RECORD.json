@@ -1,0 +1,47 @@
+{
+  "status": "complete_abstract_provisional",
+  "changed_ids": [
+    "F00-P007"
+  ],
+  "cadence_decisions": [
+    {
+      "ids": [
+        "AR-032-03"
+      ],
+      "finding": "Record/claim/limit cadence is visible. Ownership, survey operation and uptake are distinct propositions with distinct limits; paragraph and table are protected.",
+      "disposition": "retain_protected"
+    },
+    {
+      "ids": [
+        "AR-031-04"
+      ],
+      "finding": "The mediated attribution to survey authors is a substantive source boundary; the final sentence returns to investment rather than leaving an audit ending.",
+      "disposition": "retain"
+    },
+    {
+      "ids": [
+        "AR-043-04",
+        "AR-044-03"
+      ],
+      "finding": "Chronology does not establish revision causation; retained survey inputs do not establish displacement. These limits lead into the Board’s operations and the users’ transformations.",
+      "disposition": "retain"
+    },
+    {
+      "ids": [
+        "AR-045-02",
+        "AR-045-03"
+      ],
+      "finding": "Standing policy rule, price condition, construction, release vintage and planning benchmark are separate risks. Compressing them into a generic caveat would erase distinctions.",
+      "disposition": "retain"
+    },
+    {
+      "ids": [
+        "AR-05-02"
+      ],
+      "finding": "The unresolved selection motive/acquisition effects follow the claimed recurring work. The paragraph then returns to public responsibility and interpretation, so its ending is substantive.",
+      "disposition": "retain"
+    }
+  ],
+  "additional_prose_scope_opened": false,
+  "repairs": 0
+}

@@ -1,0 +1,323 @@
+{
+  "source": "C:\\ReposGitHub\\ROPE_capacity_utilization\\versions\\2.0\\manuscript.md",
+  "source_sha256": "f6687347684e2abee0e7be3b3d57cfcb079195686546ebfbfc4492f6ae41e8b0",
+  "paragraph_checks": [
+    {
+      "id": "F00-P007",
+      "converted_exactly_once": true,
+      "source_text_sha256": "6ad38091e2f2779c06f1eda167525d81f52f56eeac9de2a1cb82291902e657fb"
+    },
+    {
+      "id": "F00-P003",
+      "converted_exactly_once": true,
+      "source_text_sha256": "29f12a83de65d51e6fe8c6f3bb8a21af5730e48e8ff19276e3b4ea6c23585940"
+    },
+    {
+      "id": "F00-P004",
+      "converted_exactly_once": true,
+      "source_text_sha256": "58c1c985674dc5f3f5dc54bc198ba1dce5d958b3cc05846516cc75ab27303cfe"
+    },
+    {
+      "id": "S01-P019",
+      "converted_exactly_once": true,
+      "source_text_sha256": "9e4771007a02c0770d5eae5260853dd7683a89c3e6138be28a81ad06181a2c93"
+    },
+    {
+      "id": "S01-P020",
+      "converted_exactly_once": true,
+      "source_text_sha256": "fb7b7b5b830ae0e3b5cc1231bf2f2c42dd396bcb841e98efbaabc830050812b7"
+    },
+    {
+      "id": "S01-P021",
+      "converted_exactly_once": true,
+      "source_text_sha256": "cff60acde640faae9e84821dc17b594c39028cd3b18e5f6ecd53e59415a0f13d"
+    },
+    {
+      "id": "S01-P022",
+      "converted_exactly_once": true,
+      "source_text_sha256": "ce47d5e257637a227926f915400c0dfae254df6ab0c56f977eb41c907bf9744f"
+    },
+    {
+      "id": "S01-P023",
+      "converted_exactly_once": true,
+      "source_text_sha256": "eda39b3747df80c2304979c7a489994c8981dbfdf08c99a2cd9ba9c309cf4c64"
+    },
+    {
+      "id": "S01-P024",
+      "converted_exactly_once": true,
+      "source_text_sha256": "236f577271048abbb741fedc4e8d78002764d014f6985a0f7eb7193dc573d95a"
+    },
+    {
+      "id": "S01-P025",
+      "converted_exactly_once": true,
+      "source_text_sha256": "1284b2049b8ed10df2f2636e8030e8b7c4f8929eca8a3cb71b81e5f41fafb76e"
+    },
+    {
+      "id": "S02-P007",
+      "converted_exactly_once": true,
+      "source_text_sha256": "df715a6ff092f44869620ca0b78bc4116ec15fb389c9e7e929627cba69681d60"
+    },
+    {
+      "id": "S02-P008",
+      "converted_exactly_once": true,
+      "source_text_sha256": "4b4ecd48cfcc544c36858c1165b476d3d1a07b68e237999ab739c365db4b8d86"
+    },
+    {
+      "id": "S02-P009",
+      "converted_exactly_once": true,
+      "source_text_sha256": "1965f74c9c096f1aeb4f48e068e9eede47abdba098eda8e02276d404615d511b"
+    },
+    {
+      "id": "S02-P010",
+      "converted_exactly_once": true,
+      "source_text_sha256": "10965568f353cbb987f9f7967c2e2a6f2159f377030cda0bf0c38ba5764fa67f"
+    },
+    {
+      "id": "S02-P011",
+      "converted_exactly_once": true,
+      "source_text_sha256": "b0b08595cb18a2e0e29ac405e3d9983a1909dbe4f2f06db11b984b9b7e2c958b"
+    },
+    {
+      "id": "S03P-P008",
+      "converted_exactly_once": true,
+      "source_text_sha256": "88e452e0ea4d489a79cc7cbd70282cb582a53b5df7c8dbcab12b3ecd581e00f4"
+    },
+    {
+      "id": "S03P-P009",
+      "converted_exactly_once": true,
+      "source_text_sha256": "ca082139dc47d65a5038ca85d97e52f75e4858934a1a587c03a541a35da20f60"
+    },
+    {
+      "id": "S03P-P010",
+      "converted_exactly_once": true,
+      "source_text_sha256": "103a2e96f8a40ad78739150bd04b5cc1afbfe4a3304f99633051558274f7292e"
+    },
+    {
+      "id": "S03P-P011",
+      "converted_exactly_once": true,
+      "source_text_sha256": "a7778cff4dcb2b069b87fcab0e8613941c28a1e18f108e646c0388a425d8603f"
+    },
+    {
+      "id": "S03P-P012",
+      "converted_exactly_once": true,
+      "source_text_sha256": "9cb08aa29be3b5a8cb0401ae3a3888f8b0b687aea940e9e9414b8c153d6355e5"
+    },
+    {
+      "id": "S03P-P013",
+      "converted_exactly_once": true,
+      "source_text_sha256": "62684c4feed6770b7938840a63e3db4d70c1d17a68a3821954d1174439a6ebf8"
+    },
+    {
+      "id": "S03P-P014",
+      "converted_exactly_once": true,
+      "source_text_sha256": "55f2a77144d77b91c72c8a89e8f43f79b245c5fcd686aa407baafeff3658c0f1"
+    },
+    {
+      "id": "S03P-P015",
+      "converted_exactly_once": true,
+      "source_text_sha256": "d2cc00ca3765035b7401073b0f1670dcdca13c0aaddd6c3bb61dbbbc793194c5"
+    },
+    {
+      "id": "S03P-P016",
+      "converted_exactly_once": true,
+      "source_text_sha256": "699f0625a7d7ecaee2c3f31fda49753d2b38be97986605d8053b7eff6aa34894"
+    },
+    {
+      "id": "S03P-P017",
+      "converted_exactly_once": true,
+      "source_text_sha256": "24ba950d1edddd1a2b3e3c1147c638520d63ee61ac5b5abe04344dcc0858f0e2"
+    },
+    {
+      "id": "S03P-P018",
+      "converted_exactly_once": true,
+      "source_text_sha256": "fdcd82bbc106ae36c61ff3391a3ffcc930c66822b197e4d77371abba03191b3b"
+    },
+    {
+      "id": "AR-031-01",
+      "converted_exactly_once": true,
+      "source_text_sha256": "0872db6bf6d0705cfb9f51888b67599f5fdecf1667edb7b47e09e4bd84d0c972"
+    },
+    {
+      "id": "AR-031-02",
+      "converted_exactly_once": true,
+      "source_text_sha256": "765d0594ec2d8c44ca10ada1e36fc59862c6236d1e6c9cec5fe5c10b3fefb45f"
+    },
+    {
+      "id": "AR-031-03",
+      "converted_exactly_once": true,
+      "source_text_sha256": "e595e244314651484828e6aa819571802e6fbca6aed472ef9fad26bf5a838638"
+    },
+    {
+      "id": "AR-031-04",
+      "converted_exactly_once": true,
+      "source_text_sha256": "9c072b33d7f3d45bedbffb0b8fc7802f313a41644bd5fc999e25e891493fd16a"
+    },
+    {
+      "id": "AR-031-05",
+      "converted_exactly_once": true,
+      "source_text_sha256": "b8fcaaf80972482f0378b3991e7281d77c4ccea6007061c123c7a44153a480dd"
+    },
+    {
+      "id": "AR-031-06",
+      "converted_exactly_once": true,
+      "source_text_sha256": "f02476d7242f4fa67245cbdc05551402acc0c58c63b1c615ce6c20b04ed73142"
+    },
+    {
+      "id": "AR-031-07",
+      "converted_exactly_once": true,
+      "source_text_sha256": "0e5cda5fba571585105db1e21a01e152dc1dc1ae1dcaa3cb0d1d161ed57172cb"
+    },
+    {
+      "id": "AR-032-01",
+      "converted_exactly_once": true,
+      "source_text_sha256": "be84da207c3fa3883e17a270b497cf06740e60847e29249cc4b5785a62f074e7"
+    },
+    {
+      "id": "AR-032-02",
+      "converted_exactly_once": true,
+      "source_text_sha256": "151b21a99b1ea3e0bf1da255ad894c7acd40a2fa8bc29f1cd6772b883241865c"
+    },
+    {
+      "id": "AR-032-03",
+      "converted_exactly_once": true,
+      "source_text_sha256": "99e91220d61a97eb0ca9d1b984093ab1ce35024ff0ccb7e1dfb7fb15e44377ad"
+    },
+    {
+      "id": "AR-032-04",
+      "converted_exactly_once": true,
+      "source_text_sha256": "4f28186c8c81d590fb61f01290d76b718ef9920b596d1a89b05d752b4c57216c"
+    },
+    {
+      "id": "AR-032-05",
+      "converted_exactly_once": true,
+      "source_text_sha256": "fcb0dd91943a358e0e8627573f463861ef26ad1a83c30d9c05fd6189906a2dc9"
+    },
+    {
+      "id": "AR-032-06",
+      "converted_exactly_once": true,
+      "source_text_sha256": "271dba867a780680947e8152d25776fda3cf531c5b0f3ef8176d9fb1e95d194d"
+    },
+    {
+      "id": "AR-032-07",
+      "converted_exactly_once": true,
+      "source_text_sha256": "7c4eec366f45c2dfdb2427d490251eee3caa16b16284b64229a82563808bec9f"
+    },
+    {
+      "id": "AR-032-08",
+      "converted_exactly_once": true,
+      "source_text_sha256": "8f122e8ee07899e8d2ab985c9378c7d800579bf01f344f2e4cf88b9d514c387a"
+    },
+    {
+      "id": "AR-032-09",
+      "converted_exactly_once": true,
+      "source_text_sha256": "303add4ff07bae5b9859b628bd0e7a6e201acadb535e36d1f9882a228e995e47"
+    },
+    {
+      "id": "AR-041-01",
+      "converted_exactly_once": true,
+      "source_text_sha256": "35627ae2a59829ae2c60014bef4adea84f017fc3f4496bf985b6ea27768d045b"
+    },
+    {
+      "id": "AR-041-02",
+      "converted_exactly_once": true,
+      "source_text_sha256": "7fffb5c22600ea78b54c0f6a60bd07b8f624bfb36bbe9bac1f2a0ef1565ecf98"
+    },
+    {
+      "id": "AR-041-03",
+      "converted_exactly_once": true,
+      "source_text_sha256": "814c3b9c3e9bf0753ab54571e666a73139c7b8456a609be809a843329dfd2071"
+    },
+    {
+      "id": "AR-042-01",
+      "converted_exactly_once": true,
+      "source_text_sha256": "a343dc89bd2af9f6f81f7c25028b305647790cb07d1b004d6ada45580015647a"
+    },
+    {
+      "id": "AR-042-02",
+      "converted_exactly_once": true,
+      "source_text_sha256": "15f663b01062756e8a9f92e8da5acc3ac4ce975843f53ca6d97a1485ecf8a90d"
+    },
+    {
+      "id": "AR-043-01",
+      "converted_exactly_once": true,
+      "source_text_sha256": "a6427d818be7d06b49ca1e2227db8ecaf9b3694ecc252cb046fc397f1a5b133c"
+    },
+    {
+      "id": "AR-043-02",
+      "converted_exactly_once": true,
+      "source_text_sha256": "b9331f408dc4b0e15e94ed1e1257028df14bd27cd234b1b11544da165c85f5f3"
+    },
+    {
+      "id": "AR-043-03",
+      "converted_exactly_once": true,
+      "source_text_sha256": "d2d81d4033214f014b23a8568197c9bc82c8e7be39597db32eecb001fa772fd4"
+    },
+    {
+      "id": "AR-043-04",
+      "converted_exactly_once": true,
+      "source_text_sha256": "b1a85b9276201b09e308c913096947c3756322dc247ee9b4c2b5733a55caf11c"
+    },
+    {
+      "id": "AR-044-01",
+      "converted_exactly_once": true,
+      "source_text_sha256": "262de9f3e892f30c9895a1782218980a4bcf5209568b62951f9496b22cf37b85"
+    },
+    {
+      "id": "AR-044-02",
+      "converted_exactly_once": true,
+      "source_text_sha256": "1bd7b56b96bc069b728b9a1bbf96ae88c0b5e7107a22f51c35536bbf1daf4ff9"
+    },
+    {
+      "id": "AR-044-03",
+      "converted_exactly_once": true,
+      "source_text_sha256": "b550aa3fe6af3411fd760f8a7b245e6a49acb61b2ac35c7dae67fb201a025e32"
+    },
+    {
+      "id": "AR-045-01",
+      "converted_exactly_once": true,
+      "source_text_sha256": "807c65a2b3eaf31408bb953ce81806e0c26d8a57bc4b98e9a4a3c994af4026de"
+    },
+    {
+      "id": "AR-045-02",
+      "converted_exactly_once": true,
+      "source_text_sha256": "1f65fa09af2368717835441e23d3ea69a1efd9df80dda86bdfb055f9c5581447"
+    },
+    {
+      "id": "AR-045-03",
+      "converted_exactly_once": true,
+      "source_text_sha256": "e5daf3ee7c0c9982d2a082954eef3d8396854530a199025f0e5f3ce3e4ff2014"
+    },
+    {
+      "id": "AR-045-04",
+      "converted_exactly_once": true,
+      "source_text_sha256": "f5d48cb01393ff902a2fe34101352cd66248cdc565cf4707a052ecd8e246deb0"
+    },
+    {
+      "id": "AR-05-01",
+      "converted_exactly_once": true,
+      "source_text_sha256": "8084e5e77852992b032d47fffbc22bc567a48a7f8b22978e6bd6d010f866dc43"
+    },
+    {
+      "id": "AR-05-02",
+      "converted_exactly_once": true,
+      "source_text_sha256": "63d71fb2cb1b0faaf751810d61a6f35216f2aecfdb6358ce7c7e7e26a59a0e73"
+    },
+    {
+      "id": "AR-05-03",
+      "converted_exactly_once": true,
+      "source_text_sha256": "57317fa084a48f792e9c5363bc70b0611edbcf02f7f6ca87aace782d39a317f7"
+    },
+    {
+      "id": "AR-05-04",
+      "converted_exactly_once": true,
+      "source_text_sha256": "6755228e6c780ead65fe5a66d03992a66c273c31050194e9cb21f7d991337369"
+    },
+    {
+      "id": "AR-05-05",
+      "converted_exactly_once": true,
+      "source_text_sha256": "f309fc539832ae49d20ddf8f0b3e71a97e50550009e5dbcf086bd9c184437918"
+    }
+  ],
+  "references": "All 19 bibliography entries retained as printed text; no BibTeX key reconciliation or active bibliography edit.",
+  "status": "compile_pending"
+}

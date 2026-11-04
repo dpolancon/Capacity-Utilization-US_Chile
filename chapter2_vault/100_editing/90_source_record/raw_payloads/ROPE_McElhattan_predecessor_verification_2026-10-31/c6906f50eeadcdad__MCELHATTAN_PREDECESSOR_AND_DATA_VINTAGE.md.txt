@@ -1,0 +1,40 @@
+---
+type: argument-note
+status: primary-comparison-checked-exact-vintage-open
+created: 2026-10-31
+tags: [ROPE, inflation, measurement-continuity, data-vintage]
+---
+# Data revisions and the comparison of inflation benchmarks
+
+The article can establish an inflation-analysis antecedent before 1973 while distinguishing the measures and economic questions involved. Both originals are now locally available and the relevant passages directly checked. The repeated rounded 82% conceals differences in index, price object and model; it cannot establish an invariant normal rate.
+
+## Compare the actual objects
+
+| Dimension | McElhattan 1978 | Eckstein–Fromm 1968 |
+|---|---|---|
+| Utilization | Fed total manufacturing. | Wharton Klein–Summers indexes with Klein–Preston correction, all manufacturing and its durable/nondurable components. |
+| Frequency and sample | Annual estimates; main samples 1954–1973 and 1954–1977; general specification 1953–1977 distinguished from equation-specific effective samples. | Quarterly fit 1954Q1–1965Q4;1966–1967 coefficient-stability tests. |
+| Price object | Baseline GNP deflator; alternative manufacturing WPI and Q4-to-Q4 inflation measures. | Manufacturing wholesale-price indexes; price levels, quarterly differences and overlapping four-quarter changes. |
+| Model question | A utilization level compatible with unchanged inflation in a wage/price-derived relation. | Cost and demand influences combining competitive and oligopolistic pricing; a conditional operating rate leaving prices stable in quarterly-change equation 2-(5). |
+| Benchmark | Approximately 82% on the Fed index; preferred line 6 gives 81.86 with 95% limits 79.79–83.39. |82% on Klein–Summers; authors emphasize substantial uncertainty and variation across forms. They explicitly associate it with a Fed rate below 80. |
+| Exact release vintage | A uniquely dated input file is not identified in the article. | Named index/correction verified; a dated input file and original correction calculations were not reconstructed. |
+
+See the [[literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading|1978 source note]] for table-specific samples and [[literature/notes/SRC_eckstein_fromm1968_price_equation|1968 source note]] for pp.1167–1172 and 1181. The latter's 82% is derived while labour/material costs are stable and unfilled orders rise with sales. McElhattan's stable inflation can be positive. A shared verbal label therefore does not identify the same equilibrium condition.
+
+The 1968 original's average index comparison is itself historical evidence. Preserve its Fed-below-80 conclusion as the authors' statement, without turning it into a rule for translating McElhattan's later observations. Her note 18 explicitly warns that different prices and subsequent revisions impede strict comparison.
+
+## Institutional continuity includes revision of the past
+
+[[literature/notes/SRC_raddock_forest1976_revision_vintage|The1976 Board revision]] demonstrates that historical observations themselves changed. A series can retain its organizational position while revisions alter how earlier conditions are represented. Sedimentation therefore requires identifying which inputs, methods and historical estimates persisted, were revised or were replaced.
+
+A 1954–1973 sample in a 1978 publication is not automatically an estimate made with information available in 1973. A current download of the same named series need not reproduce the 1978 inputs. Sample dates, release dates, observation availability and publication dates perform different jobs.
+
+Weisskopf's appendix identifies the November 1976 revision and further transformations explicitly. McElhattan cannot inherit that provenance by association. Raddock–Forest supplies revision context, rather than proof of the exact release she used.
+
+## Implication across sections 3–5 and the conclusion
+
+The 1968 paper strengthens the comparison with Baran and Sweezy without flattening mainstream analysis. Eckstein and Fromm discuss corporate discretion, standard-volume costing and oligopolistic pricing; their results favor combining pricing mechanisms (pp.1164–1165,1171). The difference concerns how constructed information supports explanations of accumulation and judgments about expansion. It cannot rest on attributing perfect competition to every other analyst.
+
+Section 3.1 establishes Baran–Sweezy's critical appropriation; protected 3.2 establishes official construction. Section 4 explains why crisis sharpened the constraint/investment problem, without claiming that inflation analysis originated then. Section 5 compares actual analytical practices across that historical boundary and follows revision of the underlying statistical objects. The conclusion distinguishes organizational persistence, analytical continuity and numerical comparability.
+
+The original comparison is now completed at this bounded source level. Q3's residual is an authenticated McElhattan input snapshot if matched numerical comparisons are retained. No regression was replicated. Q4's institutional-use question and Q5's later method comparison remain separate. [[literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE|Argument hub]]; [[literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT|Critical-interpretation assessment]]; [[literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF|Current brief]].

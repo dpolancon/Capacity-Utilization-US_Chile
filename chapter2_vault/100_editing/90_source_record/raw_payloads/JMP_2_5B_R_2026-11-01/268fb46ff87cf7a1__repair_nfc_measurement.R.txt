@@ -1,0 +1,214 @@
+# NFC measurement repair: deterministic source correction, price and survival diagnostics.
+# No producer scripts are sourced; no regression, estimator, p-value or plot is run.
+# All outputs stay outside both source repositories.
+options(stringsAsFactors=FALSE)
+args<-commandArgs(trailingOnly=TRUE)
+if(length(args)!=2)stop("Usage: Rscript repair_nfc_measurement.R EMPIRICAL_REPO REPAIR_ROOT")
+repo<-normalizePath(args[1],winslash="/",mustWork=TRUE)
+dest<-normalizePath(args[2],winslash="/",mustWork=TRUE)
+if(dest==repo||startsWith(paste0(dest,"/"),paste0(repo,"/")))stop("Use an isolated repair root.")
+od<-file.path(dest,"output")
+emit<-function(x,name)write.csv(x,file.path(od,name),row.names=FALSE,na="")
+src<-file.path(repo,"output/US/S21_PROVIDER_V1_SOURCE_OF_TRUTH_INTAKE/csv/S21_source_panel_long_v1.csv")
+panel<-read.csv(src,check.names=FALSE)
+params<-read.csv(file.path(repo,"output/US/S29B_FIXED_ASSETS_AND_CAPITAL_STOCK_VARIABLES_CONSTRUCTION_SETUP/csv/S29B_gpim_parameter_lock_ledger.csv"),check.names=FALSE)
+series<-function(sec,asset,kind){
+ id<-paste0(sec,"__",asset,"__",kind)
+ z<-panel[panel$variable_id==id,]
+ if(!nrow(z)||anyDuplicated(z$year)||any(!is.finite(z$value)))stop("Missing/duplicate/nonfinite source: ",id)
+ z<-z[order(z$year),]
+ if(any(diff(z$year)!=1))stop("Gaps in source: ",id)
+ if(any(z$value<=0))stop("Nonpositive source: ",id)
+ z
+}
+lookup<-function(z,years){v<-z$value[match(years,z$year)];if(any(!is.finite(v)))stop("Unavailable source years");v}
+inventory<-list()
+for(sec in c("NFC","FIN"))for(asset in c("ME","NRC"))for(kind in c("gross_investment_current_cost","net_stock_current_cost","net_stock_quantity_index","cfc_current_cost")){
+ z<-series(sec,asset,kind)
+ inventory[[length(inventory)+1]]<-data.frame(variable_id=z$variable_id[1],sector=sec,asset=asset,
+ kind=kind,start=min(z$year),end=max(z$year),n=nrow(z),unit=paste(unique(z$unit),collapse=";"),
+ source_table=paste(unique(z$source_table),collapse=";"),source_line=paste(unique(z$source_line),collapse=";"),
+ source_vintage=paste(unique(z$source_vintage_or_retrieval_date),collapse=";"))
+ if(sec=="NFC"&&any(z$source_line!=if(asset=="ME")38 else 39))stop("Unexpected NFC source row")
+ if(kind!="net_stock_quantity_index"&&any(z$unit!="Millions of current dollars"))stop("Unit mismatch")
+}
+emit(do.call(rbind,inventory),"source_mapping.csv")
+sourcepart<-panel[panel$variable_id%in%unlist(lapply(c("ME","NRC"),function(a)paste0("NFC__",a,"__",c("gross_investment_current_cost","net_stock_current_cost","net_stock_quantity_index","cfc_current_cost")))),]
+emit(sourcepart,"NFC_selected_source_observations.csv")
+variants<-data.frame(
+ variant=c("C0_SOURCE_ONLY","C1_FULL_NET_KERNEL","C2_FULL_HISTORY","C2_SEED_MINUS_2PCT","C2_SEED_PLUS_2PCT","C2_L_MINUS20PCT","C2_L_PLUS20PCT","C2_ALPHA_MINUS03","C2_ALPHA_PLUS03","C3_COHORT_GEOMETRIC"),
+ net_kernel=c("legacy_cliff","survival_times_conditional_value","survival_times_conditional_value",
+ rep("survival_times_conditional_value",6),"cohort_geometric"),
+ gross_history=c("legacy_emitted","legacy_emitted",rep("all_available",8)),
+ seed_log_rate=c(0,0,0,-.02,.02,rep(0,5)),
+ L_factor=c(1,1,1,1,1,.8,1.2,1,1,1),
+ alpha_shift=c(rep(0,7),-.3,.3,0),
+ status="MEASUREMENT_CANDIDATE_NOT_FOR_ESTIMATION")
+variants<-rbind(variants,data.frame(variant="C4_EARLIEST_ANCHOR",
+ net_kernel="survival_times_conditional_value",gross_history="all_available",
+ seed_log_rate=0,L_factor=1,alpha_shift=0,status="MEASUREMENT_CANDIDATE_NOT_FOR_ESTIMATION"))
+emit(variants,"candidate_definitions.csv")
+allprices<-list();allstocks<-list();summaries<-list();failures<-list();survivals<-list();warmups<-list();replication<-list()
+survival<-function(a,L,alpha)exp(-(a/(L/gamma(1+1/alpha)))^alpha)
+for(sec in c("FIN","NFC"))for(asset in c("ME","NRC")){
+ par<-params[params$asset_family==asset,]
+ stopifnot(nrow(par)==1)
+ baseL<-par$service_life_L;basealpha<-par$survival_shape_alpha;d<-par$depreciation_value_parameter_d
+ nom<-series(sec,asset,"gross_investment_current_cost")
+ anchor<-series(sec,asset,"net_stock_current_cost")
+ qty<-series(sec,asset,"net_stock_quantity_index")
+ cfcobs<-series(sec,asset,"cfc_current_cost")
+ vv<-if(sec=="FIN")variants[1,,drop=FALSE] else variants
+ for(j in seq_len(nrow(vv))){
+  v<-vv[j,];id<-paste(sec,asset,v$variant,sep="__")
+  result<-tryCatch({
+   L<-baseL*v$L_factor;alpha<-basealpha+v$alpha_shift
+   first<-if(v$variant=="C4_EARLIEST_ANCHOR")min(anchor$year) else max(min(anchor$year),min(nom$year)+baseL)
+   years<-anchor$year[anchor$year>=first&anchor$year%in%nom$year]
+   if(!2017%in%years)stop("Reference year unavailable")
+   S<-function(a)survival(a,L,alpha)
+   V<-switch(v$net_kernel,
+    legacy_cliff=function(a)ifelse(a<=L,S(a)*(1-d)^a,0),
+    survival_times_conditional_value=function(a)S(a)*(1-d)^a,
+    cohort_geometric=function(a)(1-d)^a)
+   raw<-setNames(100*exp(v$seed_log_rate*(nom$year-(first-1))),nom$year)
+   seeded<-setNames(rep(TRUE,nrow(nom)),nom$year)
+   for(t in years){
+    old<-nom[nom$year<t,];ages<-t-old$year
+    lagval<-sum(V(ages)*old$value/(raw[as.character(old$year)]/100))
+    cur<-lookup(nom,t);kn<-lookup(anchor,t)
+    val<-100*(kn-cur)/lagval
+    if(!is.finite(val)||val<=0)stop("Nonpositive reconstructed guardian price in ",t)
+    raw[as.character(t)]<-val;seeded[as.character(t)]<-FALSE
+   }
+   p<-100*raw/unname(raw["2017"])
+   realI<-nom$value/(p[as.character(nom$year)]/100)
+   names(realI)<-nom$year
+   Pstock<-100*(anchor$value/lookup(anchor,2017))/(lookup(qty,anchor$year)/lookup(qty,2017))
+   ps<-data.frame(candidate=id,sector=sec,asset=asset,variant=v$variant,year=nom$year,
+    I_nominal=nom$value,guardian_price_2017_100=unname(p),I_real_2017_millions=unname(realI),
+    price_is_initialization_seed=unname(seeded),net_stock_price_benchmark=Pstock[match(nom$year,anchor$year)],
+    benchmark_role="NET_STOCK_IMPLICIT_PRICE_DIAGNOSTIC_NOT_INVESTMENT_DEFLATOR",status=v$status)
+   stockyrs<-if(v$gross_history=="legacy_emitted")years else nom$year
+   gr<-list()
+   for(t in stockyrs){
+    chosen<-if(v$gross_history=="legacy_emitted")nom$year[nom$year>=first&nom$year<=t] else nom$year[nom$year<=t]
+    ages<-t-chosen;irs<-unname(realI[as.character(chosen)])
+    kg<-sum(irs*S(ages));ret<-sum(irs[ages>0]*(S(ages[ages>0]-1)-S(ages[ages>0])))
+    existing<-nom$year[nom$year<=t];agesnet<-t-existing;rin<-unname(realI[as.character(existing)])
+    knreal<-sum(rin*V(agesnet))
+    vcfc<-sum(rin[agesnet>0]*(V(agesnet[agesnet>0]-1)-V(agesnet[agesnet>0])))
+    ptr<-unname(p[as.character(t)])
+    seedshare<-sum(irs[chosen<first]*S(ages[chosen<first]))/kg
+    netobs<-anchor$value[match(t,anchor$year)];cfco<-cfcobs$value[match(t,cfcobs$year)]
+    gr[[length(gr)+1]]<-data.frame(candidate=id,sector=sec,asset=asset,variant=v$variant,year=t,
+     K_operating_real_2017_millions=kg,I_real_2017_millions=unname(realI[as.character(t)]),
+     physical_withdrawals_real=ret,guardian_price_2017_100=ptr,
+     net_value_real=knreal,net_value_current=knreal*ptr/100,net_anchor_current=netobs,
+     model_CFC_current=vcfc*ptr/100,BEA_CFC_current=cfco,
+     seed_priced_vintage_share=seedshare,unobserved_pre1901_cohort_attenuation=S(t-1900),
+     gross_history_start=min(chosen),recovery_start=first,L=L,alpha=alpha,d=d,
+     status=v$status)
+   }
+   st<-do.call(rbind,gr);st$gross_stock_flow_residual<-c(NA_real_,diff(st$K_operating_real_2017_millions)-st$I_real_2017_millions[-1]+st$physical_withdrawals_real[-1])
+   rec<-st[st$year%in%years,];bench<-ps[ps$year%in%years,]
+   summary<-data.frame(candidate=id,sector=sec,asset=asset,variant=v$variant,
+    net_kernel=v$net_kernel,gross_history=v$gross_history,L=L,alpha=alpha,d=d,recovery_start=first,
+    price_1925=ps$guardian_price_2017_100[match(1925,ps$year)],
+    price_1931=ps$guardian_price_2017_100[match(1931,ps$year)],
+    price_1947=ps$guardian_price_2017_100[match(1947,ps$year)],
+    price_2017=ps$guardian_price_2017_100[match(2017,ps$year)],
+    price_2024=ps$guardian_price_2017_100[match(2024,ps$year)],
+    benchmark_price_2024=Pstock[match(2024,anchor$year)],
+    median_model_to_BEA_CFC=median(rec$model_CFC_current/rec$BEA_CFC_current,na.rm=TRUE),
+    median_abs_relative_CFC_gap=median(abs(rec$model_CFC_current/rec$BEA_CFC_current-1),na.rm=TRUE),
+    max_relative_net_anchor_gap=max(abs(rec$net_value_current/rec$net_anchor_current-1),na.rm=TRUE),
+    max_scaled_gross_stock_flow_gap=max(abs(st$gross_stock_flow_residual),na.rm=TRUE)/max(st$K_operating_real_2017_millions),
+    K_2024=st$K_operating_real_2017_millions[match(2024,st$year)],
+    seed_vintage_share_1931=st$seed_priced_vintage_share[match(1931,st$year)],
+    status="SOURCE_CHECKED_PRICE_AND_PARAMETER_IDENTIFICATION_PENDING")
+   # Mechanical mean-life and survival validation; not empirical parameter estimation.
+   meanlife<-integrate(function(a)S(a),0,Inf,rel.tol=1e-9)$value
+   sv<-data.frame(candidate=id,sector=sec,asset=asset,variant=v$variant,L=L,alpha=alpha,
+    lambda=L/gamma(1+1/alpha),continuous_mean_life=meanlife,S0=S(0),S_L=S(L),S_Lplus1=S(L+1),
+    S200=S(200),S600=S(600),net_value_loss_at_floor_mean_life=V(floor(L))-V(floor(L)+1),
+    monotone_survival=all(diff(S(0:600))<=0),nonnegative_retirement=all(-diff(S(0:600))>=0),
+    fractional_age_kernel_valid=all(S(seq(0,600,.5))>=0&S(seq(0,600,.5))<=1))
+   list(price=ps,stock=st,summary=summary,survival=sv)
+  },error=function(e)e)
+  if(inherits(result,"error")){failures[[length(failures)+1]]<-data.frame(candidate=id,error=conditionMessage(result));next}
+  allprices[[id]]<-result$price;allstocks[[id]]<-result$stock;summaries[[id]]<-result$summary;survivals[[id]]<-result$survival
+ }
+}
+if(!length(allstocks))stop("All candidate constructions failed")
+prices<-do.call(rbind,allprices);stocks<-do.call(rbind,allstocks);summ<-do.call(rbind,summaries);surv<-do.call(rbind,survivals)
+emit(prices,"asset_prices_and_investment_candidates.csv")
+emit(stocks,"asset_operating_stock_candidates.csv")
+emit(summ,"price_survival_summary.csv")
+emit(surv,"survival_validation.csv")
+emit(if(length(failures))do.call(rbind,failures)else data.frame(candidate=character(),error=character()),"candidate_failures.csv")
+# Separate old FIN reconstruction from NFC source correction.
+oldp<-read.csv(file.path(repo,"output/US/D05_GPIM_GUARDIAN_PRICE_STOCK_FLOW_COHERENCE/csv/D05_asset_price_stock_flow_panel.csv"),check.names=FALSE)
+oldk<-read.csv(file.path(repo,"output/US/D06_GPIM_REFREEZE_WITH_GPIM_GUARDED_pKN/csv/D06_asset_refrozen_gpim_panel.csv"),check.names=FALSE)
+for(asset in c("ME","NRC")){
+ pp<-prices[prices$sector=="FIN"&prices$asset==asset&prices$variant=="C0_SOURCE_ONLY",]
+ ss<-stocks[stocks$sector=="FIN"&stocks$asset==asset&stocks$variant=="C0_SOURCE_ONLY",]
+ z<-oldp[oldp$asset==asset,];pp<-pp[match(z$year,pp$year),]
+ k<-oldk[oldk$asset==asset,];ss<-ss[match(k$year,ss$year),]
+ replication[[asset]]<-data.frame(asset=asset,n_price=nrow(z),n_stock=nrow(k),
+  max_relative_price_difference=max(abs(pp$guardian_price_2017_100/z$pKN_guardian-1)),
+  max_relative_gross_stock_difference=max(abs(ss$K_operating_real_2017_millions/k$K_real_refrozen-1)),
+  role="Legacy financial-input reconstruction only; no old file overwritten")
+}
+emit(do.call(rbind,replication),"legacy_replication_checks.csv")
+agg<-list()
+for(v in variants$variant){
+ m<-stocks[stocks$sector=="NFC"&stocks$asset=="ME"&stocks$variant==v,]
+ n<-stocks[stocks$sector=="NFC"&stocks$asset=="NRC"&stocks$variant==v,]
+ if(!nrow(m)||!nrow(n))next
+ z<-merge(m,n,by="year",suffixes=c("_ME","_NRC"));z<-z[z$year>=1931&z$year<=2024,]
+ agg[[v]]<-data.frame(variant=v,year=z$year,K_ME=z$K_operating_real_2017_millions_ME,
+  K_NRC=z$K_operating_real_2017_millions_NRC,K_operating=z$K_operating_real_2017_millions_ME+z$K_operating_real_2017_millions_NRC,
+  I_real_ME=z$I_real_2017_millions_ME,I_real_NRC=z$I_real_2017_millions_NRC,
+  withdrawals_ME=z$physical_withdrawals_real_ME,withdrawals_NRC=z$physical_withdrawals_real_NRC,
+  status="QUARANTINED_MEASUREMENT_CANDIDATE_NOT_FOR_ESTIMATION")
+}
+aggregate<-do.call(rbind,agg);emit(aggregate,"NFC_operating_capital_candidates.csv")
+# Missing-price evidence: Table 4.8 exists in BEA discovery metadata, but isn't in the frozen source panel.
+pricegate<-data.frame(item=c("NFC sector selectors","physical gross-survival kernel","independent NFC investment-price series","empirical validation of mean lives and shapes","guardian anchor identity","model CFC comparison"),
+status=c("CORRECTED_IN_ISOLATED_REPAIR","MATHEMATICAL_VALIDATION_ONLY","MISSING_FROM_FROZEN_STAGED_INPUTS","MAINTAINED_PARAMETERS_WITH_SENSITIVITY","IDENTITY_BY_CONSTRUCTION_NOT_INDEPENDENT_VALIDATION","DIAGNOSTIC_NOT_FITTED"),
+consequence=c("Use NFC parent sector and rows 38/39","Do not interpret L as terminal retirement age","Do not promote guardian series as independently validated investment deflator","No parameter values chosen to fit results","Do not use exact anchor match as price proof","Compare separate CFC source without choosing parameters by fit"))
+emit(pricegate,"measurement_gates.csv")
+# Source and identity checks use numerical resolution; they are not statistical robustness tests.
+checks<-data.frame(check_id=c("NFC_source_rows_38_39","2017_price_normalization","gross_stock_flow_identity","net_anchor_identity",
+ "survival_probability_bounds","positive_survival_after_mean_life","continuous_mean_equals_L","nonnegative_retirements",
+ "legacy_FIN_price_reproduction","legacy_FIN_gross_stock_reproduction","all_1931_2024_candidates_retained"),
+passed=c(all(sourcepart$source_line%in%c(38,39)),all(abs(summ$price_2017-100)<1e-10),
+ all(summ$max_scaled_gross_stock_flow_gap<1e-10),all(summ$max_relative_net_anchor_gap<1e-10),
+ all(surv$S0==1&surv$fractional_age_kernel_valid),all(surv$S_Lplus1>0),
+ all(abs(surv$continuous_mean_life/surv$L-1)<1e-7),all(surv$nonnegative_retirement),
+ all(do.call(rbind,replication)$max_relative_price_difference<1e-10),
+ all(do.call(rbind,replication)$max_relative_gross_stock_difference<1e-10),
+ all(table(aggregate$variant)==94)),
+scope="Source/arithmetic integrity only; not empirical validity of prices or parameters")
+emit(checks,"validation_checks.csv")
+if(!all(checks$passed))stop("Measurement integrity check failed; inspect validation_checks.csv")
+cat("Candidate construction complete. No regressions, inference, capacity, utilization or plots run.\n")
+cat("Successful asset candidates:",nrow(summ),"; failed candidates:",length(failures),"\n")
+print(summ[,c("candidate","price_1931","price_2017","price_2024","benchmark_price_2024","median_model_to_BEA_CFC","K_2024")],digits=6,row.names=FALSE)
+
+# Cross-check the corrected selectors against the staged source used by legacy D05.
+s24b<-read.csv(file.path(repo,"output/US/S24B_FIXED_ASSETS_SOURCE_INPUTS_CONSTRUCTION/csv/S24B_fixed_assets_source_inputs_long.csv"),check.names=FALSE)
+cross<-list()
+for(id in unique(sourcepart$variable_id)){
+ a<-sourcepart[sourcepart$variable_id==id,];b<-s24b[s24b$variable_id==id,]
+ val<-b$value[match(a$year,b$year)]
+ cross[[id]]<-data.frame(variable_id=id,n_S21=nrow(a),n_S24B=nrow(b),
+  matched_years=sum(is.finite(val)),max_abs_difference=max(abs(a$value-val),na.rm=TRUE),
+  parent_sector="NFC",expected_source_line=if(grepl("__ME__",id))38 else 39)
+}
+cross<-do.call(rbind,cross)
+emit(cross,"S21_S24B_source_identity.csv")
+if(any(cross$matched_years!=cross$n_S21)||any(cross$max_abs_difference!=0))stop("Staged NFC source mismatch")
+emit(data.frame(empirical_repo=repo,source_file=src,repair_root=dest,reference_year=2017,
+ status="NFC_SOURCE_CORRECTED_MEASUREMENT_CANDIDATES_NOT_PROMOTED"),"run_context.csv")

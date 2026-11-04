@@ -1,0 +1,56 @@
+# W1 — Early foundations and the Hansen–Samuelson connection
+
+1 November 2026 · Review-pending Markdown writing pass
+
+## Result and authority
+
+W1 implements the author-authorized first writing pass in the [consolidated outline](../ROPE_outline_consolidation_2026-11-01/01_WORKING_OUTLINE.md) and its [bounded handoff](../ROPE_outline_consolidation_2026-11-01/03_DECISIONS_EVIDENCE_AND_HANDOFF.md). The inputs were the actual local working tree, including uncommitted staging and outputs. No GitHub copy or older LaTeX candidate replaced that working tree.
+
+The pass repairs Section 2 and develops the opening of Section 3. It leaves the five-section architecture and the selected crisis-to-rise narrative intact. It does not undertake W2–W5, pass Gate A, admit bibliography entries or integrate LaTeX.
+
+## Revised argument and word allocation
+
+| Module | Before: tagged prose | After: tagged prose | Consolidated envelope | Revision |
+|---|---:|---:|---:|---|
+| [Section 2](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/02_ANTECEDENTS.md) | 618 | 489 | 560 | A bounded Brookings antecedent; the automobile exhibit; the problem of representing potential; a coordinated transition into public responsibility. |
+| [Section 3 opening](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/03_SECTION_OPENING.md) | 931 | 1,131 | 1,200 | Hansen's program and calculations; his institutional setting; the connection to Samuelson; distinct graduate and introductory roles; the informational implications and handoff to critical inquiry. |
+
+Counts use whitespace-delimited words in tagged prose paragraphs, including readable citations. They exclude headings, the figure/caption, lists, footnotes and working notes. The earlier Section 2 contained lists and a footnote outside that count; these numbers therefore measure the agreed paragraph-budget basis, not its entire rendered length. Envelopes remain editorial guides, not filled quotas.
+
+The revised opening gives Hansen four substantive paragraphs before the joint intellectual connection. It preserves his public-management purpose rather than reducing him to Samuelson's precursor. Samuelson's methods and introductory dissemination have distinct functions, with the 1948/1955 chronology repaired. The final paragraphs connect those developments to privately organized observations and the critical inquiry taken up in §3.1. No direct publishing-to-survey or textbook-to-Fed mechanism is inferred.
+
+## Claim repair and paragraph continuity
+
+The old identifiers S02-P001–P006 and S03P-P001–P007 are retired, with the full notes preserved in [the Section 2 before-copy](before/02_ANTECEDENTS.md) and [the Section 3 before-copy](before/03_SECTION_OPENING.md). New identifiers S02-P007–P011 and S03P-P008–P018 keep the lineage explicit. Each revised note contains its functional crosswalk, source locators and neighboring dependencies.
+
+In Section 2, W1 omits unsupported priority, weighting, imputation and coordination-factor claims; detailed Davis/Uggè/Commons paraphrases; and the dispensable 1919 footnote with its citation mismatch. The four-volume inventory is omitted for focus. Figure 1, its source attribution and internal reference remain. The existing image was inspected; this does not authenticate the entire Nourse volume or independently verify its inherited page attribution.
+
+In the Section 3 opening, W1 omits the Hicks-caused-conversion claim, unlocated TNEC legitimation, specific Eccles/rate-peg attribution, and direct institutional culmination in the Employment Act. The unresolved Keynes-2018/TNEC citation strings and dispensable secondary citations leave this module. Omission is a bounded editorial resolution, not a finding that each proposition is false. Their historical bibliography records remain untouched.
+
+Hansen's quantitative exercise is explicitly about labor and national-income potential. It supplies evidence of a governmental problem and a practice of calculation; it is not treated as an industrial-CU series or proof of transmission into later CU design. The cross-section interpretation distinguishes the actors' documented work from the author's explanation of its stakes.
+
+## Accessed evidence and version discipline
+
+| Evidence | Access and retained locator | Qualification |
+|---|---|---|
+| Klein, *The Measurement of Capacity* (1958) | [Actual local original](C:/ReposGitHub/ROPE_capacity_utilization/literature/Klein-TheMeasurementofCapacity-1958.pdf), printed pp.3 and 5 / PDF pp.4 and 6; visually checked. | Retrospective account and bounded survey callback. No independent reconstruction of the 1934 inquiry. |
+| Nourse et al. automobile exhibit | [Existing Figure 1](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/figure1.png), visually inspected. | Caption/source retained exactly; no whole-volume verification claimed. |
+| Hansen, *After the War—Full Employment* | [Accessed Senate reprint](sources/Senate1965_Hansen1942_reprint.pdf), in *History of Employment and Manpower Policy in the United States*, Parts III–IV, vol.6 of *Selected Readings in Employment and Manpower* (U.S. Senate, 1965), printed pp.2081–2087 / PDF pp.36–42. [Official ERIC copy](https://files.eric.ed.gov/fulltext/ED020385.pdf). | The reprint heading visibly says **1943**. The [FAU library record](https://digitalcommons.fau.edu/prism/1241/) and live bibliography identify **1942**. Original/reprint collation remains open. Prose cites the actual 1965 reprint rather than assigning its pages to the 1942 pamphlet. The local download filename retains the initial search label and is not edition authority. |
+| Nerozzi, *Building up a multilateral strategy for the United States: Alvin Hansen, Jacob Viner and the Council on Foreign Relations (1939–1945)* | [Working Paper 08/2007](sources/Nerozzi2007_WP08.pdf), printed pp.5–6 / PDF pp.6–7. [University of Florence copy](https://www.disei.unifi.it/upload/sub/pubblicazioni/repec/pdf/wp08_2007.pdf). | Author is **Sebastiano**. This accessed version is not the 2009 chapter. [Institutional chapter record](https://iris.unipa.it/handle/10447/66018) gives pp.75–136; the existing given name/pagination need later normalization. |
+| Backhouse, *Revisiting Samuelson's Foundations of Economic Analysis* (2015) | [Accepted manuscript](sources/Backhouse2015_Foundations_AAM.pdf), numbered AAM pp.3, 21, 36–37 / PDF pp.4, 22, 37–38. [Birmingham copy](https://pure-oai.bham.ac.uk/ws/files/20456636/Backhouse_Foundations_version_3_.pdf). | Published work: JEL 53(2), 326–350, DOI 10.1257/jel.53.2.326. Accessed locators are AAM pages, not published pages. Staged as **2015a**, corresponding to the work in live `backhouse2015`. |
+| Backhouse, *Samuelson, Keynes and the search for a general theory of economics* (2015) | [Accepted manuscript](sources/Backhouse2015_Generality_AAM.pdf), numbered AAM pp.14–17 / PDF pp.15–18. [Birmingham copy](https://pure-oai.bham.ac.uk/ws/files/22175659/Backhouse_Keynes_Samuelson_and_generality_version_2_.pdf). | Published work: Italian Economic Journal 1(1), 139–153, DOI 10.1007/s40797-015-0009-4. Staged as **2015b**, a separate work, not the existing live key. These a/b labels are temporary disambiguators. |
+| Pearce and Hoover, *After the Revolution: Paul Samuelson and the Textbook Keynesian Model* (1995) | [Author-hosted copy](sources/PearceHoover1995.pdf), printed pp.184–185, 193 and 210; p.210 visually checked. [Duke copy](https://public.econ.duke.edu/~kdh9/Source%20Materials/Research/After%20the%20Revolution.pdf). | Kerry A. Pearce and Kevin D. Hoover; HOPE 27 Supplement, 183–216. Correct displayed identity differs from the defective live record. No bibliography repair performed. |
+
+The [source manifest](checks/SOURCE_MANIFEST.json) records local PDF hashes and locations. Retrieved PDFs and reading extracts remain outside the repository. The FAU original-PDF route was blocked; an attempted 1941 Hansen copy was not successfully retrieved. No claims in W1 rely on having read those inaccessible files. The source work was bounded retrieval and checking of material already identified by the foundations/architecture assessment, not an expanded literature review.
+
+## Staging synchronization and boundaries
+
+The two section notes are the only substantive prose changes. A W1 addendum in the citation register supersedes their old locations while retaining earlier records. The review assembler receives three current-status wording replacements so that regenerated views do not incorrectly label the repaired foundations untouched. Its assembly, source-link and §3.2 hash-protection logic is unchanged. The paper map and assembled review are regenerated from the notes.
+
+The map recognizes the author's latest §3.2 instruction: preserve accepted substance and evidence, with future prose work possible. W1 leaves its entire note and preserved payload unchanged. It does not reconcile or disable the historical protection mechanism.
+
+The exact six-file repository change set and final checks are documented in [the completion record](02_COMPLETION_AND_HANDOFF.md) and [preservation receipt](checks/PRESERVATION_RECEIPT.json). All other substantive modules, figures, bibliography, LaTeX, editorial controls, literature files and revision-2 checkpoint remain outside this pass.
+
+## Remaining work
+
+W1 resolves the inherited retained-claim problem through direct support, narrowing or omission. The remaining Hansen edition discrepancy and staged source identities are citation/version work for W5, not reasons to reinstate unsupported prose. W2 is the next bounded writing pass: coordinate critical inquiry and infrastructure while handling §3.2's provenance and theoretical-application distinction explicitly. That pass has not begun. Author review of W1 remains pending.

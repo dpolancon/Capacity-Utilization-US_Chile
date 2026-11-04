@@ -1,0 +1,264 @@
+{
+  "task": 8,
+  "mode": "read_only_inventory_not_assembly",
+  "active_order": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\ASSEMBLY_ORDER.json",
+  "active_order_sha256": "ba45837923b1dabc2d2292bc7d4ba674db3b2f604dff3753a7474220519847e8",
+  "modules": [
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\00_FRONT_MATTER.md",
+      "sha256": "f719898dd6ce209d2ecc10dc0dff2ec2f5b7b321d691a9bbcd62389e1f2844e9",
+      "module_id": "F00",
+      "text_status": "W6_review_pending",
+      "paragraph_ids": [
+        "F00-P001",
+        "F00-P007",
+        "F00-P003",
+        "F00-P004"
+      ],
+      "tagged_prose_words": 197,
+      "count_note": "Abstract only",
+      "provenance": "Current ASSEMBLY_ORDER and note status identify active staging; seed hashes identify historical import, not current content.",
+      "copy": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\opening_inventory\\00_FRONT_MATTER.md",
+      "historical_comparators": [
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W1_foundations_2026-11-01\\prepared\\manuscript_staging\\sections\\00_FRONT_MATTER.md",
+          "sha256": "692ef673e38cc3098c09648952b3d42c867403949907d4a44aa7898031118c72",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": false,
+          "same_ids": false
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W4_opening_conclusion_2026-11-01\\before_repository\\manuscript_staging\\sections\\00_FRONT_MATTER.md",
+          "sha256": "692ef673e38cc3098c09648952b3d42c867403949907d4a44aa7898031118c72",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": false,
+          "same_ids": false
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W4_opening_conclusion_2026-11-01\\prepared\\manuscript_staging\\sections\\00_FRONT_MATTER.md",
+          "sha256": "e84804c28288fe8ca31110012317a71fd5aaaf32ee3273dc3f02079ebddc5747",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": false,
+          "same_ids": true
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W6_bounded_clarification_2026-11-01\\before_repository\\manuscript_staging\\sections\\00_FRONT_MATTER.md",
+          "sha256": "e84804c28288fe8ca31110012317a71fd5aaaf32ee3273dc3f02079ebddc5747",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": false,
+          "same_ids": true
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W6_bounded_clarification_2026-11-01\\prepared\\manuscript_staging\\sections\\00_FRONT_MATTER.md",
+          "sha256": "f719898dd6ce209d2ecc10dc0dff2ec2f5b7b321d691a9bbcd62389e1f2844e9",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": true,
+          "same_ids": true
+        }
+      ]
+    },
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+      "sha256": "bcd4ec9c2b32472ce98f207ba77f34abeaa7b9a1c3698f5226ec5c7476acb73a",
+      "module_id": "S01",
+      "text_status": "W6_review_pending",
+      "paragraph_ids": [
+        "S01-P019",
+        "S01-P020",
+        "S01-P021",
+        "S01-P022",
+        "S01-P023",
+        "S01-P024",
+        "S01-P025"
+      ],
+      "tagged_prose_words": 778,
+      "count_note": "First tagged prose paragraph per ID, excludes headings, exhibits and notes",
+      "provenance": "Current ASSEMBLY_ORDER and note status identify active staging; seed hashes identify historical import, not current content.",
+      "copy": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\opening_inventory\\01_INTRODUCTION.md",
+      "historical_comparators": [
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W1_foundations_2026-11-01\\prepared\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+          "sha256": "21043fc6652a1d0204d318d8c79a80c6d60d7cfe005c583dad52eb4ee3541a10",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": false,
+          "same_ids": false
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W4_opening_conclusion_2026-11-01\\before_repository\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+          "sha256": "21043fc6652a1d0204d318d8c79a80c6d60d7cfe005c583dad52eb4ee3541a10",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": false,
+          "same_ids": false
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W4_opening_conclusion_2026-11-01\\prepared\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+          "sha256": "d153d6db5a9e8c6d4d6c520d608a1c0262997cb190641c20d480abcf0403fa95",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": false,
+          "same_ids": true
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W6_bounded_clarification_2026-11-01\\before_repository\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+          "sha256": "5fd3d29271c35f35938e89c34180709a9aa8bbddcb33b09a79c2ee7db3029fa2",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": false,
+          "same_ids": true
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W6_bounded_clarification_2026-11-01\\prepared\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+          "sha256": "bcd4ec9c2b32472ce98f207ba77f34abeaa7b9a1c3698f5226ec5c7476acb73a",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": true,
+          "same_ids": true
+        }
+      ]
+    },
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\02_ANTECEDENTS.md",
+      "sha256": "8bf1f06b5286bc04d3d8790c5f7dd9575862419225e2c0ad90be2b2214babbb5",
+      "module_id": "S02",
+      "text_status": "W1_review_pending",
+      "paragraph_ids": [
+        "S02-P007",
+        "S02-P008",
+        "S02-P009",
+        "S02-P010",
+        "S02-P011"
+      ],
+      "tagged_prose_words": 489,
+      "count_note": "First tagged prose paragraph per ID, excludes headings, exhibits and notes",
+      "provenance": "Current ASSEMBLY_ORDER and note status identify active staging; seed hashes identify historical import, not current content.",
+      "copy": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\opening_inventory\\02_ANTECEDENTS.md",
+      "historical_comparators": [
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W1_foundations_2026-11-01\\before\\02_ANTECEDENTS.md",
+          "sha256": "5be0b57ac8447c3473b875ea625d00849a5b0ea1f92cf5bb2e31ff95d86a75ee",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": false,
+          "same_ids": false
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W1_foundations_2026-11-01\\before_repository\\manuscript_staging\\sections\\02_ANTECEDENTS.md",
+          "sha256": "5be0b57ac8447c3473b875ea625d00849a5b0ea1f92cf5bb2e31ff95d86a75ee",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": false,
+          "same_ids": false
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W1_foundations_2026-11-01\\prepared\\manuscript_staging\\sections\\02_ANTECEDENTS.md",
+          "sha256": "8bf1f06b5286bc04d3d8790c5f7dd9575862419225e2c0ad90be2b2214babbb5",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": true,
+          "same_ids": true
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W4_opening_conclusion_2026-11-01\\prepared\\manuscript_staging\\sections\\02_ANTECEDENTS.md",
+          "sha256": "8bf1f06b5286bc04d3d8790c5f7dd9575862419225e2c0ad90be2b2214babbb5",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": true,
+          "same_ids": true
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W6_bounded_clarification_2026-11-01\\prepared\\manuscript_staging\\sections\\02_ANTECEDENTS.md",
+          "sha256": "8bf1f06b5286bc04d3d8790c5f7dd9575862419225e2c0ad90be2b2214babbb5",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": true,
+          "same_ids": true
+        }
+      ]
+    },
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+      "sha256": "757b83aa791a4d8921d555bf1bf11355cb45f76f3fe938918333610cadb411e5",
+      "module_id": "S03P",
+      "text_status": "W1_review_pending",
+      "paragraph_ids": [
+        "S03P-P008",
+        "S03P-P009",
+        "S03P-P010",
+        "S03P-P011",
+        "S03P-P012",
+        "S03P-P013",
+        "S03P-P014",
+        "S03P-P015",
+        "S03P-P016",
+        "S03P-P017",
+        "S03P-P018"
+      ],
+      "tagged_prose_words": 1131,
+      "count_note": "First tagged prose paragraph per ID, excludes headings, exhibits and notes",
+      "provenance": "Current ASSEMBLY_ORDER and note status identify active staging; seed hashes identify historical import, not current content.",
+      "copy": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\opening_inventory\\03_SECTION_OPENING.md",
+      "historical_comparators": [
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W1_foundations_2026-11-01\\before\\03_SECTION_OPENING.md",
+          "sha256": "27d5c35eed7c4cedd04179f478a6c6d1174a96bdc4baff11fa93b6d33fb3aa58",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": false,
+          "same_ids": false
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W1_foundations_2026-11-01\\before_repository\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+          "sha256": "27d5c35eed7c4cedd04179f478a6c6d1174a96bdc4baff11fa93b6d33fb3aa58",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": false,
+          "same_ids": false
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W1_foundations_2026-11-01\\prepared\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+          "sha256": "757b83aa791a4d8921d555bf1bf11355cb45f76f3fe938918333610cadb411e5",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": true,
+          "same_ids": true
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W4_opening_conclusion_2026-11-01\\prepared\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+          "sha256": "757b83aa791a4d8921d555bf1bf11355cb45f76f3fe938918333610cadb411e5",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": true,
+          "same_ids": true
+        },
+        {
+          "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_W6_bounded_clarification_2026-11-01\\prepared\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+          "sha256": "757b83aa791a4d8921d555bf1bf11355cb45f76f3fe938918333610cadb411e5",
+          "role": "historical preserved/prepared pass version; not selected by modification date",
+          "same_current_tagged_paragraphs": true,
+          "same_ids": true
+        }
+      ]
+    }
+  ],
+  "W6_exact_paragraph_matches": {
+    "F00-P007": true,
+    "S01-P019": true,
+    "S01-P021": true,
+    "S01-P023": true
+  },
+  "prospective_proportions": {
+    "missing_main_text_words": 2398,
+    "external_body_words": 5774,
+    "hypothetical_main_text_sum": 8172,
+    "abstract_words": 197,
+    "not_an_assembled_manuscript": true,
+    "Section3_opening_words": 1131,
+    "Section4_words": 2764,
+    "Section4_share_of_hypothetical_main_pct": 33.8,
+    "Section3_opening_share_of_hypothetical_main_pct": 13.8
+  },
+  "hold_for_alignment": [
+    "F00-P007 explicit strategic-selectivity definition",
+    "S01-P021 explicit strategic-selectivity definition",
+    "S01-P023 definitions of operational routines and sedimentation require register calibration, not deletion of the concepts"
+  ],
+  "preserved_dependencies": [
+    "S03P-P008–P011 Hansen public program/calculation/institutional setting",
+    "S03P-P012–P016 connected Samuelson formation with distinct book roles",
+    "S03P-P017 corporate location without textbook-to-survey causation",
+    "S03P-P018 transition to critical inquiry"
+  ],
+  "preexisting_submission_items": [
+    "Figure 1 original Nourse p.229 provenance collation",
+    "Assistance disclosure requires author review against actual work history"
+  ],
+  "promotion_authorized": false
+}

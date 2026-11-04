@@ -1,0 +1,21 @@
+---
+type: editing-pass
+pass_id: HS-MAP-2026-11-03-01
+state: author-review
+parent_version: "2.0"
+author_accepted: false
+promotion_authorized: false
+---
+# Hansen–Samuelson mapping assessment
+
+Authorization, 3 November 2026: “Proceed with the Hansen–Samuelson mapping assessment between AK and 2.0, identifying what to retain and what the new research requires.”
+
+Scope: read-only comparison of AK lines 106–118 with boundaries 102/124, current P008–P018 and adjoining S02-P011/AR-031-01. Assess voice, argument movement, retained evidence and correction requirements. No editable prose IDs. The user authorized an assessment, not restoration of earlier claims, prose reconstruction or source admission.
+
+Inputs and identities: INPUT_MANIFEST.json. Exact AK/2.0 excerpts: EXACT_EXCERPTS.json. Retained claim/source records: SOURCE_OVERLAY_EXTRACT.json. All eleven current paragraphs are exact matches to frozen 2.0 and the paragraph hashes in its overlay. Source status remains inherited project verification. No internet search or fresh primary-source authentication was required for this textual mapping.
+
+Method: use actual AK passage sequences, current evidence records and the prior pilot assessment; separate literal-language candidates from narrative functions, corrections from claims held for verification, and source-supported content from authorial synthesis. No numerical voice score or sentence quota. No new agents or generic rewriting skill.
+
+Deliverables: main mapping assessment, paragraph map, retention/evidence ledger, exact paired reading, proposed future boundary, input hashes and preservation checks. The only intended existing-file change is one pass-register navigation row. No author decision is recorded as accepted. The original pilot and its assessment remain unchanged.
+
+Final status: mapping completed, awaiting author review. Reconstruction, compression and integration have not begun. §3.2's wording and substance remain protected.

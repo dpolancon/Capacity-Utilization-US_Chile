@@ -1,0 +1,32 @@
+# Version 2.0 — BibTeX/natbib rendering
+
+This companion renders the existing 2.0 argument with a reconciled 19-entry BibTeX database, author–year natbib commands and blue hyperref links. It is a rendering variant of 2.0, not a new author-approved manuscript version. The frozen snapshots, older manuscript bibliography and previous plain-link rendering remain preserved.
+
+- [Read the blue-linked PDF](ROPE_2.0_natbib_reading_copy.pdf)
+- [Main LaTeX source](main.tex)
+- [Reconciled bibliography](references_2_0.bib)
+- [Citation decisions](CITATION_DECISIONS.md) and [exact substitution log](CITATION_MAPPING.json)
+- [Build checks](BUILD_CHECK.json) and [PDF checks](PDF_CHECK.json)
+
+Load natbib before hyperref. The preamble uses `authoryear,round` and blue `linkcolor`, `citecolor`, `urlcolor` and `filecolor`; it does not use `hidelinks`. `plainnat` supplies the bibliography style. URLs are printed and clickable. This produces a 19-page reading copy; the previous copy had 18 pages.
+
+The bibliography was constructed from 2.0’s reconciled identities, not copied from manuscript/references.bib. English Baran–Sweezy 1968, Hansen’s accessed 1965 reprint, Sebastiano Nerozzi’s 2007 working paper, Pearce–Hoover’s article and Daria Pignalosa’s identity are retained. This is migration of inherited verified records, not new authentication of the original sources. Backhouse’s citations retain accepted-manuscript page systems; BibTeX’s a/b suffixes were checked after compilation.
+
+Narrative citations use `\citet`; parenthetical ones use `\citep`; a year following an author already named in the prose uses `\citeyearpar`. Hansen’s explicit Senate-container phrase uses `\citetext` and `\citeyear`. The short Board name uses a natbib alias. Page-only follow-ups keep their original display through a hyperlink to the explicit `cite.KEY` bibliography anchor. Their sources are registered by other natbib citations; this prevents inserting redundant authors/years or losing the source when another author appears nearby. Speakers in the Brookings discussion retain their names in the prose and point to Klein as the published container.
+
+Reversing the 59 recorded citation substitutions restores the complete original document body exactly. This verifies that the pass changed citation markup rather than explanatory prose. The figure/source grouping, exhibit and all original qualifiers remain. The generated bibliography has a different style and sentence capitalization; the substantive identities, editions, publication records and locators are retained.
+
+## Rebuild
+
+From this directory, run:
+
+```text
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+bibtex main
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+```
+
+The included main.bbl permits viewing/compilation in a LaTeX environment that has not yet run BibTeX. Regenerate it after any authorized bibliography change. `build.py` runs the sequence with the current machine’s TeX Live paths and checks references and year suffixes. The PDF is main.pdf; the named reading copy is identical at this capture. Rebuilding main.pdf does not automatically refresh the named copy.
+
+Source files under versions/2.0 are immutable. Changes to this rendering remain subject to explicit pass scope; approving citation infrastructure does not approve prose, compression, a new source, or promotion into manuscript/AK_workingpaper.tex. Source-page provenance and the inherited assistance-disclosure check remain pending.

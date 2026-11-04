@@ -1,0 +1,13 @@
+# Controlled revision loop
+
+1. Register the pass from [[vault/templates/PASS_TEMPLATE]]; identify author authorization, parent version/hash, editable paragraph IDs and protected material.
+2. Diagnose the unit and its neighbours. Reuse the source and voice records; distinguish preference, introduced defect and evidence limit.
+3. Draft the bounded change in a working file outside frozen versions. Preserve the fuller input and exact source locators.
+4. Check voice and connective reasoning, then compare scope, agency, causal strength, qualification and source ownership. One repair round; restore an unsuccessful experiment.
+5. Perform the final integrative reading of the cumulative candidate; align the abstract last. Check prose, references, exhibits, links and preservation.
+6. Return the candidate for author review. Record the author’s decision in the pass note and [[versions/DECISIONS]]. Number an authorized new capture using [[versions/README|version rules]]. A version number does not authorize promotion.
+
+Pass states: planned → authorized → running → editorially-checked → author-review → accepted / revise / rejected. Promotion is a separately dated author decision, not another automatic state transition. Record scope changes as dated events, not silent edits to prior authorization.
+
+Use 2.0.1 for the next bounded capture within the argument. Use 2.1 or 3.0 only under the author-approved scope described in the version rules. Keep old snapshots immutable. The supplied version tool verifies snapshots and generates comparisons; it does not register or promote new versions automatically. Native Obsidian Markdown, links and templates suffice; no community plugin is required.
+

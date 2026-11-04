@@ -1,0 +1,7 @@
+# P5 — Sector-boundary correction before rerun
+
+The original declared definitions and failed checks are preserved in run 003. The failure is informative: staged `NFC_PBT`, `NFC_PAT` and `NFC_RETAINED` point to NIPA Table 1.14 rows 32–34, which belong to the **corporate-business** addenda. The [BEA release table reproduced by FRED](https://fred.stlouisfed.org/release/tables?eid=42321&rid=53) explicitly places them under that heading and places the nonfinancial corporate addenda at rows 37–40.
+
+This corrected run preserves those staged values in comparison columns ending `CORP_MISLABELED` and excludes them from NFC ratios. It uses the already preserved June 9 raw source for NFC profits before tax (row 37), profits after tax (row 38), inventory valuation adjustment (row 39) and capital consumption adjustment (row 40). Unadjusted NFC undistributed profits are **derived** as row 38 less NFC net dividends (row 30), not represented as a separately observed retained-profit line. The adjusted NFC undistributed series remains direct row 31.
+
+All other declared investment, wage-share, timing, decomposition and period comparisons remain as in run 003. The correction is determined by source hierarchy and failed accounting identities, not by favorable economic signs. The original repositories and delivered audit remain unchanged. The new scope finding must be carried into P7's impact map and P8's readiness review.

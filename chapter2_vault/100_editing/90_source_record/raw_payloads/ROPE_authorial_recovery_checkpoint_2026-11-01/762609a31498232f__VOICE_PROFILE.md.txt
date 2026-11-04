@@ -1,0 +1,79 @@
+# Working voice profile
+
+A provisional profile grounded in the author-selected current `AK_workingpaper.tex`. Multiple excerpts here are not independent writing samples. Explicit instructions in AUTHORIAL_LOCKS.json govern; this profile creates no sentence-length, voice or citation quotas.
+
+## V01 — Historical actors lead into institutional operations and economic consequences.
+
+[Reference, line 110](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:110)
+
+> He combined Keynesian analysis with the data-minded habits of his early work and pursued an institution-building agenda \citep{musgrave1976}.
+
+Use identifiable actors and operations to carry a causal or interpretive sequence; do not replace them with generic process labels.
+
+**Boundary:** A documented operation need not prove the motive or effect; evidence boundaries override a tempting narrative.
+
+## V02 — Sustained explanatory sentences carry qualifications and temporal connections.
+
+[Reference, line 106](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:106)
+
+> Observing that the United States' dynamism, once driven by technological progress and territorial expansion, was dying down, he anticipated his later thesis on secular stagnation \citep{hansen1938}.
+
+Preserve clauses that explain conditions and sequence when they remain readable; vary length by argumentative function.
+
+**Boundary:** This is not a mandate for long sentences, and the historical claims in a voice sample are not fresh evidence.
+
+## V03 — Parallel comparison distinguishes different functions within a connected account.
+
+[Reference, line 114](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:114)
+
+> By contrast, his \emph{Economics: An Introductory Analysis} (1948) carried the undergraduate classroom, standardizing national-income accounting, the 45-degree Keynesian cross, and the Hicks--Hansen IS--LM reading \citep{samuelson1948,dimand2010,pearcehoover1995}.
+
+Keep useful parallel structures when comparing analytical actors or constructions; let differences in objects and verbs carry distinctions.
+
+**Boundary:** Do not impose asymmetry merely to create variety, or imply equivalence from grammatical parallelism.
+
+## V04 — Narrative attribution and parenthetical support serve different rhetorical functions.
+
+[Reference, line 106](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:106)
+
+> As \citet{barber1987} emphasizes, Hansen's interwar work treated cyclical movements as endogenous adjustments within a capital accumulation process rather than as exogenous weather-like disturbances, a reading that helps explain his receptivity to policy design once a coherent stabilization framework became available after Keynes' \emph{General Theory} was published and widely debated across the world.
+
+Name an author when their intervention is at issue; retain claim-adjacent parenthetical support for historical operations.
+
+**Boundary:** No narrative-citation ratio is prescribed. Do not move a precise locator away from the passage it supports just to vary style.
+
+## V05 — Connectives name the objects being joined.
+
+[Reference, line 114](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:114)
+
+> Together, \emph{Foundations} and \emph{Economics} provided the architecture and the pedagogical vehicle of what became the neoclassical--Keynesian synthesis, with Samuelson as its principal architect and diffuser \citep{davidson2006}.
+
+Keep the actual objects behind this, those or their visible across paragraph boundaries.
+
+**Boundary:** The style reference’s book roles are not permission to import older claims into the current draft.
+
+## V06 — Qualifications delimit what a historical observation can establish.
+
+[Reference, line 195](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:195)
+
+> continued production of CU estimates cannot establish unchanged policy objectives.
+
+Keep qualifications beside the inference they limit, with a precise object rather than an undifferentiated caveat.
+
+**Boundary:** Do not convert a qualified account into a claim of no possible effect or no historical change.
+
+## V07 — The conclusion moves from the historical construction to the problem an indicator can answer.
+
+[Reference, line 208](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:208)
+
+> Before an official series can bear on those debates, its denominator, source observations and revisions need to be understood.
+
+Use the conclusion’s more interpretive register to connect historical construction to the empirical/theoretical question.
+
+**Boundary:** Do not turn an implication into a new result, contemporary econometric test or broad policy prescription.
+
+## Counterexample and use
+
+The AR-05-04 repair is an editorial example, not proof of original authorship or acceptance. It shows why grammatical variety can weaken a comparison when one analyst ceases to be an explicit actor. Consult the exact pair in REHEARSAL.json.
+
+Use this profile as evidence for a contextual judgment. The authoritative draft and source limits still govern substantive claims.

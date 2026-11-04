@@ -1,0 +1,28 @@
+# Reproduce the isolated NFC measurement repair
+
+Run the two saved R scripts in order. All source repositories are read-only inputs. Quantitative construction, comparisons and validation are performed by R; Python is used only for file management, hashes and report assembly.
+
+PowerShell:
+~~~powershell
+& 'C:\Program Files\R\R-4.5.2\bin\Rscript.exe' --vanilla 'C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/measurement_repair/us_nfc_source_price_survival_2026-11-01/codes/repair_nfc_measurement.R' 'C:/ReposGitHub/Capacity-Utilization-US_Chile' 'C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/measurement_repair/us_nfc_source_price_survival_2026-11-01'
+& 'C:\Program Files\R\R-4.5.2\bin\Rscript.exe' --vanilla 'C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/measurement_repair/us_nfc_source_price_survival_2026-11-01/codes/validate_measurement_assumptions.R' 'C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/measurement_repair/us_nfc_source_price_survival_2026-11-01'
+~~~
+
+The first script accepts the empirical-repository root and an existing external repair directory with an output subdirectory. It refuses to write inside that empirical repository. The second script reads the first script's outputs and writes diagnostic tables in the same isolated output directory.
+
+Do not source or run the old D05/D06/D12 producer scripts. The old algorithms are reproduced explicitly only where needed for the controlled FIN comparison.
+
+Key outputs:
+- source_mapping.csv and S21_S24B_source_identity.csv: corrected NFC identities, units and provenance.
+- asset_prices_and_investment_candidates.csv: conditional prices, real investment and seed flags.
+- asset_operating_stock_candidates.csv: cohort stocks, physical withdrawals, net anchors and CFC comparisons.
+- NFC_operating_capital_candidates.csv: 11 paired measurement candidates for all 94 years, 1931-2024.
+- core_candidate_comparison.csv: controlled price/valuation comparisons.
+- survival_fixed_price_sensitivity.csv: survival variation with C4 prices held fixed.
+- initial_history_diagnostics.csv: initialization limitations, without automatic sample exclusions.
+- validation_checks.csv: arithmetic/source checks only.
+- measurement_gates.csv: identifies remaining price/parameter obligations.
+
+No R package installation is needed; base R is used. No statistical model is fitted, no source file is overwritten, and no prices/parameters are selected by fitting CFC. The newer candidates are not estimation inputs or reconstructed productive capacity.
+
+The final preservation metadata and artifact hashes document the delivered run. Re-running may alter audit output formatting or timestamps; source-file hashes remain the relevant preservation comparison. Preserve this delivered bundle before running an alternative scientific design.

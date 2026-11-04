@@ -1,0 +1,38 @@
+---
+type: institutional-source-note
+status: forecast-review-use-verified-provenance-open
+created: 2026-10-31
+source_available_local: true
+manuscript_admission: pending-author-decision
+tags: [ROPE, FOMC, institutional-use, forecasting, capacity-utilization]
+---
+# Utilization in FOMC forecast review,1995–1996
+
+## Originals and scope
+
+| Record | Local original and official source | SHA-256 | Reading scope |
+|---|---|---|---|
+| FOMC,23 May 1995 | [[literature/FOMC19950523_Transcript.pdf|Transcript]]; [Board original](https://www.federalreserve.gov/monetarypolicy/files/FOMC19950523meeting.pdf) | `670DA236958E4FEE44A239A010A21DAD653920275B1329FBE2722C944C54AE40` | Printed 10–11, PDF12–13, text read; printed 11 visually checked. Roster identifies participants. |
+| FOMC,20 August 1996 | [[literature/FOMC19960820_Transcript.pdf|Transcript]]; [Board original](https://www.federalreserve.gov/monetarypolicy/files/FOMC19960820meeting.pdf) | `4DDE4763E94D51D1C2246FFBAA3B7D47B14432D02F67719A39CB56D60679AB9E` | Printed 27–28, PDF29–30, text read; printed 28 visually checked, including the continuation from Governor Kelley's named intervention. |
+
+Each transcript has two preliminary pages; PDF position = printed page +2. Full-file text searches found no occurrence of “McElhattan” in either record. This is not a full substantive review of either meeting or its final policy decision. The underlying Greenbooks were not separately inspected.
+
+## May 1995: a benchmark within staff forecast scrutiny
+
+Governor Blinder questions a forecast with declining manufacturing utilization alongside stable unemployment and inflation. Prell explains that strong investment is adding capacity, lowering utilization and helping moderate materials-price pressure (p.10). At p.11, he connects subsequent investment to profits, cash flow and construction lags. Stockton evaluates the utilization/unemployment relationship against historical experience.
+
+Asked where utilization converges, Prell identifies a price-behavior reference around 82%, possibly lower (p.11). Its role is interpretive: it helps staff explain the projected path and its inflation implications. It is not identified as a chosen policy target or imposed hard ceiling.
+
+This documents a manufacturing-utilization benchmark in an actual staff–policymaker forecast exchange. It does not disclose the relevant equation, estimation vintage, coefficients or authorship of that benchmark. In particular, the shared rounded 82% does not establish derivation from McElhattan 1978.
+
+## August 1996: recurrent scrutiny without a single-variable rule
+
+Governor Kelley reviews the Greenbook outlook: utilization near 82% through 1997, yet core CPI inflation rising to 3.2% in 1997 (pp.27–28). He questions how compensation, productivity, margins and pricing conditions would produce that increase. This is evidence that utilization entered further forecast scrutiny alongside other determinants; the 82% projection here is not itself an estimate of the stable-inflation threshold.
+
+The combination prevents equating observed/projected 82% with guaranteed stable inflation or a mechanical policy response. This source corroborates recurrence of the indicator's use. It does not independently establish reuse of Prell's exact 1995 benchmark or any McElhattan equation.
+
+## What the pair establishes
+
+The records identify a concrete institutional practice: staff projections were questioned by policymakers using manufacturing utilization, inflation judgments and investment/capacity relationships. They locate that practice by these dates, not its first adoption. They do not establish an uninterrupted 1978–1996 lineage, a shift relative to every earlier routine, causal influence on a policy vote, or distributive effects.
+
+See [[literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW|the argument note]] for the relation to [[literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading|McElhattan's checked original]] and [[literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF|Q4 in the brief]].

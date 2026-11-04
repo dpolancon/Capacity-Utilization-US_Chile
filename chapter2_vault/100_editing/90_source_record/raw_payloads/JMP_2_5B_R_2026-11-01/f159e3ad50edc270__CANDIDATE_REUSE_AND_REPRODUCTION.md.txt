@@ -1,0 +1,30 @@
+# P3 — Candidate reconstruction record
+
+**Verified reuse, not a new reconstruction.** All 29 artifacts covered by the delivered phase-one hash ledger and all five scientific input files used by its producers match their recorded hashes. Producer code and candidate definitions are unchanged. P1 obtained no new price observations, and P2 proposed no replacement parameter lock. Rebuilding identical stocks would add no evidence; the finite loop therefore reuses the preserved R results.
+
+The byte-identical R producers are copied into this run's `codes/` directory. `output/candidate_input_manifest.csv` identifies the immutable inputs and artifacts, their SHA256 values and baseline matches. `reports/reuse_eligibility.json` records the skip decision. `output/candidate_definitions.csv` is an exact copy of the R-produced grid. The original numerical tables remain in the phase-one bundle; they are referenced, not overwritten or relabeled as new results.
+
+## Declared comparison set
+
+The existing 11 paired NFC definitions are retained, below the 36-candidate cap. No new price-based candidate is admissible while the source gate is held.
+
+| Candidate | Purpose of comparison | Qualification |
+|---|---|---|
+| C0_SOURCE_ONLY | NFC selectors under legacy terminal value cutoff and emitted history | Source-effect diagnostic, retaining known implementation limitations |
+| C1_FULL_NET_KERNEL | Removes the extra terminal value cutoff | Relative to C0, recovered prices and resulting real investment also change |
+| C2_FULL_HISTORY | Uses the full observed investment history in gross stock construction | Retains asset-specific later price-recovery starts |
+| C2_SEED_MINUS_2PCT / PLUS_2PCT | Alternative pre-recovery price slopes | Initialization assumptions, not estimated historical prices |
+| C2_L_MINUS20PCT / PLUS20PCT | Changes mean life with joint price reconstruction | Not a survival-only comparison |
+| C2_ALPHA_MINUS03 / PLUS03 | Changes survival shape with joint price reconstruction | Not a survival-only comparison |
+| C3_COHORT_GEOMETRIC | Separate cohort-value interpretation in price recovery | Diagnostic; does not replace the manual product rule |
+| C4_EARLIEST_ANCHOR | Full observed history, earliest 1925 net anchors for both assets, full product kernel | Implementation comparison candidate; price and parameter validation remain open |
+
+The phase-one fixed-price sensitivity table separately varies physical survival while holding C4 real investment prices fixed. These five schedules are not additional re-estimation candidates and must not be confused with the jointly reconstructed C2 variants. The two financial-sector legacy replications are controls, outside the 11 NFC pairs.
+
+P4 will independently check the retained tables' arithmetic and source contracts in a new saved R validator. This establishes reuse integrity and disclosed sensitivity, not empirical identification of productive capacity. All 1931–2024 observations remain available with warm-up limitations.
+
+## Safe reproduction
+
+For a future justified reconstruction, create a **new** versioned run folder with `output/`. Run this run's copied `repair_nfc_measurement.R` with empirical repository and new run folder arguments; then run `validate_measurement_assumptions.R` with the new run folder argument. Both are base-R scripts. Do not point them at the preserved phase-one bundle, either source repository, or this delivered run. Do not source the old econometric pipeline.
+
+This run intentionally does not execute those two unchanged producers. Its separate `validate_reused_candidates.R` reads the immutable phase-one tables and writes only new validation records here. No candidate is promoted, no capacity/utilization path is regenerated, and no model is fitted.

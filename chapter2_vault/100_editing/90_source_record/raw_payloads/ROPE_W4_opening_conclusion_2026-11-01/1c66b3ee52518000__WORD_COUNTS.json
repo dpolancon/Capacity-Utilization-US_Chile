@@ -1,0 +1,34 @@
+{
+  "conclusion": {
+    "words": 777,
+    "paragraphs": {
+      "S06-P006": 125,
+      "S06-P007": 129,
+      "S06-P008": 122,
+      "S06-P009": 121,
+      "S06-P010": 125,
+      "S06-P011": 155
+    }
+  },
+  "introduction": {
+    "words": 771,
+    "paragraphs": {
+      "S01-P019": 114,
+      "S01-P020": 118,
+      "S01-P021": 120,
+      "S01-P022": 115,
+      "S01-P023": 112,
+      "S01-P024": 103,
+      "S01-P025": 89
+    }
+  },
+  "abstract": {
+    "words": 199,
+    "paragraphs": {
+      "F00-P007": 199
+    }
+  },
+  "main_text_before": 7431,
+  "main_text_after": 7685,
+  "counting": "Whitespace-separated tagged prose, excluding headings, front matter, exhibits and footnotes; approximate publication count."
+}

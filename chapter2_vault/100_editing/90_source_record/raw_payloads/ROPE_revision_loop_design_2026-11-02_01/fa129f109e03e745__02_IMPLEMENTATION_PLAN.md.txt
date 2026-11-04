@@ -1,0 +1,76 @@
+# Multiple forms of revision, ending in an integrative pass
+
+2 November 2026 · Proposed implementation · Not executed
+
+## Purpose and fixed starting point
+
+The last assessment found no essential defect in the stated argument. This loop therefore tests improvements to authorial voice and connective presentation; it is not a compulsory rewrite or an architectural rescue. Successful retention counts as completion.
+
+Starting assessment:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_authorial_recovery_checkpoint_2026-11-01\whole_paper_assessment_2026-11-02_01\CURRENT_CHECKPOINT.json`
+
+Starting draft:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_authorial_recovery_checkpoint_2026-11-01\opening_alignment_01\01_WHOLE_PAPER_REVIEW.md`
+
+Expected draft SHA-256: `e1cb6de022f68caab94382a0d02b6fade5cbb2ed75baedc022b73fe9aae3371a`.
+
+Primary voice reference: `C:\ReposGitHub\ROPE_capacity_utilization\manuscript\AK_workingpaper.tex`. Use its historical development and reasoning, not its superseded factual assertions. Consult the legacy manuscript only if the primary reference leaves a specific stylistic question unresolved.
+
+## Ordered passes
+
+| Pass | Form of revision | Actual starting targets | Output and completion condition |
+|---|---|---|---|
+| 0 | Baseline and issue selection | Current checkpoint; findings P01–P03; existing authorial locks, voice profile and source overlay. | Confirm identities and distinguish preferences from evidence gaps. Declare editable IDs and read-only boundaries before each prose unit. No evidence limit is converted into a mandatory rewriting task. |
+| 1 | Comparative authorial/narrative revision | P01: S03P-P008–P012, with P013 and the antecedent as context. | Compare the current thematic entry with a bounded narrative alternative using only supported history. Preserve both. The alternative must retain the public program, calculation and institutional work. Do not restore old career facts merely for style. Retain the baseline provisionally if the comparison depends on unresolved author preference. |
+| 2 | Connective and argumentative revision | The variant selected provisionally in pass 1; S02-P011 → S03P-P008 and S03P-P017–P018 → AR-031-01. Other joins are read-only unless a concrete effect is identified. | Make the object and reason for a connection explicit where needed. Preserve differentiated explanations and meaningful callbacks. No new architecture, causal bridge or theoretical endorsement. |
+| 3 | Syntax, cadence and referencing revision | P02: F00-P007. Read P03’s qualification pattern in context; keep §3.2/exhibit unchanged. Only a documented cadence problem in an explicitly scoped unprotected paragraph may receive an edit. | Improve grammatical coordination and citation placement without a reduction target, citation quota or deletion of necessary qualifications. Narrative attribution, parentheses and page locators follow the job of the claim. Retention remains valid. |
+| 4 | Evidence and cross-pass reconciliation | Every changed sentence, its neighbours and source record; overlapping edits from passes 1–3. | Check meaning and exact support; identify incompatible alternatives, source responsibility and changes to scope/agency. Select one provisional text per location or retain the baseline. Local repair is confined to the original authorized unit. Resolve change conflicts before final integration; do not concatenate competing versions. |
+| 5 | Final integrative prose pass, with embedded verification | The reconciled cumulative candidate, read from abstract through conclusion. | Produce one coherent external whole-paper version. Reconcile openings/endings, references, transitions, interpretive emphasis and promises/results. Follow the integration contract below. Finish with checks and one author-review package; no further stylistic pass starts automatically. |
+
+Pass 1 is an experiment, not a conclusion that the thematic opening is deficient. If the existing source record cannot support a richer narrative, keep the existing passage and explain the limit. If two versions are equally defensible but express different authorial preferences, integrate the baseline and preserve the alternative in an appendix for the author. Routine work can continue without pretending the author chose between them.
+
+## Repeating unit cycle
+
+**Diagnose → map → revise or retain → read for voice → compare claims/locators → repair once if needed → verify → advance.**
+
+Use units of approximately 3–8 paragraphs, or one dense abstract sentence. Each unit carries its relevant boundary paragraphs. Check changed sentences against the starting unit and the immutable whole-paper baseline, so individually small edits cannot accumulate unnoticed drift.
+
+One targeted repair round is allowed per unit for a defect introduced by the experiment. If it still fails, restore that unit’s input and log the result. Retention and restoration prevent indefinite polishing. Do not repeat a pass because a checker still reports a harmless pattern. Pre-existing historical uncertainty is not an edit-introduced defect.
+
+If a task needs new evidence, a change in explanatory scope, an architectural decision or a protected-content change, record it and continue independent work. Pause only the dependent action. No automatic reviewer panel, agent delegation, new source admission or installation is part of this proposal.
+
+## Final integration contract
+
+The integrative pass must do more than join files:
+
+1. Compare all edits affecting the same paragraph and adopt only one coherent version. Log why a candidate was retained, revised, restored or left as an authorial alternative.
+2. Read each revised passage with its incoming and outgoing paragraph. Preserve explicit historical processes and the objects of connective claims.
+3. Check the two introductory questions against the body and conclusion. Adjust only the wording affected by selected revisions; no wholesale rewriting of already adequate sections.
+4. Reconcile the abstract last within this final pass. Any earlier abstract edit is provisional until checked against the integrated body. Avoid allowing the abstract to promise a stronger mechanism, policy use or historical scope.
+5. Keep Hansen’s expenditure, services, purchasing power, calculation and institutional work substantial; retain Samuelson’s distinct methods and pedagogy, including the book/edition distinctions.
+6. Keep Jessop beneath the account through differentiated capacities and responsibilities. Preserve Baran–Sweezy’s critical inquiry without theoretical endorsement. No acquisition-caused uptake, common-vintage, policy-rule or crisis-caused-revision claim is added.
+7. Check source identities, exact locators, visible citation reach, figure/table/footnote links and proportions. Counts describe the result; they are not shortening targets.
+8. Complete a meaning/claim audit after the final prose changes. If an integration-only defect appears, allow one local correction and recheck the affected join. If it persists, revert the implicated change and flag it. Do not start a new global rewrite.
+
+The final prose pass may integrate eligible revisions **inside the external candidate**. Promotion to active Markdown or the main manuscript remains a separate author action. Author acceptance is never inferred from passing a check.
+
+## Preservation and efficiency
+
+Keep §3.2 and its acquisitions exhibit exact in this proposed batch. Its substance is protected, not permanently prose-frozen; later work would require its own explicit scope. Preserve all fuller versions and the previous six body repairs. Compression, LaTeX, bibliography/control changes, Gate A and manuscript installation remain on hold.
+
+Reuse the existing voice profile, source overlay and claim maps. Extend only the records affected by an edit. Reopen an original source only for a concrete unresolved claim/locator discrepancy, and state whether verification is inherited or fresh. One reference identity is not proof of a common proposition among its speakers.
+
+Maintain an immutable baseline, a current cumulative candidate and compact per-pass changes. Avoid parallel section drafts that each assume the same old baseline. Preserve a comparison variant once; reference earlier records instead of copying every previous report. Run diagnostics on changed units only where useful, and final preservation/link checks once relevant edits are settled.
+
+## Deliverables
+
+- One external whole-paper candidate and its exact baseline.
+- A concise integrated assessment and disposition of P01–P03.
+- Full before/after pairs for changed paragraphs and concise retained/restored decisions.
+- A conflict/integration log showing how earlier revisions were reconciled.
+- A source/locator overlay for the resulting version, with authorial alternatives clearly outside the reading copy.
+- A preservation receipt and packet-local checkpoint distinguishing editorially checked, author-accepted and authorized-for-promotion states.
+
+No prose pass is executed by this design. A later instruction to execute this plan can authorize the complete sequential batch, including its bounded repairs and final external integration, without further confirmation between routine steps.

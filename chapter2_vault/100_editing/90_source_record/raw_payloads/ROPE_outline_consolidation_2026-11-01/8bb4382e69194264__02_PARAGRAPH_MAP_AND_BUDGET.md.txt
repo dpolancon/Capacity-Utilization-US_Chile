@@ -1,0 +1,106 @@
+# Paragraph functions and provisional word budget
+
+ROPE-R2-CONSOLIDATION-01 · 1 November 2026 · No prose drafted or moved.
+
+## Counting and allocation
+
+The 8,000-word scenario covers main-text prose, including in-text citations and transitions. It excludes abstract, author information, headings, references, footnotes, figure captions and table cells. It is not a journal limit. The audit's paragraph counts use whitespace-separated tokens; they exclude untagged lists and exhibits, so baseline totals are approximate prose comparisons, not publication-ready counts. Reconcile any journal's inclusive counting convention before final assembly.
+
+| Section | Proposed share | Proposed words | Tagged prose baseline | Approximate change |
+|---|---:|---:|---:|---:|
+| 1 — Introduction | 10% | 800 | 710 | +90 |
+| 2 — Antecedents | 7% | 560 | 618 | −58 |
+| 3 — Rise, critical inquiry and institutionalization | 42% | 3,360 | 2,773 | +587 |
+| 4 — Crisis and transformation | 31% | 2,480 | 2,026 | +454 |
+| 5 — Conclusion | 10% | 800 | 584 | +216 |
+| Total main text | 100% | 8,000 | 6,711 | +1,289 |
+
+The earlier 40/33 split for Sections 3/4 becomes 42/31. At 8,000 words, 160 words shift toward the rise. This does not mean Section 4 must lose 160 words from its existing draft: the whole-paper baseline is shorter than the illustrative envelope. Growth must earn its place through explanation and evidence. A shorter coherent article is preferable to padding.
+
+### Section 3 internal allocation
+
+| Function | Words | Status |
+|---|---:|---|
+| Hansen: idle resources and public-management program | 450 | Explicit space reservation proposed |
+| Samuelson: methodological and pedagogical formation | 400 | Explicit space reservation proposed |
+| Their connection and transition to information production | 350 | Includes all opening transitions; no separate bridge allowance |
+| §3.1 critical inquiry | 760 | Development ceiling; current prose 438 |
+| §3.2 infrastructure and selectivity | 1,400 | Flexible starting allocation; current prose 1,404 |
+| Section 3 total | 3,360 | Reconciles exactly |
+
+The earlier rough 750/1,404 allocation is rounded to 760/1,400 to reconcile the section envelope. This is not authority to remove four words from §3.2. A feasible internal exchange holds the opening at 1,200, while §3.1/§3.2 vary between 700/1,460 and 850/1,310. If accepted distinctions require more space, change the allocation explicitly rather than erase qualifications. §3.1's expansion should explain critical practice and connections, not add a general exposition of monopoly-capital theory.
+
+### Section 4 internal allocation
+
+| Subsection | Words |
+|---|---:|
+| 4.1 Structural setting and bounded mechanism | 500 |
+| 4.2 Reporting and representation | 350 |
+| 4.3 Constraints, investment and adequacy | 650 |
+| 4.4 Reconstruction and sedimentation | 450 |
+| 4.5 Analytical uses and political stakes | 530 |
+| Section 4 total | 2,480 |
+
+An optional 1978 contextual bridge is not added to this total. It would substitute for up to 150 words within §4.5 after an author choice. If the comparison cannot carry that substitution without losing essential distinctions, reconsider the section budget first.
+
+## Paragraph-function map
+
+Planning IDs below do not replace repository paragraph IDs. A function may require one or more paragraphs. Reuse of an existing ID in two rows identifies a split or callback, not duplicated prose or a second word allowance. New connective jobs are instructions for later writing, not draft sentences. Evidence and counterpoints are specified by subsection in [the working outline](01_WORKING_OUTLINE.md).
+
+| Plan ID | Existing source IDs | Function and proposed operation | Words |
+|---|---|---|---:|
+| 1A | S01-P015/P016 | Open on crisis and the persistence/transformation puzzle; relocate the governing emphasis. | 160 |
+| 1B | S01-P013/P014 | Establish public responsibility/private organization and the paired question; qualify theory commitment. | 180 |
+| 1C | S01-P014/P017 | Introduce critical inquiry and strategic selectivity as distinct analytical work. | 160 |
+| 1D | S01-P016/P017 | State historical scope, method, evidence limits and bounded normal-utilization implication. | 180 |
+| 1E | S01-P018 | Give five-section roadmap and transition to antecedents. | 120 |
+| 2A | S02-P001/P002 | Locate Brookings and the empirical problem; narrow priority claims. | 140 |
+| 2B | S02-P002/P003/P004; existing lists | Explain only supported conceptual and procedural differences; retain essential taxonomy without a methods catalogue. | 180 |
+| 2C | S02-P005 | Connect findings and competing implications using exact retained review evidence. | 140 |
+| 2D | S02-P006 | Establish the antecedent-to-Hansen bridge; remove exclusive measurement-versus-theory reasoning. | 100 |
+| 3A1 | S03P-P001/P002 | Hansen's idle-resource and accumulation problem; compress biographical chronology. | 200 |
+| 3A2 | S03P-P003/P004 | Public employment/investment responsibility and institutional program; retain only supported influence claims. | 250 |
+| 3A3 | S03P-P005 | Samuelson's methodological formation; separate this from introductory dissemination. | 200 |
+| 3A4 | S03P-P005/P006 | Teaching, textbook circulation and American formulation; distinguish editions and publisher identities. | 200 |
+| 3A5 | S03P-P004/P005/P006; NEW connective function | Explain continuity and reformulation between Hansen and Samuelson; no automatic transmission claim. | 180 |
+| 3A6 | S03P-P007; S031-P006 opening function | Connect public responsibilities to informational needs and McGraw–Hill's separate survey activity. | 170 |
+| 3B1 | S031-P006; NEW callback function | Pose Baran–Sweezy's critical question in relation to idle resources; distinguish it from Hansen's explanation. | 180 |
+| 3B2 | S031-P007 | Develop their selection, hybrid index and qualified defense of measurements; preserve index/percentage distinction. | 300 |
+| 3B3 | S031-P008 | Explain replacement needs versus effective investment demand, contrast Klein's behavioral warrant, and hand off to infrastructure. | 280 |
+| 3C1 | S032-P001 | Establish observation/concept/calculation/use distinctions; streamline repetition. | 120 |
+| 3C2 | S032-P002 | Explain corporate survey organization and compatibility with public categories. | 220 |
+| 3C3 | S032-P003/P004 | Preserve distinctions among cost, interindustry, peak and intensity approaches; organize around availability versus standing, not ranking. | 220 |
+| 3C4 | S032-P005 | Explain Fed transformation, responsibility and circulation; preserve chronological qualifications. | 260 |
+| 3C5 | S032-P006 and Table 1 | Interpret expansion and public incorporation jointly; retain source reservations; separately flag theory-application wording. | 340 |
+| 3C6 | S032-P007/P008; NEW connective function | Use shared inputs and competing criteria to articulate strategic selectivity and transition to crisis. | 240 |
+| 4A1 | S04-P001; callback to 3A2/3A5 | Reconnect public-management commitments to the Fordist configuration; avoid repeating the survey recipe. | 160 |
+| 4A2 | S04-P002 | Present the bounded relative-price/distribution mechanism and its unresolved causes. | 220 |
+| 4A3 | S04-P003; S031-P008 callback | Explain crisis as intensification of distinct investment questions, not their first appearance. | 120 |
+| 4B1 | S04-P004/P005 | Recall public mediation briefly, then develop classification and reporting relationships. | 180 |
+| 4B2 | S04-P006 | Explain materials constraints and the product-mix conjecture separately. | 170 |
+| 4C1 | S04-P007 | Establish interdependence and competing constraint concepts. | 200 |
+| 4C2 | S04-P008 | Preserve Perry's upstream-investment implication and its difference from effective-demand inquiry. | 260 |
+| 4C3 | S04-P009 | Situate adequacy criteria in actors' purposes; distinguish debate from official adoption. | 190 |
+| 4D1 | S04-P010 | Specify actual coverage/publication changes and historical back-revision. | 240 |
+| 4D2 | S04-P013 | Explain accumulated capabilities and retained survey inputs; delimit the displacement claim. | 210 |
+| 4E1 | S04-P014 | Establish the pre-crisis price-analysis comparator; preserve index and conditional benchmark. | 160 |
+| 4E2 | S04-P015 | Explain McElhattan's different stability criterion and qualified warning role. | 180 |
+| 4E3 | S04-P016/P017; callback to 3B2 | Develop the revision-to-Weisskopf operation and draw the inference about differently warranted uses. | 190 |
+| 5A | S06-P001; callbacks to 3A/3B/3C | Answer the rise/government-by-numbers question and recover critical inquiry without theory endorsement. | 200 |
+| 5B | S06-P002 | Synthesize crisis, investment and the distinct mechanisms established in the body. | 220 |
+| 5C | S06-P005 | State the selectivity/sedimentation result through documented reconstruction; no survey-demise or policy-effect leap. | 200 |
+| 5D | S06-P004 | Derive normal-utilization implications and delimit wider research horizons. | 180 |
+
+## Material outside the paragraph budget
+
+- F00-P006: align the abstract only after body development. Its current tagged count is 189; a later 180–220-word envelope is provisional and excluded from 8,000.
+- F00-P001/P003/P004 and author/disclosure footnotes: retain; no change requested.
+- Section 2 lists are assigned to 2B. Figure 1 and its attribution are preserved outside the prose count. The 1919 footnote needs support or a later omission decision; it is not silently deleted.
+- Table 1's seven compilation-attributed acquisition rows, caption and source qualification remain preserved. Its interpretation is counted in 3C5; its cells are not counted again.
+- Former S05 remains excluded. S06 remains the stable file/module for printed Section 5. Do not renumber IDs to make filenames appear sequential.
+
+## Word-budget judgment
+
+The proposed distribution is workable as a planning envelope. Hansen–Samuelson have protected argumentative space; §3.2 has editorial flexibility; Baran–Sweezy can be developed without crowding out institutional construction. Section 4's strongest gains should develop the reconstruction-to-analysis connection and strategic selectivity, funded partly by reducing duplicated construction explanations and meeting narration. The conclusion's extra room is for answering the historical question, not introducing another theoretical axis.
+
+At a shorter final limit, first remove optional contextual expansion and repeated explanations across §§1, 4 and 5. Retain Hansen's programmatic role, the Hansen–Samuelson connection, the core critical examples, the Fed construction and corporate-source qualifications, and Perry's investment distinction. If those functions cannot fit, return to an explicit scope/budget decision.

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "baseline_files": 9194,
+  "files_checked": 9194,
+  "changed_files": [],
+  "missing_files": [],
+  "scope": "Pre-existing empirical/provider/dissertation and consolidated-audit files; excludes Git/internal caches",
+  "attribution": "Current-versus-baseline comparison; no automatic attribution of any difference",
+  "client_date": "2026-11-03"
+}

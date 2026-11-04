@@ -1,0 +1,112 @@
+{
+  "inputs": [
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\CURRENT_CHECKPOINT.json",
+      "sha256": "ed08d4eaea68d4c8a1a6bbde824480669fa2608b22a3e583279aff351aab6549"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\AUTHORIAL_LOCKS.json",
+      "sha256": "92e822a608e7a026f2854da6ece9d3fe16a33257c32d7d6a83d3f53dea50ef18"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\VOICE_PROFILE.json",
+      "sha256": "7db885e9797dc40c3968181c38bbf44521f983d762de20972135accaf5d6a3dc"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\ARGUMENT_MAP.json",
+      "sha256": "254d97dfe1e345eec9ed98994edd2e25f895a85219901bb521c19e5b715b0d35"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\CHANGE_ASSESSMENT_TEMPLATE.json",
+      "sha256": "45966f314131f281f3160649b3d53ea40f419465164915470047255d6440c14f"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\ARS_ADAPTATION.md",
+      "sha256": "bed3936834242192eea5c5e155ce99a48848fbd7ccdef8851ee85ee146598164"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\ARS_VERIFICATION_MAPPING.md",
+      "sha256": "c85802e2683322ecb7dc21b45efc93fd0c32f4482401f4b151c6b54e3bc63445"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\ars_revision_check.py",
+      "sha256": "884b4ca5394701e6f70d25ec6c17736a193e09fa1337be4688ecbbeb8c5c83d1"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_conclusion_01\\03_CONNECTED_SECTIONS3_5_REVIEW.md",
+      "sha256": "e6710ccd5053959736609fc0f0d1fbeda496e4fbdbae325d245274854e497581"
+    },
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+      "sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_conclusion_01\\W5_CITATION_LEDGER_REFERENCE.json",
+      "sha256": "3f276500e5c9470d59518afeba9bc0268f10f1402548435359634bd292b9b480"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\03_ASTRA_REASONING_AND_SUBSTANCE_MAP.md",
+      "sha256": "0ccd35401ddd6e5bad7cd2474a1e68d8c20e113cf7e8e83c64fd44cf9ced0f02"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\section4_extension_01\\03_SOURCE_AND_AUTHORIAL_HANDOFF.md",
+      "sha256": "5b43858e6750f0f43b743ea6565fb8385ce784f92add6a1763264b5a7491fb17"
+    },
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\ASSEMBLY_ORDER.json",
+      "sha256": "ba45837923b1dabc2d2292bc7d4ba674db3b2f604dff3753a7474220519847e8"
+    },
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\ASSEMBLY_READINESS.md",
+      "sha256": "a1945e53fc94bdc7db77f5b48eaaea5a7f1425b44ee17ef0d6345eb8af5c0ba5"
+    },
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\00_PAPER_MAP.md",
+      "sha256": "7a55559c4939ec12716a28629d541b62d3b7d94062fddb2a2caa3e731d3d2291"
+    },
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\00_FRONT_MATTER.md",
+      "sha256": "f719898dd6ce209d2ecc10dc0dff2ec2f5b7b321d691a9bbcd62389e1f2844e9"
+    },
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\01_INTRODUCTION.md",
+      "sha256": "bcd4ec9c2b32472ce98f207ba77f34abeaa7b9a1c3698f5226ec5c7476acb73a"
+    },
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\02_ANTECEDENTS.md",
+      "sha256": "8bf1f06b5286bc04d3d8790c5f7dd9575862419225e2c0ad90be2b2214babbb5"
+    },
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript_staging\\sections\\03_SECTION_OPENING.md",
+      "sha256": "757b83aa791a4d8921d555bf1bf11355cb45f76f3fe938918333610cadb411e5"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_section44_01\\REFERENCING_DECISION_LOG.json",
+      "sha256": "e96708933df2fb7bbe73d2ab67585e430b516c99427a43f6f771523c788184b4"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_section45_01\\REFERENCING_DECISION_LOG.json",
+      "sha256": "e351b351d2b1aca6d42dd23d9c66732e35510019196e6e0f13e724dcfc383400"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_conclusion_01\\REFERENCING_DECISION_LOG.json",
+      "sha256": "6804de345a3120c88e9025f38b9e531a819f705c3977d152474ddef39fe09ba6"
+    },
+    {
+      "path": "C:\\ReposGitHub\\academic-research-skills\\econ-write\\SKILL.md",
+      "sha256": "5e096975819115374366c9703d4f178b2b765ec209e8063359aae2b05e1056ca"
+    },
+    {
+      "path": "C:\\ReposGitHub\\academic-research-skills\\prose-register-critic\\SKILL.md",
+      "sha256": "f6301a80be454233acc7fd8625da2cab09f8e1a1c3d18b5d8749b84edca6e1cb"
+    },
+    {
+      "path": "C:\\ReposGitHub\\academic-research-skills\\shared\\protocols\\prose_discipline_protocol.md",
+      "sha256": "098019575705d1f719606a5f47ffb3a8713f9c68e546d80cd50c882148bac43f"
+    },
+    {
+      "path": "C:\\Users\\User\\.codex\\skills\\umass-applied-econometrics\\SKILL.md",
+      "sha256": "1c84e81e21f50e1e54271f31b6c1b37ec904016536f08771379cad16da8a6df5"
+    }
+  ]
+}

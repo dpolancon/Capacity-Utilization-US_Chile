@@ -1,0 +1,68 @@
+{
+  "date": "2026-10-31",
+  "revision": 2,
+  "scope": "Update reconstruction brief across Sections3-5 and conclusion; manuscript work remains on hold",
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "baseline": {
+    "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_brief_revision_2026-10-31\\BASELINE.json",
+    "sha256": "7305B281B4EBFF329F93230D050DBEC59FBCD28E943EF23DF9A5758C743C30EC",
+    "fileCount": 485
+  },
+  "verification": {
+    "afterFileCount": 485,
+    "unchangedPreexistingFiles": 484,
+    "changed": [
+      "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md"
+    ],
+    "missing": [],
+    "newFiles": [],
+    "originalExecutionChecks": [
+      {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\execution_01\\RECONSTRUCTION_BRIEF.md",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\execution_01\\PRESERVATION_RECEIPT.json",
+        "unchanged": true
+      }
+    ],
+    "git": {
+      "headUnchanged": true,
+      "branchUnchanged": true,
+      "indexUnchanged": true,
+      "stagedUnchanged": true,
+      "statusUnchanged": true,
+      "statusCount": 476
+    },
+    "vaultAndExternalCopiesMatch": true,
+    "sha256": "AECE209A226CCF4C2D703DBB73465923D6FD6C4800CC1E9615580EA4A521DF3F",
+    "wikiLinksChecked": 12,
+    "brokenLinks": []
+  },
+  "design": {
+    "section31ParagraphJobs": 3,
+    "section4ParagraphJobs": 12,
+    "section5ParagraphJobs": 5,
+    "conclusionParagraphJobs": 4,
+    "decisiveChecks": 5,
+    "briefWords": 3291,
+    "openingWords": 285,
+    "transitionWords": 151,
+    "indicativeArticleBudget": 9000,
+    "sourceAuthentication": "No new external retrieval or primary-source authentication; Baran-Sweezy English windows remain pending Q1",
+    "protected": "Accepted Section3.2; Perry M01 and verified source corrections; manuscript; bibliography; controls; source notes; other vault notes; Git index; Gate A"
+  },
+  "outputs": [
+    {
+      "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\literature\\_inbox\\WORK_VAULT_INTAKE_2026-10-31\\RECONSTRUCTION_BRIEF.md",
+      "sha256": "AECE209A226CCF4C2D703DBB73465923D6FD6C4800CC1E9615580EA4A521DF3F"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\execution_02\\RECONSTRUCTION_BRIEF.md",
+      "sha256": "AECE209A226CCF4C2D703DBB73465923D6FD6C4800CC1E9615580EA4A521DF3F"
+    }
+  ],
+  "gateA": "Unchanged, unpassed",
+  "manuscriptEdits": "On hold",
+  "passed": true
+}

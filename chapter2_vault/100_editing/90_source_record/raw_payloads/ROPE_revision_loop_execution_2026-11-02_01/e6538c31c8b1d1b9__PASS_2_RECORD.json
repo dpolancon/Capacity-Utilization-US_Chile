@@ -1,0 +1,26 @@
+{
+  "status": "complete_no_prose_changes",
+  "joins": [
+    {
+      "ids": [
+        "S02-P011",
+        "S03P-P008"
+      ],
+      "object": "Unused resources become a public problem of employment, investment and purchasing power.",
+      "finding": "The antecedent names Hansen and his program; the selected entry develops that problem. No missing referent or claim of institutional inevitability.",
+      "disposition": "retain"
+    },
+    {
+      "ids": [
+        "S03P-P017",
+        "S03P-P018",
+        "AR-031-01"
+      ],
+      "object": "Corporate observations and public responsibility supply the setting for divergent judgments about realizing productive possibilities.",
+      "finding": "P017 specifies collection and public transformation; P018 names Hansen’s and the critical inquiry’s different questions; AR-031-01 supplies expenditure and surplus-absorption content. The repeated Hansen reference serves the new comparison. No common theory or influence is inferred.",
+      "disposition": "retain"
+    }
+  ],
+  "additional_scope_opened": false,
+  "repairs": 0
+}

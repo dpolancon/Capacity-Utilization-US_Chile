@@ -1,0 +1,57 @@
+# Implemented scope correction: SC-R01
+
+2026-10-31. Authority: the author's instruction to refocus the Markdown article on American Keynesianism and its crisis, set aside the 1990s material, then realign the abstract and introduction. This instruction controls the present scope; earlier aftermath plans remain historical records.
+
+## Corrected argument and structure
+
+The article now has five sections. The in-period analytical comparison has been integrated into §4.5, and the conclusion is §5. Stable paths and module IDs are retained: S06/`06_CONCLUSION.md` now supplies the conclusion numbered 5. Former S05 is excluded from the active reading order and marked as a research reserve. Its original prose remains intact under historical-draft markers.
+
+Section 4 retains P001–P010, including the specified Weisskopf mechanism, the institutional operations and Perry's upstream-investment qualification. Its replacement ending develops sedimentation through the relation between the 1960s public construction and the 1973–1977 reconstruction. Eckstein–Fromm 1968, McElhattan 1978 and Weisskopf 1979 now enter as different uses of measurements within the period and its crisis. They do not create a later policy-adoption history.
+
+The conclusion preserves its first two paragraphs, replaces the 1990s-dependent institutional result, and removes that dependency from the normal-utilization implication. The abstract and introduction were then rewritten around the corrected body. The title remains fixed. Contemporary implications and later historical sources are retained where they explain the period; their publication dates do not extend the historical episode.
+
+## Exact prose disposition
+
+| Earlier text | Current destination | Treatment |
+|---|---|---|
+| S031-P006–P008 | Same paragraphs | Entire manuscript region unchanged; working links corrected. |
+| Accepted S032 | Same file and payload | Entire note and exact TeX preserved. |
+| S04-P001–P010 | Same paragraphs | Preserved verbatim. |
+| S04-P011/P012 | S04-P013 and P017 | Replace aftermath comparison/transition with period-specific institutional interpretation and closure. |
+| S05-P001 | S04-P014 | Condensed price-model comparison, retaining corrected Klein–Summers and conditional stable prices. |
+| S05-P002 | S04-P015 | Condensed inflation analysis, retaining annual Fed data, sample periods, unchanged inflation and maintained constancy. |
+| Weisskopf portion of S05-P003 | S04-P016 | Retain transformation of the identified November 1976 data and conditional planning benchmark. |
+| Gittings portion of S05-P003; S05-P004–P007 | Research reserve | Preserve, exclude from article. |
+| S06-P001/P002 | Same paragraphs, current §5 | Preserved verbatim. |
+| S06-P003 | S06-P005 | Replace later-case result with recurring measurement and the 1970s reconstruction. |
+| S06-P004 | Same ID | Remove 1990-dependent sentences; keep distinct measures and an in-period vintage consideration. |
+| F00-P005 | F00-P006 | Replace the aftermath abstract. All surrounding front matter remains unchanged. |
+| S01-P007–P012 | S01-P013–P018 | Restore question, period and one five-section roadmap. |
+
+Every retired paragraph survives in prior outputs or the before-snapshots in this directory. The former S05 prose is also preserved inside the repository, explicitly excluded from assembly. Seed hashes and the initial preservation manifest retain their original meaning.
+
+## Sources and claims
+
+No new documentary verification, web research or bibliography admission occurred. The pass uses the previously checked windows: Baran–Sweezy pp.95–99 and 246–247; Raddock–Forest 1976 pp.892, 894–897; Eckstein–Fromm pp.1164–1172, 1181; McElhattan pp.22–25, 27–30 and appendix p.28; Weisskopf pp.376–377 for analytical transformation and the established profitability windows for the crisis account. The full claim maps are in the current section working notes.
+
+Sedimentation is an author synthesis about accumulated procedures, inherited survey inputs and organizational responsibilities reproduced through revision. It does not assert an invariant series or a uniformly slow tempo. The 1976 rate revision is a changed statistical representation, not physical expansion. Different indexes, stability conditions and theoretical questions remain distinct. McElhattan's exact release vintage remains unresolved; no policy adoption is claimed. Weisskopf's longer-run distributional mechanism remains separate from surplus absorption and from Perry's investment-location question.
+
+The five reserve-only references (Gittings, Raddock 1990, the separate Board release notice, and the two FOMC records) have their own citation-register table. Their identities, locators and evidence limits remain available. The reserve does not by itself establish unintended consequences or distributive effects.
+
+## Protection and remaining work
+
+Accepted §3.2 remains untouched, including its brief April 1990 G.17 dating clarification. That protected clarification is not a 1990s sequel. All other active prose is checked for dependence on the excluded episodes rather than subjected to a blanket publication-year filter.
+
+S02/S03P source/framing repairs, final citation normalization, author review and disclosure review remain open. No editorial control, active TeX, bibliography, literature note or previous output is rewritten. Gate A is not passed and LaTeX integration is on hold.
+
+The prose-register-critic guidance is applied manually to new prose, supplemented by a literal scan for internal labels. Its previously missing helper is not treated as an executed check. No native Obsidian UI rendering is claimed.
+
+## Validation and installation
+
+Installation completed in the actual working tree. Of 521 pre-existing repository files, eleven allowed staging files changed and 510 remained byte-identical. One file, `manuscript_staging/RESEARCH_RESERVE.md`, was added; no file was deleted. HEAD, branch, Git index and staged diff are unchanged. All 512 pre-existing status entries remain, with only the new reserve guide added as an untracked entry.
+
+Validation passed for five numbered article sections, eight active modules, 53 unique active paragraph IDs and 205 local links/anchors. The abstract contains 189 words and the introduction 710. The protected §3.2 note and payload, the entire §3.1 prose region, §4's first ten paragraphs, the conclusion's first two paragraphs and all front matter outside the abstract are unchanged. The former S05 prose is fully preserved under historical markers and excluded from the reading copy. A negative check confirmed that the assembler rejects reintroducing it as an active module.
+
+No excluded episode was found in the active prose. Later year mentions retained in S03P are source publication dates (1995/1996); accepted S032 retains the protected 1990 release-name clarification. Four proposed source records remain active and five are reserved; their identities and evidence limits are unchanged. Reading-view generation is deterministic, and no internal editing labels were found in the new prose. Native Obsidian UI rendering was not performed.
+
+[Current reading copy](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md), [paper map](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/00_PAPER_MAP.md), [research reserve](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/RESEARCH_RESERVE.md). Audit records: [preservation receipt](PRESERVATION_RECEIPT.json), [validation results](PACKAGE_QA.json), [exact changes](CHANGE_REVIEW.md), [before snapshot](BASELINE.json). New audit records are external to the repository. The manuscript remains a review-pending Markdown draft; no LaTeX integration or Gate A passage occurred.

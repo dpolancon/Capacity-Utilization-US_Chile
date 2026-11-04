@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "run_manifests_checked": 8,
+  "run_artifacts_checked": 140,
+  "changed_run_artifacts": [],
+  "missing_run_artifacts": [],
+  "deadline_checkpoint_files_compared": 140,
+  "changed_prior_delivery_files": [],
+  "phase_one_artifacts_checked": 29,
+  "changed_phase_one_artifacts": [],
+  "manuscript_HEAD": "6e382857f8cb7725dec0b6cdcdf6a06cebb5aca2",
+  "client_date": "2026-11-03",
+  "independent_semantic_verification": "PENDING_BEFORE_ADOPTION",
+  "new_model_fits": 0,
+  "manuscript_edits": 0,
+  "commits": 0,
+  "pushes": 0
+}

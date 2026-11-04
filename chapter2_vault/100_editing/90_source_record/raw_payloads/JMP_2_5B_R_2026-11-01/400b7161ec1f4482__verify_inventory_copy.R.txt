@@ -1,0 +1,18 @@
+# Confirm copied estimates/uncertainty fields are the retained values, not recalculated.
+args<-commandArgs(trailingOnly=TRUE);stopifnot(length(args)==2L)
+project<-normalizePath(args[1],winslash="/",mustWork=TRUE)
+dest<-normalizePath(args[2],winslash="/",mustWork=TRUE)
+src<-read.csv(file.path(project,"inspection/us_repair_audit_consolidation_2026-11-01/affected_models.csv"),stringsAsFactors=FALSE)
+copied<-read.csv(file.path(dest,"output/retained_coefficients_unmodified.csv"),stringsAsFactors=FALSE)
+out<-lapply(seq_len(nrow(src)),function(i){
+ old<-readRDS(src$rds_path[i])$coefficients;z<-copied[copied$model_id==src$model_id[i],]
+ stopifnot(!anyDuplicated(old$term),!anyDuplicated(z$term),setequal(old$term,z$term))
+ z<-z[match(old$term,z$term),]
+ relevant<-intersect(c("estimate","std_error","t_value","p_value"),names(old))
+ unchanged<-all(vapply(relevant,function(nm)isTRUE(all.equal(old[[nm]],z[[nm]],tolerance=1e-13,check.attributes=FALSE)),logical(1)))
+ data.frame(model_id=src$model_id[i],retained_fields=paste(relevant,collapse=";"),copied_values_unchanged=unchanged)
+})
+out<-do.call(rbind,out)
+write.csv(out,file.path(dest,"output/copied_coefficient_validation.csv"),row.names=FALSE)
+stopifnot(all(out$copied_values_unchanged),nrow(out)==34L)
+cat("All 34 copied coefficient tables preserve retained numeric fields.\n")

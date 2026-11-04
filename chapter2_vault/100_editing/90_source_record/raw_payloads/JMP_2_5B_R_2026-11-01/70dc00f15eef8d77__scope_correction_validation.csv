@@ -1,0 +1,7 @@
+"check_id","passed","interpretation"
+"NFC_PBT_row37_A464RC",TRUE,"Direct NFC addendum, not staged NFC_PBT"
+"NFC_PAT_row38_A466RC",TRUE,"Direct NFC addendum, not staged NFC_PAT"
+"derived_NFC_unadjusted_undistributed",TRUE,"Derived flow, not a direct retained-earnings stock"
+"legacy_addenda_reconcile_with_corporate_taxes_dividends",TRUE,"Rows32-34 are whole-corporate, not NFC"
+"NFC_adjustment_bridge",TRUE,"Adjusted and unadjusted NFC profits remain distinct"
+"reinvestment_log_identity",TRUE,"Exact positive-denominator accounting identity, not an estimated response"

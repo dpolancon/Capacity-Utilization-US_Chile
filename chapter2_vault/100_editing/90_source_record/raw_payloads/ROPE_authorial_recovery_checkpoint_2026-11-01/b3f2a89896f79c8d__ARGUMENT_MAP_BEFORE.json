@@ -1,0 +1,156 @@
+{
+  "input": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_02\\CONNECTED_REVIEW.md",
+  "records": [
+    {
+      "paragraph_id": "AR-041-01",
+      "argumentative_job": "Locate the public employment/private investment relation within American Fordism and distinguish institutional strain from synchronous collapse.",
+      "incoming_dependency": {
+        "from": [
+          "AR-032-09",
+          "AR-031-01"
+        ],
+        "object": "Disputed economic meaning of official estimates and public responsibility for employment."
+      },
+      "outgoing_connective_object": {
+        "to": "AR-041-02",
+        "object": "Profitability and investment relations through which productive resources could be used."
+      },
+      "source_support": [
+        {
+          "source_id": "vidal2015",
+          "speaker": "Matt Vidal",
+          "exact_locator": "Printed pp.284–285, 299–301",
+          "role": "Fordist configuration and national differentiation",
+          "container_identity": "Vidal, Matt. 2015. \"Fordism and the Golden Age of Atlantic Capitalism.\" In *The SAGE Handbook of the Sociology of Work and Employment*, edited by Stephen Edgell, Heidi Gottfried and Edward Granter, 283–305. London: SAGE. [Publisher record](https://www.sagepub.com/shop/buy-a-book/the-sage-handbook-of-the-sociology-of-work-and-employment-1-241928).",
+          "accessed_version": "Typeset 23-page chapter from author’s publication page; publisher book record gives December 2015.",
+          "retained_source_locators": "Printed pp.284–285, 299–301; PDF page = printed page −282.",
+          "limits": "Publisher catalog variants prepend “Industrialization”; retain the title printed on the accessed chapter. Do not substitute the distinct Jessop work referenced in its bibliography.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        },
+        {
+          "source_id": "hansen1965reprint",
+          "speaker": "Alvin Hansen in the accessed Senate reprint",
+          "exact_locator": "Printed pp.2082–2085",
+          "role": "Public expenditure/services callback to the established opening and AR-031-01",
+          "container_identity": "Hansen, Alvin H. 1965. \"After the War—Full Employment.\" Reprinted in U.S. Senate, Subcommittee on Employment and Manpower of the Committee on Labor and Public Welfare, *History of Employment and Manpower Policy in the United States, Parts III and IV*, vol. 6 of *Selected Readings in Employment and Manpower*, 2081–2092. Washington, DC: U.S. Government Printing Office. Reprint heading identifies a National Resources Planning Board pamphlet, 1943. [Accessed scan](https://files.eric.ed.gov/fulltext/ED020385.pdf).",
+          "accessed_version": "1965 Senate committee-print reprint, pp.2081–2092; title leaf inspected. Pamphlet heading reads 1943.",
+          "retained_source_locators": "Retained pp.2081–2082, 2082–2085, 2085–2087. PDF page = printed page −2045.",
+          "limits": "The 1942 catalog record is evidence of an earlier pamphlet, not an interchangeable edition. W5 confirmed the reprint ends at 2092 (next item begins 2093). Original-pamphlet PDF access returned 403; no textual identity or revision content is assumed.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        }
+      ],
+      "body_dependencies": [
+        "Samuelson synthesis is an inherited Section 3 opening callback, not a new claim supported by Vidal or Hansen."
+      ],
+      "required_qualifications": [
+        "National Fordist forms differ.",
+        "Firms, workers and public authorities do not have identical interests.",
+        "Growth crisis does not imply a common date of institutional breakdown."
+      ],
+      "prohibited_stronger_claims": [
+        "No complete collapse or uniform state intention.",
+        "No crisis-caused statistical revision inferred."
+      ],
+      "author_acceptance": "not_inferred",
+      "baseline_text": "The crisis of American Keynesianism strained the relationship between public efforts to sustain employment and the conditions governing private production and investment. Public expenditure and services formed part of Hansen's program, while Samuelson's synthesis articulated stabilization with confidence in private economic activity. Within the American Fordist arrangement, mass production, wage formation, economic management and the international regime supported a period of expansion, although their institutional relations differed from those of other national forms of Fordism (Vidal 2015, pp.284–285, 299–301). Their connection did not make the interests of firms, workers and public authorities identical. By the early 1970s, pressures across production, national institutions and international relations placed the reproduction of that arrangement in question. Knowing how much plant was unused remained pertinent to employment, but the possibilities for expansion also depended on the profitability and investment relations through which the plant would be used. Established statistical routines continued to operate within these pressures; the crisis of the growth configuration did not give every institution or procedure a common date of breakdown.",
+      "baseline_sha256": "35627ae2a59829ae2c60014bef4adea84f017fc3f4496bf985b6ea27768d045b",
+      "authorization_for_prose_edit": "User-authorized ten-task external batch; no promotion or acceptance"
+    },
+    {
+      "paragraph_id": "AR-041-02",
+      "argumentative_job": "Specify the transmission of adverse sectoral relative prices through defensive labour strength to profits, without explaining the entire crisis.",
+      "incoming_dependency": {
+        "from": [
+          "AR-041-01"
+        ],
+        "object": "Profitability relations within the Fordist arrangement"
+      },
+      "outgoing_connective_object": {
+        "to": "AR-041-03",
+        "object": "How output/utilization changes affect the interpretation of distribution"
+      },
+      "source_support": [
+        {
+          "source_id": "weisskopf1979",
+          "speaker": "Thomas E. Weisskopf",
+          "exact_locator": "Printed pp.357, 360–361, 368, 372–373",
+          "role": "US nonfinancial corporate sector 1949–1975; cyclical offensive versus longer-run defensive labour; sectoral terms of trade",
+          "container_identity": "Weisskopf, Thomas E. 1979. \"Marxian Crisis Theory and the Rate of Profit in the Postwar U.S. Economy.\" *Cambridge Journal of Economics* 3 (4): 341–378. [Published record](https://doi.org/10.1093/oxfordjournals.cje.a035429).",
+          "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+          "retained_source_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+          "limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        }
+      ],
+      "required_qualifications": [
+        "Domestic and foreign relative-price relations; not foreign trade alone.",
+        "Not simply wages exceeding productivity.",
+        "Origins of adverse price movements unresolved.",
+        "Retrospective explanation rather than 1973 actor knowledge."
+      ],
+      "prohibited_stronger_claims": [
+        "No complete explanation of Fordist demise.",
+        "No attribution of price origins to an unverified cause."
+      ],
+      "author_acceptance": "not_inferred",
+      "baseline_text": "Weisskopf's retrospective study of the US nonfinancial corporate sector in 1949–1975 specifies one of these relations. He distinguished offensive wage gains during the cycle from predominantly defensive labour strength over the longer run. Adverse movements in the sector's terms of trade reduced the purchasing power of its income; workers' defense of their position transmitted part of that loss to profits (1979, pp.357, 360–361, 368, 372–373). The relative prices at issue concerned the sector's exchanges with domestic as well as foreign activities, so the mechanism cannot be reduced to foreign trade. Nor was the longer-run decline simply a succession of real-wage gains exceeding productivity growth. The pressure on profitability arose through the distribution of a real-income loss. Weisskopf left the sources of the adverse price movements unresolved, making this a specified transmission mechanism within the Fordist crisis rather than a complete explanation of its origins or demise.",
+      "baseline_sha256": "7fffb5c22600ea78b54c0f6a60bd07b8f624bfb36bbe9bac1f2a0ef1565ecf98",
+      "authorization_for_prose_edit": "User-authorized ten-task external batch; no promotion or acceptance"
+    },
+    {
+      "paragraph_id": "AR-041-03",
+      "argumentative_job": "Distinguish overhead-labour effects and possible reverse causation from direct readings of wage share or slack, then connect the explanation to measurement routines.",
+      "incoming_dependency": {
+        "from": [
+          "AR-041-02",
+          "AR-031-04",
+          "AR-031-05"
+        ],
+        "object": "Distribution, expenditure and the difference between surplus-absorption and profitability explanations"
+      },
+      "outgoing_connective_object": {
+        "to": "AR-042-01",
+        "object": "Concrete reported observations used to judge expansion"
+      },
+      "source_support": [
+        {
+          "source_id": "weisskopf1979",
+          "speaker": "Thomas E. Weisskopf",
+          "exact_locator": "Printed pp.354–357; p.373",
+          "role": "Overhead-labour adjustment and possible profit decline → investment weakening → lower utilization",
+          "container_identity": "Weisskopf, Thomas E. 1979. \"Marxian Crisis Theory and the Rate of Profit in the Postwar U.S. Economy.\" *Cambridge Journal of Economics* 3 (4): 341–378. [Published record](https://doi.org/10.1093/oxfordjournals.cje.a035429).",
+          "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+          "retained_source_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+          "limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        },
+        {
+          "source_id": "baransweezy1968",
+          "speaker": "Paul Baran and Paul Sweezy",
+          "exact_locator": "Printed pp.95–99; pp.246–247 n.25/Table 14",
+          "role": "Backward reference to their distinct productive-improvement/surplus-absorption inquiry",
+          "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+          "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+          "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+          "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        }
+      ],
+      "required_qualifications": [
+        "Wage-share effect is possible, not inevitable.",
+        "Adjustment rests on explicit assumptions.",
+        "Observed slack need not be the original cause.",
+        "Critical accounts remain substantively distinct."
+      ],
+      "prohibited_stronger_claims": [
+        "No wage share as unqualified bargaining-power index.",
+        "No shared critical theory inferred from comparing inquiries."
+      ],
+      "author_acceptance": "not_inferred",
+      "baseline_text": "Capacity utilization entered the explanation because changes in output could themselves alter the apparent distributional relation. When production fell, overhead labour that could not immediately be reduced with it could raise the observed wage share without an equivalent increase in bargaining strength. Weisskopf adjusted for this effect through explicit assumptions, rather than reading the unadjusted share directly as an index of labour's position (1979, pp.354–357). He also warned that a downturn in profits could weaken investment and subsequently lower utilization, reversing the causal interpretation that would make observed slack the original source of the profit decline (p.373). This argument differed substantively from Baran and Sweezy's emphasis on surplus absorption: productive improvements and investment outlets were their problem, while Weisskopf assigned greater weight to distribution in explaining the longer-run decline. Both inquiries nevertheless made the movement from available productive resources to sustained accumulation an economic question. For public employment responsibilities, the consequence was practical: a measure of unused facilities could inform a judgment about expansion without explaining either the expenditure firms would undertake or the conditions under which it would be profitable. The reporting and statistical routines examined next gave these judgments concrete objects, whose construction mattered to the constraints they could reveal.",
+      "baseline_sha256": "ba295fa7cdc79dcf837eada27e717a726ee17d282712f1f0a14bc98e858923d2",
+      "authorization_for_prose_edit": "User-authorized ten-task external batch; no promotion or acceptance"
+    }
+  ],
+  "source_verification": "inherited_project_findings_not_new_primary_reading"
+}

@@ -1,0 +1,63 @@
+# P8 — Technical comparison set for later re-estimation
+
+**No candidate currently qualifies for final capacity estimation.** The review nominates two core comparisons and six sensitivity definitions conditionally; three additional definitions remain diagnostic controls. All 11 original NFC definitions and every 1931–2024 observation are preserved. No preferred estimate is adopted and no model is fitted.
+
+The classification follows the rules saved before running `codes/classify_candidate_readiness.R`. That script reads measurement definitions, coverage and source/arithmetic validation only. It does not read model coefficients, significance stars or fit statistics. The full disposition is in `output/candidate_readiness.csv`; `output/readiness_summary.csv` records the counts.
+
+## Conditional core comparison
+
+| Definition | Why retain it | What the comparison isolates | Present disposition |
+|---|---|---|---|
+| C4_EARLIEST_ANCHOR | Full observed investment history; earliest available 1925 net anchors for both assets; complete inherited product-value kernel | Earliest-anchor implementation relative to C2; recovered prices also change | Conditional technical reference, not a preferred empirical estimate |
+| C2_FULL_HISTORY | Full observed investment history; same inherited physical survival and product-value rule, retaining legacy asset-specific price-recovery starts | Anchor/history conventions can be compared explicitly with C4 and C1 | Conditional core comparator |
+
+Use C4 as the **implementation reference** when describing what the full-history, earliest-anchor algorithm does. Its role is justified by a transparent information convention, not by the size of its stocks, CFC fit, coefficient signs or precision. C2 makes the consequence of that convention inspectable. Neither has independent investment-price validation or empirically identified NFC survival parameters.
+
+## Conditional sensitivity set
+
+Retain C2_SEED_MINUS_2PCT, C2_SEED_PLUS_2PCT, C2_L_MINUS20PCT, C2_L_PLUS20PCT, C2_ALPHA_MINUS03 and C2_ALPHA_PLUS03. These six are **C2-based** comparisons. They are not one-assumption changes relative to C4, whose recovery anchors differ.
+
+The mean-life/shape variants jointly alter valuation, recursively recovered prices and physical survival. The seed variants alter the initialization price slope. The separate P4 fixed-price survival table holds C4 investment prices fixed and addresses a different question. Keep joint and fixed-price sensitivities separately named. These ranges are maintained scenarios, not estimated parameter intervals or statistical confidence sets.
+
+All sensitivity definitions are conditionally eligible for later technical design discussion. This does not authorize an unrestricted Cartesian search across stock variants, wage measures, windows, surplus definitions and estimators. Specify a small economically motivated design after settling the estimand; retain the wider measurement grid as a transparent sensitivity record.
+
+## Held diagnostic controls
+
+| Definition | Reason for held status | Why preserve it |
+|---|---|---|
+| C0_SOURCE_ONLY | Retains the extra mean-life value cutoff and legacy emitted gross-history convention | Isolates source-sector correction under the old algorithm; physical survival itself is not equated with the value cutoff |
+| C1_FULL_NET_KERNEL | Removes the extra value cutoff but retains legacy emitted gross history | Shows the difference between changing valuation and including all observed gross-stock vintages |
+| C3_COHORT_GEOMETRIC | Uses a different cohort-value interpretation instead of the inherited manual product rule | Keeps the valuation ambiguity visible; future use requires explicit adjudication rather than selecting the smaller CFC gap |
+
+Held does not mean deleted, empirically falsified, or excluded because of warm-up. These controls remain part of the comparison record. Their role differs from nominating a final estimation baseline.
+
+## Shared open gates
+
+| Gate | Evidence already available | What is still needed |
+|---|---|---|
+| Sector/source identity | Correct NFC equipment/structures rows and source concepts; unchanged inputs/producers/results checked | Carry the same verified identities into any new estimation input panel |
+| Investment prices and vintage | Positive recovered prices and exact anchors; P1 bounded source search documented | Independent matched investment-price evidence, release-vintage reconciliation and explicit treatment of reference-year aggregation |
+| Physical survival/composition | Internally coherent Weibull schedules; inherited methodological choices and sensitivity disclosed | Defensible US NFC evidence or an explicit maintained-assumption interpretation; no parameter tuning to desired outcomes |
+| Value kernel and annual timing | Manual product rule and separate cohort-value diagnostic; CFC and stock-flow checks | Conditional-survivor versus cohort-value interpretation, investment timing and observational CFC reconciliation |
+| Initialization/prehistory | Full observed history, seed shares and prehistory attenuation recorded | Disclose unobserved initial cohorts and seed-price assumptions; attenuation alone does not bound stock error |
+| R1 capacity mapping | Principal structural route and conditional normal-path proofs retained | Exact empirical estimand, composition and reinvestment channels, normal operating assumptions and recovery law |
+| Inference | P6 protocol; retained historical evidence and missing payloads mapped | Exact primitive/common-trend/polynomial design, covariance, deterministic case and justified calibration |
+| Authorial adoption and execution | Transparent comparison set prepared | Final authorial choices and a separately authorized re-estimation pass |
+
+Every row has `eligible_to_fit_now=FALSE` and `final_preferred_estimate_adopted=FALSE`. “Conditionally eligible” refers to its technical comparison role after the named gates are resolved. It does not certify a validated capacity series or permission to execute an estimator.
+
+Warm-up remains a limitation. No automatic 1947 cutoff is applied, and no early sample or entire candidate is discarded on that basis. Candidate nomination neither repairs nor overrides the missing corrected 2.5A package.
+
+## Distribution and surplus ingredients for a later design
+
+Keep P5's raw NFC compensation/GVA share, current investment-weighted C and lagged-allocation comparison available. They remain separately defined ingredients, not interchangeable fitted regressors. Historical S50/S61 Set-2 coefficients use a different stock-weighted construction and cannot be relabeled as estimates on the new C.
+
+For reinvestment accounting, keep NOS, GOS, direct adjusted undistributed profits and separately derived unadjusted undistributed profits distinct. Correct NFC unadjusted PBT/PAT come from raw rows 37/38; the staged rows 32–34 are corporate addenda and cannot be used as NFC denominators. Matching nominal ratios does not establish normal real accumulation or its distributional derivative.
+
+The older net-stock S50/S61 models and FIN-source gross-stock D12 models are historical evidence families. None is a fitted version of the corrected NFC candidates. Their researcher-preference presentation decisions and conditional patterns can remain in the record while capacity-estimation promotion is held.
+
+## Recommendation carried to the final gate
+
+Take **C4 versus C2** to authorial review as the core technical comparison, with the six clearly labeled C2 sensitivities and the three preserved diagnostics. Resolve investment-price evidence and valuation/timing assumptions before authorial baseline adoption. In parallel, settle whether the empirical target is an aggregate proportional-expansion elasticity, a composition-mediated response or the total R1 response including reinvestment. P6 shows why those targets require different coefficient contrasts.
+
+No sign-based or star-based ranking was performed. The 0.34/0.36 example remains outside claims of validated NFC capacity magnitudes. R1, the constructed counterfactual normal path, Chile's exploratory role, the missing 2.5A pin and the existing authorial locks remain intact. Next: P9 prepares the authorial editing package; P10 verifies preservation and presents the combined review gate.

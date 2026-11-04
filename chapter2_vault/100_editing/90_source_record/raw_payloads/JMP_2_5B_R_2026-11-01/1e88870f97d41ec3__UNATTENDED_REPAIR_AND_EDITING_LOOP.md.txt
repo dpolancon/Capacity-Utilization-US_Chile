@@ -1,0 +1,83 @@
+# Unattended reconstruction, validation and editing-preparation loop
+
+Created 2026-11-01, America/Santiago. This is a finite continuation of the current chat, not permission to re-estimate the paper or edit its manuscript.
+
+## Scope and completion
+
+The loop broadens the work beyond finding one price series. It will acquire/map price evidence, reconcile valuation assumptions, reconstruct and validate measurement candidates, review accounting and distributive measures, specify inference, nominate a re-estimation comparison set, and prepare documentation that can be edited into the paper after review.
+
+Follow-ups are planned every 15 minutes. Stop when the queue is complete, when all remaining independent tasks are held, after 12 scheduled runs, or at 2026-11-01T21:33:29.000Z (six hours after setup), whichever comes first. A held source task must not prevent independent accounting, inference, impact or writing preparation.
+
+No model re-estimation, investment-function fitting, unit-root auxiliary regressions, cointegration estimation, bootstrap, replacement p-values, manuscript edits, commits, pushes, merges, PRs or messages to other people are authorized. All scientific reconstruction, statistics, accounting tables and new diagnostic charts must be produced by R code. Python is restricted to orchestration, file inspection and fingerprints.
+
+## Protected material and authoritative starting point
+
+- Empirical repository: C:/ReposGitHub/Capacity-Utilization-US_Chile, read-only.
+- Provider repository: C:/ReposGitHub/US-BEA-Income-FixedAssets-Dataset, read-only.
+- Dissertation clone: C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/phd-dissertation; baseline HEAD 6e382857f8cb7725dec0b6cdcdf6a06cebb5aca2; no manuscript or existing checkpoint edits.
+- Consolidated audit: C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/inspection/us_repair_audit_consolidation_2026-11-01.
+- Phase-one measurement repair: C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/measurement_repair/us_nfc_source_price_survival_2026-11-01. Preserve this delivered bundle; later scripts and results belong in versioned run folders here.
+- Phase one corrected the NFC selectors and generated 11 measurement candidates. C4 uses complete observed history and earliest anchors under the manual product rule. It is not a promoted estimation baseline.
+- Independent investment-price validation and empirical NFC survival-parameter validation remain open. The earlier 34 gross-stock objects are diagnostics with an unresolved sector lineage for capacity interpretation. The missing corrected 2.5A package remains pinned.
+
+All loop writes belong under C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/autonomous_consolidation_loop_2026-11-01/runs or its progress/state files. Public data downloads must be immutable, source-labeled and hashed. Never overwrite an original source, plot, model, measurement candidate or report. Never bypass permissions or ask for passwords/verification codes in chat.
+
+## Work packages
+
+| ID | Work package | Expected result |
+|---|---|---|
+| P0 | Verify starting state and authorization | runs/000_preflight/PREFLIGHT.json |
+| P1 | Acquire and map independent investment-price evidence | PRICE_SOURCE_AND_VINTAGE_REVIEW.md; raw_download_manifest.csv |
+| P2 | Reconcile parameter and valuation provenance | SURVIVAL_AND_VALUATION_ASSUMPTIONS.md |
+| P3 | Reconstruct reproducible measurement candidates | codes/*.R; candidate_definitions.csv; candidate_input_manifest.csv |
+| P4 | Validate prices, survival, history and stock flows | MEASUREMENT_VALIDATION_MATRIX.md; measurement_gates.csv |
+| P5 | Reconcile surplus, reinvestment and distribution measures | NFC_ACCOUNTING_AND_DISTRIBUTION_REVIEW.md; codes/accounting_review.R |
+| P6 | Prepare the statistical inference protocol | REESTIMATION_AND_INFERENCE_PROTOCOL.md |
+| P7 | Complete the empirical and document impact map | RESULT_AND_DOCUMENT_IMPACT_MAP.md |
+| P8 | Nominate candidates for later re-estimation | CANDIDATE_SHORTLIST_FOR_REESTIMATION.md; candidate_readiness.csv |
+| P9 | Prepare the authorial editing package | EDITING_READINESS_PACKAGE.md |
+| P10 | Verify preservation and prepare the review gate | FINAL_REVIEW_GATE.md; final_preservation.json; new_file_manifest.json |
+
+The machine-readable actions, dependencies and expected artifacts are in work_queue.json. Hard dependencies must be completed; soft dependencies may be held with explicit consequences. P8-P10 wait until the relevant upstream packages have completed or recorded a hold.
+
+## Loop operation
+
+1. Read the latest human instructions first, then this plan, work_queue.json, loop_state.json and PROGRESS.md. Human corrections override saved assumptions.
+2. Check completion, deadline and run-count conditions. If a prior run is marked running, inspect its actual artifacts/process state before continuing; do not assume success or blindly repeat work.
+3. Select an unfinished ready package. Complete one or more bounded packages per run. Capture the exact input/code/definition hashes and reuse verified results when unchanged.
+4. Write into a fresh numbered run folder. Put R code in codes/, raw immutable downloads in raw/, quantitative outputs in output/ and analytical prose in reports/.
+5. Advance a package to done only when its expected evidence exists and has been checked. Mark it held with the specific dependency and reactivation condition if evidence is unavailable. After three distinct attempts at a missing public source, stop retrying the same unchanged problem and continue independent work.
+6. Update work_queue.json, loop_state.json and PROGRESS.md with artifacts, source changes, validation results and next work. Record substantive decisions as proposals; do not lock authorial choices.
+7. Produce material progress findings only. Do not repeat unchanged status. On completion or a genuine need for authorial input, deliver one review gate and pause the automation using its recorded identifier. Never invent an automation identifier.
+
+## Scientific decision rules
+
+Candidate comparison concerns readiness for later re-estimation. It does not authorize fitting the candidates or naming a statistically superior preferred estimate.
+
+Source identity, units, time/vintage alignment and stock-flow arithmetic must be verified. An exact anchor reconstruction is an identity by construction, not independent price validation. The wealth-price diagnostic from FAAt402 is not an investment deflator. Correctly mapped FAAt408 may support an investment-price diagnostic only with matching FAAt407 and documented reference levels/vintage.
+
+Survival and age-price profiles remain distinct. Preserve the recorded manual product rule as an implementation candidate, keep cohort-geometric diagnostics separate, and do not choose new parameters by minimizing CFC gaps or recovering favored coefficients. Separate fixed-price survival effects from changes that also alter inferred prices.
+
+Warm-up limitations accompany observations; they are not automatic exclusions. Record seed-priced vintages and unobserved prehistory. Missing price or parameter validation means a held or conditional disposition, not forced promotion. Actual nominal reinvestment patterns cannot by themselves establish the response of normal real accumulation.
+
+Retain raw NFC wage share as a comparison to the author-selected productive-investment-weighted measure. Distinguish net/gross surplus, capital consumption, physical withdrawals, corporate-income taxes, production taxes and retained earnings.
+
+## Editing backbone and voice
+
+The fixed argumentative chain is: internally divided firm and market anarchy -> distributive conflict -> technique choice and reinvestment -> productive-capacity formation -> realization through effective demand. R1 is principal. The normal path is a constructed counterfactual with mu^N=1, not an asserted historical convergence path.
+
+Read the authorial Constitution and model under C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/inputs/JMP_CHECKPOINT_2_5B_HANDOFF_2026-10-31/governance/. Read the locked structure, appendix allocation and micro-outline under the dissertation clone's docs/jmp/checkpoints/2_5D/. Use the firm-to-R1 before-after pair as a bounded example, not a license to rewrite every passage alike. The measurement passage remains subject to the newer source findings.
+
+A/a, B/b and Q/q remain level/growth pairs; y,k are log levels and g_Y,g_K growth rates. Capital composition kappa is not mechanization growth q. Keep Chile exploratory. Preserve title, abstract and six-section locks; report any now-unsupported empirical payload as an authorial review item instead of silently changing it.
+
+Write documentation proposals in the author's economic vocabulary, with concrete quantities and restrained qualifications. Avoid procedural jargon in reader-facing prose, fabricated sources, unsupported statistical certainty and claims about defeating AI detectors.
+
+## Unattended operation
+
+This chat's scheduled follow-up will resume the queue while local access is available. Keep the computer powered on and the desktop app running, as required for scheduled work with local files: [official documentation](https://learn.chatgpt.com/docs/automations?surface=app).
+
+The current chat is the destination. Do not create a separate task, cron workaround or background model/API agent. Use the existing app scheduling tool. The loop has no authorization to message other tasks or people.
+
+## Reviewable outputs
+
+The final package should contain a source/price provenance decision, candidate definitions and R producers, validation and sensitivity matrices, accounting/distribution review, an inference specification, candidate readiness dispositions, a document-impact map, restrained editing proposals and a preservation manifest. If empirical gates remain unresolved, the editing package must show those limits plainly and still prepare all independent improvements.

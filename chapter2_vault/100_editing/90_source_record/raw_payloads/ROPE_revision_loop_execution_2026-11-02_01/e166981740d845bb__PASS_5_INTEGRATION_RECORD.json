@@ -1,0 +1,54 @@
+{
+  "status": "complete_final_prose_pass",
+  "parent": "CUMULATIVE_CANDIDATE.md after pass 3 (reconstructable from PROVISIONAL_ABSTRACT.json and immutable baseline)",
+  "parent_sha256_normalized": "d4671804e3799ec7b7b12dc832f415a26ad4288eb886f7beebd5528c0a56128f",
+  "final_sha256": "04f01311aa3d5e6611087b0c9633226c328af991ad4c1c70400625f1ae9aa5bd",
+  "checks": [
+    {
+      "join": "Introduction / §2 / Hansen",
+      "review": "The crisis puzzle returns to the rise; the empirical antecedent makes unused possibilities visible without assigning postwar procedures to Brookings. The selected thematic Hansen entry answers S02-P011.",
+      "decision": "retain"
+    },
+    {
+      "join": "Hansen / Samuelson / McGraw–Hill",
+      "review": "All eleven paragraphs retain expenditure/services, purchasing power, numerical constraints, institutional work, advanced methods, pedagogy and political synthesis. The publishing/survey adjacency remains separate from proof of a coordinated strategy.",
+      "decision": "retain"
+    },
+    {
+      "join": "§3 opening / §3.1 / §3.2",
+      "review": "Public management and critical inquiry remain distinct questions. Baran–Sweezy’s index and investment criticism give critical inquiry content; the transition then follows information into reporting and official construction. No theory endorsement or acquisition-caused adoption is introduced.",
+      "decision": "retain"
+    },
+    {
+      "join": "§3.2 / §4.1–4.3",
+      "review": "Official recurring work remains distinct from analytical proposals. Weisskopf specifies a transmission mechanism; Perry specifies input constraints and investment location. The synthesis preserves different explanations and retrospective timing.",
+      "decision": "retain"
+    },
+    {
+      "join": "§4.3 / §4.4",
+      "review": "The paragraph on debate ends by requiring the Board’s operations to be traced; the next paragraph supplies those operations. No debate-caused revision inference.",
+      "decision": "retain"
+    },
+    {
+      "join": "§4.4 / §4.5",
+      "review": "Manufacturing survey inputs persist; materials remain a different construction. The explicit return to 1968 prevents inflation analysis from appearing to originate in the crisis. Common rounded benchmarks and data releases remain distinguished.",
+      "decision": "retain"
+    },
+    {
+      "join": "§4.5 / conclusion / introductory questions",
+      "review": "The conclusion answers how corporate information acquired recurring public authority and what critical inquiry shows about realization through accumulation. It retains the original-motive limit and cannot turn continuity into unchanged policy objectives. AR-05-04 remains exact.",
+      "decision": "retain"
+    },
+    {
+      "join": "Integrated body / abstract, finalized last",
+      "review": "The two-sentence recast preserves the joint interpretation while letting each actor carry a verb. The remaining sentences stay at the body’s warranted level: reconstruction with retained surveys, corporate ownership alongside operations, critical inquiry without theory endorsement, and distinct analytical uses.",
+      "decision": "adopt_provisionally_in_external_candidate"
+    }
+  ],
+  "integration_only_repairs": 0,
+  "abstract_finalized_last": true,
+  "author_acceptance": false,
+  "promotion_authorized": false,
+  "final_normalized_text_sha256": "611281c17db36c751ecf352905a7a14f1e64441c3d6ecfbdceed1d953ce88652",
+  "verification_metadata_repair": "Separated Windows on-disk byte hash from normalized text hash; prose unchanged."
+}

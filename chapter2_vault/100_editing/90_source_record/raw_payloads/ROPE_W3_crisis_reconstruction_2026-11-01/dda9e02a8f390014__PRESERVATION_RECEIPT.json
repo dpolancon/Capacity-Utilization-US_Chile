@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "repository_files": 525,
+  "changed_files": [
+    "manuscript_staging/00_PAPER_MAP.md",
+    "manuscript_staging/ASSEMBLED_REVIEW.md",
+    "manuscript_staging/CITATION_REGISTER.md",
+    "manuscript_staging/sections/04_CRISIS.md",
+    "manuscript_staging/tools/assemble_review.py"
+  ],
+  "unchanged_files": 520,
+  "head_branch_index_staged_diff": "unchanged",
+  "porcelain_status_matches_baseline": true,
+  "W1_section31_and_section32_entire_notes_and_all_preservation_materials": "unchanged",
+  "figures_bibliography_latex_editorial_controls_literature": "unchanged",
+  "assembly_check": {
+    "status": "passed",
+    "mode": "check",
+    "modules": 8,
+    "paragraph_ids": 62,
+    "local_links_checked": 195,
+    "accepted_payload_and_snapshot": "unchanged",
+    "current_S032_draft": "matches_review_pending_revision_record",
+    "writes": []
+  },
+  "latex_integration": "not_performed",
+  "gate_A": "not_passed",
+  "bibliography_admission": "not_performed",
+  "final_sha256": {
+    "manuscript_staging/sections/04_CRISIS.md": "862DCCC2F21CC194F18B2AFABCBA3EF51AEA0FB0A46877EFE336EB2FF890C43A",
+    "manuscript_staging/CITATION_REGISTER.md": "FBB95B72DF54F2FF5B866E474A5D1A31DE5131046AA2BCA242A537ECBB687FD1",
+    "manuscript_staging/tools/assemble_review.py": "CCC1956967F715E8B10230E30774B01813FC839E4864C0A3215D6AE9FD76B737",
+    "manuscript_staging/00_PAPER_MAP.md": "BA4B8F24A07EADF6DA3F3504F4F28E83B53D2C5895FE0BCB325030BFF49AF02A",
+    "manuscript_staging/ASSEMBLED_REVIEW.md": "0FA0EA58FED3D271200168B702A2EAA82C7A7418C42C58AC214784440468F7CB"
+  }
+}

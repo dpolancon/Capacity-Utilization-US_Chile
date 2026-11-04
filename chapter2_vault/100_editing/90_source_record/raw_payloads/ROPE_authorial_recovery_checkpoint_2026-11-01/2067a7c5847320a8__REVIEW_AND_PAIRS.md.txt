@@ -1,0 +1,89 @@
+# Task 2: Reporting, classification and investment judgments: §§4.2–4.3
+
+The sequence moves from classification inside corporate reporting to public judgments about constraints, then to the location and realization of investment. Four local changes clarify the objects being connected or the speaker of a published comment. The industrial examples, chronology, expenditure conditions and distinction between an alternative and an official responsibility remain intact. The account still develops an economic problem rather than narrating a procession of Brookings speakers. No defect introduced by these changes required a repair round.
+
+No new primary-source verification. Exact source versions and locators are retained in CHANGE_AND_LOCATOR_LOG.json.
+
+## AR-042-01 — retained
+
+Retain: firm identity, industrial location, planned expenditure and producer testimony have explicit and distinct roles. The repeated classification vocabulary follows the historical operation.
+
+Retained exactly; its complete text and hash are in the log.
+
+Retain the claim-adjacent Greenwald locator, in Klein 1973 pp.759–760; no block quote or wider citation scope is needed.
+
+Firm assessments carry forward the end of §4.1 and §3.2. Classification prepares the move to public calculation in AR-042-02.
+
+## AR-042-02 — revised externally
+
+The closing 'Their connection' follows two analytical actors, purposes and periods. Naming the connection between purposes makes the scope of the no-common-vintage qualification explicit.
+
+**Before**
+
+Public calculation required further judgments about the constraints represented by the observations. The Federal Reserve's Nathan Edmonson explained the rationale for its major-materials measure through the possibilities of substitution: when utilization was high across a strategic group of materials industries and dispersion was low, replacing a scarce material with another offered less relief. The grouping mattered because the industries could constrain expansion together. Edmonson also suggested that changes in product mix might affect the value-added-weighted production index differently from firms' reported operating rates, introducing cyclical movement into implied capacity (in Klein 1973, pp.760–761). This second explanation was a conjecture about the relation between the inputs, rather than an established magnitude of bias. His materials rationale and the possible product-mix effect both locate economic judgments within the Board's statistical work, although they make different claims. The materials estimates could also be appropriated for another purpose: Baran and Sweezy had drawn on their movement when defending their account of productive possibilities. The earlier use of Fed materials estimates by Baran and Sweezy and Edmonson's later rationale locate different analytical purposes within public materials estimation. Their connection does not establish an unchanged construction or common release vintage across those settings.
+
+**After**
+
+Public calculation required further judgments about the constraints represented by the observations. The Federal Reserve's Nathan Edmonson explained the rationale for its major-materials measure through the possibilities of substitution: when utilization was high across a strategic group of materials industries and dispersion was low, replacing a scarce material with another offered less relief. The grouping mattered because the industries could constrain expansion together. Edmonson also suggested that changes in product mix might affect the value-added-weighted production index differently from firms' reported operating rates, introducing cyclical movement into implied capacity (in Klein 1973, pp.760–761). This second explanation was a conjecture about the relation between the inputs, rather than an established magnitude of bias. His materials rationale and the possible product-mix effect both locate economic judgments within the Board's statistical work, although they make different claims. The materials estimates could also be appropriated for another purpose: Baran and Sweezy had drawn on their movement when defending their account of productive possibilities. The earlier use of Fed materials estimates by Baran and Sweezy and Edmonson's later rationale locate different analytical purposes within public materials estimation. The connection between these analytical purposes does not establish an unchanged construction or common release vintage across those settings.
+
+Retain Edmonson's pp.760–761 in place. Baran–Sweezy remains a backward reference to §3.1, with its English-edition pp.246–247 n.25 support preserved in the map.
+
+The final qualification now names the comparison it limits. The transition to interindustry constraints remains unchanged.
+
+## AR-043-01 — revised externally
+
+Greenspan's page-only parenthesis relies on the reader carrying Klein's publication identity across a change of speaker. An explicit narrative locator preserves both identities.
+
+**Before**
+
+An economy could possess unused facilities while lacking the intermediate inputs needed to operate them. This interdependence gave the 1973 capacity debate its investment problem. Klein's treatment of production functions, input–output relations and linear programming sought to register bottlenecks transmitted across industries; a fuller combined system remained a research prospect, with intensive applications in particular industries (1973, pp.744–749). Greenspan emphasized shortages and delivery delays while acknowledging the difficulty of combining engineering constraints with substitution responsive to prices (pp.757–759). Both interventions made the conditions of joint expansion consequential for a capacity estimate. An industry's unused plant did not establish how far its output could increase when inputs were constrained elsewhere. A measure attentive to those relations could illuminate immediate limits to production and price pressure, but its usefulness for investment depended on distinguishing the location of the constraint from the facilities that appeared idle because of it.
+
+**After**
+
+An economy could possess unused facilities while lacking the intermediate inputs needed to operate them. This interdependence gave the 1973 capacity debate its investment problem. Klein's treatment of production functions, input–output relations and linear programming sought to register bottlenecks transmitted across industries; a fuller combined system remained a research prospect, with intensive applications in particular industries (1973, pp.744–749). Greenspan (in Klein 1973, pp.757–759) emphasized shortages and delivery delays while acknowledging the difficulty of combining engineering constraints with substitution responsive to prices. Both interventions made the conditions of joint expansion consequential for a capacity estimate. An industry's unused plant did not establish how far its output could increase when inputs were constrained elsewhere. A measure attentive to those relations could illuminate immediate limits to production and price pressure, but its usefulness for investment depended on distinguishing the location of the constraint from the facilities that appeared idle because of it.
+
+Move the same exact pp.757–759 to the named speaker and spell out the containing publication. Klein's own pp.744–749 remain where they support his research program. No locator is removed or broadened.
+
+The two interventions retain parallel but different accounts of joint expansion. The unused facilities/input constraint distinction continues directly into Perry's example.
+
+## AR-043-02 — revised externally
+
+'The difference' leaves the investment turn dependent on retrieving the precise contrast through Perry's recommendation. Repeat the two economic objects so the turn carries its own explanation.
+
+**Before**
+
+Perry's automobile example made that distinction concrete. An automobile plant unable to obtain steel could have unused facilities and still be unable to increase production. Calling the automobile industry fully employed under this constraint might describe its immediate output limit, yet suggest a need for more automobile capacity where the obstacle was steel supply. Perry therefore proposed examining operating rates alongside conditions in labour and materials markets (in Klein 1973, pp.761–762). The difference changes the investment question. Relieving the input constraint could require expenditure upstream even while spare automobile facilities made further investment in the user industry unnecessary for that purpose. A bottleneck was therefore compatible with both unused plant and a need for additional capacity elsewhere. Identifying where investment could relax the constraint, however, did not establish who would undertake it or under which conditions of demand and profitability. The industrial location of a useful productive addition and the economic conditions generating expenditure remained distinct questions. These implications concern where investment might be useful, not a policy program attributed to Perry.
+
+**After**
+
+Perry's automobile example made that distinction concrete. An automobile plant unable to obtain steel could have unused facilities and still be unable to increase production. Calling the automobile industry fully employed under this constraint might describe its immediate output limit, yet suggest a need for more automobile capacity where the obstacle was steel supply. Perry therefore proposed examining operating rates alongside conditions in labour and materials markets (in Klein 1973, pp.761–762). The distinction between a constraint on steel supply and unused automobile facilities changes the investment question. Relieving the input constraint could require expenditure upstream even while spare automobile facilities made further investment in the user industry unnecessary for that purpose. A bottleneck was therefore compatible with both unused plant and a need for additional capacity elsewhere. Identifying where investment could relax the constraint, however, did not establish who would undertake it or under which conditions of demand and profitability. The industrial location of a useful productive addition and the economic conditions generating expenditure remained distinct questions. These implications concern where investment might be useful, not a policy program attributed to Perry.
+
+Retain Perry's pp.761–762 beside his recommendation. The subsequent conditional investment implications remain the paper's reasoning; they are not folded into the source account by extending the citation.
+
+The additional nouns recall Perry's actual example. They do not replace the later distinction between useful investment location and expenditure conditions.
+
+## AR-043-03 — revised externally
+
+The opening 'those questions' reaches past the preceding paragraph's attribution qualification. Name investment location and expenditure conditions to keep the cross-literature comparison anchored.
+
+**Before**
+
+The relation between those questions brings the investment debate into contact with the critical inquiries developed above. Baran and Sweezy challenged the inference from a technically superior replacement to effective investment demand. Perry distinguished additional facilities in a user industry from investment that could relieve its input constraint. Weisskopf's retrospective account examined the transmission of pressure onto profits and the possibility that weakened investment would subsequently lower utilization. These arguments concern different relations within accumulation, and Weisskopf's later explanation cannot be assigned to the participants in the 1973 discussion. Read together, they identify how unused facilities, a need for investment in particular activities and conditions discouraging expenditure could coexist. For the public responsibility to sustain employment, the significance lay in the relation between available resources and the spending through which they would be used. Government expenditure and efforts to sustain purchasing power belonged to that problem alongside firms' investment decisions. An observation of spare capacity could inform judgments about expansion, while the conditions governing expenditure remained part of the economic explanation.
+
+**After**
+
+The relation between the location of useful investment and the conditions generating expenditure brings the investment debate into contact with the critical inquiries developed above. Baran and Sweezy challenged the inference from a technically superior replacement to effective investment demand. Perry distinguished additional facilities in a user industry from investment that could relieve its input constraint. Weisskopf's retrospective account examined the transmission of pressure onto profits and the possibility that weakened investment would subsequently lower utilization. These arguments concern different relations within accumulation, and Weisskopf's later explanation cannot be assigned to the participants in the 1973 discussion. Read together, they identify how unused facilities, a need for investment in particular activities and conditions discouraging expenditure could coexist. For the public responsibility to sustain employment, the significance lay in the relation between available resources and the spending through which they would be used. Government expenditure and efforts to sustain purchasing power belonged to that problem alongside firms' investment decisions. An observation of spare capacity could inform judgments about expansion, while the conditions governing expenditure remained part of the economic explanation.
+
+Retain the bounded backward references to Baran–Sweezy, Perry, Weisskopf and Hansen. Exact support remains in the map; a terminal citation cluster would obscure ownership of the comparison.
+
+The transition names the two questions from Perry's paragraph and then distinguishes the three explanations. It does not claim theoretical consensus or historical influence.
+
+## AR-043-04 — retained
+
+Retain: the passage already distinguishes disputed criteria, the Board's public responsibility and the evidentiary boundary on debate-to-revision causation.
+
+Retained exactly; its complete text and hash are in the log.
+
+Retain pp.762–763 for the named Branson/Krause interventions and general discussion. The subsequent institutional comparison relies on the earlier Board construction account, not the discussion alone.
+
+Continuing calculation/revision/publication leads to the dated operations in §4.4 without treating the exchange as their cause.

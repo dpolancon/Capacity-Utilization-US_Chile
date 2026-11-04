@@ -1,0 +1,43 @@
+---
+type: editing-pass
+pass_id: REPLACE
+state: planned
+parent_version: "2.0"
+author_accepted: false
+promotion_authorized: false
+---
+# Pass ID — title
+
+## Authorization and input
+- Author instruction and date:
+- Input version / exact file / SHA-256:
+- Purpose and issue IDs:
+- Editable paragraph IDs; boundary paragraphs:
+- Protected material and prohibitions:
+
+## Plan and execution
+- Skill/protocol and project adaptation:
+- Working candidate path (outside frozen snapshots):
+- Diagnoses, alternatives and retained decisions:
+- Before/after record and full input preservation:
+- Exact source identities, editions and locators:
+- Connective objects and affected joins:
+
+## Checks and integration
+- Meaning, causal strength, agency, qualifications, ownership:
+- Voice and historical process:
+- One local repair or restoration:
+- Final integrative reading; abstract checked last:
+- Links, exhibits, compilation where applicable:
+- Evidence limits and verification scope:
+
+## Author decision and next version
+- Date / actual author instruction / scope:
+- Accepted, revise or rejected:
+- New snapshot ID and parent, if authorized:
+- Separate promotion authorization, if any:
+- Unresolved items and next bounded task:
+
+## Dated event log
+Append events; do not rewrite prior decisions as if already accepted.
+

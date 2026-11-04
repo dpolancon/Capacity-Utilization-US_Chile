@@ -1,0 +1,62 @@
+# Independent review and handoff
+
+1 November 2026 · AR-01 · External authorial-recovery checkpoint
+
+## Editorial finding
+
+The connected candidate is a credible recovery of the intended narrative relationship. It makes historical actors, economic problems and institutional work carry the explanation across §3.1, §3.2 and §4.1. It does not merely delete a theoretical label: corporate organization, public responsibility, recurrent statistical work and the different institutional standing of analytical alternatives remain consequential to the account.
+
+This is an editorial finding about a bounded candidate, not confirmation that the author recognizes the voice as their own, nor a finding that the whole paper is now aligned. The rest of the active draft remains unchanged. In particular, the abstract, introduction, later crisis discussion and conclusion still contain the framework-led formulations identified in the drift map.
+
+## What the connected reading changes
+
+| Movement | Finding in the proposed prose |
+|---|---|
+| Public responsibility → critical inquiry | AR-031-01 brings the employment problem into the relation between productive possibilities and private investment. Hansen and Samuelson remain the preceding historical foundation; Baran and Sweezy develop a different explanation rather than supplying the paper's adopted theory. |
+| Critical inquiry → production of information | AR-031-07 asks who could organize the information on which judgments depended, names firms, McGraw–Hill and Federal Reserve staff, then follows their different work. This gives the next subsection an argumentative reason to exist beyond a roadmap announcement. |
+| Corporate expansion → public calculation | AR-032-03 places ownership beside survey organization; AR-032-04 then explains the Board's actual transformations. Their sequence connects the corporate setting to public consequence without turning acquisitions into an adoption mechanism. |
+| Analytical alternatives → unequal official standing | AR-032-05–08 retain the technical differences and shared inputs. Calculation, revision and publication explain the maintained availability of official estimates. Institutional support does explanatory work without a recurring definition of strategic selectivity or a statistical contest between series. |
+| Institutional persistence → crisis | AR-032-09 and AR-041-01 carry the unresolved relation between measured possibilities and investment into the strained Fordist arrangement. They do not treat every institution as breaking down at the same time or attribute statistical revisions to the crisis by chronology alone. |
+| Crisis mechanism → economic meaning of utilization | AR-041-02–03 retain Weisskopf's specific distributional transmission, the adjustment for overhead labour, and the possibility that declining profitability precedes investment weakness and lower utilization. The relationship to Baran and Sweezy remains a connection between different inquiries, not a merger of their explanations. |
+
+## Authorial register
+
+The candidate follows the strongest applicable features of AK: a concrete relationship opens the paragraph; successive clauses explain the operations or economic decisions within it; an interpretive sentence draws out their significance. Examples include the movement from obsolete facilities to investment expenditure in AR-031-04, managerial reports to the maintained public denominator in AR-032-04, and public employment responsibilities to profitability and investment in AR-041-01.
+
+The draft still contains technical distinctions and material qualifications. They are especially visible in the ownership paragraph and the chronology paragraph. Their presence is not itself a failure of voice: they prevent claims the sources do not support. Whether their placement and cadence now feel sufficiently like the author's writing remains the central reading decision. No sentence-length rule or compression target was applied.
+
+## Substance and precision review
+
+The independent reading compared the complete candidate with the current sequence and the historical accepted §3.2 snapshot. The following substantive commitments survive:
+
+- Observation, concept, estimation and use remain distinct; Brookings is not assigned one uniform engineering definition.
+- McGraw–Hill's survey questions, unspecified respondent definitions, classifications/weights and Greenwald's producer-account status remain explicit.
+- Klein's cost-function concept, price dependence and possible absent/flat minima, exploratory electricity/steel exercises, constrained aggregation versus Manne's procedure, linear-input/U-shaped-cost tension and distinct Wharton construction remain in prose.
+- Foss's equipment-intensity distinction is retained without declaring physical-use measures universally superior or inferring exclusively political exclusion from non-adoption.
+- The Board's implied-capacity calculation, smoothing/extrapolation, quarterly interpolation, output-to-capacity calculation, publication history, materials distinction and retrospective dating qualification remain explicit. The 1990 mention is only the inherited release-name clarification, not a new period of analysis.
+- Ownership centralization remains distinct from concentration, survey integration, coverage effects and acquisition-caused uptake. Alternative-source availability and corporate indispensability remain unresolved. The Board remains an active statistical constructor.
+- Klein's shared-data example and behavioral warrant survive; common inputs do not dictate one interpretation of accumulation. Public standing is not proof of accuracy, acceptance or policy effects.
+- Baran and Sweezy's 1950-based index is not an operating-rate percentage or the Board's implied-capacity procedure. Their defense of the measure is not independent validation. Their replacement argument, qualifications about innovation and the mediated status of the survey authors' interpretation remain explicit.
+- The investment/constraint disagreement survives the transition into crisis. There is no assertion of complete survey displacement, deliberate distributive discipline or a single state strategy.
+
+The root review requested two local precision repairs before final delivery: name the Board's recurring estimation explicitly after Klein's cost-function recommendation, so that “that work” cannot imply official adoption of his proposal; and retain the conditional “could raise” for the overhead-labour effect on the observed wage share. These repairs implement the locked principle about historical process and explicit connective objects.
+
+This pass reconciles prose against the existing verified findings. It does not claim a new authentication of every original source or supply a new Jessop citation. The scoped Jessop availability record remains unchanged.
+
+## Preservation and status
+
+`PRESERVATION_AND_CHECKS.json` records the final mechanical check. All 528 non-Git repository files and all 574 inventoried Git files are unchanged; 16 preserved input copies match their originals. The candidate contains the exact acquisitions exhibit, including its caption, seven rows and compilation-attributed source note. The complete pre-change sequence, full relevant modules and historical accepted snapshot remain available for comparison. Earlier fuller proposals have not been overwritten.
+
+No active Markdown was replaced, no assembly was regenerated, and no bibliography, evidence registry, editorial control or LaTeX source was edited. The candidate is not an accepted revision or an integration instruction.
+
+## Next decision
+
+Read the candidate as one historical sequence before consulting the preservation map. The useful authorial judgment is whether its movement from public responsibilities through critical inquiry and information production into crisis now expresses the intended argument in a recognizable voice. If it does, a subsequent bounded pass can align the outer sections and the remaining Section 4 transitions to this treatment. Installation and compression should remain separate decisions. If it does not, revise this connected candidate rather than propagating a style that the author has not endorsed.
+
+## Files
+
+- [Astra's connected reconstruction](02_ASTRA_CONNECTED_RECONSTRUCTION.md)
+- [Current sequence for comparison](00_CURRENT_SEQUENCE_FOR_COMPARISON.md)
+- [Checkpoint and drift map](01_CHECKPOINT_AND_DRIFT_MAP.md)
+- [Astra's reasoning and substance map](03_ASTRA_REASONING_AND_SUBSTANCE_MAP.md)
+- [Preservation and checks](PRESERVATION_AND_CHECKS.json)

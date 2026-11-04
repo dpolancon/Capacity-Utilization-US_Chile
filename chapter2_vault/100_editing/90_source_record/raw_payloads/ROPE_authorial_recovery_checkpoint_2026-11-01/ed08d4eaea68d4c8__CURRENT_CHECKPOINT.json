@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "checkpoint": "ROPE-ARS-PROTECTION-01",
+  "status": "external_protection_setup_complete",
+  "reading_copy": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_conclusion_01\\03_CONNECTED_SECTIONS3_5_REVIEW.md",
+  "reading_copy_sha256": "e6710ccd5053959736609fc0f0d1fbeda496e4fbdbae325d245274854e497581",
+  "coverage": "Partial-paper external reading copy: §§3.1–3.2, Section 4, conclusion; 37 prose IDs. Not a full-paper assembly.",
+  "source_register": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_conclusion_01\\W5_CITATION_LEDGER_REFERENCE.json",
+  "source_logs": [
+    "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_section44_01\\REFERENCING_DECISION_LOG.json",
+    "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_section45_01\\REFERENCING_DECISION_LOG.json",
+    "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_conclusion_01\\REFERENCING_DECISION_LOG.json"
+  ],
+  "style_reference": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+  "style_reference_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+  "protected_ids": [
+    "AR-032-01",
+    "AR-032-02",
+    "AR-032-03",
+    "AR-032-04",
+    "AR-032-05",
+    "AR-032-06",
+    "AR-032-07",
+    "AR-032-08",
+    "AR-032-09"
+  ],
+  "default_carry_forward_ids": [
+    "AR-031-04",
+    "AR-044-01",
+    "AR-044-02",
+    "AR-044-03",
+    "AR-045-01",
+    "AR-045-02",
+    "AR-045-03",
+    "AR-045-04",
+    "AR-05-01",
+    "AR-05-02",
+    "AR-05-03",
+    "AR-05-04",
+    "AR-05-05"
+  ],
+  "suggested_remaining_units": [
+    {
+      "unit": "§§4.2–4.3",
+      "ids": [
+        "AR-042-01",
+        "AR-042-02",
+        "AR-043-01",
+        "AR-043-02",
+        "AR-043-03",
+        "AR-043-04"
+      ]
+    },
+    {
+      "unit": "§4.1",
+      "ids": [
+        "AR-041-01",
+        "AR-041-02",
+        "AR-041-03"
+      ]
+    },
+    {
+      "unit": "§3.1",
+      "ids": [
+        "AR-031-01",
+        "AR-031-02",
+        "AR-031-03",
+        "AR-031-04",
+        "AR-031-05",
+        "AR-031-06",
+        "AR-031-07"
+      ],
+      "carry_forward_by_default": [
+        "AR-031-04"
+      ]
+    }
+  ],
+  "future_units_authorized_by_this_turn": false,
+  "parent_checkpoint": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_conclusion_01\\CURRENT_CHECKPOINT.json",
+  "author_acceptance": "not_inferred",
+  "protection_records": {
+    "VOICE_PROFILE.json": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\VOICE_PROFILE.json",
+    "ARGUMENT_MAP.json": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\ARGUMENT_MAP.json",
+    "AUTHORIAL_LOCKS.json": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\AUTHORIAL_LOCKS.json",
+    "CHANGE_ASSESSMENT_TEMPLATE.json": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\CHANGE_ASSESSMENT_TEMPLATE.json",
+    "REHEARSAL.json": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\REHEARSAL.json",
+    "ARS_ADAPTATION.md": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\ARS_ADAPTATION.md",
+    "ARS_VERIFICATION_MAPPING.md": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\ARS_VERIFICATION_MAPPING.md"
+  },
+  "setup_authorization": "External protection setup only, explicitly authorized by current user instruction.",
+  "future_prose_authorization": "not_granted_by_setup",
+  "verifier_status": "available_in_existing_runtime; four isolated native outcomes matched expectations; semantic checks remain manual",
+  "next_unit_ids": [
+    "AR-042-01",
+    "AR-042-02",
+    "AR-043-01",
+    "AR-043-02",
+    "AR-043-03",
+    "AR-043-04"
+  ],
+  "setup_complete": true,
+  "next_prose_pass_executed": false,
+  "runtime": "C:\\Python314\\python.exe",
+  "prompt_paths": {
+    "LAUNCH_BOUNDED_LOOP.md": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\LAUNCH_BOUNDED_LOOP.md",
+    "TARGETED_REPAIR_PROMPT.md": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\TARGETED_REPAIR_PROMPT.md",
+    "COHERENCE_CHECKPOINT_PROMPT.md": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\ars_loop_protection_implementation_01\\COHERENCE_CHECKPOINT_PROMPT.md"
+  },
+  "protected_paragraph_hashes": {
+    "AR-032-01": "be84da207c3fa3883e17a270b497cf06740e60847e29249cc4b5785a62f074e7",
+    "AR-032-02": "151b21a99b1ea3e0bf1da255ad894c7acd40a2fa8bc29f1cd6772b883241865c",
+    "AR-032-03": "99e91220d61a97eb0ca9d1b984093ab1ce35024ff0ccb7e1dfb7fb15e44377ad",
+    "AR-032-04": "4f28186c8c81d590fb61f01290d76b718ef9920b596d1a89b05d752b4c57216c",
+    "AR-032-05": "fcb0dd91943a358e0e8627573f463861ef26ad1a83c30d9c05fd6189906a2dc9",
+    "AR-032-06": "271dba867a780680947e8152d25776fda3cf531c5b0f3ef8176d9fb1e95d194d",
+    "AR-032-07": "7c4eec366f45c2dfdb2427d490251eee3caa16b16284b64229a82563808bec9f",
+    "AR-032-08": "8f122e8ee07899e8d2ab985c9378c7d800579bf01f344f2e4cf88b9d514c387a",
+    "AR-032-09": "303add4ff07bae5b9859b628bd0e7a6e201acadb535e36d1f9882a228e995e47"
+  },
+  "repaired_AR_05_04_sha256": "6755228e6c780ead65fe5a66d03992a66c273c31050194e9cb21f7d991337369"
+}

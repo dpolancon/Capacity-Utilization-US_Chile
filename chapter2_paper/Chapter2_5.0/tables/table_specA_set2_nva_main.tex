@@ -1,0 +1,27 @@
+\begin{table}[h!]
+\centering
+\caption{Specification A, Set 2: Effective Wage Interaction on Physical Operating Capital (1931--2024)}
+\label{tab:specA_set2_nva_main}
+\small
+\begin{tabular}{p{3.8cm}p{1.2cm}p{1.2cm}p{1.2cm}p{1.2cm}p{1.2cm}p{1.2cm}p{1.2cm}p{1.2cm}}
+\toprule
+ & \multicolumn{2}{c}{NFC NVA (Flow $s_P$)} & \multicolumn{2}{c}{NFC GVA (Stock $1-\iota$)} & \multicolumn{2}{c}{NFC NVA (Stock $1-\iota$)} & \multicolumn{2}{c}{Clean Corp Tier 1 NVA} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+ & (1) & (2) & (3) & (4) & (5) & (6) & (7) & (8) \\
+\midrule
+$\hat{\theta}_0$ (Capital Elasticity) & 1.14$^{***}$ & 0.83$^{***}$ & 1.14$^{***}$ & 0.84$^{***}$ & 1.14$^{***}$ & 1.00$^{***}$ & 1.15$^{***}$ & 1.09$^{***}$ \\
+ & (0.07) & (0.09) & (0.07) & (0.09) & (0.07) & (0.06) & (0.07) & (0.06) \\
+$\hat{\theta}_1$ (Effective Wage Pressure) & 0.26$^{*}$ & -0.08 & 0.42$^{*}$ & -0.05 & 0.28 & 0.08 & 0.15 & -0.13$^{*}$ \\
+ & (0.12) & (0.07) & (0.19) & (0.11) & (0.17) & (0.10) & (0.13) & (0.06) \\
+\midrule
+Step Shifts ($D_{T_b}^{\text{step}}$) & No & Yes & No & Yes & No & Yes & No & Yes \\
+$C_{\text{Shin}}$ [$H_0$: coint.] & 0.065 & 0.024 & 0.069 & 0.023 & 0.088 & 0.028 & 0.107$^{*}$ & 0.018 \\
+$t_{\text{ADF}}$ [$H_0$: no coint.] & -4.33$^{***}$ & -3.76$^{**}$ & -4.60$^{***}$ & -3.82$^{**}$ & -2.49 & -3.48$^{*}$ & -2.00 & -4.89$^{***}$ \\
+$S_{\text{Type 2}}$ [Vogelsang--Wagner] & 11.86 & 3.54 & 7.71 & 3.43 & 15.60 & 5.94 & 20.25 & 1.83 \\
+Bandwidth ratio $b$ & 0.338 & 0.123 & 0.329 & 0.122 & 0.427 & 0.138 & 0.455 & 0.086 \\
+Sample Size $T$ & 94 & 94 & 94 & 94 & 94 & 94 & 94 & 94 \\
+\bottomrule
+\multicolumn{9}{p{15.2cm}}{\footnotesize \textbf{Note:} Dependent variable: $y_t^{\text{NFC}}$ (log real nonfinancial corporate value added in constant 2017 dollars). Physical Operating Capital ($k^{\text{phys}}_{\text{cap},t} = \ln(K^{G,R}_{\text{ME},t} + K^{G,R}_{\text{NRC},t})$) is constructed from gross physical surviving cohorts under maintained Weibull retirement schedules ($L_{\text{ME}}=14, \alpha_{\text{ME}}=1.7; L_{\text{NRC}}=30, \alpha_{\text{NRC}}=1.6$) with pre-1925 steady-state cohort warm-up (Candidate C4-Warmup). Estimated via Cointegrating Multivariate Polynomial Regression (CMPR) IM-OLS \citep{VogelsangWagner2024}. The interaction term $\xi^{\omega}_t = M_{[1,\mathbf{D},k]}(k_{\text{cap},t}^{\text{phys}}(C_t - C_1))$ is Frisch-Waugh-Lovell (FWL) orthogonalized against base capital and regime step shifts so that the secular projection restriction is absorbed into the intercept and step dummies $(\hat{\alpha}, \hat{\boldsymbol{\gamma}})$, preserving an untruncated state-dependent transformation elasticity $\theta_t(C_t)$ across the empirical range of distributive conflict. Columns (1)--(2) weight lagged NFC NVA wage pressure by the productive reinvestment share $s_{P,t-1} = (I_{\text{ME},t-1} + I_{\text{NRC},t-1}) / (I_{\text{ME},t-1} + I_{\text{NRC},t-1} + I_{\text{IPP},t-1})$; Columns (3)--(8) weight lagged wage pressure by the productive asset stock share $(1 - \iota_{t-1})$. Significance: $^*p<0.10$, $^{**}p<0.05$, $^{***}p<0.01$ using specification-matched 100,000-pass Vogelsang fixed-$b$ critical values. Standard errors in parentheses.} \\
+\end{tabular}
+\end{table}
+

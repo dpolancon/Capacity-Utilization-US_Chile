@@ -1,0 +1,38 @@
+# 2. Pre-Keynesian Endeavors on Capacity Utilization Measurements
+
+<!-- pid:S02-P001 -->
+The growing influence of Keynesian economic thought heightened concern with the business cycle and, correspondingly, with capacity utilization. Its early measurement in the United States did not originate in government statistics [^S02-fn1] or Keynesian policy shops but in a pragmatic, policy-oriented research program at the Brookings Institution, a private nonprofit founded by Robert S. Brookings. In the aftermath of the Great Depression, Brookings pioneered modern empirical practices in measurement, cross-sectoral analysis, and macro-policy reporting, including sectoral estimates of capacity utilization. The program culminated in a four-volume study published in the mid-1930s:
+
+1. *America's Capacity to Produce* (1934),
+2. *America's Capacity to Consume* (1934),
+3. *The Formation of Capital* (1935), and
+4. *Income and Economic Progress* (1935).
+
+<!-- pid:S02-P002 -->
+The first volume, *America's Capacity to Produce*, was the earliest large-scale empirical attempt to measure capacity utilization in the United States. Working in a pre-Keynesian, American-institutionalist framework and organizing the analysis by economic sectors, Nourse et al. (1934) distinguished three related notions of capacity utilization stated in operational terms:
+
+1. theoretical capacity, the engineering upper bound if plant runs continuously at rated speeds under ideal conditions (abstracting from maintenance and equipment turnover);
+2. practical capacity, the maximum sustainable output under prevailing production conditions, given organizational norms, normal shift schedules, and effective working hours, excluding unavoidable interruptions and idle plants; and
+3. capacity utilization, defined as the share of practical capacity actually used, with theoretical capacity serving as a benchmark.
+
+<!-- pid:S02-P003 -->
+Macro-aggregation was reported as a weighted average of sectoral indices, adjusted by a discretionary factor to reflect intersectoral “coordination failures.”
+
+<a id="fig-automobile-capacity"></a>
+
+**Figure 1. Automobile Capacity and Production, 1902-1930**
+
+![Automobile Capacity and Production, 1902-1930](../../manuscript/figure1.png)
+
+Source: Nourse et al. (1934, p.229) *"America's Capacity to Produce". The Brookings Institution.*.
+
+<!-- pid:S02-P004 -->
+Methodologically, the project combined plant-level reports, industry surveys, and administrative series. Missing observations were addressed through documented statistical imputations to harmonize reported capacity and hours, with weights proportional to an establishment's rated capacity. Sectoral coverage extended beyond heavy industry to consumer durables and selected services, which helped explain heterogeneity in depth and data quality across sectors. The macro index was therefore an explicitly constructed statistic rather than a passive average: a transparency the authors highlighted as a virtue even while acknowledging discretion in benchmarks and weights.
+
+<!-- pid:S02-P005 -->
+Brookings reports demonstrated that the Depression reflected demand-side contractions, especially weak consumption, rather than physical production limits. These findings foreshadowed Keynes's *General Theory* while eschewing its redistributive policy program. The Institution did not call for redistribution as a plausible policy pathway; instead, it recommended efficiency improvements and pricing reforms aimed at passing productivity gains to consumers via market mechanisms. Early assessments converged on this reading while drawing different boundaries on method and implication. Davis (1935) welcomed the first systematic sectoral study and its macro extrapolation but questioned arbitrary empirical choices and noted uneven depth across industries. Uggè (1936) praised the pragmatic approach, careful statistical treatment (including novel imputations), and wide industrial coverage, stressing the policy value of estimating idle resources. He also underlined the usefulness of standardized cost accounting and survey regularity for future business-cycle analysis. Commons (1937) situated the Brookings work within American institutionalism as incompatible with neoclassical full-employment theorizing. He praised its documentation of resource idleness as an empirical break with equilibrium orthodoxy. Nevertheless, at the same time, he criticized the program's reliance on price reductions over redistributive or macro-stabilization measures and the absence of an explicit demand-management mechanism to mobilize spare capacity.
+
+<!-- pid:S02-P006 -->
+As Commons implied, the United States of the 1930s offered fertile ground for a new doctrine of macroeconomic policy. Brookings' economists documented that the 1929 Wall Street crash left the economy with widespread underutilization, including a sharp 1930 production downswing alongside continued growth of productive capacities across sectors (including automobiles, as shown in Figure [1](#fig-automobile-capacity)), inaugurating the decade of the Great Depression. That empirical baseline matters for what follows: capacity became legible to policy not because theory demanded it but because measurement infrastructures made economic slack visible, and available to debate for businessmen, economic elites, and politicians, setting the stage for the rise of a new economic paradigm: “American Keynesianism” alongside its institutionalization through different pathways. Here, I shall emphasize two entangled ones: the standardization of industrial surveys aimed to provide aggregate measurements of capacity utilization by the Federal Reserve during the post-war period, and the consolidation of Keynesian economic thinking in the United States through its dominance in the cultural landscape of research, teaching, and learning, fueled by an increasingly developed and robust higher education system.
+
+[^S02-fn1]: Early industrial output statistics preceded Brookings and the later institutionalization of capacity utilization measurement: the Federal Reserve began publishing monthly production tables and introduced early industrial production indexes in 1919, but these series did not yet incorporate a notion of productive capacity. See (Board of Governors of the Federal Reserve System 2017).

@@ -1,0 +1,11 @@
+# Instructions for assisted writing
+
+Read README.md, workflow/CURRENT_STATE.md, workflow/AUTHORIAL_CONTRACT.md and the current user-scoped pass brief before work. workflow/STATE.json and manuscripts/working/assembly.json identify the live sources; investigate disagreement instead of guessing.
+
+- Prose is edited only in manuscripts/working/sections. Bibliographic identities live in manuscripts/working/references.bib; citation-bindings freshness must be reconciled when relevant source text changes. Do not edit builds or immutable capture payloads as a writing shortcut.
+- Respect the human-authorized task and its bounds. No new agents or panels, global rewrite, source admission, compression, Gate A, version acceptance, promotion, submission or Git operation follows automatically from a tool result.
+- Preserve paragraph IDs, explicit historical processes and connective objects, §3.2 substance, the author-selected AK voice, Hansen–Samuelson and Baran–Sweezy’s critical inquiry without theory endorsement. Jessop stays under the hood. Do not restore superseded facts from style samples.
+- Register a pass with exact inputs/hashes and editable IDs. Preserve fuller input, perform one local repair or restore an unsuccessful experiment, and report retained decisions. Integrate authorized changes in the working candidate; align the abstract last.
+- `python tools/rope.py check` checks frozen hashes, IDs and citation freshness. `build` produces generated Markdown/LaTeX/BibTeX/PDF; `compare OLD NEW` generates textual comparisons. No check certifies voice or source truth. A stale citation binding must be reviewed, not bypassed.
+- Put pass artifacts under workflow/passes/PASS-ID and generated outputs under manuscripts/builds. Record actual author decisions in workflow/DECISIONS.md. Keep editorially checked, author accepted and authorized for promotion separate.
+- Archive records and historical path strings are provenance, not live runtime instructions. Use the migration path map when recovering an old reference. Do not edit capture bytes to repair their former context.

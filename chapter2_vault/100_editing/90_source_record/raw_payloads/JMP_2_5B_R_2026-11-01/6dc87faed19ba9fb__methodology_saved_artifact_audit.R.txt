@@ -1,0 +1,75 @@
+# Read-only audit of saved inputs/model objects. No estimation, simulation, or source writes.
+# Minimal base-R JSON serializer keeps this audit independent of optional packages.
+to_json <- function(x) {
+  if (is.null(x)) return('null')
+  if (is.data.frame(x)) x <- lapply(seq_len(nrow(x)), function(i) as.list(x[i,,drop=FALSE]))
+  if (is.list(x)) {
+    vals <- vapply(x, to_json, character(1))
+    if (!is.null(names(x)) && all(nzchar(names(x)))) {
+      return(paste0('{',paste(paste0(encodeString(names(x),quote='"'),':',vals),collapse=','),'}'))
+    }
+    return(paste0('[',paste(vals,collapse=','),']'))
+  }
+  vals <- if (is.numeric(x)) ifelse(is.finite(x),sprintf('%.16g',x),'null') else if (is.logical(x)) ifelse(is.na(x),'null',tolower(as.character(x))) else ifelse(is.na(x),'null',encodeString(as.character(x),quote='"'))
+  if (length(vals)==1) vals else paste0('[',paste(vals,collapse=','),']')
+}
+root <- 'C:/ReposGitHub/Capacity-Utilization-US_Chile'
+out <- 'C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/evidence/methodology_evidence.json'
+paths <- list(
+  chile_panel = paste0(root, '/data/staged/ch2_panel_chile_with_prices.csv'),
+  chile_upstream = 'C:/ReposGitHub/K-Stock-Harmonization/outputs/HARMONIZED_BCCH_2003CLP_v1/harmonized_series_2003CLP_1900_2024.csv',
+  us_panel = paste0(root, '/output/gpim_specB_components_long.csv'),
+  us_s20 = paste0(root, '/data/processed/us_s20/us_s20_capital_distribution_frontier_panel.csv'),
+  us_s10 = paste0(root, '/data/processed/us_s10/us_s10_source_panel_long.csv'),
+  us_a = paste0(root, '/output/US/S50_SECTION31_IMOLS/rds/s50_fitted_models.rds'),
+  us_b = paste0(root, '/output/US/S61_SECTION32_IMOLS/rds/s61_fitted_models.rds'),
+  chile_recovery = paste0(root, '/output/chile_capacity_utilization_series.csv'),
+  us_b_recovery = paste0(root, '/output/US/S60_CAPACITY_RECOVERY/csv/us_mu_m244b.csv')
+)
+cp <- read.csv(paths$chile_panel)
+ck <- read.csv(paths$chile_upstream)
+cl_checks <- lapply(c('ME','NRC','NR'), function(asset) {
+  z <- merge(cp[c('year','K_ME','K_NR')], ck[ck$asset==asset,c('year','Kg','Kn')])
+  z <- z[z$year>=1943 & z$year<=2010,]
+  list(asset=asset, n=nrow(z), max_relative_difference=list(
+    staged_K_ME_vs_Kg=max(abs(z$K_ME-z$Kg)/abs(z$K_ME)),
+    staged_K_ME_vs_Kn=max(abs(z$K_ME-z$Kn)/abs(z$K_ME)),
+    staged_K_NR_vs_Kg=max(abs(z$K_NR-z$Kg)/abs(z$K_NR)),
+    staged_K_NR_vs_Kn=max(abs(z$K_NR-z$Kn)/abs(z$K_NR))))
+})
+up <- read.csv(paths$us_panel)
+u20 <- read.csv(paths$us_s20)
+u10 <- read.csv(paths$us_s10)
+uz <- merge(up[c('year','K_ME','K_NRC')], u20[c('year','K_ME','K_NRC')], by='year')
+a <- readRDS(paths$us_a)[['M2.11b']]
+b <- readRDS(paths$us_b)[['M2.44b']]
+pa <- up[match(a$years,up$year),]
+pb <- up[match(b$years,up$year),]
+u_meta <- unique(u10[u10$variable_id %in% c('NFC__ME__net_stock_current_cost','NFC__NRC__net_stock_current_cost'), c('variable_id','bea_table','bea_line','series_code','sector_boundary','unit','price_basis','stock_flow_type','source_observation_file')])
+cr <- read.csv(paths$chile_recovery)
+br <- read.csv(paths$us_b_recovery)
+res <- list(
+  status='VERIFIED_SAVED_ARTIFACT_COMPARISON',
+  operation='CSV comparison and readRDS only; no estimates rerun',
+  input_paths=paths,
+  input_md5=as.list(tools::md5sum(unlist(paths))),
+  chile=list(comparisons=cl_checks,
+    staged_examples=cp[cp$year %in% c(1943,1994,1995,2010),c('year','K_ME','K_NR')],
+    upstream_examples=ck[ck$year %in% c(1943,1994,1995,2010) & ck$asset %in% c('ME','NRC','NR'),c('year','asset','Kg','Kn')],
+    saved_recovery_examples=cr[cr$year %in% c(1943,1960,1973,1981,1982,1985,1990,1997,2005,2006,2010),c('year','omega_gross_lag','Z_t','D_gamma','theta_t_agg','mu_t')],
+    saved_regime_counts=as.list(table(cr$D_gamma))),
+  us=list(n_common_S20=nrow(uz),
+    K_ME_max_absolute_difference=max(abs(uz$K_ME.x-uz$K_ME.y),na.rm=TRUE),
+    K_NRC_max_absolute_difference=max(abs(uz$K_NRC.x-uz$K_NRC.y),na.rm=TRUE),
+    source_metadata=u_meta,
+    A=list(model_id=a$Model_ID,n=a$T_obs,years=range(a$years),breaks=a$Break_Years,
+      coefficients=as.list(a$fit$theta),
+      max_design_difference=max(abs(a$X_mat[,1]-log(pa$K_ME+pa$K_NRC)))),
+    B=list(model_id=b$Model_ID,n=b$T_obs,years=range(b$years),breaks=b$Break_Years,
+      coefficients=as.list(b$fit$theta),
+      max_NRC_design_difference=max(abs(b$X_mat[,1]-(log(pb$K_NRC)-log(pb$K_NRC[1])))),
+      max_kappa_design_difference=max(abs(b$X_mat[,2]-((log(pb$K_ME)-log(pb$K_NRC))-(log(pb$K_ME[1])-log(pb$K_NRC[1]))))),
+      saved_mu_examples=br[br$year %in% c(1944,1973,1975,1982,2024),]))
+)
+writeLines(to_json(res), out, useBytes=TRUE)
+cat(out, '\n')

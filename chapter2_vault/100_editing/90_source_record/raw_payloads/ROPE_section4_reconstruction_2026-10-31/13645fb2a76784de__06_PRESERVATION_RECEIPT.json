@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-31",
+  "scope": "External Sections4-5 and conclusion, source/handoff note, repository/assembly map; no repository edits",
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "output": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\writing_01",
+  "baseline": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\writing_01\\_verification\\BASELINE.json",
+  "beforeFiles": 505,
+  "afterFiles": 505,
+  "changedRepoFiles": [],
+  "missingRepoFiles": [],
+  "newRepoFiles": [],
+  "allPreexistingRepoFilesPreserved": true,
+  "protectedSection32": {
+    "sha256": "91891D8B532F6E1647A3FBFF24960C73355923F04CDBEA6A8FEF064E0AE8F7CD",
+    "matchesBaseline": true,
+    "matchesAcceptedStandalone": true
+  },
+  "git": {
+    "headUnchanged": true,
+    "branchUnchanged": true,
+    "indexUnchanged": true,
+    "statusUnchanged": true,
+    "stagedUnchanged": true
+  },
+  "gitReadMode": "GIT_OPTIONAL_LOCKS=0 and --no-optional-locks; no Git mutation",
+  "priorExternalArtifacts": [
+    {
+      "path": "execution_01/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_01/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    },
+    {
+      "path": "execution_02/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_02/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    },
+    {
+      "path": "execution_03/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_03/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    },
+    {
+      "path": "execution_04/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_04/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    },
+    {
+      "path": "execution_05/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_05/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    },
+    {
+      "path": "execution_06/PRESERVATION_RECEIPT.json",
+      "unchanged": true
+    },
+    {
+      "path": "execution_06/RECONSTRUCTION_BRIEF.md",
+      "unchanged": true
+    }
+  ],
+  "draftWordCounts": [
+    {
+      "file": "01_SECTION_4_DRAFT.md",
+      "proseWords": 1715,
+      "sha256": "41FC0509F467ACFC463841C07E6F9071BA01F779570127C499D7334361B20C6B"
+    },
+    {
+      "file": "02_SECTION_5_DRAFT.md",
+      "proseWords": 1067,
+      "sha256": "06072B92C79D053AAF7A23615B92A9720DCDB80CA67292B04E14E1B67CB805BC"
+    },
+    {
+      "file": "03_CONCLUSION_DRAFT.md",
+      "proseWords": 651,
+      "sha256": "AC7E7725C6D1A1B9D043C3C7FBEBEFD1307BD42C5593A64A9A8CB2F933B43698"
+    }
+  ],
+  "totalProseWords": 3433,
+  "paragraphCounts": [
+    {
+      "file": "01_SECTION_4_DRAFT.md",
+      "paragraphs": 12
+    },
+    {
+      "file": "02_SECTION_5_DRAFT.md",
+      "paragraphs": 7
+    },
+    {
+      "file": "03_CONCLUSION_DRAFT.md",
+      "paragraphs": 4
+    }
+  ],
+  "registerReview": [
+    {
+      "file": "01_SECTION_4_DRAFT.md",
+      "workflowTerms": [],
+      "emDashes": 0,
+      "manualReview": "Completed; historical claims, qualification and agency reviewed directly"
+    },
+    {
+      "file": "02_SECTION_5_DRAFT.md",
+      "workflowTerms": [],
+      "emDashes": 0,
+      "manualReview": "Completed; historical claims, qualification and agency reviewed directly"
+    },
+    {
+      "file": "03_CONCLUSION_DRAFT.md",
+      "workflowTerms": [],
+      "emDashes": 0,
+      "manualReview": "Completed; historical claims, qualification and agency reviewed directly"
+    }
+  ],
+  "sourceIdentityAndNumericalChecks": {
+    "PerryUpstreamInvestmentPreserved": true,
+    "EcksteinFrommFedBelow80": true,
+    "McElhattanAnnualSamples": true,
+    "McElhattanUnchangedInflation": true,
+    "McElhattanReportedPreferredLimits": true,
+    "BaranSweezyIndex1950Equals100": true,
+    "SurveyLastObservations1988": true,
+    "Pre1967Retention": true,
+    "April1990Implementation": true,
+    "NoClaimOfMcElhattanAdoption": true
+  },
+  "localLinksChecked": 54,
+  "brokenLinks": [],
+  "moduleManifestChecks": [
+    {
+      "module": "S4",
+      "matches": true
+    },
+    {
+      "module": "S5",
+      "matches": true
+    },
+    {
+      "module": "S6",
+      "matches": true
+    }
+  ],
+  "assemblyMapChecks": {
+    "includesFiveSectionCurrentAndSixSectionProposed": true,
+    "marksSection31OutlineOnly": true,
+    "recordsFigure2Discrepancy": true,
+    "distinguishesFlatBuild": true,
+    "marksReviewPending": true,
+    "mermaidFenceBalanced": true
+  },
+  "sourceReview": "Existing verified passage windows reused; no new archival research, data replication or model validation claimed",
+  "manuscriptCompilation": "Not run: delivered external Markdown modules and no TeX/bibliography changes",
+  "authorAcceptance": "Pending for new prose modules; no GateA decision",
+  "preservationPassed": true
+}

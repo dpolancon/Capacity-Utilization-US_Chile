@@ -1,0 +1,1 @@
+Superseded by ../2026-11-01_verified/. The initial inspector wrongly counted matching Git permission errors as unchanged Git state. Use the corrected report, which distinguishes unavailable Git verification from source-hash preservation.

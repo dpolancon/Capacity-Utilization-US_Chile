@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "stdout": "OK: C:\\ReposGitHub\\phd-dissertation\\editing_vault\\jmp_intellectual_audit_2026-10-30\\evidence\\review_contract.json is a valid sprint_contract (Schema 13.1)\n",
+  "stderr": "SC-1 WARNING: contract baseline v3.6.* lags current ARS v3.12.* by 6 minor; retirement candidate\n",
+  "source_sha256": "beb8339f971e72d4616b6b134f2b3d540351cc30b72aa2f96cbc52e0e830cb31",
+  "frozen_sha256": "beb8339f971e72d4616b6b134f2b3d540351cc30b72aa2f96cbc52e0e830cb31"
+}

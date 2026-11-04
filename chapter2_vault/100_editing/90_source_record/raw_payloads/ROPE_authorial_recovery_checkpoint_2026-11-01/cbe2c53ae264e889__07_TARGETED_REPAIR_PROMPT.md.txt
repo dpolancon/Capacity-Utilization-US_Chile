@@ -1,0 +1,25 @@
+# Conditional prompt: repair a specific defect
+
+Use this only after a concrete defect has been identified. Accompany it with the candidate checkpoint path, affected paragraph IDs and the defect. It is not an automatic extra round after every cycle.
+
+---
+
+Perform one bounded external repair of the specific defect and paragraph IDs identified in my accompanying instruction. Use the external checkpoint I name as the baseline. If I have not identified a checkpoint or defect, inspect the current context read-only and explain exactly what is missing; do not invent an editing target or choose a version by timestamp.
+
+Follow the workflow and preservation principles in:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_authorial_recovery_checkpoint_2026-11-01\syntax_referencing_conclusion_01\05_ITERATION_WORKFLOW.md`
+
+Inspect the affected paragraphs, their immediate neighbors, the relevant decision-log records and the authorial reference `C:\ReposGitHub\ROPE_capacity_utilization\manuscript\AK_workingpaper.tex`. Use the actual local working tree and uncommitted outputs read-only as needed. Verify paragraph hashes before applying a change; reconcile any intervening change rather than using a stale replacement.
+
+State the defect in concrete terms: for example, missing historical agency, a lost condition, an ambiguous connective referent, weakened attribution, a new causal implication or an unnecessary interruption of the author's reasoning. Distinguish that defect from optional preference. Make the smallest repair that restores the relationship and source responsibility while preserving the fuller account. A change need not minimize word count, and a longer sentence may be appropriate.
+
+Preserve the American-Keynesianism scope, the Hansen–Samuelson connection, Baran and Sweezy's critical inquiry without theoretical endorsement, and Jessop under the hood. Do not supply unknown selection motives, acquisition effects, data vintages or policy adoption by inference. Keep exact source identities, accessed editions, locators, historical conditions and the objects of connective claims. A locator remaining in an internal log is not a reason to remove necessary visible attribution. §3.2 and its exhibit remain unchanged unless my instruction explicitly authorizes a separate change to them; the default here does not.
+
+Use the same bounded ARS econ-write/shared prose-discipline and relevant UMass prose guidance already selected for this project. Do not invoke a new pipeline, reviewer team or automatic rewriting process. Do not rewrite surrounding paragraphs merely to spread a preferred style.
+
+Create a new external repair packet, preserving the input and earlier candidate. Show the complete affected paragraph before and after, explain the repaired connection, and log all source/locator decisions, including decisions to retain them. Read the result with its neighbors and verify that no proposition, qualification or attribution changed unintentionally.
+
+Limit this task to one repair attempt followed by assessment. If it does not resolve the identified defect without another loss, keep the safe input version and explain the unresolved choice. Do not describe a known defective proposal as ready, and do not start another repair loop. Where the input itself contains the unresolved defect, report that distinction plainly.
+
+Deliver the repair comparison, updated external reading copy if a repair succeeds, decision log, concise assessment and preservation result. Do not alter repository files, active manuscript, bibliography, controls, Git state or previous packets. Compression, source admission, Gate A and LaTeX remain on hold. Stop without extending to another unit or inferring author acceptance.

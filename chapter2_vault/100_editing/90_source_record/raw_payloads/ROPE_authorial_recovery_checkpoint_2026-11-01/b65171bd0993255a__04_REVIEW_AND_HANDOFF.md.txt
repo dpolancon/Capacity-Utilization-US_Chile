@@ -1,0 +1,56 @@
+# §4.5 syntax and referencing: review and handoff
+
+1 November 2026 · External candidate; no active integration
+
+## Completed pass
+
+All four paragraphs were reviewed in sequence. AR-045-02 and AR-045-03 receive local syntax changes. AR-045-01 and AR-045-04 are retained exactly because their historical and argumentative connections already work. Citation placement was assessed throughout; all five displayed citation strings, including the page-only references, remain unchanged.
+
+McElhattan is now the acting subject in the opening of her paragraph. The later sentence about the criterion governing expansion is organized around her use of the official representation. It still distinguishes the behavior of inflation from distance to an earlier output peak. Weisskopf's connective sentence now describes his use of a dated manufacturing input and subsequent transformations, replacing a sentence that told the reader how the relationship could be followed. His actual sequence of operations remains unchanged.
+
+This is not a four-paragraph rewrite. The complete external reading copy carries these two changes into the latest connected §§3–5 draft, preserving the prior pilot repairs and §4.4 pass. The other 35 paragraphs remain unchanged from that immediate baseline.
+
+## Voice and connected reasoning
+
+The comparison with `AK_workingpaper.tex` concerned its movement from historical actors and operations to economic implications. The pass retains sustained sentences and repeated technical objects where they keep the argument identifiable. It does not borrow superseded claims from that manuscript. The same lesson governs the retained passages: syntactic variety is useful when it develops the relation, not merely when it makes consecutive sentences look different.
+
+The subsection still follows a four-part movement:
+
+1. **An inflation antecedent within American Keynesianism.** Eckstein and Fromm's pricing mechanisms, corrected index, sample and maintained conditions remain together. The paragraph continues to prevent the crisis from becoming the supposed origin of inflation-oriented utilization analysis.
+2. **A particular expansion criterion.** McElhattan's annual manufacturing observations and assumptions lead to an unchanged-inflation benchmark, which can coexist with positive inflation. Her historical expansion judgment remains distinct from demonstrated adoption of a standing policy rule.
+3. **A dated critical reconstruction.** Weisskopf's November 1976 input leads through output division, centered seven-quarter smoothing and recomputation into the profitability inquiry developed in §4.1. The revised connective sentence names that process without claiming that official standing validates his construction.
+4. **The article's synthesis.** The unchanged closing paragraph reads these different uses alongside Baran and Sweezy's critical inquiry and returns to the persistence of public statistical work during the crisis. It remains an authorial comparison, not a claim of documented intellectual influence or endorsement of monopoly-capital theory.
+
+The incoming §4.4 paragraph makes a reconstructed statistical history available for renewed judgments; the first paragraph of §4.5 deliberately returns to an earlier inflation inquiry. That temporal distinction remains visible. The closing synthesis prepares the conclusion's broader return to public employment responsibility, private production, Hansen and Samuelson. Neither boundary passage needed editing.
+
+No new causal account has been introduced. Similar rounded benchmarks still do not establish the same price condition, index or release vintage. Weisskopf's identified input does not recover McElhattan's unknown release. His 90 percent overhead-labour planning assumption remains a different analytical object from an inflation benchmark. Jessop remains under the hood: differentiated institutional responsibilities and analytical possibilities are shown through operations rather than theoretical exposition.
+
+## Referencing decisions
+
+The retained placements serve distinct claims:
+
+- **Eckstein–Fromm:** `1968, pp.1164–1172, 1181` remains after the named-source account of the specification and uncertainty.
+- **McElhattan's construction and benchmark:** `1978, pp.22–25, 28` remains beside the maintained assumption and positive-inflation qualification.
+- **McElhattan's 1978 judgment:** `p.27` remains beside the comparison with the earlier peak.
+- **McElhattan's comparison difficulty:** `pp.29–30 n.18` remains beside the price-measure and revision qualification. The source remains clear within her named account.
+- **Weisskopf's construction:** `1979, pp.376–377` remains after the input/operation account and assumed planning benchmark.
+
+No locator was removed, abbreviated, reassigned or moved. The closing paragraph remains a synthesis without an added terminal citation cluster. Its log maps the components to the preceding body and inherited source locators, including the crisis background. Those mappings are not a claim that all cited authors jointly endorse the article's synthesis.
+
+`REFERENCING_DECISION_LOG.json` records complete before/after text, paragraph hashes, exact locators, accessed versions, printed/PDF mappings, source limits, retained decisions and meaning checks. The readable `.md` version supplies the same source responsibilities and checks. The W5 source ledger is preserved as a reference copy, not edited or treated as automatically reconciling the external draft's occurrences. No new primary-source verification is claimed.
+
+## Checks and preservation
+
+The canonical ARS prose checker returned zero pattern flags. Manual review checked the historical sequence, actors, economic conditions, numerical details, attribution and transitions. The diagnostic is neither a source validator nor a certification of voice.
+
+The same bounded guidance applies: [ARS econ-write](C:/ReposGitHub/academic-research-skills/econ-write/SKILL.md), [shared prose discipline](C:/ReposGitHub/academic-research-skills/shared/protocols/prose_discipline_protocol.md) reached through the [prose-register-critic redirect](C:/ReposGitHub/academic-research-skills/prose-register-critic/SKILL.md), and relevant prose guidance in the [user-specified UMass skill](C:/Users/User/.codex/skills/umass-applied-econometrics/SKILL.md). The author's instructions govern over generic shortening prescriptions. The current assistant performed this bounded pass; no fresh Astra run is claimed.
+
+Whitespace counts are descriptive: 168→168, 180→179, 170→167 and 163→163 words across the four paragraphs. The four-word difference results from the local syntactic replacements. No proposition, qualification, historical operation or locator was removed to achieve a reduction, and no compression target was applied. Fuller originals remain intact.
+
+The preservation receipt verifies the exact two changed paragraphs, the two retained paragraphs, all other connected prose, the acquisitions exhibit and §3.2. It also checks repository files, Git files and previous external artifacts against the baseline captured for this pass.
+
+## Reading order and stop point
+
+Read `02_SECTION4_5_CONNECTED_REVIEW.md` for the subsection and unchanged boundary context. `01_BEFORE_AFTER_AND_RETAINED.md` shows the two before/after pairs and the two retained decisions. `03_CONNECTED_SECTIONS3_5_REVIEW.md` supplies the cumulative external review.
+
+The candidates are ready for author review. No further subsection, active manuscript, bibliography or control file has been edited. §3.2's substance remains preserved. Compression and LaTeX integration remain on hold.

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "manual_preflight": "P0 completed",
+  "automation_creation_confirmed": true,
+  "automation_id": "nfc-repair-and-editing-consolidation",
+  "automation_status": "ACTIVE",
+  "task_count": 11,
+  "initial_completed_tasks": 1,
+  "remaining_tasks": 10,
+  "no_reestimation_authorized": true,
+  "no_manuscript_edits_authorized": true,
+  "created_files": [
+    "PROGRESS.md",
+    "SCHEDULED_RUN_PROMPT.md",
+    "UNATTENDED_REPAIR_AND_EDITING_LOOP.md",
+    "automation_registration.json",
+    "loop_state.json",
+    "loop_status.py",
+    "runs/000_preflight/PREFLIGHT.json",
+    "runs/000_preflight/starting_measurement_status.json",
+    "work_queue.json"
+  ],
+  "static_artifact_hashes": {
+    "automation_registration.json": "dab2a245e0a46734c4a01159ec5038298956f8f5f5c3d9c272f33a448ae63923",
+    "loop_status.py": "591c5e776cc5010f381eccf51e8f17f81c7c3eb82e196e78bf7f2339c1a4719a",
+    "SCHEDULED_RUN_PROMPT.md": "9752470be68ff5eea43655c03ca1d3051549a5d255c268ded36f11b94b6aef72",
+    "UNATTENDED_REPAIR_AND_EDITING_LOOP.md": "1e88870f97d41ec32695bdc50b72f0860c4198c9d0910ba9d942f087e84e7ff2",
+    "runs/000_preflight/PREFLIGHT.json": "c01e5f275ca8ad6079bac7493826bafd96fb511392678747919d6e53a2e47dbf",
+    "runs/000_preflight/starting_measurement_status.json": "dc6f11d04058bea1f8b0c2fc6f79bbdd94d6740b22d07547934e326ad267d4aa"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "automation_id": "nfc-repair-and-editing-consolidation",
+  "requested_action": "delete",
+  "confirmed_tool_result": "deleted",
+  "reason": "The finite deadline 2026-11-01T21:33:29Z had expired before this continuation.",
+  "substantive_work_resumed": false,
+  "last_completed_package": "P8",
+  "unfinished_packages": ["P9", "P10 full completion"],
+  "note": "Deletion stops future runs. Prior automation registration is preserved as historical evidence; loop_state.json records the current deleted status."
+}

@@ -1,0 +1,291 @@
+# Work verification update — 31 October 2026
+
+The English original has now been recovered from Downloads and copied to [[literature/BaranSweezy1968_MonopolyCapital.pdf|the vault]]. Its hash matches the earlier provenance. [[literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification|Fresh verification]] confirms the core construction and investment passages, with its own exact reading scope. This updates original availability and Q1; it does not relabel the entire inherited 49-page record as a new reading. The earlier canonical annotation and source assessment below are preserved unchanged.
+
+# Canonical deployment annotation — 2026-10-30
+
+Canonical source/version-family note imported in Phase 1C. No previous canonical equivalent existed in the local vault. The preserved assessment below is inherited reading, not a fresh reading by this execution. Its historical status fields refer to the earlier assessment. Current availability and admission are governed by [SOURCE_REGISTRY](../SOURCE_REGISTRY.md). Original intake bytes remain unchanged.
+
+Provenance: [original note](../_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/SRC_baran_sweezy_monopoly_capital_targeted_reading.md). Original SHA256: `c9930f3a8cde18a1ecb288d94a9a3407741d10b9072bdedde4a0fe3e09ff24e4`.
+
+No primary source is replaced by this note as a manuscript citation. No publication-version equivalence is inferred. This note is canonical for consolidation, not proof of author corpus admission.
+
+---
+
+---
+source_id: BS1966_MC
+source_type: book
+original_publication_year: 1966
+edition_inspected: First Modern Reader Paperback Edition 1968, as identified in supplied scan
+reading_status: targeted_passages_assessed
+full_book_read: false
+source_role: theoretical_resource_and_primary_evidence_of_authors_measurement_practice
+canonical_status: proposed_vault_note_not_installed_in_repository
+related_lock: GA-MH-01
+appendix_authorship: Joseph D. Phillips; separately assessed in companion note
+---
+
+# Baran and Sweezy — Monopoly Capital: targeted source assessment
+
+## 1. Identity, scope, and navigation
+
+Paul A. Baran and Paul M. Sweezy, *Monopoly Capital: An Essay on the American Economic and Social Order*. Monthly Review Press, originally published 1966. The uploaded scan identifies the First Modern Reader Paperback Edition, 1968. These locators refer to this English-language scan, not to an uninspected Spanish edition or a different printing.
+
+The scan contains 416 PDF pages. In the checked reading windows, the one-based PDF position equals the printed Arabic page number plus 13. Thus printed p. 246 is PDF position 259; printed p. 369 is PDF position 382. The verified CSV supplies explicit positions rather than requiring another agent to infer the offset.
+
+Reading covered Qwen's 22 unique core pages, its eight optional pages, and 19 contextual pages: 49 unique numbered pages, plus edition/contents checks. This is not a full-book assessment. The contextual additions are recorded individually in [`MONOPOLY_CAPITAL_VERIFIED_READING_WINDOWS.csv`](../_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/MONOPOLY_CAPITAL_VERIFIED_READING_WINDOWS.csv). Some contextual pages were already available in the supplied extraction; the selected passages unavailable there were retrieved directly from the attachment. The scope is intentionally limited: no claim here depends on having reviewed the rest of the book.
+
+Table 1 (p. 103), Table 11 (p. 237), footnote 25 (p. 246), Table 14 (p. 247), and the appendix byline (p. 369) were checked against rendered pages. Text extraction was used for other selected passages. An attempted web rendering of the local attachment was unavailable; visual checks used the actual uploaded PDF locally. No external history or original reference cited by the book was independently investigated in this pass.
+
+Supporting files:
+- [`MONOPOLY_CAPITAL_VERIFIED_READING_WINDOWS.csv`](../_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/MONOPOLY_CAPITAL_VERIFIED_READING_WINDOWS.csv)
+- [`MONOPOLY_CAPITAL_READING_PROVENANCE.json`](../_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/MONOPOLY_CAPITAL_READING_PROVENANCE.json)
+- `SRC_phillips_estimating_economic_surplus_targeted_reading.md`
+
+The original Qwen passage map remains a scouting artifact. This note corrects and qualifies it without overwriting it.
+
+## 2. Executive finding
+
+The book is useful in two distinct capacities:
+
+1. A theoretical resource concerning large corporations, organized expertise, profit-seeking, acquisition, investment, and surplus absorption.
+2. A historical source documenting Baran and Sweezy's own use, combination, and criticism of capacity and business statistics.
+
+The second role is especially important for the ROPE paper. Baran and Sweezy do not simply condemn corporate survey data. On pp. 246–247 they construct their utilization index using Federal Reserve industrial production and McGraw–Hill industrial capacity estimates; defend the latter's treatment of technological and organizational changes; acknowledge questionnaire weaknesses; and point to agreement with engineering-based Federal Reserve estimates for 17 major materials.
+
+This documents a critical Marxist appropriation of corporate and public statistical inputs. It does not independently establish that those inputs are correct, unbiased, or suitable for every purpose. Nor does it establish how the Federal Reserve adopted particular survey benchmarks.
+
+A second example is on p. 96, n. 19: the authors accept McGraw–Hill observations concerning obsolete equipment while rejecting the analysts' inference from replacement needs to profitable investment opportunities. Information production, method selection, and substantive interpretation must therefore be kept separate.
+
+**Proposed application, not the authors' own theory of information infrastructure:** organized corporate information can supply empirical resources for conflicting economic explanations. Corporate provenance matters without uniquely determining all subsequent interpretations.
+
+## 3. The source on its own terms
+
+The book's organizing problem is the generation and absorption of economic surplus under monopoly capitalism. Its information-related passages occur within that argument, not within an independently formulated theory of statistical infrastructures.
+
+On p. 6, n. 3, the authors use monopoly to include oligopoly. Their argument is not confined to the literal single-seller case. This terminological convention does not establish the concentration or market power of any particular information business.
+
+The authors distinguish rationalized organization inside the corporation from the system's absence of overall planning (p. 53). Corporate alliances and calculations do not, in that passage, imply coordinated management of the economy as a whole. This is an important safeguard against treating a structural interpretation as proof of unified class intent.
+
+The read passages also distinguish corporate organizational capability from perfect foresight, technical invention from adoption, and statistical categories from the theoretical object being estimated. These distinctions qualify the stronger language of the scout's overview.
+
+## 4. Findings and claim boundaries
+
+### MC-01 — Organized expertise and bounded profit-seeking
+
+**Locators:** printed pp. 24–28; PDF 37–41.
+
+Much of pp. 24–26 is an extended quotation of James Earley. It lists economists, market analysts, management consultants, operations research, improved accounting and budgeting, forecasting, and programming as resources for pursuing profits. Earley describes an exemplary rather than a statistically representative firm and acknowledges limited informational and computational resources.
+
+Baran and Sweezy's own commentary on pp. 27–28 endorses the finite-information interpretation. They reject omniscience and an absolute optimum and argue that the corporation is better equipped to pursue profits, not necessarily endowed with a stronger individual appetite for them.
+
+**Warrant:** explicit theoretical adoption of organizational expertise as a corporate resource. Earley's underlying study has not been independently assessed here. Cite Earley as quoted and endorsed by Baran and Sweezy unless the original is inspected.
+
+**Possible use:** the demand side of an information-services argument: why corporations might devote resources to recurrent analytical capabilities.
+
+**Not established:** McGraw–Hill's service organization; an economy-wide prevalence estimate; reliability of a specific forecast; a completed refutation of all versions of satisficing or bounded rationality.
+
+### MC-02 — Scale, continuity, and acquisitions of established capabilities
+
+**Locators:** pp. 47–49, especially p. 48; contextual qualification p. 74. PDF 60–62 and 87.
+
+The authors link large-scale operations to specialized management and list cost accounting, budgeting, data processing, consultancy, and operations research. They argue that long time horizons and ample resources facilitate investigation before commitment.
+
+On p. 49 they discuss large corporations acquiring smaller innovators, drawing on T. K. Quinn and acknowledging the absence of general information adequate to establish the pattern systematically. On p. 74 they make a further distinction: acquisition and absorption can occur even without an initially deliberate policy of waiting for small firms to innovate.
+
+**Warrant:** a theoretical and illustrative account of organizational scale and acquisition. Not an independently established law covering all firms.
+
+**Possible use:** a framework for asking how acquisition consolidates an already existing analytical capability. Relevant to comparison with the later DRI case.
+
+**Not established:** that McGraw–Hill deliberately waited for DRI's development; that its acquisition created DRI's pre-existing software and databases; any specific transaction, motive, or effect on CU measurement.
+
+### MC-03 — Within-firm planning is not economy-wide coordination
+
+**Locator:** p. 53; PDF 66.
+
+The authors contrast hierarchical planning within corporations with market-mediated interaction and unintended outcomes in the system as a whole. They do not equate corporate organization with complete social coordination.
+
+**Possible use:** preserve a structural political economy without inferring a unified, intentionally designed statistical strategy.
+
+**Not established:** absence of collusion or strategy in every case. Specific coordination remains an empirical question.
+
+### MC-04 — A conditional economic definition of capacity
+
+**Locator:** p. 82; PDF 95.
+
+The authors define operating rate as actual production relative to capacity production. For the argument in that paragraph, they take firm capacity to be the output yielding maximum profit with given costs and prices.
+
+**Warrant:** direct evidence of a firm-level economic definition in the book. The scout's description of capacity as merely a macroeconomic indicator is incomplete.
+
+**Possible use:** prevent a false dichotomy between monopoly-capital analysis as physical-capacity realism and mainstream definitions as exclusively economic.
+
+**Not established:** that this definition coincides with minimum average cost, an engineering limit, every McGraw–Hill respondent's answer, or the operational denominator used in Chapter 8. Their equivalence is not demonstrated by these passages and should not be assumed.
+
+This passage is an item for a concept-to-series correspondence check, not grounds to declare the entire book inconsistent.
+
+### MC-05 — The obsolescence survey: evidence retained, explanation disputed
+
+**Locators:** pp. 91–99; focal p. 96 and n. 19, pp. 97–99. PDF 104–112.
+
+The authors examine whether technical innovation necessarily creates sufficient investment outlets. Their argument is qualified: it concerns monopoly conditions, includes a constant-demand assumption in the replacement argument, separates innovation from its adoption, and excludes epoch-making innovations from the immediate exercise. Low-investment innovations that expand existing capacity and some new-product circumstances receive separate attention.
+
+They use a 1958 McGraw–Hill Department of Economics survey concerning obsolete plant and equipment, cited through Dexter M. Keezer and associates, *New Forces in American Business*. In p. 96 n. 19, they distinguish the survey authors' observational contribution from what they regard as an invalid transition from a need to replace equipment to an effective demand for new investment.
+
+**Warrant:** direct evidence of selective uptake and explicit disagreement with the interpretation supplied by corporate analysts.
+
+**Possible use:** a compact historical example showing that the same corporate evidence can enter conflicting accounts of accumulation and stagnation.
+
+**Not established:** that the survey correctly measures every element of obsolescence; that the observed gap proves the whole surplus-absorption theory; that reported investment need is equivalent to physical capacity; or that a survey caused a policy decision.
+
+### MC-06 — Sales effort and the arrangement of production
+
+**Locators:** pp. 123–124, 129–131; PDF 136–137, 142–144.
+
+The authors use statements from the McGraw–Hill Department of Economics to discuss the economic importance of marketing and its penetration into production. On p. 130, a quoted observation about General Electric connects marketing requirements to the arrangement and grouping of production facilities. The broader discussion concerns the sales effort, effective demand, product changes, and surplus absorption.
+
+**Warrant:** evidence that the authors used corporate commentary to analyze relations between marketing and production.
+
+**Possible use:** supporting context for corporate demand for information, but likely less central than MC-01 and MC-05 for the CU paper.
+
+**Not established:** that McGraw–Hill's statistical information dictated measured capacity; that market research, macroeconomic forecasts, and all statistical services are identical to advertising or waste; or that the survey controlled factories.
+
+The scout's formulation that corporate information dictates physical capacity is stronger and less precise than the passage.
+
+### MC-07 — Hybrid data use and express limits to statistical proof
+
+**Locators:** pp. 102–104; Table 1 on p. 103. PDF 115–117.
+
+Table 1 combines McGraw–Hill-related R&D information with public plant-and-equipment and depreciation data. The authors interpret these aggregates as support for their account of investment outlets while explicitly stopping short of calling the table proof.
+
+**Possible use:** another example of heterogeneous data production and explicit qualification of empirical inference.
+
+**Not established:** a causal estimate, a fully identified innovation–investment relationship, or a uniform relationship between R&D and investment. No new statistical validation has been undertaken here.
+
+### MC-08 — Streever and Brookings are presented as convergent checks
+
+**Locators:** pp. 237–238, 241–243; Tables 11–12. PDF 250–251, 254–256.
+
+For the interwar period, the authors form utilization measures using Streever's capacity estimates and Federal Reserve production data. On p. 238, they emphasize that Brookings' estimate for 1929 agrees with the Streever-based value, notwithstanding different methods. The immediate presentation is corroborative rather than a demonstration of disagreement among these estimates.
+
+On pp. 242–243, the authors use wartime expansion to argue that prevailing indicators understate underutilized resources. They acknowledge that wartime intensities cannot be sustained indefinitely. On p. 243 they explicitly connect minimization of unused resources with bourgeois social science's political orientation.
+
+**Warrant:** direct evidence of their interpretation and criticism. Their war/peacetime comparison and ideological explanation have not been independently validated by this reading.
+
+**Possible use:** show which comparison they take to challenge the adequacy of the benchmark, while preserving the difference between extraordinary mobilization and sustainable ordinary operation.
+
+**Not established:** intentional manipulation by specific statistical agencies; numerical validity of the wartime inference; or that every public series is rejected. Their own use of public production data and engineering estimates prevents that last generalization.
+
+### MC-09 — McGraw–Hill capacity defended within a mixed-source index
+
+**Locators:** pp. 246–248; especially n. 25 spanning pp. 246–247 and Table 14 on p. 247. PDF 259–261.
+
+The utilization index in Table 14 combines the Federal Reserve industrial-production index in the numerator with McGraw–Hill industrial-capacity estimates in the denominator.
+
+The authors defend McGraw–Hill estimates for taking account of technological and organizational increases in productive effectiveness not necessarily captured by the dollar value of capital stock. They explicitly acknowledge the weaknesses of direct questionnaires. They also state that largely engineering-based Federal Reserve estimates for 17 major materials avoid the same kind of capital-value bias and exhibit a decline consistent with their preferred estimates.
+
+**Warrant:** strong direct evidence of what the authors selected, how they combined it, and how they defended their choice. It is not independent validation that the favored estimates were superior or unbiased.
+
+**Critical normalization point:** the utilization column is labeled **1950 = 100**, while the unemployment column is explicitly a percentage. The utilization entry 83 for 1963 is not an 83-percent level of productive-capacity use. It represents the index's position relative to its 1950 base. A value above 100 does not, by itself, imply operation above full capacity.
+
+Do not confuse this table with the percentage-labeled Tables 11 and 12. Neither should the hybrid construction be described as a standalone McGraw–Hill utilization-rate series or as a wholesale rejection of Federal Reserve measurement.
+
+**Source trail provided by the book:** *Measures of Productive Capacity*, Joint Economic Committee hearings, May 14, 22, 23, and 24, 1962; p. 11 for the McGraw–Hill capacity series covering 1950–1961; McGraw–Hill press releases of April 26, 1963, and April 24, 1964; current *Economic Indicators* issues for production and unemployment. These originals remain uninspected in this pass.
+
+**Minor internal check:** Table 14 lists 1963 unemployment as 5.7 while adjacent prose says 'not 5.6 percent.' Preserve this discrepancy if transcribing; do not silently repair it or build an inference upon it.
+
+### MC-10 — Statistics compiled for other purposes
+
+**Locators:** pp. 10–11; PDF 23–24. Separately authored appendix, pp. 369–378; PDF 382–391.
+
+Baran and Sweezy explicitly recognize the difficulty of estimating surplus from statistics compiled for different purposes. They identify Joseph D. Phillips as the author commissioned to prepare the estimates and qualify the resulting magnitudes.
+
+The appendix must be separately attributed. See the companion Phillips note for its category adjustments, contrary considerations, and chosen depreciation method.
+
+**Possible use:** demonstrate that the monopoly-capital interpretation itself requires a theory-to-measurement translation rather than access to an unmediated 'true' statistic.
+
+**Not established:** a methodological privilege that exempts critical or Marxist measures from the standards of evidence applied elsewhere in the article.
+
+## 5. Audit of Qwen's navigation map
+
+| Scout item | Assessment after close reading | Required correction |
+|---|---|---|
+| Edition and PDF coordinates | Edition identification broadly right; PDF coordinates explicitly unverified | Map the supplied scan, keeping 1966 original and 1968 edition distinct; use verified CSV |
+| W1, obsolescence | Useful direct lead | Include pp. 91–95 assumptions and pp. 97–99 exceptions; distinguish survey result from survey authors' interpretation |
+| W2, 'information dictates physical capacity' | Overextended application | The quoted observation concerns marketing needs shaping production-facility organization; not a survey determining measured capacity |
+| W3, contrasting indexes | Mischaracterizes the local argument | Streever/FRB construction and Brookings agreement are presented as corroboration; wartime comparison is a separate critique |
+| W4, McGraw–Hill superior to FRB | Incomplete and misleading as a blanket comparison | Hybrid numerator/denominator; criticism targets capital-value methods; Federal Reserve engineering estimates are cited favorably |
+| W4, Table 14 | Unit risk omitted | Utilization is indexed to 1950, not a percentage utilization level |
+| W5, appendix | Needs explicit separate attribution | Joseph D. Phillips, not an undifferentiated joint-author claim; expand through p. 378 to see estimate actually adopted |
+| W5 closing anchor | Does not mark end of claimed interval | 'One adjustment...' begins the depreciation discussion on p. 372, not the end of p. 374 |
+| W6, rationalization | Useful but incomplete | Identify Earley as quoted; retain exemplary-firm limitation; add pp. 27–28 rejection of omniscience |
+| Capacity only a macroeconomic indicator | Incorrect as a description of the inspected book | p. 82 supplies a conditional firm-level profit definition |
+| General ideological critique | Present, but not a verified external mechanism | p. 243 is the authors' explanation; it does not independently prove intent, agency decisions, or all statistical biases |
+| Information-industry/acquisition/Fed-adoption negatives | Retain within scoped reading | Do not turn 'not established in these passages' into a whole-book absence claim |
+
+Qwen succeeded as a navigator, especially by locating footnote 25. Its prose must not be imported into the manuscript as verified synthesis.
+
+## 6. Contribution to the existing literature integration
+
+### Relation to Duarte–Sergi
+
+The DRI study supplies a later, concrete case of databases, computing, software, technical labor, and a company acquired by McGraw–Hill. Baran and Sweezy supply a theoretical resource about corporate calculation and the acquisition of innovators, plus primary evidence of critical use of McGraw–Hill information.
+
+**Our synthesis:** organizational concentration and diversity of analytical use can coexist. This is not a shared thesis proven identically by both sources. DRI's development and its acquisition occurred after *Monopoly Capital*; the book cannot document those events.
+
+### Relation to Stapleford
+
+The p. 82 definition and Chapter 8 estimates should be compared by asking what each capacity measure is intended to represent. The wartime comparison likewise requires identifying whether the benchmark concerns ordinary sustainable operation or exceptional mobilization.
+
+This is an analytical application of a distinction learned from Stapleford, not evidence that CU experienced the same history as cost-of-living measurement.
+
+### Relation to Boumans
+
+Footnote 25 explicitly engages standards for assessment: sensitivity to technical change, questionnaire limitations, and convergence with an alternative method. That is evidence of assessment practice; convergence alone does not supply an independent calibration standard, particularly without investigating shared inputs and construction choices.
+
+The Phillips appendix also requires scrutiny of its own reference estimates and assumptions. Theory-mediated measurement cannot be criticized only when the theory is one the author opposes.
+
+### Relation to Johnson and Shenk
+
+This source gives the CU paper a concrete object independent of Lucas: economic actors and critics using corporate and public measurements in divergent explanations. It neither settles the historiography of Keynesian continuity nor establishes a later neoliberal conversion.
+
+## 7. Permitted paper-owned propositions and boundaries
+
+**Directly supportable from inspected text:**
+- Baran and Sweezy incorporated McGraw–Hill capacity estimates into a stagnation argument and explicitly defended that choice.
+- Their utilization construction combined corporate capacity information and public production information.
+- They acknowledged survey weaknesses and cited engineering-based Federal Reserve estimates as corroboration.
+- They used a McGraw–Hill obsolescence survey while rejecting the analysts' interpretation of investment opportunities.
+- They treated organized expertise and data-processing capacities as features of large-scale corporate management.
+- Their own theory contains an economic firm-level capacity definition and does not uniformly identify capacity with a physical ceiling.
+
+**Permissible proposed synthesis, labeled as the article's interpretation:**
+- Corporate information production can provide shared empirical resources without predetermining a single macroeconomic doctrine.
+- Ownership, production, construction, and interpretation are distinct dimensions of the political economy of measurement.
+- A monopoly-capital approach can investigate concentration of informational capabilities without presupposing control over every use.
+
+**Unsupported escalations:**
+- Baran and Sweezy theorized McGraw–Hill's acquisitions as an information infrastructure.
+- Their preference proves McGraw–Hill data correct or politically neutral.
+- Corporate information imposes the same ideology on every user.
+- The book documents Federal Reserve adoption of the CU survey or later institutional conversion.
+- Later DRI acquisitions explain earlier survey creation or adoption.
+- The book proves deliberate CU-mediated labor discipline.
+- The appendix is coauthored by Baran and Sweezy or merely reveals facts without reconstructive assumptions.
+- Agreement between two estimates proves independent validation without examining how they were made.
+
+## 8. Implications for the next manuscript pass — recommendations only
+
+**Section 3.2:** give the book a dual role. Retain a tightly attributed theoretical statement about organized corporate expertise; add the primary-source evidence of McGraw–Hill uptake and critical reinterpretation if it advances the main argument. Replace any equation of corporate provenance with doctrinal uniformity. Keep the acquisition history dependent on case-specific evidence.
+
+**Section 4:** do not insert a detached exposition of surplus theory. The earlier circulation of corporate information across different arguments can prepare the question of competing uses; it does not prove the 1973 debate caused an institutional transition.
+
+**Introduction/conclusion later:** distinguish production of information, construction of a measure, criteria of adequacy, and political interpretation. These are analytical distinctions, not a mandatory one-direction causal sequence.
+
+**Evidence status:** findings can support a proposed subclaim about circulation and critical use, and strengthen the theoretical basis of GA-MH-01. They do not automatically close ER-MH-01, R03, R04, R05, Gate A, or any other project decision. No governance file, manuscript, bibliography, or source-request outcome was modified.
+
+## 9. Two bounded follow-up source leads
+
+1. **Dexter M. Keezer and associates, *New Forces in American Business* (1958).** The inspected book points to p. 23 (obsolescence), p. 34 (new products), p. 62n (timing), p. 90 (marketing), and p. 97 (production-facility organization). Inspect these exact passages before treating McGraw–Hill's original rationale as directly verified.
+2. **1962 Joint Economic Committee hearings, *Measures of Productive Capacity*.** Begin with the passage and table on p. 11 cited for the capacity series, then inspect the relevant methodological statements and participants. This is a more immediate CU source lead than a new broad historiographic branch.
+
+These are identified references, not a new research authorization or a demand for another exhaustive review. The core conceptual reading sequence can be consolidated while these documentary tasks remain bounded and explicit.

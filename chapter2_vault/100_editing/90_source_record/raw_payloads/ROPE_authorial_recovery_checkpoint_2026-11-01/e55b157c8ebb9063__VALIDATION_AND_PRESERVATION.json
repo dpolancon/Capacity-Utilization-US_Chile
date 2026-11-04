@@ -1,0 +1,30 @@
+{
+  "repository": {
+    "files": 528,
+    "unchanged": true,
+    "differences": []
+  },
+  "git": {
+    "files": 574,
+    "unchanged": true,
+    "differences": []
+  },
+  "prior_external_files": {
+    "files": 106,
+    "unchanged": true,
+    "differences": []
+  },
+  "assessed_paragraphs_match_current_logs": [
+    "AR-044-01",
+    "AR-044-02",
+    "AR-044-03",
+    "AR-045-01",
+    "AR-045-02",
+    "AR-045-03",
+    "AR-045-04"
+  ],
+  "citation_strings_match_logs_including_page_only_locators": 9,
+  "source_draft_sha256": "6a8060fdfd2e24648e5f4524ced443a73ecfcef45c7ebcb7208f2c748f9cc558",
+  "assessment_sha256": "2963d4c988b282153c1fc956f4aa43705852d40a3f041ce8ee98ae16d7b5c2a3",
+  "status": "Assessment complete; no prose changes or extension executed; primary sources not newly reverified."
+}

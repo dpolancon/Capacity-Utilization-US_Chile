@@ -1,0 +1,41 @@
+# ARS selection for the next ROPE revision loop
+
+2 November 2026 · Design only · No manuscript edits
+
+The recommended combination is academic-paper for revision coordination, econ-write for bounded prose, and selected literature-review/shared protocols for argument traceability, voice and claim preservation. Use their relevant provisions as a documented project adaptation. Do not represent this as execution of their complete agent pipelines or formal L0–L13 lifecycle.
+
+## Core skills
+
+| Skill | Use in this project | Boundary |
+|---|---|---|
+| [academic-paper](C:/ReposGitHub/academic-research-skills/academic-paper/SKILL.md) | Its revision/revision-coach guidance and revision-tracking template supply issue-to-change accountability; manuscript coordination supplies the final integrative pass. | We already have a paper and a findings register. Do not restart intake, research, architecture, bilingual abstract production, or full-mode generator/evaluator orchestration. Internal editorial dispositions are not author acceptance. |
+| [econ-write](C:/ReposGitHub/academic-research-skills/econ-write/SKILL.md) | Develop economic implications, distinguish analytical actors and claims, and revise syntax, attribution and historical transitions. | The author’s historical register and no-compression instruction override generic shortening, abstract-length and empirical-paper formulas. Preserve Hansen’s public program and the different uses of capacity observations. |
+| [literature-review](C:/ReposGitHub/academic-research-skills/literature-review/SKILL.md), selected protocols | Reuse argument jobs, source identities, exact locators, comparative boundaries and claim-preservation audit. | No corpus expansion, new literature-review section or claim that the existing ROPE maps have completed every formal lifecycle stage. Extend the existing maps only for changed paragraphs and affected joins. |
+
+## Protocols doing specific jobs
+
+| Protocol | Revision function |
+|---|---|
+| [Style calibration](C:/ReposGitHub/academic-research-skills/shared/style_calibration_protocol.md) | Compare selected passages with the author-selected AK manuscript and existing seven-trait profile. One selected manuscript remains one sample; no voice score or mandatory new sample request. The author’s explicit register choices govern. |
+| [Argument assembly](C:/ReposGitHub/academic-research-skills/literature-review/references/argument_assembly_protocol.md) | Identify what each paragraph does, why it is placed there, and which object passes into the next paragraph. |
+| [Cross-literature hinge](C:/ReposGitHub/academic-research-skills/literature-review/references/cross_literature_hinge_protocol.md) | Keep Baran–Sweezy, Klein, Perry, Weisskopf and inflation analysis connected without implying common theory, matched measures or historical influence. |
+| [Shared prose discipline](C:/ReposGitHub/academic-research-skills/shared/protocols/prose_discipline_protocol.md) | Review cadence, explicit subjects and internal scaffolding in context. Preserve technical concepts and useful parallelism. Diagnostic flags are review signals, not editing commands or authorship tests. |
+| [Claim immobility](C:/ReposGitHub/academic-research-skills/literature-review/references/humanization_and_claim_immobility_protocol.md) | After each edit, check causal direction, scope, quantities, qualifications, source/concept ownership and exact citation reach. Disable transition compression and redundancy-removal operations while compression remains on hold. |
+| [Historical source criticism](C:/ReposGitHub/academic-research-skills/shared/protocols/historical_source_criticism_protocol.md) | Check a source relative to a particular claim: producer testimony, retrospective explanation, rationale versus conjecture, and operations versus motives/effects. Do not reopen all sources or impose a universal primary/secondary ranking. |
+| [Manuscript prose adaptation](C:/ReposGitHub/academic-research-skills/literature-review/references/manuscript_prose_protocol.md) | Supplies useful contextual weaving and natural citation integration for the final integrative pass. | 
+
+The last protocol normally describes final manuscript prose and permits syntactic compression. Our adaptation creates an **external integrated candidate**; compression and active installation are disabled. Existing maps and source records supply traceability. Do not invent locked ledger IDs or ratification states to claim compliance with formal L9. A new sentence must map to an existing supported proposition or an authorized connective; a substantive assertion inside a transition still needs support.
+
+## Conditional or deferred components
+
+- [political-economy-research](C:/ReposGitHub/academic-research-skills/political-economy-research/SKILL.md): useful if a concrete historical mechanism, period boundary or causal-strength question arises. Its full reasoning workflow requires rival mechanisms/process traces; that is a research task, not a default prose pass. The shared historical-source protocol is enough for routine source-boundary checks here.
+- [academic-paper-reviewer](C:/ReposGitHub/academic-research-skills/academic-paper-reviewer/SKILL.md): a possible later read-only external referee simulation after the author has reviewed the integrated candidate. Do not run a panel by default or let it rewrite the paper.
+- [advisor-reviewer](C:/ReposGitHub/academic-research-skills/advisor-reviewer/SKILL.md) is now a compatibility redirect to that reviewer with an advisor profile, not a separate review engine. Such calibration should be explicitly chosen and cannot be represented as the scholar’s actual opinion.
+- [prose-register-critic](C:/ReposGitHub/academic-research-skills/prose-register-critic/SKILL.md) is deprecated as an independent skill. Use its canonical shared prose protocol and optional checker.
+- [umass-applied-econometrics](C:/ReposGitHub/academic-research-skills/umass-applied-econometrics/SKILL.md) now primarily owns empirical time-series methodology. It is not the appropriate general editing engine for this historical paper. It also differs from the older user-specified local skill; do not silently substitute one for the other or add econometric tests.
+- [heterodox-economics-review](C:/ReposGitHub/academic-research-skills/heterodox-economics-review/SKILL.md) now owns formal macroeconomic modeling. Its name does not make it a suitable general political-economy prose reviewer.
+- academic-pipeline, deep-research, PE-phd-committee and latex-compilation are unnecessary for this bounded loop. Their availability does not justify reopening research, deploying panels or starting LaTeX work.
+
+## Change-control tool
+
+The already implemented external ARS revision-guard adapter can check actual authorized changes against actual baseline text. Reuse it without changing ARS. It cannot judge voice, historical validity or author acceptance. Protect paragraph IDs, §3.2/exhibit and other non-prose content independently. Existing fixture permissions are not production authorization.

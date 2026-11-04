@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "verifier_version": "1.0.0",
+  "governance_id": "FIXTURE-ONLY-NOT-PRODUCTION",
+  "assurance_scope": "CHANGE_CONTROL",
+  "release_certified": false,
+  "release_policy": "optional",
+  "overall": "FAIL",
+  "verdict": "FAIL",
+  "passport_summary": {
+    "governance_id": "FIXTURE-ONLY-NOT-PRODUCTION",
+    "verification_verdict": "FAIL",
+    "active_decision_count": 1,
+    "unresolved_decision_count": 0,
+    "source_hash": "d0d1fff59bb539ed09a190e8932512252ae75fea0d27f61c95d85f184bf27b50"
+  },
+  "summary": {
+    "governance_id": "FIXTURE-ONLY-NOT-PRODUCTION",
+    "verification_verdict": "FAIL",
+    "active_decision_count": 1,
+    "unresolved_decision_count": 0,
+    "source_hash": "d0d1fff59bb539ed09a190e8932512252ae75fea0d27f61c95d85f184bf27b50"
+  },
+  "freshness": "NOT_EVALUATED",
+  "bindings": {
+    "governance": "9775f6e246fb34add29b18bd900e0d06836e342c1f2b26cba201dcb6617d2ea8",
+    "baseline_source_hash": "d0d1fff59bb539ed09a190e8932512252ae75fea0d27f61c95d85f184bf27b50",
+    "current_source_hash": "6646fcad3213c8bdfae08a657223741727b172c367c4d2efffdc1fc3a7c8341b"
+  },
+  "active_invariant_ids": [],
+  "unresolved_decisions": [],
+  "checks": [
+    {
+      "check_id": "unauthorized_change_outside_scope",
+      "status": "FAIL",
+      "detail": "Source document modified outside authorized anchor regions."
+    }
+  ],
+  "evidence": []
+}

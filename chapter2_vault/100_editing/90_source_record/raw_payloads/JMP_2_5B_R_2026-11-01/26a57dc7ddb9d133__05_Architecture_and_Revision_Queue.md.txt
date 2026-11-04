@@ -1,0 +1,66 @@
+# Proposed JMP architecture and prioritized revision queue
+
+Components G and H. All structure below is **HYPOTHESIS / proposed**, not implemented. Both countries, the comparative architecture, and all defensible analytical and empirical contributions remain.
+
+## A standalone argument with an explicit hierarchy
+
+**Proposed central question:** How do distribution, capital composition, and external constraints condition the long-run output–capital relation, and what capacity and utilization paths follow under explicit reconstruction assumptions?
+
+The first contribution is the theoretical and empirical connection among those conditions. Data reconstruction enables its investigation. The three models define different margins; the three applications examine related implications. Utilization reconstruction is a consequential application whose interpretation depends on the upstream links. The comparative synthesis asks what the shared mechanism can explain under different structural conditions. This hierarchy avoids an additive list of unrelated achievements while preserving breadth.
+
+| Main-text section | Work it must do | Material retained / condensed |
+|---|---|---|
+| 1. Question, stakes, contribution, and evidence boundary | Establish why accumulation is not automatically a measured capacity increment; state the unresolved problem and the actual estimand | Retain political-economy stakes; replace dissertation dependencies with minimum self-contained motivation. Do not lead with an unqualified refutation of every existing capacity method. |
+| 2. Theoretical mechanism and three models | Distinguish inherited propositions, author-developed links, identities, assumptions, and results | Retain Vidal–Okishio and all three models; state domains and empirical restrictions. Move repetitive derivations after formal adjudication, not the assumptions that change meaning. |
+| 3. Comparative measurement design | Explain which stocks, prices, sectors, distribution measures, and external variables are used and why | Retain one US–Chile definition/crosswalk table and interpretation of constructed objects. Move source-by-source recursion and splice detail to country appendices. No automatic 2–3-page cap. |
+| 4. Common estimation and reconstruction protocol | Put all three equations beside their stochastic assumptions and interpretation; explain inference and capacity construction once | Consolidate overlapping IM-OLS exposition. State FWL basis restoration, selection treatment, normalization, and limitations in the main text; place derivations/simulation recipes in an appendix. |
+| 5. Three empirical applications | Show what A establishes, what B adds or contradicts, and what the Chile threshold changes | One principal model per application with stable identifiers; alternatives organized by substantive threat, not a long catalogue. No coefficient chosen for narrative convenience. |
+| 6. Integrated comparative synthesis | Compare common quantities and interpret asymmetric institutions within the evidence ceiling | Retain the combined comparison and both national histories. Separate common-period comparison from the longer US record; distinguish associations from causal explanations. |
+| 7. Conclusion | State the demonstrated increment, its principal limitation, and the next necessary test | Remove dissertation-only signposting. A complete crisis theory is not necessary unless its claims remain central. |
+
+This organization does not impose a journal page target. Parsimony means reducing duplicated explanation and exposing dependencies. The empirical correction burden must be assessed before committing to a delivery schedule.
+
+## Proposed appendices and exhibits
+
+Appendices should contain: (A) admissibility, derivations, and any nesting proof; (B) US source/stock construction and sensitivities; (C) Chile sources, asset mapping, bridges and sensitivities; (D) complete variable dictionary and comparative crosswalk; (E) stochastic assumptions, IM-OLS/fixed-b implementation, selection and critical-value provenance; (F) model/specification registry and full results; (G) FWL restoration, coefficient-to-figure ledger, capacity-path formulas and normalization sensitivity. These are proposed functions, not existing appendix labels.
+
+The principal exhibits should be few enough to carry the argument, with every omitted alternative preserved in support material:
+
+- One mechanism-to-estimand diagram or compact table connecting the three models to the three applications. Its arrows must distinguish derivation, maintained assumption, and historical interpretation.
+- One data-comparability table disclosing sector, stock concept, prices, assets, distribution measure, sample, and known asymmetries.
+- One main estimates table with exact model IDs, coefficients, uncertainty, inference convention and selection rule for all three applications.
+- One focused distribution/composition exhibit showing component effects before any disputed aggregate theta index.
+- One Chile threshold profile and regime-response exhibit, only after the selected threshold, state construction, and uncertainty are reconciled.
+- One comparative utilization exhibit, only after capacity constructions are consistent and normalization sensitivity is explicit. The existing integrated figure remains conceptually valuable; its levels are not automatically commensurable.
+
+The meeting's preference for simpler figures is a design direction, not an invariant requirement of exactly three figures. Dense six-series panels can be split or reduced when the conceptual distinction survives. Historical shading needs an evidentiary source and clear meaning; the regressions' statistical breaks and historical periods must not be equated by coloring them alike.
+
+## Priority definitions
+
+**P0** blocks the central technical interpretation; **P1** materially affects claim strength or contribution positioning; **P2** improves standalone communication after the object is settled. Burden is relative, not a calendar estimate. A diagnostic pass cannot determine the size or sign of results after corrected data or methods.
+
+| ID / priority | Required resolution | Scholarly importance / technical risk | Dependency and burden | Advisor relevance | Authorial decision and acceptance evidence |
+|---|---|---|---|---|---|
+| Q01 / P0 | Reconcile US current-cost net stock inputs with the manuscript's claimed gross real GPIM inputs; Chile NRC with upstream NR=ME+NRC | Critical / critical measurement risk | All three applications and data contribution; high forensic/correction burden | A091–A096, E08 | Author selects the intended estimand and source lineage. Accept only a hashed source→transformation→design-matrix chain matching definitions; later rerun separately scoped. |
+| Q02 / P0 | Decide and justify the central capacity object, aggregate derivative/index, and path construction | Critical / critical conceptual risk | All reconstructed capacity/utilization claims; high | A078, A089–A090, A098, A103, R01 | Derivation or explicit maintained reconstruction law, with units, domain, states and identification limits. If index chosen, no silent continuation of derivative claims. |
+| Q03 / P0 | Resolve objective signs, curvature, corners, dropped quadratic, log-domain constraint, and claimed elasticity ordering | Critical / high formal risk | Model sequence and empirical restrictions; moderate–high | A089–A090, R01 | Independent equation audit on the author's chosen model. Preserve a record of substantive corrections; no cosmetic relabeling of invalid inference. |
+| Q04 / P0 | Freeze exact selected models and reconcile coefficients, states, formulas, saved outputs and figures | Critical / high provenance risk | Every headline numerical result; moderate before any rerun | A098, A103, R02, R07 | One result ledger with hashes and basis transformations. A's .65/.58, B's wage-state switch, Chile's full/parsimonious coefficients and .425/.383 threshold all resolved. |
+| Q05 / P0 | Establish inference admissibility and actual critical-value construction for the polynomial/break/threshold designs | Critical / high inferential risk | Significance and uncertainty claims; high specialist burden | A099, R07 | Actual-design theorem mapping; reproducible statistic definitions, simulation/selection rules and critical-value identifiers. No stars based on hardcoded unverified cutoffs. |
+| Q06 / P1 | Reconcile gross/net, output sector, IPP stock/flow share, service lives, source table codes and splices | High / high measurement risk | Interpretation and novelty of data; moderate–high | A087, A091–A096, E08 | Variable dictionary plus source-level evidence and sensitivity plan. Separate exact stock-flow closure from external validation. |
+| Q07 / P1 | Reconcile theory's signed restrictions with output interactions; delimit persistence and attenuation claims | High / high claim risk | Framework's demonstrated content; moderate | A076–A080, A083–A088, R03 | Proposition ledger distinguishing theorem, maintained assumption, association and historical hypothesis; no automatic empirical confirmation from opposite signs. |
+| Q08 / P1 | Establish the comparative object and normalized-level limits | High / moderate–high | Integrated center–periphery contribution; moderate | A101–A107, E04–E07 | Common-period/definition crosswalk, explicit asymmetric specifications, and anchored-path sensitivity. Coefficient differences do not identify national-position effects. |
+| Q09 / P1 | Confirm literature antecedents and data novelty claim A/B/C | High / moderate | Contribution and title; moderate | A077, A081, A087, E08 | Primary-source claim ledger and actual-use provenance. No priority claim from limited search; no borrowing credit from unincorporated projects. |
+| Q10 / P2 | Implement a standalone hierarchy and consolidate methods/data exposition | High communicative importance / low technical risk after P0 | Depends on Q01–Q09; moderate | E03, E09, A094, meeting M03/M05–M08 | Author approves architecture; independent semantic checks on bounded relocations and edits. Both countries remain. |
+| Q11 / P2 | Repair captions, table spacing, historical shading, labels, spelling and bibliography | Moderate / low–moderate | Stable result ledger first; low–moderate | A082, A084, A097, A100–A107 | Rendered checks and exact caption/result linkage. Already expanded acronyms/corrected spellings are not treated as unresolved merely because a historical annotation exists. |
+| Q12 / P2 | Run a limited authorial pilot, then seminar defense checks | High / low if bounded | Technical contract and architecture settled; moderate | E03 and authorial governance | Independent SAFE/REPAIR/BLOCK plus separate distance diagnosis; no manuscript-wide revoicing. Job-talk claims must survive the same evidence ceiling as the paper. |
+
+## Decisions that cannot be delegated to an editorial rule
+
+1. **Estimand:** preserve a strong capacity-elasticity claim with the additional derivation/identification work it requires, or adopt a clearly conditional index/reconstruction interpretation. The present version cannot move between these silently.
+2. **Measurement correction path:** determine whether the intended data are the stated reconstructed gross real stocks or the saved net/current-cost objects. Matching the prose to an unintended object is not automatically an acceptable remedy; replacing inputs requires newly authorized estimation.
+3. **Persistence:** decide whether persistent excess capacity is an indispensable demonstrated proposition or a bounded motivation/implication. The former requires investment/realization closure; the latter requires narrower language.
+4. **Model scope:** decide whether a complete organizational mechanism and exact mathematical nesting are essential, or whether a conditional managerial-choice model and related extensions adequately serve the question.
+5. **Contribution/title:** choose emphasis after the empirical and formal links are verified. Data novelty cannot be settled by choosing the most attractive wording.
+6. **Architecture:** ratify the proposed hierarchy and exhibit functions. This does not reopen the settled country-retention or JMP-selection decisions.
+
+No queue item authorizes edits in this pass. The audit ends with these diagnoses and decisions; manuscript revision is a later, bounded task.

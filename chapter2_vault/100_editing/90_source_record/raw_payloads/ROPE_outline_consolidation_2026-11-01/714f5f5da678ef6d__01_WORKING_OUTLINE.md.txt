@@ -1,0 +1,143 @@
+# Revision 2 consolidated working outline
+
+1 November 2026 · ROPE-R2-CONSOLIDATION-01 · Writing specification, not manuscript prose.
+
+**Capacity Utilization and the Political Economy of Macroeconomic Measurement during American Keynesianism**
+
+The architecture is accepted for development. Proposed allocations and paragraph operations remain editorial recommendations. No manuscript rewriting, source admission, Gate A decision or LaTeX integration occurred.
+
+## Reading authority
+
+The author's latest decisions govern this specification. The active local Markdown modules supply the current text and paragraph identities, including uncommitted material. The five-section scope correction governs over the earlier six-section reconstruction brief. Revision 2's selected route is **fall as the puzzle; rise as the explanation**, at full in-period breadth. The original checkpoint remains intact.
+
+The author has superseded the earlier exact-prose freeze on §3.2: **preserve its accepted argument and evidentiary commitments; allow future prose editing, compression and reorganization.** No such editing occurs now. Existing repository metadata and assembly checks still enforce the older freeze; their later reconciliation is a separate implementation task, not an obstacle to planning.
+
+## Governing argument
+
+Investigate how American Keynesianism's public responsibilities for employment and expansion became connected to privately organized production and knowledge. Follow the formation of economic reasoning and expertise, the corporate organization of observations, and their selective incorporation into public statistical routines. Place Baran and Sweezy's critical appropriation at the center: making productive possibilities calculable did not establish how they would be socially realized through accumulation. Examine how crisis strained these relationships while measurement capabilities persisted through reconstruction.
+
+The paired questions are: how did this corporate–public informational relationship acquire authority, and what does critical inquiry reveal about its economic possibilities and limits? The specific trace concerns CU construction and interpretation. Strategic selectivity organizes the investigation of resources, responsibilities, institutional authority and available strategies; it does not require a statistical contest among indicators.
+
+## Narrative sequence and historical chronology
+
+The introduction begins from the crisis puzzle. Section 2 establishes an earlier measurement problem. Section 3 reconstructs the rise and brings together Hansen, Samuelson, corporate information, critical inquiry and official incorporation. Section 4 returns to crisis and follows identified reconstruction and analytical uses. Section 5 answers the historical question.
+
+This narrative does not imply a causal succession from Hansen to Samuelson to a publisher to Fed adoption. The 1968 pricing study precedes the 1973 discussion although its analytical comparison appears in §4.5. The later publication dates of retrospective scholarship do not extend the case chronology. Survey closure in 1988 and the 1990s cases remain research reserve; the existing §3.2 release-name clarification prevents misdating and is not an aftermath case.
+
+## Section 1 — Governing problem and contribution
+
+**Question:** What happens to an established capacity to know and govern expansion when the accumulation configuration it serves enters crisis?
+
+**Sequence:** introduce that puzzle through CU; reconstruct the public-responsibility/private-organization relationship; place critical inquiry and strategic selectivity within it; specify the historical method and bounded contribution; give the five-section roadmap. Treat contemporary normal-utilization debates as an implication rather than the organizing opening.
+
+**Existing material:** S01-P013–P018. The body supplies evidence; introductory synthesis must not outrun it. S01-P014's apparent commitment to monopoly-capital analysis needs later alignment with the author's narrower commitment to critical inquiry. This is an identified reconciliation issue, not an edit performed here.
+
+**Counterpoint:** a broad account of government by numbers could obscure CU. Answer through named actors, operations and measurement constructions. Avoid promising the complete demise of American Keynesianism or the survey system.
+
+**Handoff:** earlier efforts made capacity an empirical problem before the postwar public routine.
+
+**Treatment / allocation:** reorganize and develop; 800 words proposed.
+
+## Section 2 — Capacity as an empirical problem
+
+**Question:** What problem of representing productive possibilities preceded postwar official CU?
+
+**Sequence:** locate the Brookings inquiries; distinguish concepts and heterogeneous observations; retain the automobile exhibit where it establishes the problem; connect disagreements over idle resources to the coming account of public responsibility.
+
+**Existing material:** S02-P001–P006, lists, figure and footnote. Nourse and the contemporary reviews are inherited sources with open claim-level issues. Priority, weighting, imputation and review paraphrases require the finite repair already identified in the module notes. Retain the figure, attribution and internal reference; do not infer validation of the whole inquiry from its existence.
+
+**Counterpoint:** an antecedent is neither proof that measurement caused Keynesianism nor evidence that theory was absent. Repair the exclusive measurement-versus-theory bridge in P006 together with the Hansen opening.
+
+**Handoff:** move from the empirical visibility of idle resources to the institutional and intellectual formation of an American public-management program.
+
+**Treatment / allocation:** retain a concise antecedent; narrow unsupported detail; 560 words proposed.
+
+## Section 3 — The rise of government by numbers
+
+### Opening: Hansen, Samuelson and the informational requirements of management
+
+**Question:** How did the public problem of idle resources acquire a program, a teachable language and forms of expertise?
+
+**Sequence:** Hansen's problem of persistent slack → public employment and investment responsibility → Samuelson's methodological and pedagogical reformulations → the connection between economic reasoning and the need for usable observations. The arrows identify narrative work, not proven direct transmission into CU design.
+
+**Hansen's allocation:** 450 words for the problem of idle resources and the public-management program. Compress biographical inventory while retaining his substantive institutional role. Influence, testimony and advising claims remain subject to existing-source repair.
+
+**Samuelson's allocation:** 400 words for advanced methodological formation and introductory dissemination. Distinguish *Foundations* (1947, Harvard University Press) from *Economics* (1948, McGraw–Hill), and the first edition from the later IS–LM presentation. Avoid treating mass dissemination or methodological influence as self-proving.
+
+**Connection:** 350 words for continuity and reformulation, ideological embeddedness, and the transition to McGraw–Hill's separate activity of organizing information. Explain why public employment responsibilities and privately organized investment make the information question consequential. Shared corporate identity does not establish coordinated publishing/survey strategy.
+
+**Evidence:** S03P-P001–P007 and their reconciliation notes; Hansen, Musgrave, Barber, Nerozzi, Samuelson and Backhouse/Pearce–Hoover as already registered. The precise supports for retained influence claims remain open. These are writing functions, not newly authenticated historical conclusions.
+
+**Counterpoint:** avoid a seamless Hansen–Samuelson lineage or intellectual history detached from measurement. The transition introduces a connected institutional problem without assigning textbook diffusion as a cause of official adoption.
+
+**Treatment / allocation:** retain and sharpen their linked roles; 1,200 words proposed. Hansen returns by function in §§3.1, 4.1 and 5, rather than through repetitive biographical reminders.
+
+### 3.1 — Baran and Sweezy's critical inquiry
+
+**Question:** What could organized information establish about productive possibilities, and what remained to be explained about investment and accumulation?
+
+**Sequence:** introduce their problem; show selective construction and defense of measurements; examine the replacement-demand inference; contrast the behavioral warrant in Klein; return to the institutions that made these observations available.
+
+**Evidence:** S031-P006–P008. The existing English-edition verification covers pp.95–99, especially pp.96–97 n.19, and pp.246–247 n.25/Table 14. Distinguish their 1950=100 index from an operating-rate percentage and from Fed implied-capacity construction. English locators must not migrate to the Spanish edition.
+
+**Counterpoint:** centrality does not endorse monopoly-capital theory, independently validate their chosen measures, or homogenize mainstream analysis. Their questions, empirical practice and explanations remain distinguishable. Hansen's idle-resources question and their surplus-absorption inquiry can be connected as problems without asserting theoretical identity or undocumented influence.
+
+**Handoff:** inspect the corporate–public arrangements on which diverse uses of information depended.
+
+**Treatment / allocation:** develop analytical explanation and connections, not a general theory survey; 760 words proposed, subject to the word-budget test.
+
+### 3.2 — Corporate information and selective public institutionalization
+
+**Question:** How did managerial observations become recurring public estimates, and what institutional relationship did this create?
+
+**Sequence:** distinguish observation, concept, calculation and use; establish survey organization; explain the Fed's transformations and recurring publication; interpret corporate expansion alongside that institutional division of work; use intellectual alternatives and shared inputs to specify selectivity and its limits.
+
+**Evidence:** all eight S032 paragraphs and Table 1. P002/P005/P006 are the explicit McGraw–Hill/Fed connection. Klein 1958 and Greenwald 1973 supply survey accounts; the Board's retrospective account supplies construction and circulation; Munroe's compilation locates ownership expansion. These evidence types support different parts of the argument.
+
+**Interpretation:** privately organized informational resources acquired public consequence through the Board's own calculations and responsibilities. Corporate expansion matters as the organization and location of control, not as a decorative list. Official standing is grounded in recurring public work. Ownership centralization does not establish market concentration, integrated survey operations, acquisition-caused uptake or a passive state.
+
+**Strategic selectivity:** distinguish proposals, analytical uses, operational incorporation and official standing. Situate differential authority in institutional resources and practices. Non-adoption alone does not establish deliberate suppression; technical criteria remain relevant where actors invoked them. No matched-series exercise is prescribed.
+
+**Preservation:** retain substantive distinctions, construction steps, the corporate/public relation, all acquisition-source qualifications, shared-data counterexamples and limits on policy inference. Future compression, reordering and transition work are allowed. P006's explicit theoretical application requires separate reconciliation with the author's no-endorsement lock; do not silently remove or intensify that interpretation under prose polish.
+
+**Handoff:** crisis makes the interpretation of expansion increasingly consequential without erasing established disagreements or instantly dissolving the statistical capability.
+
+**Treatment / allocation:** substance preserved; prose editable in a later authorized pass. 1,400 words proposed, versus a 1,404-word prose baseline. This close starting allocation is practical, not a freeze. Total Section 3: 3,360 words.
+
+## Section 4 — Crisis and transformation of CU infrastructure
+
+### 4.1 — Accumulation and public responsibility under strain
+
+**Question / sequence:** establish the Fordist setting, specify Weisskopf's adverse-relative-price and defensive-distribution mechanism, then reconnect investment and employment to the limits of measured slack. Use S04-P001–P003; Vidal pp.284–285, 299–301; Weisskopf pp.357, 360–361, 368, 372–373. Moos remains supporting context if it earns space. Preserve differences from Baran–Sweezy's explanation and leave ultimate causes of relative-price changes open. Crisis intensifies an earlier problem; it does not invent disagreement. Handoff: identify the operations through which these problems were represented. **500 words.**
+
+### 4.2 — Reporting and representation
+
+**Question / sequence:** show how classification of diversified firms and the materials constraint problem shaped usable observations. Use S04-P004–P006, Greenwald and Edmonson in Klein 1973 pp.759–761. Compress the repeated Fed construction recipe into a callback to §3.2. Preserve the difference between a stated materials rationale and Edmonson's product-mix conjecture. Handoff: what investment conclusions follow from the chosen representation? **350 words.**
+
+### 4.3 — Constraints, investment and adequacy
+
+**Question / sequence:** interindustry constraints → Perry's upstream-investment example → different standards of adequacy. Use S04-P007–P009; Klein/Greenspan pp.744–749, 757–759; Perry pp.761–762; general discussion pp.762–763; Klein 1958 p.34. Preserve the distinction between where investment can relieve a constraint and whether investment demand arises. Compare judgments through the institutional question rather than ranking statistical performance. A published debate does not document official adoption. Handoff: follow actual changes in public work. **650 words.**
+
+### 4.4 — Reconstruction and sedimented capabilities
+
+**Question / sequence:** identify the 1973–1977 changes in coverage, historical observations and publication, then explain the procedures and responsibilities carried forward. Use S04-P010/P013; Raddock–Forest 1976 pp.892, 894–897 and the Board history. Revisions show maintained capacity to reconstruct a series, not invariant numbers. McGraw–Hill inputs persisted in the documented period. A generalized survey-displacement claim remains unresolved; this paper can establish reconstruction without claiming completed replacement. Handoff: the reconstructed information becomes material for different economic judgments. **450 words.**
+
+### 4.5 — Inflation, investment and profitability
+
+**Question / sequence:** compare the 1968 price benchmark, the 1978 unchanged-inflation estimate and Weisskopf's use of the November 1976 revision. Use S04-P014–P017; Eckstein–Fromm p.1181; McElhattan pp.22–30; Weisskopf pp.376–377. Preserve index, sample, vintage and benchmark distinctions. The revision-to-Weisskopf connection gives concrete substance to the relation between infrastructure and critical explanation.
+
+The optional 1978 ERP/hearings/Act bridge remains a branch, not an adopted addition. If later selected, exchange up to 150 words within this envelope rather than silently expand it; retain all three analytical functions or revisit the allocation openly. No binding 82% rule, direct McElhattan policy lineage or coalition-defeat result is established. Johnson remains a historiographical frame, not a CU adoption mechanism. Handoff: draw the institutional result and its limits. **530 words.**
+
+## Section 5 — Historical contribution and bounded implications
+
+**Question:** What does this history explain about the public capacity to know and judge expansion?
+
+**Sequence:** reconnect Hansen–Samuelson's formation to corporate/public knowledge; recover Baran–Sweezy's critical inquiry; explain selective authority and uneven reconstruction during crisis; derive the bounded normal-utilization implication. Use S06-P001/P002/P005/P004 in that functional order, with material demonstrated in the body.
+
+**Counterpoint:** go beyond the generic observation that statistics are constructed. Name the division of informational work, its official authority, critical appropriation and the particular reconstruction shown. Do not fuse surplus absorption, Fordism, strategic selectivity and Weisskopf into one theory. Do not promise a coloniality result or a full account of Keynesianism's demise.
+
+**Treatment / allocation:** reorient and synthesize, with no new case; 800 words proposed. Keep the printed heading Section 5 and the stable S06 filename/IDs.
+
+## Voice and control of repetition
+
+Preserve the author's historical and political-economic voice through concrete actors and relationships, positive interpretive claims, and precise distinctions among explanations. Place each qualification at the inference it limits. Avoid a participant-by-participant Brookings chronicle, a textbook catalogue, repeated definitions of sedimentation, or a generic denunciation of official numbers. The rise supplies the institutional stakes; the crisis tests and transforms those relations. The full paragraph map and writing boundaries are in the companion documents.

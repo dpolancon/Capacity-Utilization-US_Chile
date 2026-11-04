@@ -1,0 +1,132 @@
+{
+  "records": [
+    {
+      "id": "R01",
+      "status": "resolved",
+      "topic": "Six bounded syntax/reference changes",
+      "location": "AR-031-05; AR-041-03; AR-042-02; AR-043-01–03",
+      "finding": "Explicit connective objects, a conditional grammatical subject and speaker/container attribution are now recorded in full before/after pairs.",
+      "next_action": "No further repair needed; author preference remains open.",
+      "gate": "none"
+    },
+    {
+      "id": "R02",
+      "status": "resolved",
+      "topic": "Current reference crosswalk",
+      "location": "All 37 AR paragraphs",
+      "finding": "W5 identities and exact locator records now map to the external candidate without treating old occurrence IDs as current.",
+      "next_action": "Retain the new external overlay; do not modify the source ledger.",
+      "gate": "none"
+    },
+    {
+      "id": "R03",
+      "status": "safely_retained",
+      "topic": "Scope and prior repairs",
+      "location": "§3.2/exhibit; AR-031-04; §§4.4–4.5; conclusion",
+      "finding": "No batch edit introduced a boundary problem requiring these passages to change.",
+      "next_action": "Carry forward exactly. This does not infer author acceptance.",
+      "gate": "none"
+    },
+    {
+      "id": "A01",
+      "status": "pending_bounded_alignment",
+      "topic": "Explicit framework language in the opening",
+      "location": "F00-P007; S01-P021",
+      "finding": "Both still define strategic selectivity explicitly, unlike the recovered body and the under-the-hood instruction.",
+      "next_action": "A later authorized external opening pass should express the historical relation through operations and differentiated responsibilities. Do not remove the relation itself.",
+      "gate": "before_full_paper_integration"
+    },
+    {
+      "id": "A02",
+      "status": "pending_register_assessment",
+      "topic": "Programmatic definitions and the full opening-to-body connection",
+      "location": "S01-P023; S03P-P018 → AR-031-01",
+      "finding": "Operational routines and sedimentation remain core concepts; their introductory presentation and repeated handoff need a connected full-paper read.",
+      "next_action": "Assess with the identified opening baseline; preserve Hansen’s substantive program and the two Samuelson book roles. No automatic compression.",
+      "gate": "before_full_paper_readiness_claim"
+    },
+    {
+      "id": "E01",
+      "status": "preserved_evidence_limit",
+      "topic": "McElhattan release and policy uptake",
+      "location": "AR-045-02; AR-05-04",
+      "finding": "Exact CU release remains unrecovered; no demonstrated adoption as a standing policy rule.",
+      "next_action": "Retain both qualifications. Further targeted research is needed only for a stronger vintage/policy claim.",
+      "gate": "only_for_stronger_claim"
+    },
+    {
+      "id": "E02",
+      "status": "preserved_evidence_limit",
+      "topic": "Original Fed selection motive and alternatives",
+      "location": "AR-032-02/04/08",
+      "finding": "Recurring work grounds an interpretation of institutional standing; the original motive and indispensability are not established.",
+      "next_action": "Retain the bounded strategic-selectivity interpretation; do not infer deliberate suppression or superior measurement.",
+      "gate": "only_for_stronger_claim"
+    },
+    {
+      "id": "E03",
+      "status": "preserved_evidence_limit",
+      "topic": "Acquisition effects",
+      "location": "AR-032-03 and exhibit; AR-05-02",
+      "finding": "Ownership history is established at the compilation’s level; effects on survey integration, coverage or Fed uptake remain unestablished.",
+      "next_action": "Keep ownership, survey organization and public construction distinct. No acquisition-to-adoption assertion.",
+      "gate": "only_for_stronger_claim"
+    },
+    {
+      "id": "E04",
+      "status": "preserved_evidence_limit",
+      "topic": "Crisis and particular revision decisions",
+      "location": "AR-041-01–03; AR-043-04; AR-044-03",
+      "finding": "One specified profitability mechanism and dated reconstruction do not recover the causes of every revision or the whole demise.",
+      "next_action": "Keep crisis as historical setting and specified economic problems, not a proved cause of revision.",
+      "gate": "only_for_stronger_claim"
+    },
+    {
+      "id": "E05",
+      "status": "preserved_evidence_limit",
+      "topic": "Mediated survey interpretation",
+      "location": "AR-031-04",
+      "finding": "The survey authors’ original replacement argument remains accessed through Baran–Sweezy.",
+      "next_action": "Retain mediation. Consult the original only if making a direct claim beyond the recorded critical account.",
+      "gate": "only_for_direct_original_claim"
+    },
+    {
+      "id": "S01",
+      "status": "pending_source_collation",
+      "topic": "Figure 1 provenance",
+      "location": "S02-P008 and Nourse p.229 caption",
+      "finding": "The recorded source-page provenance still requires collation against the originating copy. This batch inventories the inherited gap and does not verify the figure anew.",
+      "next_action": "Complete targeted source/figure collation before submission.",
+      "gate": "before_submission"
+    },
+    {
+      "id": "S02",
+      "status": "pending_author_review",
+      "topic": "Assistance disclosure",
+      "location": "Front-matter existing footnote",
+      "finding": "The inherited note names Qwen3.6 Plus; subsequent work history is broader. It is neither silently updated nor certified.",
+      "next_action": "Author should settle accurate wording against the recorded work before submission.",
+      "gate": "before_submission"
+    },
+    {
+      "id": "P01",
+      "status": "optional_author_preference",
+      "topic": "Cadence and recurrence",
+      "location": "Six changes; repeated limits at paragraph endings",
+      "finding": "Explicit nouns add 27 words overall. The wording may be preferred or rejected for cadence without challenging the substantive safeguards.",
+      "next_action": "Review the six pairs; retaining the baseline is a valid author choice. Do not initiate another speculative pass.",
+      "gate": "none"
+    },
+    {
+      "id": "D01",
+      "status": "outside_current_queue",
+      "topic": "Compression, excluded branches and integration",
+      "location": "Whole project",
+      "finding": "Compression, coloniality/later-period expansion, source admission, Gate A, active Markdown and LaTeX installation are not authorized by this batch.",
+      "next_action": "Do not execute. A task cannot promote itself merely because editorial checks passed.",
+      "gate": "separate_author_instruction"
+    }
+  ],
+  "scope": "Deduplicated disposition, not an instruction to launch new research or editing",
+  "author_acceptance": "not_inferred"
+}

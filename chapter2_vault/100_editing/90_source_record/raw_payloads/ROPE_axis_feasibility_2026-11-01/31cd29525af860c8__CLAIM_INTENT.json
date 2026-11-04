@@ -1,0 +1,60 @@
+{
+  "manifest_id": "ROPE-AXIS-FIRST-ASSESSMENT-2026-11-01",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "Coloniality is analytically distinguishable from generic ideological embeddedness; its application needs racial/global and knowledge relations.",
+      "refs": [
+        "quijano2000",
+        "kvangravenkesar2023"
+      ]
+    },
+    {
+      "id": "C2",
+      "claim": "In-period political contestation and inflation conditionality are documented; complete coalition destruction is not shown.",
+      "refs": [
+        "senate1978",
+        "act1978",
+        "signing1978",
+        "goutsmedt2022"
+      ]
+    },
+    {
+      "id": "C3",
+      "claim": "Capacity monitoring appears in a contemporary administrative account alongside expansionary and structural policies.",
+      "refs": [
+        "erp1978",
+        "senate1978"
+      ]
+    },
+    {
+      "id": "C4",
+      "claim": "A CU-specific threshold-to-restriction-to-coalition-defeat chain remains unestablished within the bounded sources.",
+      "refs": [
+        "erp1978",
+        "senate1978",
+        "goutsmedt2022",
+        "existing_mcelhattan_notes"
+      ]
+    },
+    {
+      "id": "C5",
+      "claim": "Source identities and access limits require an external correction ledger, not automatic bibliography admission.",
+      "refs": [
+        "dennis_publisher",
+        "dutt_publisher",
+        "mohandesi_profile",
+        "local_bibliography"
+      ]
+    }
+  ],
+  "constraints": [
+    "Exploratory; do not adopt axis",
+    "Preserve §3.2 and all repo files",
+    "No manuscript rewriting",
+    "No LaTeX integration",
+    "Return to revision2, crisis route, full breadth",
+    "No 1990s extension",
+    "Differentiate source statements, interpretations, intended policy and implementation/outcomes"
+  ]
+}

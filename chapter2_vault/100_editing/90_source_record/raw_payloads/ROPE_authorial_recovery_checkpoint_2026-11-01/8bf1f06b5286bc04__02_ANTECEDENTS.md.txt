@@ -1,0 +1,68 @@
+---
+module_id: "S02"
+text_status: "W1_review_pending"
+protection: "editable"
+seed_path: "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex"
+seed_sha256: "5FB9DB379DAD237D2FFF4F05E71D3A8B91B91F4BF8F256CB2CA486217A2CAB54"
+reconciliation_status: "W1_claims_repaired_or_narrowed"
+---
+<!-- manuscript:start -->
+# 2. Capacity as an Empirical Problem
+
+<!-- pid:S02-P007 -->
+The Brookings inquiry into *America's Capacity to Produce* (1934) provides an empirical antecedent to the later institutionalization of capacity utilization. Its historical interest lies in the effort to represent productive possibilities during the Depression, when actual production furnished a poor guide to what existing resources might support. Looking back on the inquiry, Klein (1958, p.3) described an ambitious study across major sectors, assembled from trade sources where available and from the investigators' estimates elsewhere. The observations brought together under the heading of capacity were consequently heterogeneous. Their combination made a larger productive economy visible while leaving the meaning and comparability of its parts open to judgment.
+
+<!-- pid:S02-P008 -->
+The automobile exhibit makes this problem concrete. Figure [1](#fig-automobile-capacity) distinguishes production from both practical and theoretical capacity. At the end of the series, production turns downward while the two capacity estimates remain above it. The distance between these curves gives empirical form to the distinction between activity and productive possibility. The separate capacity curves also show why the latter cannot be treated as a directly observed quantity with a single, self-evident meaning. Observed production and two estimates of potential were represented as different objects. The exhibit establishes that distinction for automobiles; it does not by itself establish a common procedure across the Brookings study.
+
+<a id="fig-automobile-capacity"></a>
+
+**Figure 1. Automobile Capacity and Production, 1902-1930**
+
+![Automobile Capacity and Production, 1902-1930](../../manuscript/figure1.png)
+
+Source: Nourse et al. (1934, p.229) *"America's Capacity to Produce". The Brookings Institution.*.
+
+<!-- pid:S02-P009 -->
+Read in this way, the figure raises a question that recurs throughout the history of capacity measurement: under which conditions is potential output being represented? The answer determines what can be inferred from the distance between capacity and production. A gap can make unused possibilities visible without identifying why they remain unused, whether they can be mobilized together, or what would induce additional investment. Moving from the exhibit to an account of the economy therefore requires interpretation as well as aggregation. This is the analytical problem carried forward here from the early inquiry, rather than a claim that it already supplied the procedures of the postwar Federal Reserve.
+
+<!-- pid:S02-P010 -->
+The antecedent also matters institutionally. Klein's account locates the production of estimates among a research institution, industry sources and investigators exercising judgment. Public knowledge of productive possibilities could draw on observations organized beyond government, while the act of combining those observations introduced further decisions. In the later CU infrastructure examined below, these relations would acquire recurring survey and statistical forms. Their earlier appearance helps identify the problem those routines addressed, without making their eventual official organization inevitable.
+
+<!-- pid:S02-P011 -->
+The transition to American Keynesianism concerns the political and intellectual significance of these unused possibilities. Once employment and expansion became objects of public responsibility, the relationship between existing resources and achievable output acquired a different practical urgency. Hansen's contribution belongs at this point: he connected the prospect of idle resources to a program for sustaining employment, investment and purchasing power. His program gives the following account its governing problem. Samuelson's reformulations then help explain how such questions entered economic training, while the history of CU shows how usable observations were organized for their investigation.
+<!-- manuscript:end -->
+
+# Working notes
+
+This material is excluded from the assembled paper. W1 is an authorized Markdown writing pass under the [consolidated outline](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_outline_consolidation_2026-11-01/01_WORKING_OUTLINE.md). It is review-pending and does not establish author acceptance, bibliography admission, Gate A or LaTeX integration. §3.1 and the entire §3.2 note/payload are unchanged in W1. The author's continuing protection concerns §3.2's accepted substance and evidence; a future authorized prose pass must separately reconcile the historical protection mechanism.
+
+The [W1 change/source report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W1_foundations_2026-11-01/01_CHANGE_AND_SOURCE_REPORT.md) records source versions, access limits, before/after counts and preservation. Retrieved source copies remain in the external W1 folder; no literature-library or bibliography files were changed.
+
+## W1 disposition of inherited claims
+
+| Previous material | W1 decision | Current location / support |
+|---|---|---|
+| P001–P002 priority claim and four-volume inventory | Narrow to an empirical antecedent; omit first/earliest/pioneered claims and dispensable inventory. | P007; Klein 1958 p.3, read as a retrospective assessment. |
+| P002 three-part general taxonomy | Replace with a reading of the automobile exhibit only. No whole-volume methodological verification is claimed. | P008; existing Figure 1, asset and attribution unchanged. |
+| P003/P004 coordination factor, rated-capacity weights, imputations and transparency claims | Omit; exact documentary support was not established. Omission does not prove the assertions false. | P007/P009/P010 give the narrower observation/construction problem. |
+| P005 Davis/Uggè/Commons paraphrases and policy conclusions | Omit unverified detailed attributions; do not make the reviews support the transition. | P009–P011 are the paper's interpretation of the bounded evidence. |
+| P006 measurement-versus-theory exclusivity | Replace with an institutional and intellectual transition coordinated with S03P-P008. | P011; no measurement-caused-Keynesianism claim. |
+| S02-fn1 / 1919 industrial-production claim | Omit dispensable footnote and its mismatched citation. | No replacement date assertion. |
+
+## Paragraph continuity and neighboring modules
+
+S02-P001–P006 are retired identifiers, preserved in the external before-copy. P007 takes the antecedent function; P008 the exhibit; P009 the interpretive problem; P010 the institutional relation; P011 the Hansen transition. Figure anchor, caption, image link, source attribution and the internal figure reference are retained. P009–P011 distinguish the author's interpretation from Klein's descriptive account. No independent reading of the entire 1934 volume or the contemporary reviews is claimed.
+
+The concluding paragraph prepares S03P-P008 without treating Hansen as filling an empty theoretical space. W2 may coordinate the later discussion of survey construction with this antecedent; it should avoid repeating the figure's simple activity/potential distinction at length.
+
+## Claim and source links
+
+- [Klein 1958, local original](../../literature/Klein-TheMeasurementofCapacity-1958.pdf): printed p.3 / PDF p.4, visually checked.
+- [Existing figure asset](../../manuscript/figure1.png): visually checked; inherited Nourse p.229 attribution retained, not independently collated against the original volume.
+- [Citation register](../CITATION_REGISTER.md): W1 addendum governs these replacement paragraphs.
+- [Paper map](../00_PAPER_MAP.md)
+
+## Historical import provenance
+
+Originally imported from manuscript/AK_workingpaper.tex lines 68–103. The front-matter seed hash remains the historical imported region's hash. It is not a hash of W1 prose. The full previous note is preserved in the W1 before-folder. The manuscript region was substantively revised in W1; no LaTeX source changed.

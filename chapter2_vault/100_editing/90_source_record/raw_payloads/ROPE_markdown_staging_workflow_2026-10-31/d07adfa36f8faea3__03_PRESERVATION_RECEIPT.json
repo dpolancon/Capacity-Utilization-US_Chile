@@ -1,0 +1,37 @@
+{
+  "checked_utc": "2026-10-31T16:56:46.968562+00:00",
+  "scope": "Workflow assessment, implementation plan and launch prompt only; no migration executed.",
+  "status": "passed",
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "pre_existing_repository_files": 505,
+  "repository_files_after": 505,
+  "changed_pre_existing_files": [],
+  "added_repository_files": [],
+  "removed_repository_files": [],
+  "git_preservation": {
+    "head": true,
+    "branch": true,
+    "status": true,
+    "staged": true,
+    "index": true
+  },
+  "external_inputs_checked": 27,
+  "changed_external_inputs": [],
+  "accepted_section_3_2_sha256": "91891D8B532F6E1647A3FBFF24960C73355923F04CDBEA6A8FEF064E0AE8F7CD",
+  "accepted_section_3_2_matches_expected": true,
+  "manuscript_staging_created": false,
+  "artifacts": [
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_markdown_staging_workflow_2026-10-31\\01_WORKFLOW_ASSESSMENT_AND_IMPLEMENTATION_PLAN.md",
+      "bytes": 17725,
+      "words": 2339,
+      "sha256": "64343DD7AE2006C6547ED5092426260C8C033D6F98F905921BEAEF57F7C57964"
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_markdown_staging_workflow_2026-10-31\\02_LAUNCH_PROMPT.md",
+      "bytes": 7665,
+      "words": 952,
+      "sha256": "4626EEF2E3CDFADB9E522AB2614E6A05BF8A498D61E327571AEF6210A6BA2155"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "before_file_count": 521,
+  "after_file_count": 521,
+  "changed_files": {
+    "manuscript_staging/sections/00_FRONT_MATTER.md": "CBD192C8561B7364852047D7F08D9C73EFC202268D906C4AC7BA8DF694021AB2",
+    "manuscript_staging/sections/01_INTRODUCTION.md": "BF66B8E8A0B9A17B2CC1655C8F68F4BB595E8D9B79139DC345C9EAC0E4A180F2",
+    "manuscript_staging/CITATION_REGISTER.md": "DBB5D903EFCFBCA41702EB6221E2AACB97ABDCBC8F04B345B2F2A2D7A7D3FFE3",
+    "manuscript_staging/tools/assemble_review.py": "526A49C6E058067C20271672A89B865C4B2D8BE85F3DF33741BB803C000D68CB",
+    "manuscript_staging/00_PAPER_MAP.md": "C32E22FC7622388B5431AE85F966EAAC9C2B2C2BC5210A762A4F74F5BEA33553",
+    "manuscript_staging/ASSEMBLED_REVIEW.md": "C504926D0721E47F669E0477B432571C2C2090368A3FA6068BF27171F4FB7355"
+  },
+  "unchanged_preexisting_files": 515,
+  "added_repository_files": [],
+  "deleted_repository_files": [],
+  "git_head_branch_index_staged_diff_and_status": "unchanged",
+  "accepted_section32_entire_note_and_payload": "unchanged",
+  "all_body_notes_Sections_2_to_6": "unchanged",
+  "manuscript_controls_bibliography_literature_and_prior_outputs": "unchanged",
+  "LaTeX_integration": "not_performed",
+  "Gate_A": "not_passed",
+  "qa": {
+    "status": "passed",
+    "modules": 9,
+    "paragraph_ids": 57,
+    "local_links_checked": 244,
+    "abstract_words": 190,
+    "introduction_words": 749,
+    "paragraph_word_counts": {
+      "F00-P005": 190,
+      "S01-P007": 108,
+      "S01-P008": 141,
+      "S01-P009": 149,
+      "S01-P010": 128,
+      "S01-P011": 148,
+      "S01-P012": 75
+    },
+    "front_matter_outside_abstract": "unchanged",
+    "all_Section_2_to_6_notes": "unchanged",
+    "accepted_S032_entire_note_and_TeX_payload": "unchanged",
+    "citation_location_rows_updated": [
+      "`kleinetal1973`",
+      "`nikiforos2016`",
+      "`trezzinipignalosa2024`",
+      "`vidal2015`",
+      "`weisskopf1979`",
+      "`PROPOSED_BS_EN1968` / Baran and Sweezy 1968",
+      "`PROPOSED_EcksteinFromm1968` / Eckstein and Fromm 1968",
+      "`PROPOSED_McElhattan1978` / McElhattan 1978",
+      "`PROPOSED_Raddock1990` / Raddock 1990",
+      "`PROPOSED_FOMC19950523` / FOMC 1995",
+      "`PROPOSED_FOMC19960820` / FOMC 1996"
+    ],
+    "source_identities_and_admission": "unchanged",
+    "reading_view_deterministic": true,
+    "alignment_notice_states_checked": 2,
+    "internal_label_scan_hits": [],
+    "prose_register_review": "manual; skill helper absent",
+    "native_Obsidian_UI_rendered": false
+  }
+}

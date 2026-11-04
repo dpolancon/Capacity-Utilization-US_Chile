@@ -1,0 +1,46 @@
+# Preflight, provenance, and limits of verification
+
+Audit date: 30 October 2026. This document records evidence for the diagnostic bundle; it is not a new manuscript baseline.
+
+## Repository and extraction
+
+**VERIFIED.** The working branch is `feat/jmp-extraction`; HEAD is `6e382857f8cb7725dec0b6cdcdf6a06cebb5aca2`. The standalone extraction is committed. Its historical source is `f59cc0c4f25fe8b4337e02ed788fc46d93c3c08e`. For 75 substantive files/assets, the committed JMP blobs equal the historical Chapter 2 blobs, and the current JMP files equal the corresponding current Chapter 2 files byte for byte. Windows line endings explain some differences between working files and historical blobs. Standalone driver/build/documentation files and the compiled PDF are excluded from that substantive comparison. The complete checks and hashes are in [preflight.json](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/evidence/preflight.json).
+
+The existing [main.pdf](C:/ReposGitHub/phd-dissertation/jobmkt_paper/main.pdf) has 101 pages. Its SHA-256 is `92004f23e92142cdf6396473ef664a0b056d353a3b8d376b12b2da30a349dfc7`; PDF metadata records creation on 30 October 2026 at 19:20:49, UTC−03. This verifies the existing artifact, not a fresh compilation or reproduction of its empirical results. The audit did not rebuild the manuscript or rerun estimation.
+
+Pre-existing changes were present in `scripts/export_working_paper.py` and `scripts/toggle_paragraph_numbers.py`; `editing_vault/`, `presentations/`, and several LaTeX auxiliary files were untracked. These were not audit-created source changes and were not reverted. Protected source hashes cover the JMP, Chapter 2, advisor evidence, meeting records, and authorial governance. Final integrity results are in [final_integrity.json](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/evidence/final_integrity.json).
+
+**VERIFIED metadata difference.** The launcher's title is *Internally Divided Firm and Market Anarchy: Capacity Utilization in the Center and Periphery*. The actual [main.tex](C:/ReposGitHub/phd-dissertation/jobmkt_paper/main.tex:60) title is *The Transformation of Accumulation into Productive Capacities: Capacity Utilization in the Center and Periphery*. Neither was changed. Title selection belongs after clarification of the principal demonstrated contribution.
+
+## What was inspected
+
+The independent reviewers inspected the complete substantive manuscript: driver, Sections 1–6, Appendices A–F, and table inputs. The coordinating audit inspected the argument, equations, data definitions, selected tables and reconstruction passages; the original feedback and reconciliation records; governance documents; ARS architecture and selected executable validators; and the reviewers' source traces. Targeted PDF checks examined the title, US A path, US B table, and comparative utilization plot. They establish selected layout and content observations, not a page-by-page typographic clearance.
+
+The README is not a reliable appendix inventory. The actual inputs contain: A, GPIM construction; B, US A full tables despite a contradictory heading referring to B; C, US B full tables; D, Chile full tables; E, critical values; F, integration orders. Proposed new appendix organization is therefore an editorial proposal, not a description of existing proofs or replication documentation.
+
+## Advisor evidence and its authority
+
+**VERIFIED original annotations.** The annotated original is [the Downloads PDF](C:/Users/User/Downloads/Polanco_Dissertation_AdvisorReview_2026-09-30.pdf), 277 pages, 111 annotations, SHA-256 `1bdfb8572447a4dc441c644ddd66cd4cd3480772a78223ed1367135fefbdeb17`. All 32 required A076–A107 comments match the meeting-package ledger in exact wording, PDF page, and annotation xref. The repository PDF with the same filename has zero annotations and a different hash (`be65ff188fc387ab773b1c2b803e9b404f34b83573729b7a43e8c388ddd96cd3`); it must not be represented as the annotated original. See [verification records](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/evidence/advisor_original_verification.json).
+
+General comments E03–E09 come from the [general-comments register](C:/ReposGitHub/phd-dissertation/editing_vault/mash_feedback/04_General_Comments_Register.md). Their original-source provenance is that register and its package; no stronger independent email authentication is claimed. The [meeting handoff](C:/ReposGitHub/phd-dissertation/editing_vault/advising_meeting_2026-10-21/ADVISOR_MEETING_EDITING_HANDOFF_2026-10-21.md) records subsequent agreements, user corrections, and the partial-transcript basis. Original meeting audio was not independently checked. The launcher's ratified constraints independently settle the relevant scope decisions.
+
+The authority order for this audit is: current user instructions and ratified decisions; original substantive evidence; subsequent meeting agreements; authorial Constitution, then Model; package interpretations and historical planning recommendations; new analyst recommendations. Advisor comments are evidence to evaluate, not automatic commands. In particular, E05/E06 do not revive the country split, and old portfolio advice does not unsettle selection of Chapter 2 as the JMP. M04's placement of a discussion in Chapter 1 is a dissertation location decision, not an instruction to make a standalone JMP conceptually incomplete.
+
+The [39-record reconciliation](C:/ReposGitHub/phd-dissertation/editing_vault/jmp_intellectual_audit_2026-10-30/03_Advisor_Reconciliation.md) preserves original wording, meeting-package interpretation, post-meeting agreement, and new recommendation separately. It includes accepting/declining consequences, evidentiary requirements, disposition, and authorial status. R01–R03 and R07 are independent manuscript checks, not quotations from Ash. They are carried into the formal, coefficient, attenuation, and threshold findings.
+
+## Evidence labels and review procedure
+
+| Label | Meaning in this bundle |
+|---|---|
+| VERIFIED | Direct text, equation, source, saved-data comparison, or artifact match establishes the stated fact. It does not certify an entire model or reproducibility chain. |
+| SUPPORTED | Inspected evidence supports the assessment, but a material step remains incomplete. |
+| HYPOTHESIS | A proposed interpretation, architecture, mechanism, or revision choice requiring investigation or author judgment. |
+| UNVERIFIED | The needed source, derivation, implementation, or replication has not been established. Absence of verification is not proof of falsity. |
+
+The ARS methodology-focus workflow provided two independent perspectives: editorial/formal coherence and empirical methodology. Each received a paper-blind scoring contract before the manuscript. The reviews were completed separately, without reading the other report. Their contract labels are internal diagnostic classifications, not actual referee decisions or hiring forecasts. The bundle's recommendations are grounded in specific evidence, not a count of reviewers agreeing. Where exact early commitment wording was not retained after context compaction, a reconstructed summary is identified as such rather than presented as a verbatim record.
+
+Relevant primary literature was checked selectively for model interpretation and estimator assumptions. This is not a systematic novelty search. Claims of being first in the literature therefore remain unverified. Mathematical checks are logical inspections of displayed equations; saved data and output comparisons are forensic checks. Neither constitutes authorized re-estimation.
+
+## Scope boundary
+
+This pass produced diagnostic documents and evidence only. It did not rewrite manuscript prose, repair equations, replace data, select new reported results, rerun estimates, alter the authorial documents, install or modify ARS, implement a new architecture, remove a country, or commit/push changes. Subsequent technical correction, estimation, and editorial implementation are separate work requiring a specified authorial decision and scope.

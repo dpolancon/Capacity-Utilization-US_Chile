@@ -1,0 +1,109 @@
+{
+  "operation": "Independent standard-library CSV equality, component identity and hash checks; no estimation",
+  "chile_n": 68,
+  "chile_ME_max_relative_error": 2.6932005742194295e-16,
+  "chile_NR_max_relative_error": 3.1089417228528887e-16,
+  "chile_NR_equals_ME_plus_NRC_max_relative_error": 1.5544708614264449e-16,
+  "chile_examples": [
+    {
+      "year": 1943,
+      "staged_ME": 6093246.01308522,
+      "staged_NR": 23650312.31750648,
+      "upstream_ME": 6093246.01308522,
+      "upstream_NRC": 17557066.304421257,
+      "upstream_NR": 23650312.317506477,
+      "recovery_total": 29743558.3305917,
+      "correct_nonresidential_total": 23650312.317506477
+    },
+    {
+      "year": 1994,
+      "staged_ME": 47521010.813836426,
+      "staged_NR": 139694762.69424844,
+      "upstream_ME": 47521010.813836426,
+      "upstream_NRC": 92173751.88041203,
+      "upstream_NR": 139694762.69424844,
+      "recovery_total": 187215773.50808486,
+      "correct_nonresidential_total": 139694762.69424844
+    },
+    {
+      "year": 2010,
+      "staged_ME": 261690399.4002329,
+      "staged_NR": 464883448.91752607,
+      "upstream_ME": 261690399.40023294,
+      "upstream_NRC": 203193049.51729313,
+      "upstream_NR": 464883448.91752607,
+      "recovery_total": 726573848.317759,
+      "correct_nonresidential_total": 464883448.91752607
+    }
+  ],
+  "us_n_common": 101,
+  "us_complete_pair_counts": {
+    "K_ME": 100,
+    "K_NRC": 100
+  },
+  "us_max_absolute_errors": {
+    "K_ME": 0.0,
+    "K_NRC": 0.0
+  },
+  "input_fingerprint_checks": [
+    {
+      "path": "C:/ReposGitHub/Capacity-Utilization-US_Chile/data/staged/ch2_panel_chile_with_prices.csv",
+      "unchanged": true
+    },
+    {
+      "path": "C:/ReposGitHub/K-Stock-Harmonization/outputs/HARMONIZED_BCCH_2003CLP_v1/harmonized_series_2003CLP_1900_2024.csv",
+      "unchanged": true
+    },
+    {
+      "path": "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/gpim_specB_components_long.csv",
+      "unchanged": true
+    },
+    {
+      "path": "C:/ReposGitHub/Capacity-Utilization-US_Chile/data/processed/us_s20/us_s20_capital_distribution_frontier_panel.csv",
+      "unchanged": true
+    },
+    {
+      "path": "C:/ReposGitHub/Capacity-Utilization-US_Chile/data/processed/us_s10/us_s10_source_panel_long.csv",
+      "unchanged": true
+    },
+    {
+      "path": "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S50_SECTION31_IMOLS/rds/s50_fitted_models.rds",
+      "unchanged": true
+    },
+    {
+      "path": "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S61_SECTION32_IMOLS/rds/s61_fitted_models.rds",
+      "unchanged": true
+    },
+    {
+      "path": "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/chile_capacity_utilization_series.csv",
+      "unchanged": true
+    },
+    {
+      "path": "C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S60_CAPACITY_RECOVERY/csv/us_mu_m244b.csv",
+      "unchanged": true
+    }
+  ],
+  "figure_hash_checks": [
+    {
+      "path": "C:\\ReposGitHub\\phd-dissertation\\jobmkt_paper\\figures\\fig_us_specA_dual_theta_mu.png",
+      "jmp_hash_matches": true,
+      "source_hash_matches": true
+    },
+    {
+      "path": "C:\\ReposGitHub\\phd-dissertation\\jobmkt_paper\\figures\\fig_us_specB_aggregate_elasticity.png",
+      "jmp_hash_matches": true,
+      "source_hash_matches": true
+    },
+    {
+      "path": "C:\\ReposGitHub\\phd-dissertation\\jobmkt_paper\\figures\\fig_us_specB_dual_theta_mu.png",
+      "jmp_hash_matches": true,
+      "source_hash_matches": true
+    },
+    {
+      "path": "C:\\ReposGitHub\\phd-dissertation\\jobmkt_paper\\figures\\fig_cl_results_dual_theta_mu.png",
+      "jmp_hash_matches": true,
+      "source_hash_matches": true
+    }
+  ],
+  "scope": "Saved RDS design checks are recorded by the independent methodology reviewer; this coordinator corroboration does not rerun those RDS checks."
+}

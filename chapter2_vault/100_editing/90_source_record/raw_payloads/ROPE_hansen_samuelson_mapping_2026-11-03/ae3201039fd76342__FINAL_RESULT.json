@@ -1,0 +1,35 @@
+{
+  "pass_id": "HS-MAP-2026-11-03-01",
+  "date": "2026-11-03",
+  "status": "PASS",
+  "preexisting_files_checked": 1422,
+  "preexisting_files_unchanged": 1421,
+  "modified_existing_files": [
+    "workflow/PASS_REGISTER.md"
+  ],
+  "register_change": "One navigation row; exact removal restores original bytes.",
+  "missing_files": [],
+  "new_files_before_receipt": 10,
+  "local_markdown_links_checked": 11,
+  "all_11_paragraphs_match_frozen_2_0_and_overlay": true,
+  "all_manuscript_bibliography_bindings_builds_frozen_versions_unchanged": true,
+  "section_3_2_byte_hash": "1450d8b5d4a1e71d86756dc764864a751d82d6f73c1437ef1920b9e9b40089ce",
+  "AK_unchanged": true,
+  "previous_pilot_and_assessment_unchanged": true,
+  "git_metadata_files_unchanged": 574,
+  "repository_check": {
+    "status": "PASS",
+    "frozen_payload_files": 27,
+    "tagged_blocks": 64,
+    "sources": 19,
+    "citation_locations": 59,
+    "working_text_sha256": "fb98d32c0577bf3623bf0bc5ebafb4e1188504cb9b504bbe7bde708d73f3ffeb",
+    "errors": [],
+    "semantic_limits": "Mechanical checks do not certify authorial voice, source truth or author acceptance."
+  },
+  "new_primary_verification": false,
+  "reconstruction_started": false,
+  "compression_started": false,
+  "integration_started": false,
+  "author_accepted": false
+}

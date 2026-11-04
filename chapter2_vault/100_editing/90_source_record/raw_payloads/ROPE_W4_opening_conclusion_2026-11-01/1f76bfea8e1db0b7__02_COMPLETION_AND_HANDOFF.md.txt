@@ -1,0 +1,38 @@
+# W4 — Completion and handoff
+
+Completed 1 November 2026. Draft status: **W4 review pending**. Execution does not imply author acceptance.
+
+## Deliverables
+
+- [Conclusion, printed Section 5](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/06_CONCLUSION.md): 777 words.
+- [Introduction](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/01_INTRODUCTION.md): 771 words.
+- [Abstract](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/00_FRONT_MATTER.md#abstract): 199 words; surrounding front matter preserved.
+- [Assembled review](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md): regenerated from the eight active modules.
+- [Paper map](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/00_PAPER_MAP.md) and [citation register](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/CITATION_REGISTER.md): synchronized for current W4 status and paragraph locations.
+- [Alignment and source report](01_ALIGNMENT_AND_SOURCE_REPORT.md): promise-to-body map, explicit theoretical-position correction, source limits and word budget.
+
+The conclusion was developed first, followed by the introduction and abstract. All three now connect the crisis puzzle to the rise of government by numbers, Hansen–Samuelson's respective roles, corporate/public informational work, strategic selectivity and the central critical inquiry of Baran and Sweezy. Their theory is not adopted as the paper's explanatory premise. The account establishes reconstruction with retained survey inputs and differentiated uses of CU, within the agreed period.
+
+## Verification and preservation
+
+The baseline covered all 525 non-Git repository files, including uncommitted outputs. The live tree matched that baseline immediately before installation. Exactly seven existing files changed: the three authorized modules, citation register, two descriptive strings in the assembler, and the two derived views. No repository files were added or removed. The remaining **518 files are byte-for-byte unchanged**.
+
+The live assembly check passed: eight modules, 65 unique paragraph IDs and 202 local links. The current W2 §3.2 draft still matches its revision record, and its historical accepted snapshot and TeX payload retain their identities. The entire §3.2 note, preservation files and protection logic are unchanged. All W1–W3 body notes and exhibits are unchanged. Outside the abstract, the front-matter manuscript region is unchanged, including the title, author, keywords, JEL codes and both footnotes.
+
+The assembler has only two descriptive-string replacements; its executable structure and protection logic remain unchanged. The prose review checked the body correspondence, historical scope, theory position, edition limits, paragraph lineage and exclusion of working-note scaffolding from the reading view. No new original-source authentication is claimed.
+
+Git HEAD, branch, index bytes and staged diff remain unchanged. The status listing also matches the baseline; file hashes, rather than the status listing alone, identify the seven W4 changes. No staging or commit operation occurred.
+
+Bibliography, literature notes, editorial controls and all LaTeX files are unchanged. Gate A was not passed. Source admission and LaTeX integration were not performed.
+
+The [preservation receipt](checks/PRESERVATION_RECEIPT.json), [preflight record](checks/PREFLIGHT.json) and [word-count record](checks/WORD_COUNTS.json) hold the checks. Full before-copies of the seven installed files are retained under `before_repository/manuscript_staging` in this external folder. Earlier interactive checkpoints remain untouched.
+
+## Word-budget result
+
+The main text totals approximately **7,685 words**, excluding the 199-word abstract and front matter, headings, exhibits, footnotes and references. This remains within the illustrative 8,000-word scenario. It is not a journal-inclusive count. W4 adds 254 main-text words and 10 abstract words; no words were removed from the body to fund the alignment.
+
+## Next bounded pass
+
+W5 can address retained citation identities, source versions and locator consistency using the existing ledger, if authorized. Hansen's reprint/original distinction, the two Backhouse 2015 works, the English Baran–Sweezy edition and the retained proposed reference identities require their existing qualifications. Any declaration review should be handled explicitly rather than treating the preserved disclosure as certified.
+
+Author review remains necessary for acceptance of W1–W4. The optional 1978 political bridge, coloniality and later survey-closure/1990s material remain outside the current argument. W5, Gate A and LaTeX integration were not launched by completion of W4.

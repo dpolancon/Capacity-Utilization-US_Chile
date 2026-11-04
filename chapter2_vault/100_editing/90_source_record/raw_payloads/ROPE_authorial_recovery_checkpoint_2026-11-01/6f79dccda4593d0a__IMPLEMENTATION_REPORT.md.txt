@@ -1,0 +1,35 @@
+# ARS protections implemented — external setup complete
+
+The protection records and revised prompts are ready to support the next named editing cycle. No prose pass was executed. The pinned 37-paragraph reading copy, repaired AR-05-04, §3.2 and the acquisitions exhibit remain unchanged. This remains a partial-paper external sequence, not a full article assembly.
+
+## Operational records
+
+- [Voice profile](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/ars_loop_protection_implementation_01/VOICE_PROFILE.md): seven traits linked to exact lines and excerpts in the author-selected `AK_workingpaper.tex`, with applications and limits. The profile distinguishes observed tendencies from explicit author instructions. It creates no quotas or numerical voice score.
+- [Argument map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/ars_loop_protection_implementation_01/ARGUMENT_MAP.md): the existing section chain plus six detailed paragraphs and 54 exact sentence-level entries for §§4.2–4.3. It records source speakers, locators, dependencies, qualifications, comparison boundaries and prohibited stronger claims.
+- [Change-assessment guide](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/ars_loop_protection_implementation_01/CHANGE_ASSESSMENT_GUIDE.md): a reusable record that keeps meaning, source responsibility, connective reasoning, action, authorization and author acceptance separate.
+- [Populated rehearsal](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/ars_loop_protection_implementation_01/REHEARSAL.md): the exact stored before/after pair for repaired AR-05-04, assessed read-only. It preserves separate analytical actors, exact locators and the unresolved-vintage boundary. It is not a fresh rewrite or an acceptance decision.
+- [ARS adaptation](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/ars_loop_protection_implementation_01/ARS_ADAPTATION.md): explains which protocol provisions apply and which yield to the author's scope, voice and no-compression instructions.
+
+Machine-readable companions preserve hashes, exact text and source metadata. The legacy manuscript was located as a secondary candidate but was not needed to generate this bounded profile. Excerpts from the primary manuscript are not misrepresented as independent writing samples or certified untouched original prose.
+
+## Mechanical verification and its limits
+
+The [verifier mapping](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/ars_loop_protection_implementation_01/ARS_VERIFICATION_MAPPING.md) documents an external adapter to the unchanged local ARS revision guard. It uses an existing Python installation; nothing was installed and neither repository was modified.
+
+Four isolated cases produced the expected native outcomes: unchanged input passed; a change inside the fictional permitted span passed; a change outside it failed; and a mismatched baseline was indeterminate. The adapter validates the native report schema and adds explicit checks against ambiguous or reversed scope anchors. Fixture permissions are fictional and cannot authorize a manuscript edit.
+
+Historical warrant, authorial voice, the adequacy of a comparison and claim preservation still require editorial judgment. The native verifier processes one snapshot pair, does not provide a complete freshness certification and does not semantically validate declared invariants. Those limits are recorded rather than hidden behind a passing result. Existing file, paragraph and exhibit checks remain in use.
+
+## Updated prompts
+
+- [Launch the next bounded cycle](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/ars_loop_protection_implementation_01/LAUNCH_BOUNDED_LOOP.md): loads the protections before working on the six named paragraphs of §§4.2–4.3. Invoking it separately authorizes that cycle, including assessment and at most one necessary repair.
+- [Targeted repair](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/ars_loop_protection_implementation_01/TARGETED_REPAIR_PROMPT.md): requires an identified defect and candidate; it does not invent a new editing target.
+- [Milestone coherence assessment](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/ars_loop_protection_implementation_01/COHERENCE_CHECKPOINT_PROMPT.md): reads the connected argument without rewriting it or treating it as the complete article.
+
+The new packet-local `CURRENT_CHECKPOINT.json` points to the unchanged reading copy and the new protection records. Older checkpoints and prompts remain intact. No automatic queue, scheduled job or reviewer panel was created.
+
+## Completed checks and stop point
+
+The accompanying preservation receipt records baseline identity, excerpt locations, source/paragraph mappings, exact rehearsal text, prompt consistency, fixture results and unchanged pre-existing files. The input index includes protocol and source-file hashes so a later pass can detect relevant changes without rereading the entire history.
+
+The setup is complete; production prose editing has not begun. §3.2's substance and text, all fuller versions and prior repairs remain preserved. Compression, source admission, Gate A, active manuscript/bibliography/control changes and LaTeX integration remain on hold.

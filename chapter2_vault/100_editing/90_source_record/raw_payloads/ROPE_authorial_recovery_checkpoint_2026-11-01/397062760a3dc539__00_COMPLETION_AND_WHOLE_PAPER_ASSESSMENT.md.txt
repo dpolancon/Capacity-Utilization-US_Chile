@@ -1,0 +1,88 @@
+# ROPE — opening aligned and external whole-paper review assembled
+
+1 November 2026 · Seven-task sequence · No promotion to the main manuscript
+
+**The opening-alignment pass is complete.** The external review now contains the title and front matter, abstract, all five sections, Figure 1, the acquisitions exhibit and the 19-reference list. Three paragraphs changed: F00-P007, S01-P021 and S01-P023. The antecedents, developed Hansen–Samuelson account and the entire recovered body remain unchanged.
+
+The opening's principal mismatch is resolved in this candidate: strategic selectivity is no longer presented as a framework definition. The introduction and abstract explain recurring public authority through reporting, calculation, revision and publication, while preserving the difference between maintaining an official estimate and proposing or interpreting a construction. Jessop remains under the hood; the explanation has not been removed with the label.
+
+## Review files
+
+- [Whole-paper reading copy](01_WHOLE_PAPER_REVIEW.md)
+- [Three before/after pairs and retained decisions](02_BEFORE_AFTER_AND_RETAINED.md)
+- [Assembled baseline for comparison](00_BEFORE_WHOLE_PAPER_REVIEW.md)
+- [Opening promises and their body support](01_PROMISES_AND_SCOPE.md)
+- [Antecedent transition assessment](04_ANTECEDENT_TRANSITION.md)
+- [Hansen–Samuelson and critical-inquiry handoff assessment](05_HANSEN_SAMUELSON_AND_HANDOFF.md)
+- [Whole-paper source and locator overlay](REFERENCE_OVERLAY.json)
+- [Preservation receipt](VALIDATION_AND_PRESERVATION.json)
+
+The assembled baseline is a comparison view made from the unchanged starting components, not an earlier author-approved whole-paper version. Original full notes, including their working notes and source records, remain in `before/`. External aligned opening modules are in `modules/`. No active repository assembly script was run.
+
+## Seven tasks completed in order
+
+| Task | Outcome |
+|---|---|
+| 1. Check introductory promises | Retained the paired questions, crisis puzzle, return to the rise of American Keynesianism and five-section roadmap. Matched them to specific body passages and retained evidence limits. |
+| 2. Put strategic selectivity under the hood | Revised S01-P021 through the Board's calculation, revision and publication, with other representations' different institutional standing preserved. Ownership, survey organization and public construction remain distinct. |
+| 3. Recast methodological presentation | Revised S01-P023 through firms reporting, corporate staff organizing and public staff calculating/revising. Accumulated procedures and responsibilities retain the substance of sedimentation. |
+| 4. Check antecedent-to-Hansen transition | Retained all five antecedent paragraphs. The transition changes the stakes of unused possibilities without claiming an inevitable institutional lineage. |
+| 5. Protect and connect Hansen–Samuelson | Retained all eleven opening paragraphs and the incoming AR-031-01 callback. Their repetition performs different work; no compression or new transition was needed. |
+| 6. Align the abstract last | Revised F00-P007 after the opening/body checks. Made Hansen's expenditure, employment and purchasing-power program explicit and replaced the strategic-selectivity definition with recurring work and differentiated responsibility. |
+| 7. Assemble and assess the whole paper | Joined the aligned opening to the exact recovered body. Checked sequence, proportions, citation identity, figure/reference links, preservation and the remaining limits. |
+
+## Whole-paper assessment
+
+The article now has a continuous route from its crisis-era puzzle back through the rise of American Keynesianism and forward into reconstruction. The abstract states the maintained statistical capability; the introduction poses the authority and critical-inquiry questions; Section 2 establishes why productive potential requires interpretation; and the developed Section 3 opening explains why judging unused possibilities became consequential for public management. The paper then examines the corporate/public organization of that knowledge, its critical appropriation and its contested uses during crisis.
+
+**Hansen and Samuelson remain substantive parts of the explanation.** Four Hansen paragraphs develop public purpose, concrete expenditure/services, resource calculation and institutional work. Five further paragraphs develop the connection to Samuelson, the distinct roles of advanced methods and introductory pedagogy, and the political content of the synthesis. The two final opening paragraphs connect that formation to McGraw–Hill and critical inquiry. The methodological and pedagogical accounts are not treated as a documented cause of survey adoption. The distinctions between Harvard's 1947 Foundations and McGraw–Hill's 1948 Economics, and between the original textbook and its 1955 IS–LM addition, remain exact.
+
+**The Baran–Sweezy argument remains central without theoretical endorsement.** It is carried by their construction of an index, defense of selected measurements and challenge to the inference from technical replacement to effective investment demand. Klein's behavioral warrant and the later investment discussion preserve differences among analytical questions. The article does not manufacture a unified critical theory or a homogeneous mainstream opposition to surveys.
+
+**The institutional explanation remains active.** McGraw–Hill organizes observations under private ownership; public staff transform selected inputs and assume recurring responsibility; researchers use, criticize or reconstruct what is available. Strategic selectivity is expressed through those different capacities and responsibilities. This supports the historical interpretation of maintained authority; it does not recover the original selection motive, prove deliberate suppression of alternatives or establish acquisition-caused uptake. The new introduction preserves those boundaries.
+
+**Routines and sedimentation remain visible as historical processes.** The methodological paragraph now anticipates the work shown in §3.2 and §4.4. The repeated operations accumulate procedures and responsibilities that persist through revision. The interpretation concerns more than unchanged numbers, but does not add institutional learning, switching costs or a deliberate strategy absent from the source record. Removing the isolated definition of sedimentation has not removed its explanatory relation.
+
+**The crisis account and conclusion answer the opening at the appropriate strength.** The profitability mechanism and interindustry investment problems explain why a slack observation cannot settle the conditions of expansion. The documented Board operations show reconstruction with survey inputs still present. McElhattan and Weisskopf demonstrate different analytical uses, not equivalent vintages or policy influence. The conclusion returns to authority, interpretation and the correspondence between an indicator and the proposition it is asked to represent. It does not offer a complete causal explanation of Keynesianism's demise.
+
+The single 1990 release-name clarification in protected §3.2 remains a dating qualification, not a reopened aftermath case. Later-dated scholarship documents the earlier history or supplies contemporary relevance; it does not extend the article into the 1990s.
+
+## Voice, rhythm and proportions
+
+The edits follow the author-selected AK manuscript's movement from actors through work to economic consequences. They preserve sustained sentences, explicit connective objects and qualified comparisons. No historical episode or exception was removed. Current evidence remains authoritative over superseded claims in the voice reference. This is an editorial judgment of continuity, not a certification that every sentence will be recognized by the author as their own.
+
+Two preferences remain available for the author's reading: the abstract's expanded sentence coordinating Hansen's program with Samuelson's reformulations is relatively dense, and the S03P-P018 → AR-031-01 handoff deliberately recalls the public-management question. Neither produces a lost condition or a broken connection. They were not turned into another speculative editing cycle.
+
+| Main-text component | Words | Share |
+|---|---:|---:|
+| Introduction | 793 | 9.7% |
+| Antecedents | 489 | 6.0% |
+| Developed Hansen–Samuelson opening | 1,131 | 13.8% |
+| §3.1 critical inquiry | 898 | 11.0% |
+| §3.2 corporate/public infrastructure | 1,455 | 17.8% |
+| Section 4 crisis and reconstruction | 2,764 | 33.8% |
+| Conclusion | 657 | 8.0% |
+
+Main-text prose totals **8,187 words**, compared with 8,172 in the assembled starting components. The abstract is **215 words**, compared with 197. Counts include in-text citations but exclude headings, exhibits/captions, notes, author metadata and references. They are descriptive and do not authorize compression.
+
+The complete Section 3 occupies about 42.6% of main text, with the developed rise account intact. Section 4 occupies about one third, rather than the nearly half it occupied in the partial reading copy. This makes the rise–crisis relation assessable without treating Hansen as expendable space. No new word allocation was imposed.
+
+## Referencing and preservation
+
+All visible parenthetical citation strings remain unchanged. The external overlay covers 60 main-text paragraphs plus the abstract, with the figure caption separately identified. It distinguishes direct source accounts from authorial syntheses and body dependencies. It retains W5's reconciled editions, accessed versions and exact locator systems; it does not reuse W5's old occurrence list as if it described the current assembled text.
+
+The inherited reference identities are unchanged. Three local PDF links and the figure link were relocated for this packet; the figure itself is copied byte-for-byte. Internal anchors, footnotes and local link targets were checked. No fresh original-source authentication or web verification is claimed.
+
+The three native ARS scope checks passed. The changed-prose diagnostic returned no flags; that result is not proof of voice or historical warrant. No extra repair round was required. Independent comparisons preserve all 37 recovered body paragraphs, the nine §3.2 paragraphs and its complete acquisitions exhibit, all eleven Hansen–Samuelson opening paragraphs, and all five antecedent paragraphs.
+
+Final byte inventories preserve **1,102 ROPE files**, **3,454 ARS files**, and **218 prior files in the external recovery directory**, including the repositories' on-disk Git files. No existing file in those inventories changed. Git status is not claimed: its command was inaccessible in the preceding batch, and preservation here uses the file inventories.
+
+## Remaining decisions
+
+The opening-alignment gap is addressed in the external candidate. The next decision is an authorial reading of the whole paper, rather than another automatically scheduled prose pass. Acceptance of this version remains separate from authorization to install it.
+
+The recorded evidence limits remain: the Board's original selection motive, acquisition effects on survey/Fed use, McElhattan's exact release, demonstrated standing-rule adoption, the causes of particular revisions, and the mediated original survey argument in Baran–Sweezy. These limits qualify the existing interpretation; stronger claims would require additional evidence.
+
+Two pre-submission items remain outside this writing pass: Figure 1's original Nourse p.229 provenance collation and review of the inherited assistance disclosure against the actual work history. The disclosure is preserved and flagged in the external wrapper, not silently updated or certified.
+
+No author acceptance, source admission, Gate A decision or promotion has occurred. The active Markdown manuscript, controls, bibliography and LaTeX remain untouched. Compression and LaTeX integration remain on hold.

@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "packages": [
+    {
+      "id": "P0",
+      "name": "Verify starting state and authorization",
+      "depends": [],
+      "outputs": [
+        "runs/000_preflight/PREFLIGHT.json"
+      ],
+      "status": "done",
+      "action": "Validate this queue, phase-one bundle fingerprints, critical frozen source hashes and the authorization boundary. Preserve all prior reports/results.",
+      "completed_artifacts": [
+        "runs/000_preflight/PREFLIGHT.json"
+      ]
+    },
+    {
+      "id": "P1",
+      "name": "Acquire and map independent investment-price evidence",
+      "depends": [
+        "P0"
+      ],
+      "outputs": [
+        "PRICE_SOURCE_AND_VINTAGE_REVIEW.md",
+        "raw_download_manifest.csv"
+      ],
+      "status": "held",
+      "action": "Find official BEA matched-vintage NFC investment quantity/price information, including FAAt408 with same-vintage FAAt407 where justified. Use local sources first, then bounded public primary-source retrieval. Downloads and data preparation must run in R into the run folder. Record sector, asset, concept, units, base year, source vintage and raw hashes. Net-stock indexes are not investment deflators. After at most three distinct evidence routes, hold this package if exact information is unavailable; continue other packages.",
+      "started_at_utc": "2026-11-01T15:50:31.089Z",
+      "completed_artifacts": [
+        "runs/001_price_sources_and_assumptions/reports/PRICE_SOURCE_AND_VINTAGE_REVIEW.md",
+        "runs/001_price_sources_and_assumptions/output/raw_download_manifest.csv"
+      ],
+      "hold_reason": "No usable local FAAt408 panel; official app/archive not exposed through tool; final R API responses reject configured UserId. No valid investment-price observations acquired.",
+      "reactivation_condition": "New official matched-pair export/archive or securely configured valid BEA API credential; fresh run and explicit vintage reconciliation required.",
+      "distinct_evidence_routes": 3,
+      "reviewed_at_utc": "2026-11-01T16:04:42Z"
+    },
+    {
+      "id": "P2",
+      "name": "Reconcile parameter and valuation provenance",
+      "depends": [
+        "P0"
+      ],
+      "outputs": [
+        "SURVIVAL_AND_VALUATION_ASSUMPTIONS.md"
+      ],
+      "status": "done",
+      "action": "Trace physical life/shape and age-price values through S12C, S12D-A3/A4 and S29B to primary sources. Distinguish manual theory choices, external broad-asset evidence and empirical NFC identification. Assess the terminal value cutoff, conditional-value versus cohort-value interpretations and annual timing. Do not estimate parameters or adopt a new authorial lock.",
+      "completed_artifacts": [
+        "runs/001_price_sources_and_assumptions/reports/SURVIVAL_AND_VALUATION_ASSUMPTIONS.md",
+        "runs/001_price_sources_and_assumptions/output/parameter_definition_checks.csv",
+        "runs/001_price_sources_and_assumptions/codes/check_parameter_definitions.R",
+        "runs/001_price_sources_and_assumptions/reports/provenance_input_manifest.json"
+      ],
+      "completed_at_utc": "2026-11-01T16:04:42Z",
+      "unresolved_gates": [
+        "Empirical US NFC survival/composition support",
+        "Conditional-survivor versus cohort-value interpretation of d",
+        "Annual investment/stock/CFC timing",
+        "Independent investment-price evidence held in P1"
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "Reconstruct reproducible measurement candidates",
+      "depends": [
+        "P0"
+      ],
+      "soft_depends": [
+        "P1",
+        "P2"
+      ],
+      "outputs": [
+        "codes/*.R",
+        "candidate_definitions.csv",
+        "candidate_input_manifest.csv"
+      ],
+      "status": "done",
+      "action": "Copy versioned R routines into the new run folder; never edit the phase-one bundle. Reproduce appropriate comparisons and add new price-based variants only when supported by mapped inputs. Declare scenario grid and comparisons before running; cap at 36 paired candidate definitions. Change one assumption at a time where possible. Use the matched NFC boundary, fixed valuation and explicit withdrawals. Preserve all original candidates, warm-up limitations and dates. Skip unchanged reconstructions by definition/input/code hashes. Never tune to desired coefficients, CFC fit or manuscript narratives.",
+      "completed_artifacts": [
+        "runs/002_candidate_reuse_and_validation/reports/CANDIDATE_REUSE_AND_REPRODUCTION.md",
+        "runs/002_candidate_reuse_and_validation/reports/reuse_eligibility.json",
+        "runs/002_candidate_reuse_and_validation/output/candidate_definitions.csv",
+        "runs/002_candidate_reuse_and_validation/output/candidate_input_manifest.csv",
+        "runs/002_candidate_reuse_and_validation/codes/repair_nfc_measurement.R",
+        "runs/002_candidate_reuse_and_validation/codes/validate_measurement_assumptions.R"
+      ],
+      "completed_at_utc": "2026-11-01T16:08:35Z",
+      "result": "Verified reuse: 29 preserved artifacts and five scientific inputs unchanged; 11 candidate definitions; no new reconstruction justified."
+    },
+    {
+      "id": "P4",
+      "name": "Validate prices, survival, history and stock flows",
+      "depends": [
+        "P0"
+      ],
+      "soft_depends": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "outputs": [
+        "MEASUREMENT_VALIDATION_MATRIX.md",
+        "measurement_gates.csv"
+      ],
+      "status": "done",
+      "action": "Validate any new candidates in R against source contracts and separately observed diagnostics. Distinguish identities by construction from observational checks. Separate price-held-fixed survival sensitivity from joint price/kernel changes. Examine initial history, prehistory and timing, without automatically excluding early observations. New diagnostic figures may be generated in R only inside the run folder; never regenerate or overwrite existing plots. If missing independent prices prevent full validation, record held gates explicitly rather than inventing thresholds or claiming validation.",
+      "completed_artifacts": [
+        "runs/002_candidate_reuse_and_validation/reports/MEASUREMENT_VALIDATION_MATRIX.md",
+        "runs/002_candidate_reuse_and_validation/output/measurement_gates.csv",
+        "runs/002_candidate_reuse_and_validation/codes/validate_reused_candidates.R",
+        "runs/002_candidate_reuse_and_validation/output/reuse_validation_checks.csv",
+        "runs/002_candidate_reuse_and_validation/output/candidate_inventory.csv",
+        "runs/002_candidate_reuse_and_validation/output/initialization_review.csv",
+        "runs/002_candidate_reuse_and_validation/output/sensitivity_review.csv",
+        "runs/002_candidate_reuse_and_validation/output/verified_source_contract.csv"
+      ],
+      "completed_at_utc": "2026-11-01T16:10:04Z",
+      "result": "Twelve saved-R arithmetic/source checks pass; all 11 candidates and 1931-2024 coverage retained. Price and empirical parameter gates remain open. Per-series fixed-asset retrieval date is June 9, 2026, correcting P1 shorthand.",
+      "unresolved_gates": [
+        "P1 independent investment-price evidence held",
+        "Empirical NFC survival/composition",
+        "Conditional-versus-cohort valuation",
+        "Annual timing/CFC reconciliation",
+        "R1 capacity mapping and authorial baseline ratification"
+      ]
+    },
+    {
+      "id": "P5",
+      "name": "Reconcile surplus, reinvestment and distribution measures",
+      "depends": [
+        "P0"
+      ],
+      "outputs": [
+        "NFC_ACCOUNTING_AND_DISTRIBUTION_REVIEW.md",
+        "codes/accounting_review.R"
+      ],
+      "status": "done",
+      "action": "Build isolated R descriptive accounting checks using direct NFC sources. Correct the distinction between corporate-income taxes and production taxes, preserve net/gross surplus and retained-earnings distinctions, and construct the author-selected productive investment share and wage-pressure candidate with explicit timing variants. Check comparability with raw NFC wage share. Do not fit investment functions, claim causal responses or insert the new C index into old coefficients.",
+      "completed_at_utc": "2026-11-01T16:31:10Z",
+      "completed_artifacts": [
+        "runs/004_nfc_accounting_distribution_corrected_scope/reports/NFC_ACCOUNTING_AND_DISTRIBUTION_REVIEW.md",
+        "runs/004_nfc_accounting_distribution_corrected_scope/codes/accounting_review.R",
+        "runs/004_nfc_accounting_distribution_corrected_scope/codes/validate_scope_correction.R",
+        "runs/004_nfc_accounting_distribution_corrected_scope/output/NFC_accounting_distribution_panel.csv",
+        "runs/004_nfc_accounting_distribution_corrected_scope/output/weighted_pressure_decomposition.csv",
+        "runs/004_nfc_accounting_distribution_corrected_scope/output/reinvestment_pattern_counts.csv",
+        "runs/004_nfc_accounting_distribution_corrected_scope/output/legacy_scope_failures.csv",
+        "runs/004_nfc_accounting_distribution_corrected_scope/reports/validation_and_preservation.json"
+      ],
+      "result": "Direct NFC accounting and weighted wage-pressure review complete; 96 annual levels; raw omega and four C timing variants retained; newly corrected corporate-addendum scope errors isolated; no model fits."
+    },
+    {
+      "id": "P6",
+      "name": "Prepare the statistical inference protocol",
+      "depends": [
+        "P0"
+      ],
+      "soft_depends": [
+        "P2"
+      ],
+      "outputs": [
+        "REESTIMATION_AND_INFERENCE_PROTOCOL.md"
+      ],
+      "status": "done",
+      "action": "Audit existing significance/covariance and current E10V governance against primary multivariate-polynomial theory, exact deterministic terms, generated variables and common-trend conditions. Specify covariance retention, two-sided aggregate interaction contrasts, uncertainty and diagnostic requirements for a later authorized estimation pass. Do not run regressions, unit-root auxiliary regressions, cointegration models, bootstrap or replacement p-values.",
+      "completed_at_utc": "2026-11-01T16:38:20Z",
+      "completed_artifacts": [
+        "runs/005_inference_protocol/reports/REESTIMATION_AND_INFERENCE_PROTOCOL.md",
+        "runs/005_inference_protocol/codes/inspect_retained_inference.R",
+        "runs/005_inference_protocol/codes/verify_inventory_copy.R",
+        "runs/005_inference_protocol/output/retained_model_inference_inventory.csv",
+        "runs/005_inference_protocol/output/retained_matrix_payload_inventory.csv",
+        "runs/005_inference_protocol/output/retained_coefficients_unmodified.csv",
+        "runs/005_inference_protocol/output/copied_coefficient_validation.csv",
+        "runs/005_inference_protocol/reports/package_validation.json",
+        "runs/005_inference_protocol/reports/provenance_input_manifest.json"
+      ],
+      "result": "Protocol specifies exact estimands, full covariance, two-sided contrasts, common-trend/polynomial design and calibrated inference gates; 34 retained objects inspected without new estimates or probabilities."
+    },
+    {
+      "id": "P7",
+      "name": "Complete the empirical and document impact map",
+      "depends": [
+        "P0"
+      ],
+      "outputs": [
+        "RESULT_AND_DOCUMENT_IMPACT_MAP.md"
+      ],
+      "status": "done",
+      "action": "Trace all 34 linked gross-stock objects and relevant capacity/utilization exports, distinguishing declared lineage from independently retained fitting matrices. Keep older net-stock S50/S61 paths separate. Map factual corrections and claim ceilings into the 21 preserved checkpoint documents; write proposed corrections in this run only. Retain the missing 2.5A pin and Chile exploratory status.",
+      "new_findings_from_P5": [
+        "NFC_PBT/PAT/RETAINED incorrectly map corporate addenda rows32/33/34; direct NFC rows37/38 available; unadjusted NFC undistributed profits derived from38 minus30",
+        "Corporate-income versus production-tax error independently confirmed with direct row23",
+        "Current investment-weighted wage pressure shares its allocation ingredient with the investment outcome; preserve raw omega and timing comparisons",
+        "Read runs/004_nfc_accounting_distribution_corrected_scope/reports/NFC_ACCOUNTING_AND_DISTRIBUTION_REVIEW.md and legacy_scope_failures.csv; preserve original repositories"
+      ],
+      "new_findings_from_P6": [
+        "No named full covariance or exact design payload in 34 inspected retained D12 objects; preserve historical inference fields as diagnostics",
+        "COMMON_S40 retains hardcoded Type2 critical triple despite E17 mirror claim; S50 imports newer table module; map actual callers rather than generalize",
+        "E10V composition interaction and D12 interaction sum are distinct estimands: exact reparameterization also requires envelope k_NRC times omega, with timing reconciled",
+        "Read runs/005_inference_protocol/reports/REESTIMATION_AND_INFERENCE_PROTOCOL.md; exact common trends, full design, deterministic cases and generated C remain gates"
+      ],
+      "completed_at_utc": "2026-11-01T16:56:26Z",
+      "completed_artifacts": [
+        "runs/006_result_document_impact/reports/RESULT_AND_DOCUMENT_IMPACT_MAP.md",
+        "runs/006_result_document_impact/output/gross_model_impact.csv",
+        "runs/006_result_document_impact/output/capacity_export_impact.csv",
+        "runs/006_result_document_impact/output/gross_stock_export_impact.csv",
+        "runs/006_result_document_impact/output/document_impact_map.csv",
+        "runs/006_result_document_impact/output/legacy_net_input_identity.csv",
+        "runs/006_result_document_impact/output/legacy_selected_payload_metadata.csv",
+        "runs/006_result_document_impact/output/legacy_selected_payload_schema.csv",
+        "runs/006_result_document_impact/output/code_reference_evidence.csv",
+        "runs/006_result_document_impact/reports/package_validation.json"
+      ],
+      "result": "Mapped all34 D12 objects, 21 checkpoint artifacts and five named S60 exports; verified separate net-stock identity and retained selected legacy matrices; source/caller/inference conflicts bounded."
+    },
+    {
+      "id": "P8",
+      "name": "Nominate candidates for later re-estimation",
+      "depends": [
+        "P0"
+      ],
+      "soft_depends": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "outputs": [
+        "CANDIDATE_SHORTLIST_FOR_REESTIMATION.md",
+        "candidate_readiness.csv"
+      ],
+      "status": "done",
+      "action": "After upstream packages are done or held, compare candidates by provenance, measurement concept, price support, units/timing, reproducibility, numerical integrity and disclosed sensitivities. Produce eligible/conditionally eligible/held dispositions with exact unresolved gates. Do not select by coefficient sign, stars or closeness to a desired result. If none fully qualifies, say so and nominate only a conditional technical comparison set. Candidate nomination is not model fitting, final preferred-estimate adoption or capacity identification.",
+      "completed_at_utc": "2026-11-01T17:05:31Z",
+      "completed_artifacts": [
+        "runs/007_candidate_readiness/reports/CANDIDATE_SHORTLIST_FOR_REESTIMATION.md",
+        "runs/007_candidate_readiness/reports/NOMINATION_RULES_BEFORE_CLASSIFICATION.md",
+        "runs/007_candidate_readiness/codes/classify_candidate_readiness.R",
+        "runs/007_candidate_readiness/output/candidate_readiness.csv",
+        "runs/007_candidate_readiness/output/readiness_summary.csv",
+        "runs/007_candidate_readiness/reports/package_validation.json"
+      ],
+      "result": "Conditional core C4 versus C2, six C2 sensitivity definitions, three held diagnostics; all11 retained, zero current fitting eligibility or final preferred-estimate adoption."
+    },
+    {
+      "id": "P9",
+      "name": "Prepare the authorial editing package",
+      "depends": [
+        "P0"
+      ],
+      "soft_depends": [
+        "P5",
+        "P7",
+        "P8"
+      ],
+      "outputs": [
+        "EDITING_READINESS_PACKAGE.md"
+      ],
+      "status": "done",
+      "action": "Test the fixed six-section micro-outline and main-text/appendix allocation against the argumentative backbone and authorial Constitution. Use original manuscript wording and the bounded adopted before-after example; apply ARS econ-write for mechanics only and relevant prose skills after reading them. Prepare restrained before-after proposals in documentation, a claim-to-evidence map and precise edit locations. Preserve R1, normal-path counterfactual construction, notation, title/abstract/structure locks and authorial voice. Use the actual 1959-1960 accounting example where appropriate. Do not present 0.34/0.36 as validated NFC capacity magnitudes, invent causal empirical identification, alter the manuscript or silently adopt new authorial decisions.",
+      "new_findings_from_P7": [
+        "Scope measurement prose to traced S50/S61 net-stock family; D12 gross-survival FIN lineage is a separate failure",
+        "Legacy M2.11b/M2.44b retain y/years/X_mat/deter unlike D12; preserve exact submitted independent-review scope",
+        "Current legacy Set2 pressure uses IPP stock share, while new C uses productive investment share; coefficients cannot be relabeled",
+        "E10V/local CPR skill and S50/S61 FWL calls conflict; P6 theory/code gates remain open",
+        "Read the21-entry document impact map; preserve abstract/title/structure locks and flag unsupported empirical payload for authorial review"
+      ],
+      "deadline_disposition": "Not started; finite deadline expired. Retain pending rather than falsely complete.",
+      "completed_artifacts": [
+        "runs/009_authorial_editing_2026-11-03/reports/EDITING_READINESS_PACKAGE.md",
+        "runs/009_authorial_editing_2026-11-03/proposals/MEASUREMENT_BEFORE_AFTER.md",
+        "runs/009_authorial_editing_2026-11-03/proposals/PRODUCTIVE_REINVESTMENT_BEFORE_AFTER.md",
+        "runs/009_authorial_editing_2026-11-03/reports/SELF_CHECK_AND_REVIEW_REQUIREMENTS.md",
+        "runs/009_authorial_editing_2026-11-03/output/claim_to_evidence_map.csv",
+        "runs/009_authorial_editing_2026-11-03/output/prose_number_trace.csv",
+        "runs/009_authorial_editing_2026-11-03/output/authorial_locks_snapshot.json"
+      ],
+      "result": "Documentation preparation complete: six-section/appendix test; two bounded source comparisons; claim and number traces; self-check only. New passage adoption awaits independent semantic review and author adjudication.",
+      "completed_date": "2026-11-03"
+    },
+    {
+      "id": "P10",
+      "name": "Verify preservation and prepare the review gate",
+      "depends": [
+        "P0"
+      ],
+      "soft_depends": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ],
+      "outputs": [
+        "FINAL_REVIEW_GATE.md",
+        "final_preservation.json",
+        "new_file_manifest.json"
+      ],
+      "status": "done",
+      "action": "When all other packages are done or held, verify pre-existing file fingerprints, local source links, reproducibility records and new-file scope. Summarize source corrections, candidate dispositions, unresolved authorial choices, exact proposed editing steps and every new artifact. Stop the finite loop and pause its recorded automation. Do not re-estimate, edit manuscripts, commit, push, merge, open PRs or send messages to others.",
+      "deadline_disposition": "Partial stop checkpoint only; full P10 completion criteria unmet because P9 is unfinished.",
+      "partial_checkpoint_artifacts": [
+        "runs/008_deadline_checkpoint/FINAL_REVIEW_GATE.md",
+        "runs/008_deadline_checkpoint/final_preservation.json",
+        "runs/008_deadline_checkpoint/artifact_integrity.json",
+        "runs/008_deadline_checkpoint/new_file_manifest.json",
+        "runs/008_deadline_checkpoint/automation_stop_receipt.json"
+      ],
+      "completed_date": "2026-11-03",
+      "completed_artifacts": [
+        "runs/010_final_review_2026-11-03/FINAL_REVIEW_GATE.md",
+        "runs/010_final_review_2026-11-03/final_preservation.json",
+        "runs/010_final_review_2026-11-03/artifact_integrity.json",
+        "runs/010_final_review_2026-11-03/documentation_validation.json",
+        "runs/010_final_review_2026-11-03/new_file_manifest.json",
+        "runs/010_final_review_2026-11-03/changed_files_this_resume.json"
+      ],
+      "result": "Final documentation gate complete with explicit scientific/adoption holds; all9194 baseline files and prior140 delivered files unchanged; no manuscript or estimation work."
+    }
+  ]
+}

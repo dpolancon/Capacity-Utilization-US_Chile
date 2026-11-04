@@ -1,0 +1,43 @@
+# Launch prompt: one bounded editing and assessment cycle
+
+Copy the text below to execute the next proposed unit. It authorizes §§4.2–4.3 only, including one conditional repair round. It does not launch the remaining queue.
+
+---
+
+Execute one external syntax and referencing cycle for the ROPE capacity-utilization article, covering these six paragraphs only: AR-042-01, AR-042-02, AR-043-01, AR-043-02, AR-043-03 and AR-043-04. Complete diagnosis, editing, assessment and—only if the assessment identifies a concrete defect introduced by the edit—one targeted repair within the same cycle. Do not stop between these already-authorized steps to ask whether to continue.
+
+Read this workflow completely before starting:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_authorial_recovery_checkpoint_2026-11-01\syntax_referencing_conclusion_01\05_ITERATION_WORKFLOW.md`
+
+Use this pinned starting checkpoint:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_authorial_recovery_checkpoint_2026-11-01\syntax_referencing_conclusion_01\CURRENT_CHECKPOINT.json`
+
+Its reading copy is:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_authorial_recovery_checkpoint_2026-11-01\syntax_referencing_conclusion_01\03_CONNECTED_SECTIONS3_5_REVIEW.md`
+
+Use the actual local working tree at `C:\ReposGitHub\ROPE_capacity_utilization`, including uncommitted outputs, for read-only source and voice access. The external reading copy is the prose baseline for this task; do not silently substitute the active staged manuscript or an older candidate. Verify the input against the checkpoint. If the named file has changed, inspect the difference and record the actual baseline; do not apply stale paragraph replacements. If the authoritative version cannot be determined, finish unaffected read-only work and report the precise ambiguity before dependent editing.
+
+Read the six paragraphs together and AR-041-03 and AR-044-01 as boundary context. Consult the existing paragraph/source map at:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_authorial_recovery_checkpoint_2026-11-01\section4_extension_01\03_SOURCE_AND_AUTHORIAL_HANDOFF.md`
+
+Use the checkpoint's W5 reference copy and relevant source records. Read source notes or originals only where needed to resolve a real claim/locator issue; do not imply fresh verification when relying on inherited findings. Use `C:\ReposGitHub\ROPE_capacity_utilization\manuscript\AK_workingpaper.tex` as the primary voice reference. Its superseded claims must not override the newer evidence.
+
+Apply the bounded guidance of `C:\ReposGitHub\academic-research-skills\econ-write\SKILL.md`, `C:\ReposGitHub\academic-research-skills\prose-register-critic\SKILL.md` and its canonical shared prose-discipline protocol, plus relevant guidance from `C:\Users\User\.codex\skills\umass-applied-econometrics\SKILL.md`. Read applicable material if not already available. Do not launch a larger pipeline, add agents, apply econometric prescriptions or impose generic shortening rules.
+
+Before changing prose, identify the actual obstacle and map each paragraph's claims, conditions, source responsibility and connective objects. Retention is a valid decision. Preserve voice through sustained historical reasoning, identifiable actors and explicit relations; do not enforce variety quotas or replace useful parallelism.
+
+Protect the specific reporting/classification problem, Edmonson's rationale versus conjecture, industrial interdependence, Perry's distinction between unused automobile facilities and a steel constraint, and the distinction between where investment could help and the conditions generating expenditure. Keep speakers distinct from the containing Klein publication. Preserve the public-expenditure correction and the difference between discussion of an alternative and continuing official responsibility. No chronology-to-revision causal inference is allowed.
+
+Carry all broader locks forward: American Keynesianism and its crisis; Hansen connected to Samuelson; Baran and Sweezy's critical inquiry without theoretical endorsement; Jessop under the hood; active Fed construction distinct from McGraw–Hill ownership and reporting. Preserve manufacturing/materials distinctions, source versions and exact locators. Do not introduce later-period material, new evidence claims, source admissions, acquisition mechanisms or policy adoption. §3.2 and its acquisitions exhibit are outside scope and must remain unchanged. Prior repaired AR-031-04, §§4.4–4.5 and the conclusion carry forward unchanged.
+
+Create a new external packet under the recovery-checkpoint directory, using an unused name. Preserve the input and do not overwrite earlier packets. Keep full before/after pairs for changed paragraphs and concise retained decisions. Maintain exact source locators in the log and visible prose where required. Do not replace original evidence locators with display shorthand. If a proposed citation change creates ambiguity, retain the prior placement.
+
+Assess the candidate continuously for voice and connective reasoning, then compare claims, dates, quantities, conditions, scope and attribution with the input. Distinguish a concrete defect from a stylistic preference. If the edit introduced a defect, make at most one local repair and recheck its connections. If it still fails, restore the input text for that experiment and report the issue; do not start another speculative rewriting round. Record pre-existing issues without claiming to solve them. A diagnostic flag alone does not mandate editing.
+
+Deliver the connected unit, before/after and retained decisions, a cumulative external reading copy, an exact-locator decision log, a concise assessment, preservation receipt and updated packet-local checkpoint manifest. Identify which paragraphs changed, which were retained and whether any proposed change was restored. Verify that out-of-scope prose, §3.2, the exhibit, repository and Git state remain unchanged.
+
+Stop after this unit. Do not execute §4.1, §3.1, a compression pass, active manuscript installation, bibliography/control changes, Gate A or LaTeX integration. State remaining preferences and the next suggested unit without treating this candidate as author-accepted.

@@ -1,0 +1,68 @@
+# ROPE — consolidated external review package
+
+1 November 2026 · Ten-task sequential batch · Author review before promotion
+
+**The bounded batch is complete. Six paragraphs received local syntax or referencing changes; 31 remain exact.** The recovered argument, §3.2, its acquisitions exhibit and the prior repairs are preserved. No change was installed in the repository or the main manuscript. Compression and LaTeX remain on hold.
+
+The candidate is ready for your review as a connected **partial-paper draft**, comprising §§3.1–3.2, Section 4 and the conclusion. It is not yet an assembled whole article. The main remaining alignment problem is in the staged opening: the abstract and introduction still define strategic selectivity explicitly, whereas the recovered body keeps the explanatory approach under the hood. This mismatch was identified and recorded, not rewritten outside the batch's scope.
+
+## Read the result
+
+- [Connected candidate](01_CONNECTED_REVIEW.md): all 37 paragraphs in reading order, with the exhibit intact.
+- [Six before/after pairs and retained decisions](02_BEFORE_AFTER_AND_DECISIONS.md): the complete local changes, their reasons and referencing decisions.
+- [Connected assessment](07_CONNECTED_ASSESSMENT.md): voice, explanatory force, historical continuity and proportions.
+- [Opening inventory and integration map](08_OPENING_INVENTORY.md): identified current inputs, their lineage and the precise alignment gaps.
+- [Remaining issues and dispositions](09_ISSUE_REGISTER.md): resolved work, retained uncertainties, author preferences and later submission checks.
+- [Preservation receipt](VALIDATION_AND_PRESERVATION.json): file identities, scope checks and their limits.
+
+The starting text is preserved in `00_BASELINE_REVIEW.md`. The three successive candidates and their detailed logs remain in `task_02`, `task_03` and `task_04`. The final checkpoint is packet-local; it does not replace repository controls or earlier checkpoints.
+
+## What changed
+
+| Paragraph | Change | What remains protected |
+|---|---|---|
+| AR-031-05 | Names productive improvements and investment outlets instead of “those two objects.” | Different innovation cases, expenditure timing, demand and the exact Baran–Sweezy locator. |
+| AR-041-03 | Makes the observed wage share the grammatical subject of the possible increase. | Falling production, the immediate overhead-labour adjustment limit, possibility rather than inevitability, and Weisskopf's causal sequence. |
+| AR-042-02 | Names the connection between analytical purposes in the closing qualification. | Different periods/purposes, no inferred common construction or vintage, and conjecture versus established bias. |
+| AR-043-01 | Identifies **Greenspan (in Klein 1973, pp.757–759)** at the point of attribution. | Same page span, different speaker/container identities and the qualification about combining constraints with substitution. |
+| AR-043-02 | Names steel supply and unused automobile facilities at the investment turn. | Conditional upstream investment, demand/profitability conditions and no policy program attributed to Perry. |
+| AR-043-03 | Names useful investment location and conditions generating expenditure in the opening connection. | Distinct Baran–Sweezy, Perry and Weisskopf explanations, public expenditure and the retrospective/contemporary boundary. |
+
+Ten other paragraphs within the three editing units were reviewed and retained. The other 21 paragraphs were carried unchanged and assessed in their connected setting. No further repair round was required. No earlier source limitation was filled by inference.
+
+## Execution of the ten tasks
+
+| Task | Completed result | Record |
+|---|---|---|
+| 1. Baseline | Verified the pinned reading copy and style reference; captured local files including uncommitted material and on-disk Git metadata. | `BASELINE.json` |
+| 2. §§4.2–4.3 | Four local changes; two retained paragraphs; source, voice and scope comparison completed. | `task_02/REVIEW_AND_PAIRS.md` |
+| 3. §4.1 | Extended the argument map before editing; one syntax change and two retained paragraphs. | `task_03/REVIEW_AND_PAIRS.md` |
+| 4. §3.1 | Extended the argument map before editing; one connective change and six retained paragraphs, including AR-031-04. | `task_04/REVIEW_AND_PAIRS.md` |
+| 5. Transitions | Eight joins assessed; no batch-introduced boundary defect required repair. | `05_TRANSITION_RECONCILIATION.md` |
+| 6. Referencing | Current source/locator crosswalk for all 37 paragraphs; no visible page locator removed. | `06_REFERENCE_RECONCILIATION.md` and `.json` |
+| 7. Connected assessment | Coherence and voice assessed; one diagnostic repetition flag consciously retained. | `07_CONNECTED_ASSESSMENT.md` |
+| 8. Missing components | Four current opening modules identified and preserved, with 20 historical file comparisons; no assembly or rewriting. | `08_OPENING_INVENTORY.md` and `.json` |
+| 9. Unresolved work | Fourteen deduplicated dispositions distinguish alignment needs, evidence limits and optional preferences. | `09_ISSUE_REGISTER.md` and `.json` |
+| 10. Consolidation | One cumulative external candidate, six-pair review, source overlay, checkpoint and preservation receipt. | This package |
+
+## Assessment and the next decision
+
+The six changes retain the fuller explanatory material. The argument continues through actors and operations: firms report, corporate staff classify, public staff construct and revise, and analysts interpret or transform observations. This gives strategic selectivity historical content without foregrounding Jessop as a framework exposition. Baran and Sweezy's critical inquiry remains central without theoretical endorsement. The investment comparisons retain their differences instead of making the sources agree on one account of accumulation.
+
+The candidate contains **5,774 tagged prose words**, 27 more than the baseline. The additional words name connective objects and clarify attribution. The count is descriptive; no compression target was applied. The one prose-pattern flag concerns successive “The” openings in AR-042-02. Those subjects distinguish materials estimates, analytical purposes and the limit on comparison, so they were retained rather than varied mechanically.
+
+The developed Hansen–Samuelson material has not disappeared. Its current Section 3 opening contains **11 paragraphs and 1,131 words**, including four Hansen paragraphs and the connected account of Samuelson's methods, graduate training, textbook pedagogy and synthesis. It is available for the later whole-paper candidate. The abstract, introduction, antecedents and Section 3 opening were inventoried and preserved, not installed into this reading copy.
+
+Adding the identified missing main-text modules arithmetically would yield approximately **8,172 main-text words**, plus a **197-word abstract**, before alignment. This is not an assembled draft or an invitation to compress. In that planning estimate Section 4 occupies about 33.8%, rather than the approximately 48% it occupies in the partial reading copy. The whole-paper proportion question must therefore include the developed rise of American Keynesianism.
+
+The smallest justified next writing task is an **external opening-alignment pass** based on the identified current modules: address the explicit strategic-selectivity definitions in F00-P007 and S01-P021; calibrate S01-P023's presentation of routines and sedimentation; and read the Section 3 opening into AR-031-01 while preserving the developed Hansen–Samuelson account. It should follow your review of this candidate. It has not been executed or automatically authorized.
+
+The Board's original selection motive, acquisition effects, McElhattan's exact release and standing-rule adoption remain bounded research limits. They do not prevent review of the existing qualified argument. They would require further evidence before stronger claims. Figure 1's original-page provenance and the assistance disclosure remain distinct pre-submission items.
+
+## Preservation and authority
+
+The final preservation comparison covers **1,102 ROPE files**, **3,454 ARS files**, and **160 earlier files in the external recovery directory**. All remain byte-identical, with no additions or deletions in those inventories. Both repository inventories include their on-disk Git files. Git's status command was unavailable because access was denied; the preservation claim rests on those byte inventories, not an unperformed Git-status comparison.
+
+All three native ARS scope checks passed. Independent comparisons preserve the nine §3.2 paragraphs, the acquisitions exhibit, AR-031-04, repaired AR-05-04, and all content outside the six edits except the explicitly updated external provenance header. These are change-control checks, not certifications of historical truth or authorial voice. Source reconciliation uses the established project findings; no fresh original-source authentication is claimed.
+
+The loop may mark a candidate edited, retained, restored or editorially checked. **Only you can accept it, and acceptance is separate from authorization to integrate it.** No author acceptance is inferred here. The active Markdown manuscript, LaTeX, bibliography, source-admission records and Gate A remain untouched. No scheduled continuation, additional agent run or automatic promotion was created.

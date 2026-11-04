@@ -1,0 +1,40 @@
+# W2 completion and handoff
+
+1 November 2026 · Completed in the actual local working tree; revised prose awaits author review.
+
+## Delivered
+
+- [§3.1 — Critical appropriation and the investment question](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/03_1_FRAMING.md): developed the two concrete Baran–Sweezy examples, their conditional arguments and the comparison with Klein. Critical inquiry is central without adopting monopoly-capital theory as the paper's explanatory premise.
+- [§3.2 — Survey infrastructure and institutionalization](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/03_2_ACCEPTED_INFRASTRUCTURE.md): connected corporate organization and Fed work to strategic selectivity while retaining the accepted empirical distinctions and qualifications.
+- [Assembled reading copy](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md) and [paper map](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/00_PAPER_MAP.md): regenerated from the notes.
+- [Change, source and preservation map](01_CHANGE_SOURCE_AND_PRESERVATION_MAP.md): records the explicit theoretical-position correction, source boundaries and every accepted commitment's current location.
+
+## Scope and preservation verified
+
+Six existing repository files changed: the two section notes, citation register, assembler, paper map and assembled review. Two files were added: the exact historical accepted Markdown snapshot and the §3.2 revision-provenance record. The other **517 pre-existing files remain byte-for-byte unchanged**. The repository now contains 525 files outside Git internals.
+
+W1's early foundations and Hansen–Samuelson opening remain unchanged. So do all other substantive modules, the original accepted §3.2 TeX payload, original baseline manifest, figures, literature library, references.bib, LaTeX sources and editorial controls. Git HEAD, branch, index and staged difference are unchanged; the working tree contains the authorized revisions and two added files.
+
+Six accepted §3.2 paragraphs and its entire acquisition table remain verbatim. The corporate/public interpretation is retained. Its former declaration of allegiance to monopoly-capital theory is explicitly corrected under the author's instruction, and disclosed separately from prose editing. The acquisition and inference qualifications survive.
+
+The [historical accepted Markdown note](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/_preserved/S03_2_ACCEPTED.md) contains the exact pre-W2 bytes and is read-only. The active note is a separate writable, review-pending draft under substance preservation. The [revision record](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/S03_2_REVISION_RECORD.json) identifies both states. The original accepted payload remains read-only. No accepted artifact was overwritten or relabeled as approval of the new prose.
+
+## Checks completed
+
+- Live working tree matched the pre-W2 baseline before installation, including uncommitted outputs.
+- Prepared and installed assemblies both passed: 8 active modules, 61 unique paragraph identifiers and 192 local links checked; the later research reserve remains excluded.
+- The source/reading views are synchronized; working-note scaffolding is excluded from assembled prose.
+- Paragraph/table comparisons confirm the stated verbatim preservation.
+- Eight isolated negative checks rejected a changed historical note, changed TeX payload, changed baseline manifest, unrecorded draft change, stale protection flag, false accepted status, missing revision record and invalid snapshot path.
+- The accepted snapshot, payload and current draft match their respective provenance checks. These checks establish file identity; the substantive preservation assessment is documented in the separate commitment map.
+- Targeted original-source readings and visual checks support the developed examples. No full-book rereading or independent verification of the acquisition chronology is claimed.
+
+See the [preservation receipt](checks/PRESERVATION_RECEIPT.json), [prepared validation](checks/PREPARED_VALIDATION.json), [word counts](checks/WORD_COUNTS.json) and [preflight record](checks/PREFLIGHT.json). Before-copies of every modified file are retained externally under `before_repository/`; diffs are in `checks/`.
+
+## Budget and handoff
+
+§3.1 is 755 words; §3.2 is 1,494. With the unchanged 1,131-word W1 opening, Section 3 totals 3,380 words, 20 above its proposed allocation. Hansen's account was not compressed to make room. Counts cover tagged prose, including readable citations, and exclude headings, tables and working notes.
+
+W3 is the next planned writing pass: develop the crisis and reconstruction account, connect the investment comparisons to the specified historical mechanisms, and remove duplication where appropriate. The current opening/conclusion still await W4 alignment with the no-endorsement position; W2 does not claim whole-paper completion. Existing source-version and bibliography normalization issues remain for W5.
+
+No W3/W4 prose, source admission, Gate A decision, commit, staging operation or LaTeX integration occurred. Author review of W2 remains pending.

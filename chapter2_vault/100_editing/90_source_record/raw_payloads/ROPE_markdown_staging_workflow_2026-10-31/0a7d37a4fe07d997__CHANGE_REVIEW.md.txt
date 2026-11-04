@@ -1,0 +1,1105 @@
+# SC-R01 exact changes
+
+## sections/00_FRONT_MATTER.md
+
+```diff
+--- before/sections/00_FRONT_MATTER.md
++++ after/sections/00_FRONT_MATTER.md
+@@ -1,11 +1,12 @@
+ ---
+ module_id: "F00"
+-text_status: "abstract_aligned_review_pending"
++text_status: "scope_corrected_review_pending"
+ protection: "editable"
+ seed_path: "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex"
+ seed_sha256: "CD9E75F2099335042A775E369ABCF7C197E0E50CBE27013CFD60352EB10C44F0"
+-reconciliation_status: "abstract_aligned_other_front_matter_preserved"
+-revision_id: "F01-R01"
++reconciliation_status: "abstract_aligned_to_keynesianism_and_crisis"
++revision_id: "SC-R01"
++assembly_role: "article"
+ ---
+ <!-- manuscript:start -->
+ # Capacity Utilization and the Political Economy of Macroeconomic Measurement during American Keynesianism [^F00-fn1]
+@@ -17,8 +18,8 @@
+ 
+ ## Abstract
+ 
+-<!-- pid:F00-P005 -->
+-This article examines how capacity-utilization measurement organized knowledge about accumulation within the development, crisis and aftermath of American Keynesianism. Drawing on statistical accounts, economic analyses and Federal Open Market Committee discussions, it traces a division of informational work: McGraw–Hill assembled managerial observations, while Federal Reserve staff transformed them into recurring public estimates. Baran and Sweezy's critical appropriation of corporate and official data shows how those sources also supported disagreement about surplus absorption and investment demand. The Fordist crisis sharpened the problem of relating unused facilities to profitable investment and constraints across industries, even as measurement routines continued and changed. Inflation studies attached different economic conditions to utilization ratios. The 1990 Fed revision maintained historical reference levels through adjustments after the survey's final observations for year-end 1988, while forecast discussions in 1995–1996 subjected utilization readings to judgments about investment, costs and prices. Institutional continuity depended on reconstructing usable measurements under changing conditions of accumulation. Corporate information persisted through public statistical mediation, while its economic interpretation remained contestable. This history clarifies why official ratios, firms' desired operating rates and estimated inflation benchmarks cannot be treated as interchangeable measures of theoretical normal utilization.
++<!-- pid:F00-P006 -->
++This article examines how capacity-utilization measurement organized knowledge about accumulation during American Keynesianism and its crisis. Through conceptual history and institutional analysis, it reconstructs the division of informational work connecting McGraw–Hill's managerial surveys to Federal Reserve capacity estimates. Public statisticians transformed corporate observations into recurring estimates whose economic interpretation remained contested. Baran and Sweezy's selective use of corporate and official information supplies a critical comparison: they defended particular measurements while questioning the inference from replacement requirements to investment demand. The Fordist crisis sharpened the problem of relating unused facilities to profitable investment and constraints across industries. Reporting, classification and estimation continued within these strained relationships, with the statistical reconstructions of 1973–1977 changing both coverage and historical observations. Analyses of prices, inflation and profitability related utilization measures to distinct economic concepts and assumptions. The article locates sedimentation in the accumulated procedures and organizational responsibilities sustaining this work, while distinguishing their continuity from agreement over the conditions of expansion. Its contribution to contemporary heterodox debates is to show why official utilization ratios, firms' desired operating rates and estimated inflation benchmarks require different interpretations when used as evidence about theoretical normal utilization.
+ 
+ <!-- pid:F00-P003 -->
+ **Keywords:** Capacity Utilization; American Keynesianism; Fordism; Macroeconomic Measurement; Ideology.
+@@ -31,44 +32,33 @@
+ [^F00-fn2]: Doctoral Candidate in Economics, Department of Economics, University of Massachusetts Amherst.
+ <!-- manuscript:end -->
+ 
+-
+ # Working notes
+ 
+-This material is excluded from the assembled paper. F01-R01 implements the author's bounded abstract/introduction instruction against the current Sections 3–6. The text remains review-pending. Accepted S032 and all body notes remain unchanged. Citation admission, LaTeX integration and Gate A remain open.
++SC-R01 implements the author's correction: the article concerns American Keynesianism and its crisis. The current scope supersedes earlier aftermath plans. This draft awaits review; accepted S032, LaTeX and bibliography remain protected. Earlier decisions survive in the before-snapshots and prior reports.
+ 
+ ## Reconciliation decisions
+ 
+-| Item | Affected text | Action or remaining work | Authority / evidence | Disposition | Neighboring dependency |
+-|---|---|---|---|---|---|
+-| Scope and endpoint | New F00-P005 replaces P002 | Rewrite the abstract around public construction, critical appropriation, crisis, maintained historical references and actual forecast scrutiny through 1995–1996. | Author's bounded writing instruction; [current introduction](01_INTRODUCTION.md#working-notes); [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/abstract_introduction_revision_01/REVISION_REPORT.md) | applied_review_pending | Every proposition is mapped to existing S031/S032/S04/S05/S06 below; no new historical finding. |
+-| Evidence ceiling | F00-P005 | Describe reconstruction and conditional judgment positively. Do not promise a demonstrated conversion to labor discipline, a crisis-caused survey closure, or adoption of McElhattan's equation. | [source and handoff](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md); [Section 5](05_LATER_PRACTICES.md#working-notes) | applied_review_pending | The stronger later evidence establishes specific continuity and use, with author-specific transmission and outcomes unresolved. |
+-| Protected surrounding front matter | Title; F00-P001/P003/P004; F00-fn1/fn2 | Preserve title, author, affiliation, contact, keywords, JEL codes and disclosure exactly. | Author's bounded scope; [target and declarations](../../editorial/00_ROPE_TARGET.md) | preserved | Title's chronology, keyword fit and disclosure review remain separate decisions; this pass does not certify them for submission. |
++| Item | Affected text | Action and boundary | Status |
++|---|---|---|---|
++| Historical scope | P006 replaces P005 | State the period argument and remove the aftermath endpoint. | rewritten_review_pending |
++| Surrounding front matter | Title; P001/P003/P004; footnotes | Preserve title, author, keywords, JEL codes and disclosure exactly. | preserved |
+ 
+ ## Claim and source links
+ 
+-| Abstract proposition | Body support | Boundary |
++| Paragraph | Body/source basis | Limit |
+ |---|---|---|
+-| Development, crisis and aftermath; source range | S03P; S04; S05-P001–P007 | Defined US historical inquiry, not a complete explanation of the Fordist crisis. |
+-| Corporate observations transformed into recurring public estimates | Accepted S032-P002/P005/P006 | Public construction retains its own operations; ownership alone does not explain interpretation. |
+-| Critical appropriation and investment demand | S031-P006–P008; S06-P001 | Baran–Sweezy's surplus-absorption question is distinct from Weisskopf's mechanism. |
+-| Crisis and unused facilities, investment and interindustry constraints | S04-P001–P003/P007–P009; S06-P002 | Perry's possible upstream investment remains intact. |
+-| Different economic conditions in inflation studies | S05-P001/P002 | Stable prices and unchanged inflation use different indexes and model conditions. |
+-| Final 1988 observations and 1990 continuity adjustments | S05-P004/P005; S06-P003 | The survey ceased after year-end observations; no crisis-caused closure or unchanged numerical series is inferred. |
+-| Forecast scrutiny in 1995–1996 | S05-P006/P007 | Actual institutional judgment, not proof of a model's adoption or a formal threshold target. |
+-| Normal-utilization implication | S06-P004; S01-P007/P011 | Correspondence among concepts and measures must be justified; no econometric or stationarity result is claimed. |
++| Abstract: organization and critical interpretation | S031/S032; S06-P001 | Corporate inputs become public estimates through statistical work; critical appropriation remains substantive. |
++| Abstract: crisis and institutionalization | S04-P001–P013; S06-P002/P005 | Strained accumulation alongside recurring and revised measurement. Sedimentation is the author’s synthesis within the period. |
++| Abstract: analytical uses and contemporary implication | S04-P014–P017; S06-P004 | Distinct indexes and assumptions; no later adoption or policy-effect promise. |
+ 
+-- [Institutional routines and crisis argument](../../literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md)
+-- [Citation register](../CITATION_REGISTER.md)
++- [Current introduction](01_INTRODUCTION.md#working-notes)
++- [Scope and reserve guide](../RESEARCH_RESERVE.md)
+ - [Paper map](../00_PAPER_MAP.md)
+ 
+ ## Open work and neighboring sections
+ 
+-The abstract now matches the staged body and its 1995–1996 endpoint. Author review remains pending. The original title's “during American Keynesianism” wording, keyword selection and declarations remain preserved for a separately authorized front-matter decision. Remaining S02/S03P repairs and bibliography admission are not resolved by this alignment.
++The title is fixed as the historical scope constraint. The abstract now follows the corrected body, not the excluded aftermath dossier. Author review and eventual declaration/citation review remain open. LaTeX integration stays on hold.
+ 
+-## Import record
++## Import and revision record
+ 
+-The original front matter was imported from [the actual working manuscript](../../manuscript/AK_workingpaper.tex), lines 32–53. The seed hash still identifies that initial byte region. F01-R01 replaces only its abstract in the manuscript region; all surrounding front matter remains unchanged. P002 is retired, not reused. Its text remains in the before-snapshot and earlier staging records.
+-
+-## Revision record
+-
+-F01-R01, 2026-10-31: new abstract F00-P005. The [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/abstract_introduction_revision_01/REVISION_REPORT.md) records body alignment, scope checks and preservation. No new original-source reading or web research was conducted.
++F00-P002 and P005 are retired abstract versions. SC-R01 assigns P006 to the replacement; all other manuscript-region bytes are preserved after newline normalization. The original front-matter seed hash remains unchanged. Seed hashes remain historical import provenance. See the [scope correction](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_correction_01/SCOPE_CORRECTION.md) and [execution report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_execution_01/REVISION_REPORT.md). No new original-source verification occurred.
+
+```
+
+## sections/01_INTRODUCTION.md
+
+```diff
+--- before/sections/01_INTRODUCTION.md
++++ after/sections/01_INTRODUCTION.md
+@@ -1,77 +1,68 @@
+ ---
+ module_id: "S01"
+-text_status: "introduction_aligned_review_pending"
++text_status: "scope_corrected_review_pending"
+ protection: "editable"
+ seed_path: "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex"
+ seed_sha256: "C1CE203881DB39AD0F080CEE9A21870922F9E860C060AB0E060184F734E0EBFE"
+-reconciliation_status: "question_endpoint_and_roadmap_aligned_review_pending"
+-revision_id: "F01-R01"
++reconciliation_status: "question_period_and_five_section_roadmap_aligned"
++revision_id: "SC-R01"
++assembly_role: "article"
+ ---
+ <!-- manuscript:start -->
+ # 1. Introduction
+ 
+-<!-- pid:S01-P007 -->
+-Capacity-utilization estimates enter judgments about how far production can expand, which investments are needed and whether higher output will raise prices. Relating these judgments to a measured ratio requires specifying what counts as capacity and how observations have been made comparable. This requirement also matters for debates over normal utilization in heterodox macroeconomics (Trezzini and Pignalosa 2024; Nikiforos 2016). A published utilization rate, a firm's desired operating rate and an estimated inflation benchmark answer different questions. This article asks how corporate observations became public capacity estimates, how economists used them to interpret accumulation, and how those practices persisted or changed through the crisis and aftermath of American Keynesianism.
++<!-- pid:S01-P013 -->
++Capacity-utilization estimates enter judgments about how far production can expand, which investments are needed and whether higher output will raise prices. Relating these judgments to a measured ratio requires specifying what counts as capacity and how observations have been made comparable. This requirement matters for debates over normal utilization in heterodox macroeconomics (Trezzini and Pignalosa 2024; Nikiforos 2016). A published utilization rate, a firm's desired operating rate and an estimated inflation benchmark answer different questions. This article examines how corporate observations became public capacity estimates and how their construction and interpretation were situated within the development and crisis of American Keynesianism.
+ 
+-<!-- pid:S01-P008 -->
+-The central historical finding concerns the division of informational work through which privately organized knowledge became available for public economic judgment. McGraw–Hill gathered and classified managerial assessments, while Federal Reserve staff constructed and maintained estimates through their own statistical procedures. Recurrent publication gave corporate observations a public role whose form depended on that transformation. I interpret this relationship through monopoly-capital analysis, locating corporate informational capabilities within the institutions of accumulation. Baran and Sweezy's own use of the measurements supplies a distinct critical comparison. They combined Fed production with McGraw–Hill capacity estimates and defended selected official measures, while questioning the inference from replacement requirements to effective investment demand under unchanged demand (1968, pp.95–99, especially pp.96–97 n.19; 246–247). Their practice shows how corporate and public information could support an inquiry into surplus absorption that disputed the investment interpretation offered by the corporate observers.
++<!-- pid:S01-P014 -->
++The central historical finding concerns the division of informational work through which privately organized knowledge became available for public economic judgment. McGraw–Hill gathered and classified managerial assessments, while Federal Reserve staff constructed and maintained estimates through their own statistical procedures. Recurring publication gave corporate observations a public role whose form depended on that transformation. I interpret this relationship through monopoly-capital analysis, locating corporate informational capabilities within the institutions of accumulation. Baran and Sweezy's own use supplies a distinct critical comparison. They combined Fed production with McGraw–Hill capacity estimates and defended selected official measures, while questioning the inference from replacement requirements to effective investment demand under unchanged demand (1968, pp.95–99, especially pp.96–97 n.19; 246–247). Their inquiry into surplus absorption made the investment interpretation of corporate observations itself a subject of criticism.
+ 
+-<!-- pid:S01-P009 -->
+-The Fordist–Keynesian configuration connected the corporate organization of production and investment to public commitments to employment and expansion. Its crisis strained the relationship between growth, profitability and income distribution (Vidal 2015, pp.284–285, 299–301). Weisskopf's retrospective account identifies one longer-run mechanism in the US nonfinancial corporate sector: adverse sectoral relative prices reduced real income, while workers' defense of purchasing power transmitted part of that loss to profits (1979, pp.368, 372–373). This distributional explanation remains distinct from Baran and Sweezy's surplus-absorption argument. Capacity estimation continued within these strained relations. In the 1973 discussion, Perry's example showed why idle plant in an industry facing input shortages did not settle the investment question: relieving the constraint could require investment upstream (in Klein 1973, pp.761–762). The controversy made productive interdependence consequential for judging expansion through established measures. The crisis of the broader configuration and changes in particular statistical routines therefore require different historical explanations.
++<!-- pid:S01-P015 -->
++The Fordist–Keynesian configuration connected the corporate organization of production and investment to public commitments to employment and expansion. Its crisis strained the relationship between growth, profitability and income distribution (Vidal 2015, pp.284–285, 299–301). Weisskopf's retrospective account identifies one longer-run mechanism in the US nonfinancial corporate sector: adverse sectoral relative prices reduced real income, while workers' defense of purchasing power transmitted part of that loss to profits (1979, pp.368, 372–373). This distributional explanation remains distinct from Baran and Sweezy's surplus-absorption argument. Capacity estimation continued within these strained relations. In the 1973 discussion, Perry showed why idle plant in an industry facing input shortages did not settle the investment question: relieving the constraint could require investment upstream (in Klein 1973, pp.761–762). The controversy connected disputes over measurement to the interdependence of productive activities and the economic conditions for expansion.
+ 
+-<!-- pid:S01-P010 -->
+-The later history gives this uneven persistence a concrete institutional form. After McGraw–Hill's final survey observations for year-end 1988, Federal Reserve staff maintained historical reference levels by adjusting estimates drawn from changed sources. The 1990 revision made continuity a task of statistical reconstruction (Raddock 1990, pp.425–428). Earlier observations remained active through the procedures connecting new estimates to past levels. This is the sedimentation of measurement practices examined here: accumulated references carried forward through revision. Forecast discussions at the Federal Open Market Committee in 1995–1996 then show utilization readings entering scrutiny of investment-created capacity, costs and pricing assumptions (FOMC 1995, pp.10–11; 1996, pp.27–28). The record establishes institutional use and contested economic judgment; it leaves the adoption of a particular model and the policy or distributive consequences as separate questions.
++<!-- pid:S01-P016 -->
++Operational routines give this relationship an institutional history. Repeated reporting, classification and estimation made corporate observations available beyond the reporting firm. Their incorporation into public statistics accumulated procedures and organizational responsibilities, while the reconstructions of 1973–1977 altered coverage, publication and the representation of earlier conditions (Board of Governors 2017; Raddock and Forest 1976, pp.892, 894–897). Sedimentation refers here to that accumulated work and its reproduction through revision. The inquiry follows its development within American Keynesianism and the strains of the 1970s. The analytical comparisons reach McElhattan's 1978 study of inflation and Weisskopf's 1979 interpretation of profitability, whose uses of crisis-era observations illuminate different questions asked of the established measurements. This chronology connects institutional construction to economic judgment without requiring the statistical routines and the broader configuration to share a single date of breakdown.
+ 
+-<!-- pid:S01-P011 -->
+-The inquiry combines conceptual history with institutional analysis of corporate and public statistical accounts, published economic arguments and forecast discussions. Producer accounts identify reported procedures and rationales; model estimates specify conditional economic relationships; meeting transcripts document judgments made in an institutional setting. Reading these sources together connects the construction of measures to their uses while keeping claims about intentions and outcomes within the evidence. This history also sharpens the empirical question in normal-utilization debates. Eckstein and Fromm's roughly 82 percent concerned stable prices on a corrected Klein–Summers index, whereas McElhattan's similar value concerned unchanged inflation on the Fed index (1968, p.1181; 1978, pp.22–25). Their numerical proximity does not establish a common economic benchmark. Historical continuity adjustments add another reason to examine how a published series was maintained. Arguments about theoretical normal utilization must justify the correspondence between their proposition and the particular ratio or benchmark used as evidence.
++<!-- pid:S01-P017 -->
++The inquiry combines conceptual history with institutional analysis of corporate and public statistical accounts and published economic arguments. Producer accounts identify reported procedures and rationales; analytical studies show how definitions and assumptions enter judgments about accumulation. Their comparison distinguishes the authors' interpretations from independent validation of the observations or evidence of policy effects. Eckstein and Fromm's roughly 82 percent concerned stable prices on a corrected Klein–Summers index, whereas McElhattan's similar value concerned unchanged inflation on the Fed index (1968, p.1181; 1978, pp.22–25). The numerical proximity therefore leaves the economic meaning of the benchmark to be explained. The contemporary contribution concerns this relation between theory and measurement. Arguments about normal utilization must justify their choice of ratio, its construction and its bearing on the behavior being explained; the historical inquiry does not adjudicate the endogenous or exogenous determination of a theoretical normal rate.
+ 
+-<!-- pid:S01-P012 -->
+-Section 2 examines the Brookings inquiries as antecedents to postwar measurement. Section 3 situates American Keynesianism, develops the critical interpretation and reconstructs corporate surveys and public statistical construction. Section 4 relates the structural crisis to productive constraints, investment judgments and the reconstruction of measurement routines. Section 5 follows analytical uses, the 1990 continuity adjustments and the 1995–1996 forecast discussions. Section 6 draws together the historical findings and their implications for interpreting evidence about normal utilization.
++<!-- pid:S01-P018 -->
++Section 2 examines the Brookings inquiries as antecedents to postwar measurement. Section 3 situates American Keynesianism, develops the critical interpretation and reconstructs corporate surveys and public statistical construction. Section 4 relates the structural crisis to productive constraints, investment judgments and statistical reconstruction, then compares analytical uses of utilization within the period. Section 5 draws together the historical findings and their implications for interpreting evidence about normal utilization.
+ <!-- manuscript:end -->
+-
+ 
+ # Working notes
+ 
+-This material is excluded from the assembled paper. F01-R01 rewrites the introduction to the existing staged body under CU-REINTERPRETATION-01. It adds no research episode and changes no body paragraph. Draft status does not imply author acceptance, source admission or Gate A.
++SC-R01 implements the author's correction: the article concerns American Keynesianism and its crisis. The current scope supersedes earlier aftermath plans. This draft awaits review; accepted S032, LaTeX and bibliography remain protected. Earlier decisions survive in the before-snapshots and prior reports.
+ 
+ ## Reconciliation decisions
+ 
+-| Item | Affected text | Action or remaining work | Authority / evidence | Disposition | Neighboring dependency |
+-|---|---|---|---|---|---|
+-| Historical question and contemporary payoff | S01-P007/P011 replace earlier P001/P005 functions | Introduce normal-utilization relevance early, then state the inquiry into corporate observations, public estimates and changing interpretation. Give the benchmark comparison a concrete basis. | [S06](06_CONCLUSION.md#working-notes); [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/abstract_introduction_revision_01/REVISION_REPORT.md) | applied_review_pending | S06-P004 contains the fuller distinction; no theoretical or econometric adjudication is promised. |
+-| Institutional organization and critical appropriation | S01-P008 | Present the corporate/public division as the article's historical finding and the monopoly-capital interpretation as the author's. Introduce Baran–Sweezy's selective use and conditional investment critique. | [S031](03_1_FRAMING.md#subsec-technocratic-corridor); [accepted S032](03_2_ACCEPTED_INFRASTRUCTURE.md#subsec-survey-infrastructure) | applied_review_pending | Do not attribute the article's institutional mechanism to Baran–Sweezy or infer corporate control from acquisitions. |
+-| Crisis and uneven persistence | S01-P009/P010 | Connect the specified Weisskopf mechanism to strained accumulation, preserve Perry's upstream-investment implication, and distinguish breakdown of the configuration from reconstruction of statistical practices. | [S04](04_CRISIS.md#working-notes); [S05](05_LATER_PRACTICES.md#working-notes) | applied_review_pending | Different mechanisms and dates remain visible. No proof of crisis-caused survey cessation or unchanged series. |
+-| Method and evidentiary ceiling | S01-P010/P011 | Identify the source types and what each establishes. State actual forecast scrutiny while leaving model adoption, policy effects and distributive outcomes separate. | Existing source notes and [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md) | applied_review_pending | Exact McElhattan data release and author-specific transmission are not repaired by introductory wording. |
+-| R24 / six-section roadmap | S01-P012 replaces P006 | Provide one roadmap that includes the substantive S05 and S06 conclusion, retaining the actual placement of S03P context in Section 3. | [current paper map](../00_PAPER_MAP.md); author-approved staged structure | applied_review_pending | No renumbering, movement or rewrite of body sections. |
++| Item | Affected text | Action and boundary | Status |
++|---|---|---|---|
++| Question and period | P013/P016 | Return to American Keynesianism and its crisis. 1978/1979 analyses illuminate crisis-era observations, not a separate later institutional episode. | rewritten_review_pending |
++| Institutional and critical argument | P014/P015 | Preserve corporate/public mediation, Baran–Sweezy, specified Weisskopf mechanism and Perry/M01. | rewritten_review_pending |
++| Method and payoff | P017 | Keep the source distinctions and normal-utilization implication without a new history of policy uptake. | rewritten_review_pending |
++| Roadmap | P018 | One five-section roadmap; in-period analytical uses now belong to §4.5. | applied |
+ 
+ ## Claim and source links
+ 
+-| Paragraph | Claim and body destination | Source window / limit |
++| Paragraph | Body/source basis | Limit |
+ |---|---|---|
+-| S01-P007 | Opening question and normal-utilization relevance; S06-P004 | Retained Trezzini–Pignalosa 2024 and Nikiforos 2016 citations. Existing identity/reading scope is unchanged; no new pinpoint or interpretation of their findings is supplied. |
+-| S01-P008 | Division of work; critical selection and investment inference; S031/S032 | English Baran–Sweezy 1968 pp.95–99, especially pp.96–97 n.19; 246–247. Institutional division is author synthesis of accepted S032-P002/P005/P006. |
+-| S01-P009 | Fordist configuration, specified distributional mechanism and upstream investment; S04-P001–P003/P008 | Vidal pp.284–285, 299–301; Weisskopf pp.368, 372–373; Perry in Klein pp.761–762. Weisskopf is retrospective, the underlying adverse-price causes remain open, and sectoral terms of trade include domestic and foreign relations. |
+-| S01-P010 | Reconstructed continuity and actual forecast use; S05-P004–P007 | Raddock 1990 pp.425–428; FOMC 23 May 1995 pp.10–11 and 20 August 1996 pp.27–28. Sedimentation denotes retention of references through changed procedures, not numerical immobility or a universal institutional law. |
+-| S01-P011 | Method, benchmark comparison and bounded implication; S05-P001/P002; S06-P004 | Eckstein–Fromm 1968 p.1181; McElhattan 1978 pp.22–25. Stable prices on corrected Klein–Summers differs from unchanged inflation on Fed. No direct translation of vintages, adoption lineage or stationarity finding. |
+-| S01-P012 | One roadmap | Matches the ordered modules: S02, S03P/S031/S032, S04, S05, S06. It makes no promise to implement the still-open antecedent/source repairs. |
++| S01-P013 | Retained Trezzini–Pignalosa 2024/Nikiforos 2016; S06-P004 | Contemporary relevance does not extend the historical episode. |
++| S01-P014 | S031/S032; English Baran–Sweezy pp.95–99, 246–247 | Author’s institutional interpretation distinct from Baran–Sweezy’s argument. |
++| S01-P015 | S04-P001–P003/P008; Vidal pp.284–285, 299–301; Weisskopf pp.368, 372–373; Perry pp.761–762 | Longer-run defensive mechanism and possible upstream investment retained. |
++| S01-P016 | S032-P005; S04-P010/P013–P016; Board history; Raddock–Forest pp.892, 894–897 | Institutionalization in period; publication date of a retrospective source does not define the case chronology. |
++| S01-P017 | S04-P014/P015; Eckstein–Fromm p.1181; McElhattan pp.22–25; S06-P004 | Different indexes and stability conditions. No result about theoretical normal utilization or stationarity. |
++| S01-P018 | ASSEMBLY_ORDER.json active modules | Section numbers 1–5; stable module S06 supplies current conclusion §5. |
+ 
+-- [Baran–Sweezy original verification](../../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md)
+-- [Specified crisis mechanism](../../literature/arguments/FORDIST_CRISIS_PROFITABILITY_AND_ROUTINES.md)
+-- [Investment inferences](../../literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md)
+-- [Continuity after survey cessation](../../literature/arguments/SURVEY_CESSATION_AND_MEASUREMENT_CONTINUITY_1990.md)
+-- [Forecast-review evidence](../../literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md)
+-- [Benchmark and vintage comparison](../../literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md)
++- [Corrected body](04_CRISIS.md#working-notes)
++- [Conclusion](06_CONCLUSION.md#working-notes)
+ - [Citation register](../CITATION_REGISTER.md)
+-- [Paper map](../00_PAPER_MAP.md)
++- [Scope and reserve guide](../RESEARCH_RESERVE.md)
+ 
+ ## Open work and neighboring sections
+ 
+-The question, contribution, endpoint and single roadmap now correspond to the staged Sections 3–6 and [abstract](00_FRONT_MATTER.md#abstract). The rewritten introduction awaits author review. S02/S03P documentary/framing repairs remain separate; this pass does not certify every retained earlier claim. Title, declarations and final citation normalization also remain open. Earlier S031/S04/S06 working-note recommendations to align the introduction remain preserved as dated handoff records; this current status records completion of that bounded writing step, not acceptance of the entire manuscript.
++The opening is aligned to the corrected period argument. S02/S03P documentary/framing repairs remain separate. Source publication dates, including later historical accounts and contemporary utilization literature, are not dates of new historical cases. The excluded survey closure, 1990 revision and forecast records supply no premise for this introduction.
+ 
+-## Import record
++## Import and revision record
+ 
+-The original introduction came from [the actual working manuscript](../../manuscript/AK_workingpaper.tex), lines 54–67. Its seed hash remains historical provenance. F01-R01 retires P001–P006 and assigns P007–P012 to the replacement paragraphs. Original text survives in the live TeX, earlier packages and this pass's before-snapshot.
+-
+-## Revision record
+-
+-F01-R01, 2026-10-31: six-paragraph introduction aligned to the current body; no changes to Sections 2–6. See the [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/abstract_introduction_revision_01/REVISION_REPORT.md) for claim-to-body mapping, manual prose-register review and preservation checks. The pass reuses documented evidence; it performs no new original-source verification.
++SC-R01 retires F01-R01’s P007–P012 and assigns P013–P018. Earlier P001–P006 and all later scope-expanded versions remain in their original reports and the current before-snapshot. Seed hashes remain historical import provenance. See the [scope correction](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_correction_01/SCOPE_CORRECTION.md) and [execution report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_execution_01/REVISION_REPORT.md). No new original-source verification occurred.
+
+```
+
+## sections/03_1_FRAMING.md
+
+```diff
+--- before/sections/03_1_FRAMING.md
++++ after/sections/03_1_FRAMING.md
+@@ -4,8 +4,9 @@
+ protection: "editable"
+ seed_path: "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex"
+ seed_sha256: "6CD945E92626391C42B2F3FD724B9847F2909C88842D3DC818B8448F79A67848"
+-reconciliation_status: "critical_appropriation_written_review_pending"
+-revision_id: "S031-R01"
++reconciliation_status: "critical_appropriation_links_scope_corrected"
++revision_id: "SC-R01"
++assembly_role: "article"
+ ---
+ <!-- manuscript:start -->
+ ## 3.1. Critical appropriation and the investment question
+@@ -22,53 +23,34 @@
+ The investment question emerges directly in their treatment of obsolete equipment. Baran and Sweezy accepted McGraw–Hill's observations while disputing the inference that replacement requirements would generate effective demand for investment. Under unchanged demand, they argued, a monopolist could retain existing equipment until replacement became necessary, introducing improved techniques without undertaking the additional expenditure implied by an inventory of technical obsolescence (1968, pp.95–97, especially pp.96–97 n.19). Their concern was the availability of investment outlets capable of absorbing surplus. They allowed for innovations requiring little new investment and qualified their treatment of new products, making the relationship between technical change and expenditure conditional (pp.97–99). Klein supplied a different reason for attending to corporate responses: entrepreneurs' beliefs about capacity could matter for investment behavior even when their technical accuracy was uncertain (1958, p.34). The comparison locates disagreement in the economic relationship being explained. Baran and Sweezy questioned the passage from productive improvement to investment demand; Klein identified the behavioral relevance of a respondent's judgment. Examining how such observations became recurring public estimates supplies the institutional basis for following these different uses through the crisis and subsequent economic analysis.
+ <!-- manuscript:end -->
+ 
+-
+ # Working notes
+ 
+-This material is excluded from the assembled paper. S031-R01 implements the author's bounded rewrite instruction under CU-REINTERPRETATION-01. The new prose remains review-pending. Accepted S032 is unchanged; citation admission, LaTeX integration and Gate A remain open.
++SC-R01 implements the author's correction: the article concerns American Keynesianism and its crisis. The current scope supersedes earlier aftermath plans. This draft awaits review; accepted S032, LaTeX and bibliography remain protected. Earlier decisions survive in the before-snapshots and prior reports.
+ 
+ ## Reconciliation decisions
+ 
+-| Item | Affected text | Action or remaining work | Authority / evidence | Disposition | Neighboring dependency |
+-|---|---|---|---|---|---|
+-| Critical appropriation redesign | S031-P006–P008 replace P001–P005 | Write the three revision-6 jobs: organization of information; selective construction and defense of a utilization measure; replacement requirements versus effective investment demand, compared with Klein's behavioral warrant. | [revision 6](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/execution_06/RECONSTRUCTION_BRIEF.md); author's bounded writing instruction | applied_review_pending | Retain the S03P handoff and accepted S032; later sections now recall this comparison. |
+-| Q1 / V7 / edition identity | S031-P007/P008 | Use the English 1968 edition. Table 14 is normalized to 1950=100. Keep the authors' hybrid distinct from official implied-capacity estimation. Separate use and defense of evidence from independent validation. | [original verification](../../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md); fresh text rereading of printed pp.95–97, 246–247 during S031-R01 | applied_review_pending | English locators map to PROPOSED_BS_EN1968, never silently to Spanish baransweezy1988. |
+-| Conditional investment mechanism | S031-P008 | Explain delayed replacement under unchanged demand and distinguish observed obsolescence from effective investment demand. Preserve qualifications about innovations and new products. Compare Klein's relevance-of-beliefs warrant without equating theories or demonstrating influence. | [investment argument](../../literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md); English pp.95–99; Klein 1958 p.34 | applied_review_pending | S04 keeps Weisskopf's profitability mechanism and Perry's upstream investment problem distinct. |
+-| D01 / retired framing and retained distinctions | Retired S031-P001/P002/P004 | Remove duplicated Harvard/MIT pedagogy and the unsupported citation burden from this subsection. The E.5/1966 and G.17/1990 chronology remains in accepted S032-P005. Industrial production, constructed capacity and utilization are distinguished in P007; the wider benchmark comparison remains S06-P004. Potential output and full employment are not substituted for these measures. | [historical audit](../../outputs/whole_manuscript_independent_ars_review_2026-10-30_01/03_HISTORICAL_CLAIM_EVIDENCE_AUDIT.md); [accepted S032](03_2_ACCEPTED_INFRASTRUCTURE.md#subsec-survey-infrastructure) | superseded_in_this_module | Pearce–Hoover's identity problem survives in S03P; this local rewrite does not repair it. |
+-| Distribution of the comparison | S031-P006–P008; S04-P003; S06-P001 | Introduce the evidence here, shorten the crisis callback and the conclusion's repeated exposition. Add reciprocal working-note links to S04–S06; leave S05's manuscript region unchanged. | [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/section31_revision_01/REVISION_REPORT.md); [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md) | applied_review_pending | No general rewriting of Sections 4–6 or altered evidentiary status. |
++| Item | Affected text | Action and boundary | Status |
++|---|---|---|---|
++| Critical interpretation | P006–P008 | Preserve every word of the bounded rewrite. | preserved |
++| Neighboring argument | Links to S04 and conclusion | Interpret subsequent analytical work as the 1968–1979 comparison now in §4.5. Replace the former §5/§6 route with §4 → §5 conclusion. | links_corrected |
++| Edition and conditionality | P007/P008 | Keep index 1950=100 distinct from a percentage and from official construction; preserve replacement-demand qualifications. | preserved |
+ 
+ ## Claim and source links
+ 
+-| Paragraph | Source window / basis | Claim and boundary |
++| Paragraph | Body/source basis | Limit |
+ |---|---|---|
+-| S031-P006 | S03P-P007; accepted S032-P002/P005/P006; Baran–Sweezy pp.91–99, 246–247 | Public/private division of informational work is the article's synthesis of documented operations. Surplus absorption is the authors' economic question. Do not attribute the article's institutional history to Baran and Sweezy. |
+-| S031-P007 | English 1968 pp.246–247 n.25 and Table 14; accepted S032-P005 | Selective defense of McGraw–Hill capacity and Fed materials information; separate index normalization and official construction. Preference and comparison authenticate their reasoning, not accuracy of every observation. |
+-| S031-P008 | English 1968 pp.95–99, especially pp.96–97 n.19; Klein 1958 p.34; accepted S032-P007 | Replacement timing under unchanged demand, conditional innovations, and the behavioral warrant for entrepreneurial beliefs. Keezer's argument remains mediated through Baran and Sweezy; no direct reading or blanket account of mainstream analysis is claimed. |
++| S031-P006 | Accepted S032-P002/P005/P006; Baran–Sweezy pp.91–99, 246–247 | Informational division is the article’s interpretation; surplus absorption is the authors’ question. |
++| S031-P007 | English 1968 pp.246–247 n.25/Table 14; S032-P005 | Selective defense of data; not independent validation. The official ratio and hybrid are different constructions. |
++| S031-P008 | English pp.95–99, especially 96–97 n.19; Klein 1958 p.34 | Conditional replacement argument and behavioral warrant; no influence claim or blanket critical/mainstream binary. |
+ 
+-- [Checked English edition and access history](../../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md)
+-- [Capacity measurements and investment inferences](../../literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md)
+-- [Shared data and divergent judgments](../../literature/arguments/SHARED_DATA_AND_DIVERGENT_ECONOMIC_JUDGMENTS.md)
+-- [Baran–Sweezy comparative assessment](../../literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md)
++- [Original verification](../../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md)
++- [Investment inferences](../../literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md)
+ - [Citation register](../CITATION_REGISTER.md)
+-- [Paper map](../00_PAPER_MAP.md)
+ 
+ ## Open work and neighboring sections
+ 
+-| Connection | Division of argumentative work | Status / limit |
+-|---|---|---|
+-| [Section 3 opening](03_SECTION_OPENING.md#working-notes), S03P-P007 → S031-P006 | The opening introduces the division of economic knowledge; S031 demonstrates critical interpretation through actual measurements and investment reasoning. | S03P unchanged. Earlier pedagogical/source repairs remain separate. |
+-| S031-P008 → [accepted §3.2](03_2_ACCEPTED_INFRASTRUCTURE.md#subsec-survey-infrastructure) | The comparison motivates the account of reporting, classification and public estimation. S032-P007 gives the fuller Klein evidence. | Protected prose and exact TeX payload unchanged. |
+-| [Section 4](04_CRISIS.md#working-notes), S04-P003/P006/P008/P009 | Carry the investment question into the strained Fordist configuration. Weisskopf explains a specified profitability mechanism; Perry locates input constraints and possible investment upstream. Edmonson supplies a distinct materials rationale. | Only P003 shortened. Surplus absorption, profitability, bottlenecks and behavioral relevance remain distinct; no influence or theory-equivalence claim. |
+-| [Section 5](05_LATER_PRACTICES.md#working-notes), S05-P001–P003 | Compare the economic relationships imposed on measurements: price stability, unchanged inflation and profitability. Eckstein–Fromm's treatment of oligopolistic pricing prevents a blanket critical/mainstream binary. | Manuscript region unchanged. Matching rounded rates do not establish a common benchmark. |
+-| Section 5, S05-P004–P007 | Follow maintenance of historical references and their use in forecast scrutiny. This is the later institutional history of reusable information. | Continuity adjustments do not establish invariant values, McElhattan-specific transmission or policy consequences. |
+-| [Conclusion](06_CONCLUSION.md#working-notes), S06-P001/P004 | Answer how organization and interpretation were connected, then distinguish theoretical normal utilization from the constructed empirical objects. | P001 shortened to synthesize the comparison now developed here; P004 unchanged. |
++S03P supplies context; [accepted S032](03_2_ACCEPTED_INFRASTRUCTURE.md#subsec-survey-infrastructure) develops the unchanged institutional construction. [Section 4](04_CRISIS.md#working-notes) carries the critical comparison into the crisis and the in-period analytical uses. [Section 5, the conclusion](06_CONCLUSION.md#working-notes), states the historical result and bounded normal-utilization implication. The [research reserve](../RESEARCH_RESERVE.md) is outside that route. Earlier source repairs in S02/S03P remain open.
+ 
+-The bounded redesign is written and awaits author review. The next separate writing decision concerns the abstract/introduction's fit with the staged body and the remaining S02/S03P repairs. No further writing or integration is authorized by this record.
++## Import and revision record
+ 
+-## Import record
+-
+-The initial five-paragraph import came from [the actual working manuscript](../../manuscript/AK_workingpaper.tex), lines 121–133. The front-matter seed hash remains the historical hash of that exact byte region; it does not describe the current rewrite. The initial wording survives in the live TeX, the prior staging package and this pass's before-snapshot. The older anchor is retained for link compatibility.
+-
+-## Revision record
+-
+-S031-R01, 2026-10-31: P001–P005 retired; new P006–P008 assigned to the replacement argument. No retired ID is reused. Read the [revision report and source handoff](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/section31_revision_01/REVISION_REPORT.md) for the scoped comparison, fresh reading limits and preservation results. Existing literature notes and revision-6 brief remain unchanged as evidence/design records.
++S031-R01 retired P001–P005 and wrote P006–P008. SC-R01 changes only metadata and working notes; its manuscript region remains unchanged. The original anchor is retained. Seed hashes remain historical import provenance. See the [scope correction](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_correction_01/SCOPE_CORRECTION.md) and [execution report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_execution_01/REVISION_REPORT.md). No new original-source verification occurred.
+
+```
+
+## sections/04_CRISIS.md
+
+```diff
+--- before/sections/04_CRISIS.md
++++ after/sections/04_CRISIS.md
+@@ -1,11 +1,12 @@
+ ---
+ module_id: "S04"
+-text_status: "draft_review_pending"
++text_status: "scope_corrected_review_pending"
+ protection: "editable"
+ seed_path: "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\writing_01\\01_SECTION_4_DRAFT.md"
+ seed_sha256: "41FC0509F467ACFC463841C07E6F9071BA01F779570127C499D7334361B20C6B"
+-reconciliation_status: "s031_seam_coordinated_review_pending"
+-revision_id: "S031-R01"
++reconciliation_status: "period_argument_and_analytical_uses_integrated"
++revision_id: "SC-R01"
++assembly_role: "article"
+ ---
+ <!-- manuscript:start -->
+ # 4. Capacity measurement and the crisis of American Keynesianism
+@@ -48,61 +49,67 @@
+ <!-- pid:S04-P010 -->
+ Public statistical work changed during the same period. The Board reconstructed its major-materials measure in 1973 and expanded its coverage in 1974. The 1976 revision greatly enlarged the materials system and increased manufacturing detail, while a monthly capacity-utilization release began in January 1977 (Board of Governors 2017). Raddock and Forest describe how the reconstruction revised earlier manufacturing observations as well as the representation of recent conditions. The revised manufacturing rate for the third quarter of 1976 was about seven percentage points above the previously published rate (1976, pp.892, 894–897). This difference arose from revision of the estimate. It demonstrates the importance of the construction through which productive conditions became available for historical comparison. The public capability consisted of maintaining and reconstructing a series, including its past, as sources and methods changed.
+ 
+-<!-- pid:S04-P011 -->
+-The timing of these changes gives institutional continuity a specific meaning. The crisis strained the relationship among expansion, profitability and the distribution of income, while survey compilation and public estimation continued to organize knowledge about productive conditions. More detailed materials information and revised historical estimates altered what analysts could observe within that relationship. This coexistence connects the crisis of the broader configuration to the reconstruction of particular capabilities without assigning them a common date of breakdown. The later 1990 revision makes the distinction especially clear. After McGraw–Hill's survey ceased, public statisticians retained historical reference levels while changing sources and adjusting estimates to preserve comparability (Raddock 1990, pp.426–428). A collection procedure could end while elements of its statistical history remained active in public work. The connection was reproduced through identifiable adjustments. The durability of measurement thus depended on decisions about what to retain, how to reconcile different observations and how to represent past production. Institutional continuity had its own history of reconstruction within the changed setting of economic management.
++<!-- pid:S04-P013 -->
++These revisions continued an established division of informational work. McGraw–Hill operating rates remained inputs to public capacity estimation, while Federal Reserve staff changed coverage, estimation and publication (Raddock and Forest 1976, pp.894–897). The relation between corporate reporting and public calculation carried forward even as the representation of industrial conditions was reconstructed. Sedimentation here describes the accumulation of procedures and organizational responsibilities that made recurring measurement possible. Its history runs through successive observations and estimates, including revisions of the past. Within the crisis of American Keynesianism, this statistical capability continued to supply information about expansion while the relations among profitability, income distribution and investment were under strain. Maintaining an estimate left its economic interpretation open to competing arguments.
+ 
+-<!-- pid:S04-P012 -->
+-These developments opened further possibilities for economic judgment. Published utilization ratios could inform inflation analysis, investment calculations or critical studies of profitability, with the purpose and transformations specified in each case. The significance of the 1973 controversy lies in making the relations among those judgments explicit during a crisis of economic management. Public estimation continued to represent productive possibilities, but a measured limit could imply different investment responses and different assessments of feasible expansion. The following section traces that relationship through later analytical work, the reconstruction of historical continuity and institutional forecast review. It follows the persistence of organized informational capabilities alongside changes in the conditions and purposes of their use. This is the institutional problem carried from the crisis into its aftermath.
++## 4.5. Inflation, investment and profitability
++
++<!-- pid:S04-P014 -->
++The relation between utilization and price formation was already an analytical problem before the 1973 controversy. Eckstein and Fromm's 1968 investigation combined competitive and oligopolistic pricing mechanisms in manufacturing price equations, using quarterly observations for 1954Q1–1965Q4 and later observations to examine coefficient stability. Their operating-rate measure was the Wharton Klein–Summers index with the Klein–Preston correction. With stable labor costs and materials prices and an unchanged relationship between unfilled orders and sales, one specification yielded approximately 82 percent utilization consistent with stable prices. They emphasized uncertainty across specifications and stated that this value implied a Federal Reserve rate below 80 percent (1968, pp.1164–1172, 1181). The benchmark depended on a specified price relationship and a particular index. Corporate pricing practices entered that relationship. The comparison with critical political economy therefore concerns the economic relationships assigned to those practices and to utilization measures.
++
++<!-- pid:S04-P015 -->
++McElhattan's 1978 study reconsidered room for expansion through the relationship between utilization and the change in inflation. She combined wage and price equations using annual Federal Reserve total-manufacturing observations, with principal estimates covering 1954–1973 and 1954–1977. The reported benchmark was approximately 82 percent, conditional on a model in which constancy of the equilibrium rate was maintained (1978, pp.22–25, 28). Inflation could remain positive at that rate while ceasing to accelerate. The criterion therefore differed from Eckstein and Fromm's stable-price condition, as did the utilization index. McElhattan acknowledged the predecessor and the obstacles to strict comparison created by different prices and revised series (pp.29–30 n.18). Her assessment of the scope for expansion followed from the estimated inflation relationship rather than the production peak reached in 1973 (p.27). A maintained public estimate thus entered an argument about expansion through additional economic assumptions.
++
++<!-- pid:S04-P016 -->
++Weisskopf used official measurements for a different account of the crisis. His profitability study took the Board's November 1976 manufacturing revision as a proxy for the nonfinancial corporate sector and reconstructed utilization by smoothing sectoral potential output with a centered seven-quarter moving average. An assumed 90 percent planning benchmark entered the adjustment for overhead labor (1979, pp.376–377). This transformation served the distributional inquiry already discussed, while McElhattan's estimate served an inflation question. The two analyses gave different roles to their benchmarks and to the relationships imposed on observed utilization. Baran and Sweezy's earlier selection of public and corporate measurements likewise belonged to a specified problem of accumulation. Critical interpretation involved working upon organized information, with the transformation and its economic warrant requiring explanation in each case.
++
++<!-- pid:S04-P017 -->
++Capacity measurement consequently formed part of the practical work through which economists interpreted the crisis of American Keynesianism. Corporate reports and public estimation supplied recurring observations, while the choice of denominator, treatment of interindustry constraints and economic relationship determined what those observations could show about expansion. The statistical reconstructions of the 1970s and the different analytical uses of the estimates belong within this history of strained accumulation. They establish the continued organization of measurement alongside disagreement about investment, profitability and prices. A common statistical infrastructure could sustain that disagreement without resolving which account of productive possibilities should guide economic judgment.
+ <!-- manuscript:end -->
+ 
+ # Working notes
+ 
+-This material is excluded from the assembled paper. The manuscript region above is the section editing source; accepted S032 is a protected reading mirror. Staging records decisions and does not certify author acceptance, source admission or Gate A.
++SC-R01 implements the author's correction: the article concerns American Keynesianism and its crisis. The current scope supersedes earlier aftermath plans. This draft awaits review; accepted S032, LaTeX and bibliography remain protected. Earlier decisions survive in the before-snapshots and prior reports.
+ 
+ ## Reconciliation decisions
+ 
+-| Item | Affected text | Action or remaining work | Authority / evidence | Disposition | Neighboring dependency |
+-|---|---|---|---|---|---|
+-| S031-R01 / bounded callback | S04-P003 only | Replace the repeated obsolete-equipment exposition with a backward reference to the completed S031 comparison. Keep Weisskopf distinct; P006 and the entire Perry/M01 paragraph P008 remain unchanged. | [S031](03_1_FRAMING.md#subsec-technocratic-corridor); [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/section31_revision_01/REVISION_REPORT.md) | applied_review_pending | S031 carries the original evidence; this section develops crisis, constraints and investment location. |
+-| Later author reconstruction / historical freeze | Entire twelve-paragraph draft | Import writing_01 verbatim as review-pending text. The earlier accepted live Section 4 remains unchanged as provenance. The author’s later reconstruction instruction opens presentation, while source corrections and M01 survive. | [revision 6](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/execution_06/RECONSTRUCTION_BRIEF.md); [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md) | applied_in_seed | No live replacement, author acceptance or Gate A decision follows from staging. |
+-| Q2 / specified structural mechanism | S04-P001/P002/P003 | Attribute the relative-price/distribution mechanism to Weisskopf’s retrospective analysis; distinguish cyclical offensive gains from predominantly defensive longer-run pressure. Keep Baran–Sweezy’s surplus-absorption problem distinct. Moos does not establish an early-1970s temporary-fix collapse. | [crisis mechanism](../../literature/arguments/FORDIST_CRISIS_PROFITABILITY_AND_ROUTINES.md); [revision 6](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/execution_06/RECONSTRUCTION_BRIEF.md) | applied_in_seed | Supports the crisis-to-judgment argument, not a claim that one study explains the whole Fordist collapse or caused statistical revision. |
+-| Q1 / critical interpretation | S04-P003/P006/P008 | Retain selective critical use of official/corporate information, the replacement-demand objection and favorable treatment of Fed materials estimates. Older unavailability is superseded at the checked English windows. | [Baran–Sweezy verification](../../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md) | applied_in_seed | S031-R01 trims P003; P006 and P008 now recall the established comparison while preserving different economic objects. |
+-| M01; debate organized by problems | S04-P007/P008/P009 | Preserve Perry’s distinction: a user industry may have spare plant while inputs are unavailable, and relief may require investment upstream. Proposals, conjectures and adequacy criteria remain attributed; the published discussion is not a policy outcome. | [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md); [investment inferences](../../literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md) | applied_in_seed | Retain this distinction in S01 summaries, S05 investment discussion and S06-P002. |
+-| R76 and Q5 / uneven persistence | S04-P010/P011/P012 | Separate the 1976 back-revision from physical expansion and the 1990 continuity comparison from the 1970s crisis. The original N4 and 1990 source are now available; chronology does not establish debate-caused adoption or crisis-caused survey closure. | [1976 original](../../literature/notes/SRC_raddock_forest1976_revision_vintage.md); [1990 original](../../literature/notes/SRC_raddock1990_revision_and_continuity.md) | applied_in_seed | S05-P004/P005 carries the detailed mechanism; avoid duplicating its full explanation here. |
+-| Scope-dependent omissions | No manuscript destination in this seed | DRI without a CU connector, the standalone Sargent comparison, the extended gold sequence and a separate social-reproduction crisis mechanism are omitted from this draft. This is the writing-pass disposition, not new evidence that those histories are false. | [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md) | not_applicable | Old candidates remain preserved; no automatic restoration or new research during staging. |
++| Item | Affected text | Action and boundary | Status |
++|---|---|---|---|
++| Core preserved | P001–P010 | Retain all text and qualifications, including M01. | preserved |
++| Institutional sedimentation | New P013; retired P011 | Replace the 1990 comparison with the documented 1960s/1973–1977 relation between corporate reporting and public reconstruction. | rewritten_review_pending |
++| In-period analytical comparison | New P014–P016 | Compress and integrate former S05-P001/P002 and Weisskopf portion of P003. Keep indexes, stability conditions and theories distinct. | integrated_review_pending |
++| Close within the crisis | New P017; retired P012 | Remove the forecast-review sequel and close the relation between accumulated routines and contested economic judgment. | rewritten_review_pending |
++| Research reserve | Old P011/P012 and later S05 material | Preserve earlier drafts and evidence outside the active assembly. | set_aside |
+ 
+ ## Claim and source links
+ 
+-Paragraph-specific windows are inherited from [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md). They describe existing checks, not new original reading in this staging pass.
++| Paragraph | Body/source basis | Limit |
++|---|---|---|
++| S04-P001 | Vidal pp.284–285, 299–301; accepted S032 | Institutional setting and division of information work: article synthesis. |
++| S04-P002 | Weisskopf pp.357, 360–361, 368, 372–373; Moos pp.67–72 | Longer-run defensive pressure remains distinct from cyclical offensive gains; origins of adverse prices remain open. |
++| S04-P003 | S031; Baran–Sweezy pp.95–97 n.19; Weisskopf | Different accumulation questions, not one combined crisis theory. |
++| S04-P004 | Raddock–Forest pp.894–895; S032 | Public construction, not independent response validation. |
++| S04-P005 | Greenwald in Klein 1973 pp.759–760 | Producer account of classification and survey organization. |
++| S04-P006 | Edmonson in Klein pp.760–761; Baran–Sweezy pp.246–247 n.25 | Materials rationale and product-mix conjecture remain distinct. |
++| S04-P007 | Klein pp.744–749; Greenspan pp.757–759 | Interindustry proposals, not an implemented complete system. |
++| S04-P008 | Perry pp.761–762; Baran–Sweezy pp.96–97 n.19 | M01: investment upstream can relieve a user-industry input constraint. |
++| S04-P009 | Klein 1958 p.34; general discussion 1973 pp.762–763 | Different adequacy criteria, no policy outcome established. |
++| S04-P010/P013 | Board 2017 history; Raddock–Forest 1976 pp.892, 894–897; accepted S032-P005 | 1960s construction compared with 1973–1977 reconstruction. Sedimentation is an author synthesis about carried-forward work, not a claim of invariant numbers or a measured uniform tempo. |
++| S04-P014 | Eckstein–Fromm 1968 pp.1164–1172, 1181; former S05-P001 | Stable prices on corrected Klein–Summers; roughly 82% implies Fed below 80. Pricing analysis predates the crisis. |
++| S04-P015 | McElhattan 1978 pp.22–25, 27–30; appendix p.28; former S05-P002 | Unchanged inflation on annual Fed manufacturing; exact input release remains unrecovered. No model adoption or policy target claim. |
++| S04-P016 | Weisskopf 1979 pp.376–377; first part of former S05-P003; S031 | Identified November 1976 proxy, seven-quarter smoothing and assumed 90% planning benchmark; not McElhattan’s vintage or an official normal rate. |
++| S04-P017 | Preceding cases; S031/S032 | Synthesis within American Keynesianism and its crisis. No later survey closure or forecast case is needed. |
+ 
+-| Paragraph | Source window | Claim and boundary |
+-|---|---|---|
+-| S04-P001 | Vidal pp.284–285, 299–301; accepted S032 | Institutional configuration and informational division: author synthesis. |
+-| S04-P002 | Weisskopf pp.357, 360–361, 368, 372–373; Vidal pp.299–301; Moos pp.67–72 | Bounded profitability mechanism; adverse-price origins and complete crisis explanation remain open. |
+-| S04-P003 | S031-P008; Baran–Sweezy pp.95–97, especially 96–97 n.19; Weisskopf | Surplus absorption, effective investment demand and profitability are distinct questions. |
+-| S04-P004 | Raddock–Forest pp.894–895; S032 | Public construction, not independent validation of responses. |
+-| S04-P005 | Greenwald in Klein 1973 pp.759–760 | Producer account of classifications, worksheets and combined survey; not response audit. |
+-| S04-P006 | Edmonson in Klein pp.760–761; Baran–Sweezy pp.246–247 n.25 | Materials rationale separate from product-mix conjecture; critical use includes Fed information. |
+-| S04-P007 | Klein pp.744–749; Greenspan pp.757–759 | Joint constraints, substitution and aggregation; proposals not implemented system. |
+-| S04-P008 | Perry pp.761–762; Baran–Sweezy pp.96–97 n.19 | M01 upstream investment preserved; effective-demand inference remains a different mechanism. |
+-| S04-P009 | Klein 1958 p.34; general discussion 1973 pp.762–763 | Beliefs and equation fit supply different warrants; no consensus or outcome. |
+-| S04-P010 | Board 2017; Raddock–Forest pp.892, 894–897 | Revision and publication chronology; seven points are a back-revision of an estimate. |
+-| S04-P011 | Vidal/Weisskopf/Moos; Raddock 1990 pp.426–428 | Uneven persistence as article synthesis, not crisis-caused survey closure. |
+-| S04-P012 | Preceding cases; subsequent S05 | Synthesis and transition without a new causal transmission claim. |
+-
+-- [source registry and access history](../../literature/SOURCE_REGISTRY.md)
+-- [Cu routines and institutional change](../../literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md)
+-- [Citation register](../CITATION_REGISTER.md) — exact live keys, edition boundaries, proposed references and locator crosswalk.
+-- [Paper map](../00_PAPER_MAP.md) — current module status and reading sequence.
++- [1976 revision evidence](../../literature/notes/SRC_raddock_forest1976_revision_vintage.md)
++- [Investment inferences](../../literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md)
++- [Benchmark comparison](../../literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md)
++- [Research reserve](../RESEARCH_RESERVE.md)
++- [Citation register](../CITATION_REGISTER.md)
+ 
+ ## Open work and neighboring sections
+ 
+-S031 now supplies the prior critical interpretation. P003 connects it to the specified crisis mechanism; P006/P008/P009 develop distinct materials, investment-location and adequacy problems. [Section 5](05_LATER_PRACTICES.md#working-notes) follows analytical uses and maintenance; [the conclusion](06_CONCLUSION.md#working-notes) synthesizes their institutional relationship. Further review of the crisis-to-judgment relationship and the proportionality of the 1990 comparison remains open beyond this bounded callback.
++[S031](03_1_FRAMING.md#working-notes) supplies critical appropriation and accepted S032 supplies institutional construction. The [conclusion, now Section 5](06_CONCLUSION.md#working-notes), answers this period-specific argument. The new §4.5 is an analytical comparison within the period, not a history of later adoption. Exact McElhattan vintage is needed only for a claim requiring matched data.
+ 
+-## Import record
++## Import and revision record
+ 
+-Copied from [the external writing_01 draft](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/01_SECTION_4_DRAFT.md). At initial import, removing paragraph-ID comments reproduced the seed with line endings normalized and a single terminal newline. S031-R01 subsequently revised only P003 in the manuscript region; all other paragraphs, headings and qualifications still match the seed. The seed hash remains historical provenance.
+-
+-## Revision record
+-
+-S031-R01, 2026-10-31: only S04-P003 prose and its working-note handoff were coordinated. Stable paragraph IDs are retained. [Revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/section31_revision_01/REVISION_REPORT.md).
++The initial seed is writing_01. S031-R01 subsequently changed P003. SC-R01 preserves P001–P010, retires P011/P012 and assigns P013–P017 to the replacement ending and integrated comparison. Earlier text and notes are retained in the before-snapshot. Seed hashes remain historical import provenance. See the [scope correction](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_correction_01/SCOPE_CORRECTION.md) and [execution report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_execution_01/REVISION_REPORT.md). No new original-source verification occurred.
+
+```
+
+## sections/05_LATER_PRACTICES.md
+
+```diff
+--- before/sections/05_LATER_PRACTICES.md
++++ after/sections/05_LATER_PRACTICES.md
+@@ -1,13 +1,18 @@
+ ---
+ module_id: "S05"
+-text_status: "draft_review_pending"
++text_status: "research_reserve_excluded"
+ protection: "editable"
+ seed_path: "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\writing_01\\02_SECTION_5_DRAFT.md"
+ seed_sha256: "06072B92C79D053AAF7A23615B92A9720DCDB80CA67292B04E14E1B67CB805BC"
+-reconciliation_status: "s031_links_coordinated_admission_pending"
+-revision_id: "S031-R01_notes_only"
++reconciliation_status: "in_period_content_rehomed_later_cases_set_aside"
++revision_id: "SC-R01"
++assembly_role: "research_reserve"
+ ---
+-<!-- manuscript:start -->
++# Former Section 5 — research reserve
++
++This file is excluded from `ASSEMBLY_ORDER.json`’s active modules. Its historical text is preserved for research, not available for automatic manuscript integration. In-period material has been rewritten in S04-P014–P016. Later cases remain outside the article. See [the reserve guide](../RESEARCH_RESERVE.md).
++
++<!-- historical-draft:start -->
+ # 5. Analytical uses and constructed continuity
+ 
+ ## 5.1. Utilization, inflation and accumulation
+@@ -36,9 +41,16 @@
+ 
+ <!-- pid:S05-P007 -->
+ In August 1996, Governor Kelley discussed a Greenbook outlook containing utilization near 82 percent through 1997 alongside rising core inflation. He questioned how compensation, productivity, profit margins and pricing conditions would generate the projected acceleration (FOMC 1996, pp.27–28). His assessment considered whether competitive conditions and resistance to price increases would permit firms to pass higher costs into prices or induce them to absorb costs through their margins. These conditions gave the measured operating rate its place within a wider account of price formation. Similar utilization levels could therefore enter an assessment whose outcome depended on additional assumptions. These exchanges document institutional forecast scrutiny without identifying McElhattan's equation as the source of the staff benchmark. Their historical significance lies in the continued use of publicly maintained information within conditional and contested judgments. The earlier survey history, the 1990 continuity adjustments and the forecast exchanges reveal different parts of this relationship. Together they show how durable statistical capabilities supported inquiry into accumulation and expansion while the economic meaning of their outputs continued to be worked out in particular analytical and institutional settings.
+-<!-- manuscript:end -->
++<!-- historical-draft:end -->
+ 
+ # Working notes
++
++SC-R01 removes this module from active assembly. The original manuscript region is preserved character-for-character after newline normalization. Its original paragraph IDs identify archival passages only. Current destinations: S05-P001 → S04-P014; S05-P002 → S04-P015; the Weisskopf portion of S05-P003 → S04-P016. Gittings’s reception history and S05-P004–P007 are reserved.
++
++## Historical working notes — superseded in scope
++
++The following records describe earlier intentions and checks. They do not override the current exclusion.
++
+ 
+ This material is excluded from the assembled paper. The manuscript region above is the section editing source; accepted S032 is a protected reading mirror. Staging records decisions and does not certify author acceptance, source admission or Gate A.
+ 
+@@ -83,3 +95,7 @@
+ ## Revision record
+ 
+ S031-R01, 2026-10-31: metadata and working-note links only. The complete manuscript region remains byte-identical after UTF-8 decoding to the pre-pass region. [Revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/section31_revision_01/REVISION_REPORT.md).
++
++## SC-R01 preservation
++
++The source library, original writing_01 draft and previous execution records remain unchanged. [Scope and reserve guide](../RESEARCH_RESERVE.md); [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_execution_01/REVISION_REPORT.md).
+
+```
+
+## sections/06_CONCLUSION.md
+
+```diff
+--- before/sections/06_CONCLUSION.md
++++ after/sections/06_CONCLUSION.md
+@@ -1,14 +1,15 @@
+ ---
+ module_id: "S06"
+-text_status: "draft_review_pending"
++text_status: "scope_corrected_review_pending"
+ protection: "editable"
+ seed_path: "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\writing_01\\03_CONCLUSION_DRAFT.md"
+ seed_sha256: "AC7E7725C6D1A1B9D043C3C7FBEBEFD1307BD42C5593A64A9A8CB2F933B43698"
+-reconciliation_status: "s031_seam_coordinated_review_pending"
+-revision_id: "S031-R01"
++reconciliation_status: "period_conclusion_current_number_5"
++revision_id: "SC-R01"
++assembly_role: "article"
+ ---
+ <!-- manuscript:start -->
+-# 6. Conclusion
++# 5. Conclusion
+ 
+ <!-- pid:S06-P001 -->
+ Capacity-utilization measurement became a means of organizing knowledge about accumulation through the interaction of corporate information production and public statistical work. Managerial observations assembled by McGraw–Hill acquired a broader role when Federal Reserve staff transformed them into recurring estimates of productive capacity. Public authority depended on operations of classification, estimation and revision that gave the observations a form usable beyond the reporting enterprise. The monopoly-capital interpretation developed here locates corporate informational capabilities within that organization of economic knowledge. Baran and Sweezy's selective construction and investment-demand critique show how the same sources also sustained critical inquiry into the conditions of accumulation (1968, pp.95–97, especially pp.96–97 n.19; 246–247). Their use of the information depended on an economic argument about surplus absorption. Organized information thus supported judgments whose grounds remained open to dispute, including disagreement with the interpretations offered by its corporate producers.
+@@ -16,51 +17,43 @@
+ <!-- pid:S06-P002 -->
+ The crisis of American Keynesianism unsettled the relationship between the expansion of production and the reproduction of profitable accumulation. Weisskopf's relative-price and distributional interpretation gives one specified account of that strain, distinct from Baran and Sweezy's surplus-absorption problem. Within the strained configuration, unused plant could coexist with shortages, and an apparent productive limit could call for different investment responses. The 1973 controversy made these differences explicit. Perry's example separated spare fixed facilities in a user industry from unavailable intermediate inputs, while leaving investment upstream as a possible response. The dispute concerned the economic relationships represented by a measure and the decisions an analyst could infer from it. Statistical routines supplied recurring observations within these conflicts. Their maintenance and reconstruction belonged to the history of public economic management as officials and analysts assessed the possibilities of expansion under changed conditions of profitability, distribution and productive interdependence.
+ 
+-<!-- pid:S06-P003 -->
+-The subsequent history establishes uneven institutional persistence through concrete procedures. After McGraw–Hill's survey ended, historical manufacturing levels remained a reference in public estimation. Staff aligned Census-and-capital-stock estimates with that history while expanding industry detail and reorganizing publication (Raddock 1990, pp.425–428). Continuity therefore required work that could preserve a historical reference while changing its sources and representations. Later FOMC discussions brought utilization into scrutiny of forecasts, investment-created capacity and inflation pressures. These cases identify an institutional accomplishment: maintaining information that could support recurrent judgments about accumulation across changes in collection, construction and economic conditions. They also give the political-economic argument a precise form. Corporate observations continued to matter through public mediation, while the judgments made with the resulting estimates remained conditional and contestable. The documented persistence concerns specified statistical references and practices of evaluation. It leaves a separate question about shifts in policy priority and their distributive consequences.
++<!-- pid:S06-P005 -->
++Institutionalization in this history took the form of recurrent reporting, public estimation and publication. The reconstructions of 1973–1977 changed industrial coverage and revised historical observations while maintaining the capacity to produce estimates. The roughly seven-percentage-point revision of the 1976 third-quarter manufacturing rate makes the distinction concrete: the published representation changed through statistical work (Raddock and Forest 1976, pp.892, 894–897). Sedimentation describes the accumulated procedures and responsibilities through which such work could recur. Its persistence within the crisis supplied information for different accounts of accumulation, including inflation analysis and critical studies of profitability. The historical result concerns the organization and interpretation of measurement during American Keynesianism. The evidence establishes these practices more directly than the policy decisions or distributive effects that might have followed from them.
+ 
+ <!-- pid:S06-P004 -->
+-For contemporary debates over normal utilization, this history makes the correspondence between theoretical propositions and empirical measures a substantive research problem. An official output-to-capacity ratio, a firm's desired operating rate and a model-derived inflation threshold embody different criteria. Baran and Sweezy's utilization index, rebased to 1950 = 100, also differs from an operating-rate percentage. The recurring 82 percent in inflation research illustrates the need to preserve these distinctions: Eckstein and Fromm's value used a different index and stability condition from McElhattan's later estimate. Historical continuity adjustments add a further consideration when interpreting the persistence of a published series. Assessing its statistical behavior requires examining the observations and transformations through which it was maintained. Evidence about firms' desired operating rates must also specify the investment or planning behavior being explained, while an inflation threshold remains conditional on its price relationship. The historical findings do not settle the endogenous or exogenous determination of theoretical normal utilization. They establish why empirical arguments must justify the relation between the economic proposition and the constructed ratio used to test it. Public explanation of those choices would make the grounds of macroeconomic judgment more open to scrutiny.
++For contemporary debates over normal utilization, this history makes the correspondence between theoretical propositions and empirical measures a substantive research problem. An official output-to-capacity ratio, a firm's desired operating rate and a model-derived inflation threshold embody different criteria. Baran and Sweezy's utilization index, rebased to 1950 = 100, also differs from an operating-rate percentage. The recurring 82 percent in inflation research illustrates the need to preserve these distinctions: Eckstein and Fromm's value used a different index and stability condition from McElhattan's estimate. Revisions to historical observations add a further consideration when comparing a published series across vintages. Evidence about firms' desired operating rates must specify the investment or planning behavior being explained, while an inflation threshold remains conditional on its price relationship. The historical findings do not settle the endogenous or exogenous determination of theoretical normal utilization. They establish why empirical arguments must justify the relation between the economic proposition and the constructed ratio used to test it. Public explanation of those choices would make the grounds of macroeconomic judgment more open to scrutiny.
+ <!-- manuscript:end -->
+ 
+ # Working notes
+ 
+-This material is excluded from the assembled paper. The manuscript region above is the section editing source; accepted S032 is a protected reading mirror. Staging records decisions and does not certify author acceptance, source admission or Gate A.
++SC-R01 implements the author's correction: the article concerns American Keynesianism and its crisis. The current scope supersedes earlier aftermath plans. This draft awaits review; accepted S032, LaTeX and bibliography remain protected. Earlier decisions survive in the before-snapshots and prior reports.
+ 
+ ## Reconciliation decisions
+ 
+-| Item | Affected text | Action or remaining work | Authority / evidence | Disposition | Neighboring dependency |
+-|---|---|---|---|---|---|
+-| S031-R01 / synthesis after developed evidence | S06-P001 only | Condense repeated details of the Fed/McGraw–Hill hybrid and engineering comparison, now developed in S031. Retain the institutional result and surplus-absorption question. P002–P004 are unchanged. | [S031](03_1_FRAMING.md#subsec-technocratic-corridor); [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/section31_revision_01/REVISION_REPORT.md) | applied_review_pending | S04 retains distinct crisis and upstream-investment mechanisms; S05 supplies the specified later practices. |
+-| Answer before implication | S06-P001/P002/P003 | The four-paragraph draft answers organization, critical appropriation, crisis and uneven persistence before the normal-utilization implication. It is review-pending and imported without a new contribution claim. | [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md); [revision 6](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/execution_06/RECONSTRUCTION_BRIEF.md) | applied_in_seed | Current abstract/introduction do not yet announce the complete body; align them later. |
+-| D10 / benchmark distinctions | S06-P004 | Preserve the distinctions among official ratio, desired rate, theoretical normal rate, 1950=100 index and model-derived threshold. Similar rounded 82% values do not establish identical objects, stability conditions or an invariant normal rate. | [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md); [benchmark comparison](../../literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md) | applied_in_seed | A shorter version can later appear in S01; no stationarity test or winner in the utilization controversy is claimed. |
+-| Q1–Q5 and source strength | S06-P001–P004 | Carry authenticated Baran–Sweezy windows, bounded Weisskopf mechanism, constructed continuity and actual forecast use at their distinct levels. Q3’s exact vintage and Q4’s author-specific transmission remain open; consequences are separate. | [revision 6](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/execution_06/RECONSTRUCTION_BRIEF.md) | applied_in_seed | No upgrade from documented reconstruction/use to an explained policy or class outcome. |
+-| Scope and normative ending | S06-P004 final sentence | Retain public scrutiny as an implication. The older independent decolonial, dependency, racialized or global-financial conclusions are not restored. | [R20/R28 contribution limits](../../editorial/02_HOPE_TO_ROPE_REPAIR_LEDGER.md); [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md) | applied_in_seed | No observed democratization or policy effect is inferred from a recommendation. |
++| Item | Affected text | Action and boundary | Status |
++|---|---|---|---|
++| Historical answer | P001/P002 | Preserve the organization/critical-use and crisis arguments. | preserved |
++| Institutional result in period | New P005; retired P003 | Replace 1990 continuity and FOMC discussion with the 1973–1977 reconstruction and continued measurement work. | rewritten_review_pending |
++| Normal-utilization implication | P004 | Remove dependence on 1990 continuity adjustments; retain distinction among ratios, indexes and benchmarks with an in-period revision consideration. | revised_review_pending |
++| Current numbering | Heading only | Conclusion is Section 5. Keep S06 and filename stable to preserve links and paragraph provenance. | applied |
+ 
+ ## Claim and source links
+ 
+-Paragraph-specific windows are inherited from [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md). They describe existing checks, not new original reading in this staging pass.
++| Paragraph | Body/source basis | Limit |
++|---|---|---|
++| S06-P001 | S031/S032; Baran–Sweezy pp.95–97 n.19, 246–247 | Corporate/public construction and critical appropriation. |
++| S06-P002 | S04-P001–P009; Vidal/Weisskopf; Klein discussion | Specified crisis mechanism and upstream-investment implication; not one universal crisis account. |
++| S06-P005 | S04-P010/P013–P017; Raddock–Forest pp.892, 894–897 | Historical back-revision and organization of measurement within the period; no policy or distributive outcome inferred. |
++| S06-P004 | S031-P007; S04-P010/P014/P015; Eckstein–Fromm p.1181; McElhattan pp.22–25 | Distinct measures and vintages; no stationarity or theoretical determination finding. |
+ 
+-| Paragraph | Source window | Claim and boundary |
+-|---|---|---|
+-| S06-P001 | S031/S032; Baran–Sweezy pp.95–97, especially 96–97 n.19; 246–247 | Institutional construction and critical appropriation; not identical objects. |
+-| S06-P002 | Vidal/Weisskopf; Klein discussion; S04 | Specified crisis relationship and M01; distinct theories remain attributed. |
+-| S06-P003 | Raddock 1990; FOMC 1995/1996; S05 | Retained references and institutional scrutiny, not changed priority or consequences. |
+-| S06-P004 | Baran–Sweezy Table 14; Eckstein–Fromm p.1181; McElhattan pp.22–25; Raddock pp.426–428 | Distinct empirical/theoretical benchmarks; no stochastic-properties result. |
+-
+-- [source registry and access history](../../literature/SOURCE_REGISTRY.md)
+-- [Cu routines and institutional change](../../literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md)
+-- [Citation register](../CITATION_REGISTER.md) — exact live keys, edition boundaries, proposed references and locator crosswalk.
+-- [Paper map](../00_PAPER_MAP.md) — current module status and reading sequence.
++- [Current Section 4](04_CRISIS.md#working-notes)
++- [Research reserve](../RESEARCH_RESERVE.md)
++- [Citation register](../CITATION_REGISTER.md)
+ 
+ ## Open work and neighboring sections
+ 
+-[S031](03_1_FRAMING.md#subsec-technocratic-corridor) now develops the critical interpretation synthesized in P001. [Section 4](04_CRISIS.md#working-notes) supports P002 through the bounded crisis mechanism and Perry/M01; [Section 5](05_LATER_PRACTICES.md#working-notes) supports P003 through continuity adjustments and forecast scrutiny. P004 draws together the distinct index, official ratio and model conditions without equating them with theoretical normal utilization. Review the conclusion against the complete staged body, then separately align the introduction without adding new findings.
++Read this conclusion with the corrected abstract and introduction. The historical finding ends with measurement and economic judgment within American Keynesianism and its crisis. Later consequences are a separate research agenda, not an article finding. The unchanged final public-scrutiny sentence remains a bounded implication.
+ 
+-## Import record
++## Import and revision record
+ 
+-Copied from [the external writing_01 draft](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/03_CONCLUSION_DRAFT.md). At initial import, removing paragraph-ID comments reproduced the seed with line endings normalized and a single terminal newline. S031-R01 subsequently condensed only P001; P002–P004 remain unchanged. The seed hash remains historical provenance.
+-
+-## Revision record
+-
+-S031-R01, 2026-10-31: only S06-P001 prose and its working-note handoff were coordinated. Stable paragraph IDs are retained. [Revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/section31_revision_01/REVISION_REPORT.md).
++S06 is a stable module ID, not its current printed section number. SC-R01 preserves P001/P002, retires P003, adds P005 and revises P004. Prior drafts and all old working notes survive in the before-snapshot. Seed hashes remain historical import provenance. See the [scope correction](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_correction_01/SCOPE_CORRECTION.md) and [execution report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_execution_01/REVISION_REPORT.md). No new original-source verification occurred.
+
+```
+
+## ASSEMBLY_ORDER.json
+
+```diff
+--- before/ASSEMBLY_ORDER.json
++++ after/ASSEMBLY_ORDER.json
+@@ -1,5 +1,5 @@
+ {
+-  "schema_version": 1,
++  "schema_version": 2,
+   "modules": [
+     {
+       "id": "F00",
+@@ -31,12 +31,17 @@
+       "path": "sections/04_CRISIS.md"
+     },
+     {
+-      "id": "S05",
+-      "path": "sections/05_LATER_PRACTICES.md"
+-    },
+-    {
+       "id": "S06",
+       "path": "sections/06_CONCLUSION.md"
+     }
+-  ]
++  ],
++  "article_scope": "American Keynesianism and its crisis; five-section article",
++  "set_aside_modules": [
++    {
++      "id": "S05",
++      "path": "sections/05_LATER_PRACTICES.md",
++      "reason": "In-period comparison rehomed in S04; later episodes excluded from the article."
++    }
++  ],
++  "scope_record": "RESEARCH_RESERVE.md"
+ }
+
+```
+
+## CITATION_REGISTER.md
+
+```diff
+--- before/CITATION_REGISTER.md
++++ after/CITATION_REGISTER.md
+@@ -1,6 +1,10 @@
+ # Citation register
+ 
+ Exact live keys were read from [references.bib](../manuscript/references.bib). The bibliography is unchanged. This register separates current keys from proposed source identities; it does not admit new entries or normalize the drafts into a final citation syntax. Display strings follow the current staged prose. Existing source notes record earlier reading scope. Initial staging performed no fresh original-source verification; S031-R01 reread the English Baran–Sweezy text at printed pp.95–97 and 246–247, within previously authenticated windows. Other source checks remain inherited.
++
++## Current scope and location authority
++
++SC-R01 restores the article to American Keynesianism and its crisis. Current locations below refer to the eight active modules in the five-section article. Stable module S06 is the conclusion numbered 5; S05 is excluded. Five references used only by the later research dossier are listed separately, not as article citations. Earlier update notes at the end of this register are historical records. No source identity or admission decision changed.
+ 
+ ## Live keys used in the staged paper
+ 
+@@ -15,7 +19,7 @@
+ | `baransweezy1988` | Baran and Sweezy 1988. El capital monopolista: Ensayo sobre el orden económico y social de Estados Unidos | S032 — no pinpoint in source | [source/edition record](../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md). Spanish 1988 edition; no English 1968 passage numbers may be transferred here. |
+ | `barber1987` | Barber 1987. The career of Alvin H. Hansen in the 1920s and 1930s: A study in intellectual transformation; live pages 191–205 | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. D07 historical/influence claims remain bounded by the audit. |
+ | `bogfrs1945` | Board of Governors of the Federal Reserve System 1945. Public Finance and Full Employment | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. D07 historical/influence claims remain bounded by the audit. |
+-| `bogfrs2017` | Board of Governors of the Federal Reserve System 2017. History of the capacity and capacity utilization index | S02 — no pinpoint in source; S032 — no pinpoint in source; S04-P010 (1973–1977 chronology) | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
++| `bogfrs2017` | Board of Governors of the Federal Reserve System 2017. History of the capacity and capacity utilization index | S02 — no pinpoint in source; S032 — no pinpoint in source; S01-P016 and S04-P010 (1973–1977 chronology) | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
+ | `clark1917` | Clark 1917. Business acceleration and the law of demand: A technical factor in economic cycles; live pages 217–235 | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
+ | `colander2003` | Colander 2003. The strange persistence of the IS–LM model; live pages 305–322 | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). D03: version/year mismatch; journal metadata points to 2004. Identify version actually used. |
+ | `colanderlandreth1996` | Colander and Landreth 1996. The Coming of Keynesianism to America | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
+@@ -33,22 +37,22 @@
+ | `hansen1942` | Hansen 1942. After the War — Full Employment | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. D07 historical/influence claims remain bounded by the audit. |
+ | `hicks1937` | Hicks 1937. Mr. Keynes and the `classics': A suggested interpretation; live pages 147–159 | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
+ | `kleindavid1958` | Klein 1958. The Measurement of Capacity | S032 — pp. 3–6; S032 — p. 5; S032 — pp. 8–15; S032 — pp. 15–22; S032 — pp. 22–25, especially p. 23; S032 — pp. 26–29; S032 — p. 34; S031-P008 (p.34); S04-P009 (p.34) | [local original](../literature/Klein-TheMeasurementofCapacity-1958.pdf). Existing live entry; claim-specific checks retain their original scope. |
+-| `kleinetal1973` | Klein 1973. Capacity utilization: Concept, measurement, and recent estimates; live pages 743–763 | S01-P009 — Perry pp.761–762; S032 — pp. 759–760; S032 — pp. 744–745; S032 — pp. 743–749, 757–763; S04-P005–P009 (pp.744–749, 757–763); S06-P002 (Perry pp.761–762) | [local original](../literature/Klein-CapacityUtilizationConcept-1973.pdf). Existing live entry; claim-specific checks retain their original scope. |
++| `kleinetal1973` | Klein 1973. Capacity utilization: Concept, measurement, and recent estimates; live pages 743–763 | S01-P015 (Perry pp.761–762); S032 — pp.759–760, 744–745, 743–749, 757–763; S04-P005–P009 (pp.744–749, 757–763); S06-P002 (Perry pp.761–762) | [local original](../literature/Klein-CapacityUtilizationConcept-1973.pdf). Existing live entry; claim-specific checks retain their original scope. |
+ | `moos2021` | Moos 2021. The historical evolution of the cost of social reproduction in the United States, 1959–2012; live pages 51–75 | S04-P002 (pp.67–72) | [source/edition record](../literature/notes/SRC_moos2021_social_reproduction_targeted_reading.md). Existing live entry; claim-specific checks retain their original scope. |
+ | `munroe2007` | Munroe 2007. The McGraw-Hill Companies timeline | S032 — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
+ | `musgrave1976` | Musgrave 1976. Caring for the real problems; live pages 1–7 | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. D07 historical/influence claims remain bounded by the audit. |
+ | `nerozzi2009` | Nerozzi 2009. Building up a multilateral strategy for the United States: Alvin Hansen, Jacob Viner, and the Council on Foreign Relations (1939–45); live pages 24–68 | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. D07 historical/influence claims remain bounded by the audit. |
+-| `nikiforos2016` | Nikiforos 2016. On the `utilisation controversy': A theoretical and empirical discussion of the Kaleckian model of growth and distribution; live pages 437–467 | S01-P007 — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
++| `nikiforos2016` | Nikiforos 2016. On the `utilisation controversy': A theoretical and empirical discussion of the Kaleckian model of growth and distribution; live pages 437–467 | S01-P013 — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
+ | `nourseetal1934` | Nourse et al. 1934. America's Capacity to Produce | S02 — no pinpoint in source; S02 — p.229 | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. D06 retained-claim verification/narrowing remains pending. |
+ | `pearcehoover1995` | Pearce and Hoover 1995. Principles of Economics | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). D01: wrong authors/title/type in live entry; review identifies Kerry A. Pearce/Kevin D. Hoover, After the Revolution, HOPE 27 Supplement (1995), 183–216. Verify surviving propositions after identity repair. |
+ | `samuelson1939` | Samuelson 1939. A synthesis of the principle of acceleration and the multiplier; live pages 786–797 | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
+ | `samuelson1947` | Samuelson 1947. Foundations of Economic Analysis | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
+ | `samuelson1948` | Samuelson 1948. Economics: An Introductory Analysis | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
+ | `samuelson1988` | Samuelson 1988. In the beginning; live pages 32–34 | S03P — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
+-| `trezzinipignalosa2024` | Trezzini and Pignalosa 2024. Determining the normal degree of capacity utilisation: Insights from the history of economic thought; live pages 1–26 | S01-P007 — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
++| `trezzinipignalosa2024` | Trezzini and Pignalosa 2024. Determining the normal degree of capacity utilisation: Insights from the history of economic thought; live pages 1–26 | S01-P013 — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. |
+ | `ugge1936` | Uggè 1936. Review: America's Capacity to Produce; live pages 213–216 | S02 — no pinpoint in source | [source registry](../literature/SOURCE_REGISTRY.md). Existing live entry; claim-specific checks retain their original scope. D06 retained-claim verification/narrowing remains pending. |
+-| `vidal2015` | Vidal 2015. Fordism and the Golden Age of Atlantic capitalism; live pages 283–303 | S01-P009 (pp.284–285, 299–301); S04-P001/P002/P011; S06-P002 | [source/edition record](../literature/notes/SRC_vidal2015_fordism_targeted_reading.md). Chapter extends through p.305; live entry ends at 303. Jessop reference identifies another work from live jessop2002. |
+-| `weisskopf1979` | Weisskopf 1979. Marxian crisis theory and the rate of profit in the postwar U.S. economy; live pages 341–378 | S01-P009 (pp.368, 372–373); S04-P002/P003/P011; S05-P003 (pp.376–377); S06-P002 | [source/edition record](../literature/notes/SRC_weisskopf1979_profitability_targeted_reading.md). Existing live entry; claim-specific checks retain their original scope. |
++| `vidal2015` | Vidal 2015. Fordism and the Golden Age of Atlantic capitalism; live pages 283–303 | S01-P015 (pp.284–285, 299–301); S04-P001/P002; S06-P002 | [source/edition record](../literature/notes/SRC_vidal2015_fordism_targeted_reading.md). Chapter extends through p.305; live entry ends at 303. Jessop reference identifies another work from live jessop2002. |
++| `weisskopf1979` | Weisskopf 1979. Marxian crisis theory and the rate of profit in the postwar U.S. economy; live pages 341–378 | S01-P015 (pp.368, 372–373)/P016; S04-P002/P003/P016 (pp.376–377); S06-P002 | [source/edition record](../literature/notes/SRC_weisskopf1979_profitability_targeted_reading.md). Existing live entry; claim-specific checks retain their original scope. |
+ 
+ ## Proposed additions: not live BibTeX keys
+ 
+@@ -56,15 +60,22 @@
+ 
+ | Register ID / display | Exact record | Staged use / locator | Source record and limit |
+ |---|---|---|---|
+-| `PROPOSED_BS_EN1968` / Baran and Sweezy 1968 | Paul A. Baran and Paul M. Sweezy, Monopoly Capital. First Modern Reader Paperback Edition 1968; original 1966. | S01-P008 (pp.95–99, especially 96–97 n.19; 246–247); S031-P006 (argument basis), P007 (pp.246–247 n.25/Table 14), P008 (pp.95–99, especially 96–97 n.19); S04-P003 (pp.95–97)/P006/P008; S06-P001 (pp.95–97, 246–247)/P004; investment-note n.19 and Table 14 boundaries apply throughout | [source note](../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md). Separate English edition. Central passages authenticated; underlying Keezer/hearing/release sources remain mediated. |
+-| `PROPOSED_RaddockForest1976` / Raddock and Forest 1976 | Richard D. Raddock and Lawrence R. Forest, New Estimates of Capacity Utilization: Manufacturing and Materials. Federal Reserve Bulletin 62, November, 892–905. | S04-P004/P010; pp.892, 894–897 | [source note](../literature/notes/SRC_raddock_forest1976_revision_vintage.md). Targeted original reading; revised manufacturing history, not McElhattan’s exact input file. |
+-| `PROPOSED_EcksteinFromm1968` / Eckstein and Fromm 1968 | Otto Eckstein and Gary Fromm, The Price Equation. American Economic Review 58(5), December, 1159–1183. | S01-P011 (p.1181); S05-P001; S06-P004; pp.1164–1172, 1181 | [source note](../literature/notes/SRC_eckstein_fromm1968_price_equation.md). Original checked; end page 1183 differs from McElhattan’s printed reference. Stable prices on corrected Klein–Summers, not unchanged inflation on Fed. |
+-| `PROPOSED_McElhattan1978` / McElhattan 1978 | Rose McElhattan, Estimating a Stable-Inflation Capacity-Utilization Rate. Federal Reserve Bank of San Francisco Economic Review, Fall, 20–30. | S01-P011 (pp.22–25); S05-P002; S06-P004; pp.22–25, 27–30; appendix p.28 | [source note](../literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading.md). Annual Fed manufacturing; main samples 1954–1973/1954–1977. Exact release snapshot unrecovered; no independent replication. |
+-| `PROPOSED_Gittings1989` / Gittings 1989 | Thomas A. Gittings, Capacity utilization and inflation. Federal Reserve Bank of Chicago Economic Perspectives, May/June, 2–9. | S05-P003; pp.2–3, 8–9 | [source note](../literature/notes/SRC_gittings1989_forecast_reception.md). Explicit reception and published conditional forecast; not authenticated standing forecast production. |
+-| `PROPOSED_Raddock1990` / Raddock 1990 | Richard D. Raddock, Recent Developments in Industrial Capacity and Utilization. Federal Reserve Bulletin 76, June, 411–435. | S01-P010 (pp.425–428); S04-P011; S05-P004/P005; S06-P003/P004; pp.411–412, 425–428, 432–434 | [source note](../literature/notes/SRC_raddock1990_revision_and_continuity.md). Targeted original continuity mechanism checked; coefficients and counterfactual paths not reconstructed. |
+-| `PROPOSED_BoardRelease1990` / Board of Governors 1990 | Board of Governors of the Federal Reserve System, Changes in Statistical Releases on Industrial Production and Capacity Utilization. Federal Reserve Bulletin 76, June, 448. | S05-P005; p.448; local combined PDF26 | [source note](../literature/notes/SRC_raddock1990_revision_and_continuity.md). Separate institutional-author notice, not part of Raddock’s signed article; April implementation versus June publication. |
+-| `PROPOSED_FOMC19950523` / FOMC 1995 | Federal Open Market Committee, meeting transcript, 23 May 1995. | S01-P010 (pp.10–11); S05-P006; S06-P003; printed pp.10–11, PDF12–13 | [source note](../literature/notes/SRC_fomc1995_1996_capacity_forecast_review.md). Named forecast exchange; no identified McElhattan authorship, equation or policy target. |
+-| `PROPOSED_FOMC19960820` / FOMC 1996 | Federal Open Market Committee, meeting transcript, 20 August 1996. | S01-P010 (pp.27–28); S05-P007; S06-P003; printed pp.27–28, PDF29–30 | [source note](../literature/notes/SRC_fomc1995_1996_capacity_forecast_review.md). Kelley’s Greenbook scrutiny; projected 82% is not a second estimate of the same threshold. |
++| `PROPOSED_BS_EN1968` / Baran and Sweezy 1968 | Paul A. Baran and Paul M. Sweezy, Monopoly Capital. First Modern Reader Paperback Edition 1968; original 1966. | S01-P014; S031-P006–P008; S04-P003/P006/P008/P016; S06-P001/P004; pp.95–99, especially 96–97 n.19; 246–247 n.25/Table 14 | [source note](../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md). Separate English edition. Central passages authenticated; underlying Keezer/hearing/release sources remain mediated. |
++| `PROPOSED_RaddockForest1976` / Raddock and Forest 1976 | Richard D. Raddock and Lawrence R. Forest, New Estimates of Capacity Utilization: Manufacturing and Materials. Federal Reserve Bulletin 62, November, 892–905. | S01-P016; S04-P004/P010/P013; S06-P005; pp.892, 894–897 | [source note](../literature/notes/SRC_raddock_forest1976_revision_vintage.md). Targeted original reading; revised manufacturing history, not McElhattan’s exact input file. |
++| `PROPOSED_EcksteinFromm1968` / Eckstein and Fromm 1968 | Otto Eckstein and Gary Fromm, The Price Equation. American Economic Review 58(5), December, 1159–1183. | S01-P017; S04-P014; S06-P004; pp.1164–1172, 1181 | [source note](../literature/notes/SRC_eckstein_fromm1968_price_equation.md). Original checked; end page 1183 differs from McElhattan’s printed reference. Stable prices on corrected Klein–Summers, not unchanged inflation on Fed. |
++| `PROPOSED_McElhattan1978` / McElhattan 1978 | Rose McElhattan, Estimating a Stable-Inflation Capacity-Utilization Rate. Federal Reserve Bank of San Francisco Economic Review, Fall, 20–30. | S01-P016/P017; S04-P015/P016; S06-P004; pp.22–25, 27–30; appendix p.28 | [source note](../literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading.md). Annual Fed manufacturing; main samples 1954–1973/1954–1977. Exact release snapshot unrecovered; no independent replication. |
++
++## Research-reserve references: excluded from the article
++
++The following identities remain preserved and unadmitted, but have no active article use after SC-R01. Their verification limits are unchanged. See [the reserve guide](RESEARCH_RESERVE.md) and the excluded S05 historical draft. Their presence here does not extend the article chronology.
++
++| Register ID / display | Exact record | Reserved use / locator | Source record and limit |
++|---|---|---|---|
++| `PROPOSED_Gittings1989` / Gittings 1989 | Thomas A. Gittings, Capacity utilization and inflation. Federal Reserve Bank of Chicago Economic Perspectives, May/June, 2–9. | Reserved S05-P003; pp.2–3, 8–9 | [source note](../literature/notes/SRC_gittings1989_forecast_reception.md). Explicit reception and published conditional forecast; not authenticated standing forecast production. |
++| `PROPOSED_Raddock1990` / Raddock 1990 | Richard D. Raddock, Recent Developments in Industrial Capacity and Utilization. Federal Reserve Bulletin 76, June, 411–435. | Reserved S05-P004/P005 and superseded S04/S06; pp.411–412, 425–428, 432–434 | [source note](../literature/notes/SRC_raddock1990_revision_and_continuity.md). Targeted original continuity mechanism checked; coefficients and counterfactual paths not reconstructed. |
++| `PROPOSED_BoardRelease1990` / Board of Governors 1990 | Board of Governors of the Federal Reserve System, Changes in Statistical Releases on Industrial Production and Capacity Utilization. Federal Reserve Bulletin 76, June, 448. | Reserved S05-P005; p.448 | [source note](../literature/notes/SRC_raddock1990_revision_and_continuity.md). Separate institutional-author notice, not part of Raddock’s signed article; April implementation versus June publication. |
++| `PROPOSED_FOMC19950523` / FOMC 1995 | Federal Open Market Committee, meeting transcript, 23 May 1995. | Reserved S05-P006; printed pp.10–11 | [source note](../literature/notes/SRC_fomc1995_1996_capacity_forecast_review.md). Named forecast exchange; no identified McElhattan authorship, equation or policy target. |
++| `PROPOSED_FOMC19960820` / FOMC 1996 | Federal Open Market Committee, meeting transcript, 20 August 1996. | Reserved S05-P007; printed pp.27–28 | [source note](../literature/notes/SRC_fomc1995_1996_capacity_forecast_review.md). Kelley’s Greenbook scrutiny; projected 82% is not a second estimate of the same threshold. |
+ 
+ ## Literal references that still lack an identified record
+ 
+@@ -154,15 +165,19 @@
+ The external [citation occurrence record](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/execution_01/_verification/CITATION_OCCURRENCES.json) retains every imported TeX citation command, its exact key(s), optional locator and display mapping. [The historical audit](../outputs/whole_manuscript_independent_ars_review_2026-10-30_01/03_HISTORICAL_CLAIM_EVIDENCE_AUDIT.md) supplies the Pearce–Hoover, chronology and locator corrections above. Later normalization should decide admission, repair these finite identities and then map readable citations to structured references. No active bibliography edit or LaTeX export occurred here.
+ 
+ 
+-## S031-R01 citation and paragraph update
++## Historical S031-R01 citation and paragraph update
+ 
+ The bounded rewrite retires S031-P001–P005 and uses P006–P008. Barber 1987, Backhouse 2015, Samuelson 1948, Pearce–Hoover 1995 and Board 2017 are no longer direct citations in S031; their uses elsewhere remain listed above. Pearce–Hoover's identity defect remains open in S03P. The official-construction claims in S031-P006/P007 refer forward to accepted S032-P002/P005/P006, including its Board 2017 evidence. The original import crosswalk remains a historical record, not a claim that retired paragraphs are still present.
+ 
+ The English Baran–Sweezy edition is still a proposed addition; its newly staged locators do not alter admission. Klein 1958 p.34 uses the existing exact key `kleindavid1958`. No new author identity or fabricated bibliography key was introduced. The two shortened callbacks retain their source relationships. See the [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/section31_revision_01/REVISION_REPORT.md) and S031's paragraph/source map for current use.
+ 
+ 
+-## F01-R01 abstract/introduction update
++## Historical F01-R01 abstract/introduction update
+ 
+ The abstract now occupies F00-P005, replacing retired P002, and contains no formal citations. Its working notes map every proposition to the body. The introduction's retired S01-P001–P006 are replaced by P007–P012; current locations above follow those new IDs. The three original introduction references remain, with the Klein citation narrowed to Perry's pp.761–762. Existing staged references for Baran–Sweezy, Vidal, Weisskopf, Raddock, the two FOMC records, Eckstein–Fromm and McElhattan now also support the introduction. No new source identity, bibliography admission or claim of fresh verification follows from that reuse.
+ 
+ English Baran–Sweezy pages remain attached to PROPOSED_BS_EN1968. Original import crosswalks and S031-R01's provenance remain historical records. See the [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/abstract_introduction_revision_01/REVISION_REPORT.md) for the current claim-to-body/source mapping. The active bibliography is unchanged.
++
++## SC-R01 current handoff
++
++The current abstract is F00-P006; the current introduction is S01-P013–P018. S04-P013–P017 replaces the aftermath transition and integrates the period comparison. S06-P003 is retired, P005 replaces it, and P004 is revised; S06 prints as Section 5. S05 is research reserve only. All earlier “current” locations in historical update paragraphs above refer to their own dated passes. Active locations are the tables at the start of this register. No active bibliography edit occurred. [Scope correction report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_execution_01/REVISION_REPORT.md).
+
+```
+
+## tools/assemble_review.py
+
+```diff
+--- before/tools/assemble_review.py
++++ after/tools/assemble_review.py
+@@ -17,7 +17,7 @@
+ END = '<!-- manuscript:end -->'
+ PID = re.compile(r'<!-- pid:([A-Z0-9]+-P\d{3,}) -->\n?')
+ LINK = re.compile(r'(!?)\[([^\]\n]*)\]\(([^)\n]+)\)')
+-EXPECTED_IDS = {'F00','S01','S02','S03P','S031','S032','S04','S05','S06'}
++EXPECTED_IDS = {'F00','S01','S02','S03P','S031','S032','S04','S06'}
+ 
+ def sha(data): return hashlib.sha256(data).hexdigest().upper()
+ def extract_region(text):
+@@ -82,8 +82,14 @@
+ def load(root):
+     order=json.loads((root/'ASSEMBLY_ORDER.json').read_text(encoding='utf-8'))
+     entries=order['modules']
+-    if len(entries)!=9 or {entry['id'] for entry in entries}!=EXPECTED_IDS:
+-        raise ValueError('The assembly must contain each of the nine modules once.')
++    if order.get('schema_version')!=2 or len(entries)!=8 or {entry['id'] for entry in entries}!=EXPECTED_IDS:
++        raise ValueError('The corrected five-section article requires eight active modules; S05 is reserved.')
++    reserved=order.get('set_aside_modules',[])
++    if len(reserved)!=1 or reserved[0]['id']!='S05' or reserved[0]['path']!='sections/05_LATER_PRACTICES.md':
++        raise ValueError('The excluded historical S05 must remain explicitly recorded.')
++    reserved_text=(root/reserved[0]['path']).read_text(encoding='utf-8')
++    if metadata(reserved_text).get('assembly_role')!='research_reserve' or START in reserved_text or END in reserved_text:
++        raise ValueError('Research reserve must not expose an active manuscript region.')
+     paths=[entry['path'] for entry in entries]
+     if len(paths)!=len(set(paths)): raise ValueError('Repeated module path.')
+     modules=[];all_ids=[]
+@@ -91,7 +97,9 @@
+         path=(root/entry['path']).resolve()
+         if not path.is_relative_to(root/'sections'): raise ValueError('Module path leaves sections/.')
+         text=path.read_text(encoding='utf-8')
+-        props=metadata(text);region=extract_region(text)
++        props=metadata(text)
++        if props.get('assembly_role','article')!='article': raise ValueError('Research reserve cannot enter active assembly.')
++        region=extract_region(text)
+         if props['module_id']!=entry['id']: raise ValueError('Order and note ID differ.')
+         ids=PID.findall(region)
+         if not ids or any(not pid.startswith(entry['id']+'-P') for pid in ids):
+@@ -120,19 +128,11 @@
+ def generate(root,repo,modules,manifest):
+     logical=repo/'manuscript_staging'
+     included={logical/m['entry']['path'] for m in modules}
+-    s031=next(m for m in modules if m['entry']['id']=='S031')
+-    critical_rewritten=s031['props']['text_status']!='baseline_imported_redesign_pending'
+-    critical_notice=('Section 3.1 has a bounded critical-appropriation rewrite for review; '
+-                     if critical_rewritten else 'Section 3.1’s critical-appropriation redesign remains pending; ')
+-    opening_aligned=all(m['props']['text_status']!='baseline_imported'
+-                        for m in modules if m['entry']['id'] in {'F00','S01'})
+-    opening_notice=('The abstract and introduction are aligned to the staged body for review. '
+-                    if opening_aligned else 'Abstract, introduction and roadmap alignment remain open. ')
+-    notice=('> Staging reading copy: Section 2 and the Section 3 opening retain unresolved source/framing repairs. '
+-            +critical_notice+'accepted 3.2 is a protected reading mirror. '
+-            'Sections 4–6 remain review-pending drafts; their notes record subsequent coordination. '+opening_notice+
+-            'Edit the section notes and regenerate this view. Citation identities and proposed additions are in '
+-            '[the citation register](CITATION_REGISTER.md).\n\n')
++    notice=('> Review-pending Markdown article: scope is American Keynesianism and its crisis. '
++            'The five-section reading sequence excludes the later research reserve. Accepted 3.2 is unchanged. '
++            'Section 2 and the Section 3 opening retain source/framing repairs. '
++            'Edit section notes and regenerate; see [the paper map](00_PAPER_MAP.md) and '
++            '[citation register](CITATION_REGISTER.md).\n\n')
+     review=notice+'\n\n'.join(transform_links(m['prose'].strip(),logical/m['entry']['path'],logical/'ASSEMBLED_REVIEW.md',included) for m in modules)+'\n'
+     if PID.search(review) or START in review or END in review or '\n# Working notes' in review:
+         raise ValueError('Editing scaffolding leaked into the reading view.')
+@@ -141,43 +141,34 @@
+     if len(definitions)!=len(set(definitions)): raise ValueError('Duplicate footnote definition.')
+     if set(references)!=set(definitions): raise ValueError('Unmatched footnote reference/definition.')
+     paper_map='# ROPE manuscript staging map\n\n'
+-    paper_map+='The section notes are the editable prose sources during this stage; accepted S032 is the protected exception. This map and '+ '[the assembled review](ASSEMBLED_REVIEW.md)'+' are derived views. The existing LaTeX remains the preserved publication baseline. Historical candidates and evidence notes retain their original roles. No LaTeX integration, new prose acceptance or Gate A decision follows from staging.\n\n'
+-    paper_map+='## Current reading order and status\n\nOrder is read only from `ASSEMBLY_ORDER.json`; status is read from each note’s flat properties.\n\n| Module | Section note | Text status | Reconciliation status | Paragraphs |\n|---|---|---|---|---:|\n'
++    paper_map+='The article concerns **American Keynesianism and its crisis**. The title is fixed. The period comparison is integrated into §4.5 and the conclusion is Section 5. Later survey-closure and forecast cases are preserved in [the research reserve](RESEARCH_RESERVE.md), outside the article. [The assembled review](ASSEMBLED_REVIEW.md) is a derived reading copy. No LaTeX integration, new author acceptance or Gate A decision follows from this revision.\n\n'
++    paper_map+='## Active reading order and status\n\nOrder is read from `ASSEMBLY_ORDER.json`; status is read from each note. Stable IDs and filenames preserve history, while displayed headings give current section numbers. S06 is now the conclusion numbered 5.\n\n| Module | Section note | Text status | Reconciliation status | Paragraphs |\n|---|---|---|---|---:|\n'
+     for m in modules:
+         e,p=m['entry'],m['props']
+         paper_map+=f'| {e["id"]} | [{m["heading"]}]({e["path"]}) · [working notes]({e["path"]}#working-notes) | {p["text_status"]} | {p["reconciliation_status"]} | {len(m["ids"])} |\n'
+-    paper_map+='\n## Where the reconciliation now lives\n\nEach section’s working notes identify the affected paragraphs, required or completed action, authority, disposition and neighboring dependency. These records are excluded from the reading copy. Import records preserve seed provenance; subsequent revision records identify changes to those imports. Earlier modules retain unresolved claims as well as already applied repairs. A complete reading sequence does not imply a completed reconciliation.\n\n'
+-    if critical_rewritten:
+-        paper_map+='The bounded critical-appropriation rewrite is recorded in [S031](sections/03_1_FRAMING.md#open-work-and-neighboring-sections), with coordinated callbacks in [S04](sections/04_CRISIS.md#working-notes) and [the conclusion](sections/06_CONCLUSION.md#working-notes), and links to [S05’s analytical and institutional cases](sections/05_LATER_PRACTICES.md#working-notes). The draft awaits author review. '
+-    else:
+-        paper_map+='The principal next writing choice is the pending critical-appropriation module in [S031](sections/03_1_FRAMING.md#open-work-and-neighboring-sections), coordinated with S04–S06. '
+-    if opening_aligned:
+-        paper_map+='The [abstract](sections/00_FRONT_MATTER.md#abstract) and [introduction](sections/01_INTRODUCTION.md#working-notes) now follow the staged body through the 1995–1996 forecast discussions, with one six-section roadmap. This alignment remains review-pending; earlier body handoff notes retain their dated recommendations. Title, keywords and disclosure remain preserved for separate review. '
+-    else:
+-        paper_map+='Abstract/roadmap alignment in [front matter](sections/00_FRONT_MATTER.md#working-notes) and [S01](sections/01_INTRODUCTION.md#working-notes) remains a separate bounded task. '
+-    paper_map+='The antecedent/source repairs in [S02](sections/02_ANTECEDENTS.md#working-notes) and [S03P](sections/03_SECTION_OPENING.md#working-notes), and citation admission/normalization, remain open. No body rewrite or LaTeX integration follows automatically from these status updates.\n\n'
++    paper_map+='\n## Scope correction and current argument\n\n[§3.1](sections/03_1_FRAMING.md#working-notes) supplies critical appropriation and accepted §3.2 the institutional construction. [§4](sections/04_CRISIS.md#working-notes) connects the specified crisis mechanism to reporting, public reconstruction and economic judgment; its closing comparison retains Eckstein–Fromm 1968, McElhattan 1978 and Weisskopf 1979. [The conclusion](sections/06_CONCLUSION.md#working-notes) and [opening](sections/01_INTRODUCTION.md#working-notes) now follow this period argument. The [abstract](sections/00_FRONT_MATTER.md#abstract) no longer promises an aftermath history.\n\n'
++    paper_map+='Sedimentation is developed through the 1960s construction and the 1973–1977 reconstruction. Later publications can document earlier history; their dates do not extend the case chronology. Earlier source/framing repairs in [S02](sections/02_ANTECEDENTS.md#working-notes) and [S03P](sections/03_SECTION_OPENING.md#working-notes), and citation admission/normalization, remain open.\n\n'
++    paper_map+='## Excluded research reserve\n\n[Former S05](sections/05_LATER_PRACTICES.md#working-notes) preserves the original text as a historical draft. Its in-period material has new destinations in S04-P014–P016; Gittings 1989, survey cessation, the 1990 reconstruction and 1995–1996 forecast scrutiny remain reserved. The assembler rejects S05 as an active module. The [scope/reserve guide](RESEARCH_RESERVE.md) maps every disposition. Previous plans and source notes retain their historical content, including broader research findings, without determining current article scope.\n\n'
+     paper_map+='## Evidence and citation navigation\n\n'
+     for label,path in [
+-        ('Citation register: exact keys, editions, locators and admission','CITATION_REGISTER.md'),
++        ('Current citation locations and reserved references','CITATION_REGISTER.md'),
+         ('Source registry and access history','../literature/SOURCE_REGISTRY.md'),
+-        ('Argument hub: routines, crisis and institutional change','../literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md'),
+-        ('Baran–Sweezy comparative assessment','../literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md'),
+-        ('Operational routines','../literature/concepts/Operational_routines.md'),
+-        ('Sedimentation and institutionalization','../literature/concepts/Sedimentation_and_institutionalization.md'),
+-        ('Current reconstruction brief, vault record','../literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md'),
+-        ('D01–D12 documentary repairs','../outputs/cu_reinterpretation_architecture_2026-10-30_01/02_MINIMUM_DOCUMENTARY_EVIDENCE.md')]:
++        ('Baran–Sweezy verification','../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md'),
++        ('1976 reconstruction evidence','../literature/notes/SRC_raddock_forest1976_revision_vintage.md'),
++        ('Operational routines: research note','../literature/concepts/Operational_routines.md'),
++        ('Sedimentation: broader research note','../literature/concepts/Sedimentation_and_institutionalization.md'),
++        ('Historical revision-6 brief, superseded in aftermath scope','../literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md')]:
+         paper_map+=f'- [{label}]({path})\n'
+-    paper_map+='\n## Protected material and dependencies\n\n'
+-    paper_map+='Accepted 3.2 is stored as [an exact TeX payload](_preserved/S03_2_ACCEPTED.tex) and a checked reading mirror. Both hashes are validated before assembly. Future LaTeX return must reuse the payload directly. Its SHA-256 is `'+manifest['protected']['payload_sha256']+'`.\n\n'
+-    paper_map+='The actual active source loads [figure1.png](../manuscript/figure1.png) and [references.bib](../manuscript/references.bib). [figure2.png](../manuscript/figure2.png) remains preserved but is unreferenced in the active source; README’s dependency description is older. Existing figures and bibliography were not moved or edited. New source identities remain proposed in the register.\n\n'
+-    paper_map+='## Regeneration and later LaTeX return\n\nRun the standard-library tool `python tools/assemble_review.py` from this folder. Use `--check` to validate without writing. It reads the ordered notes and writes only this map and the assembled review. Unsupported structures or source repairs belong in the section notes, not an edit to the generated copy.\n\n'
+-    paper_map+='A later authorized writing pass should edit the Markdown notes, update their decisions and regenerate. After author review and citation normalization, a separately authorized LaTeX integration can return the coherent candidate to the publication format. Do not maintain two independently edited manuscript masters.\n'
++    paper_map+='\n## Protected material\n\nAccepted §3.2 remains an [exact TeX payload](_preserved/S03_2_ACCEPTED.tex) and a protected Markdown reading mirror. Both hashes are checked before assembly. Its brief 1990 release-name clarification remains intact as a protection and dating requirement, not a later historical case. Payload SHA-256: `'+manifest['protected']['payload_sha256']+'`.\n\n'
++    paper_map+='The active LaTeX, [references.bib](../manuscript/references.bib), [figure1.png](../manuscript/figure1.png), [figure2.png](../manuscript/figure2.png), editorial controls and literature notes remain preserved. New citations remain proposed; reserved references are not article citations.\n\n'
++    paper_map+='## Regeneration and later LaTeX return\n\nRun `python tools/assemble_review.py` from this folder, or add `--check` for validation without writes. Only this map and the assembled review are generated. Edit section notes as the Markdown sources; the historical S05 is excluded. Later LaTeX integration requires a separate instruction and must reuse accepted §3.2 exactly.\n'
+     return {'00_PAPER_MAP.md':paper_map,'ASSEMBLED_REVIEW.md':review}
+ 
+ def validate_links(root,repo,modules,views):
+     logical=repo/'manuscript_staging'
+     documents={m['entry']['path']:m['text'] for m in modules}
+-    documents['CITATION_REGISTER.md']=(root/'CITATION_REGISTER.md').read_text(encoding='utf-8')
++    for relative in ['CITATION_REGISTER.md','RESEARCH_RESERVE.md','sections/05_LATER_PRACTICES.md']:
++        documents[relative]=(root/relative).read_text(encoding='utf-8')
+     documents.update(views)
+     count=0
+     for relative,text in documents.items():
+
+```
+
+## 00_PAPER_MAP.md
+
+```diff
+--- before/00_PAPER_MAP.md
++++ after/00_PAPER_MAP.md
+@@ -1,48 +1,48 @@
+ # ROPE manuscript staging map
+ 
+-The section notes are the editable prose sources during this stage; accepted S032 is the protected exception. This map and [the assembled review](ASSEMBLED_REVIEW.md) are derived views. The existing LaTeX remains the preserved publication baseline. Historical candidates and evidence notes retain their original roles. No LaTeX integration, new prose acceptance or Gate A decision follows from staging.
++The article concerns **American Keynesianism and its crisis**. The title is fixed. The period comparison is integrated into §4.5 and the conclusion is Section 5. Later survey-closure and forecast cases are preserved in [the research reserve](RESEARCH_RESERVE.md), outside the article. [The assembled review](ASSEMBLED_REVIEW.md) is a derived reading copy. No LaTeX integration, new author acceptance or Gate A decision follows from this revision.
+ 
+-## Current reading order and status
++## Active reading order and status
+ 
+-Order is read only from `ASSEMBLY_ORDER.json`; status is read from each note’s flat properties.
++Order is read from `ASSEMBLY_ORDER.json`; status is read from each note. Stable IDs and filenames preserve history, while displayed headings give current section numbers. S06 is now the conclusion numbered 5.
+ 
+ | Module | Section note | Text status | Reconciliation status | Paragraphs |
+ |---|---|---|---|---:|
+-| F00 | [Capacity Utilization and the Political Economy of Macroeconomic Measurement during American Keynesianism](sections/00_FRONT_MATTER.md) · [working notes](sections/00_FRONT_MATTER.md#working-notes) | abstract_aligned_review_pending | abstract_aligned_other_front_matter_preserved | 4 |
+-| S01 | [1. Introduction](sections/01_INTRODUCTION.md) · [working notes](sections/01_INTRODUCTION.md#working-notes) | introduction_aligned_review_pending | question_endpoint_and_roadmap_aligned_review_pending | 6 |
++| F00 | [Capacity Utilization and the Political Economy of Macroeconomic Measurement during American Keynesianism](sections/00_FRONT_MATTER.md) · [working notes](sections/00_FRONT_MATTER.md#working-notes) | scope_corrected_review_pending | abstract_aligned_to_keynesianism_and_crisis | 4 |
++| S01 | [1. Introduction](sections/01_INTRODUCTION.md) · [working notes](sections/01_INTRODUCTION.md#working-notes) | scope_corrected_review_pending | question_period_and_five_section_roadmap_aligned | 6 |
+ | S02 | [2. Pre-Keynesian Endeavors on Capacity Utilization Measurements](sections/02_ANTECEDENTS.md) · [working notes](sections/02_ANTECEDENTS.md#working-notes) | baseline_imported | recorded_pending | 6 |
+ | S03P | [3. The Rise of Keynesianism with American Characteristics](sections/03_SECTION_OPENING.md) · [working notes](sections/03_SECTION_OPENING.md#working-notes) | baseline_imported | recorded_pending | 7 |
+-| S031 | [3.1. Critical appropriation and the investment question](sections/03_1_FRAMING.md) · [working notes](sections/03_1_FRAMING.md#working-notes) | bounded_rewrite_review_pending | critical_appropriation_written_review_pending | 3 |
++| S031 | [3.1. Critical appropriation and the investment question](sections/03_1_FRAMING.md) · [working notes](sections/03_1_FRAMING.md#working-notes) | bounded_rewrite_review_pending | critical_appropriation_links_scope_corrected | 3 |
+ | S032 | [3.2. Survey Infrastructure and the Institutionalization of Capacity Utilization](sections/03_2_ACCEPTED_INFRASTRUCTURE.md) · [working notes](sections/03_2_ACCEPTED_INFRASTRUCTURE.md#working-notes) | author_accepted_read_only | preserved_accepted | 8 |
+-| S04 | [4. Capacity measurement and the crisis of American Keynesianism](sections/04_CRISIS.md) · [working notes](sections/04_CRISIS.md#working-notes) | draft_review_pending | s031_seam_coordinated_review_pending | 12 |
+-| S05 | [5. Analytical uses and constructed continuity](sections/05_LATER_PRACTICES.md) · [working notes](sections/05_LATER_PRACTICES.md#working-notes) | draft_review_pending | s031_links_coordinated_admission_pending | 7 |
+-| S06 | [6. Conclusion](sections/06_CONCLUSION.md) · [working notes](sections/06_CONCLUSION.md#working-notes) | draft_review_pending | s031_seam_coordinated_review_pending | 4 |
++| S04 | [4. Capacity measurement and the crisis of American Keynesianism](sections/04_CRISIS.md) · [working notes](sections/04_CRISIS.md#working-notes) | scope_corrected_review_pending | period_argument_and_analytical_uses_integrated | 15 |
++| S06 | [5. Conclusion](sections/06_CONCLUSION.md) · [working notes](sections/06_CONCLUSION.md#working-notes) | scope_corrected_review_pending | period_conclusion_current_number_5 | 4 |
+ 
+-## Where the reconciliation now lives
++## Scope correction and current argument
+ 
+-Each section’s working notes identify the affected paragraphs, required or completed action, authority, disposition and neighboring dependency. These records are excluded from the reading copy. Import records preserve seed provenance; subsequent revision records identify changes to those imports. Earlier modules retain unresolved claims as well as already applied repairs. A complete reading sequence does not imply a completed reconciliation.
++[§3.1](sections/03_1_FRAMING.md#working-notes) supplies critical appropriation and accepted §3.2 the institutional construction. [§4](sections/04_CRISIS.md#working-notes) connects the specified crisis mechanism to reporting, public reconstruction and economic judgment; its closing comparison retains Eckstein–Fromm 1968, McElhattan 1978 and Weisskopf 1979. [The conclusion](sections/06_CONCLUSION.md#working-notes) and [opening](sections/01_INTRODUCTION.md#working-notes) now follow this period argument. The [abstract](sections/00_FRONT_MATTER.md#abstract) no longer promises an aftermath history.
+ 
+-The bounded critical-appropriation rewrite is recorded in [S031](sections/03_1_FRAMING.md#open-work-and-neighboring-sections), with coordinated callbacks in [S04](sections/04_CRISIS.md#working-notes) and [the conclusion](sections/06_CONCLUSION.md#working-notes), and links to [S05’s analytical and institutional cases](sections/05_LATER_PRACTICES.md#working-notes). The draft awaits author review. The [abstract](sections/00_FRONT_MATTER.md#abstract) and [introduction](sections/01_INTRODUCTION.md#working-notes) now follow the staged body through the 1995–1996 forecast discussions, with one six-section roadmap. This alignment remains review-pending; earlier body handoff notes retain their dated recommendations. Title, keywords and disclosure remain preserved for separate review. The antecedent/source repairs in [S02](sections/02_ANTECEDENTS.md#working-notes) and [S03P](sections/03_SECTION_OPENING.md#working-notes), and citation admission/normalization, remain open. No body rewrite or LaTeX integration follows automatically from these status updates.
++Sedimentation is developed through the 1960s construction and the 1973–1977 reconstruction. Later publications can document earlier history; their dates do not extend the case chronology. Earlier source/framing repairs in [S02](sections/02_ANTECEDENTS.md#working-notes) and [S03P](sections/03_SECTION_OPENING.md#working-notes), and citation admission/normalization, remain open.
++
++## Excluded research reserve
++
++[Former S05](sections/05_LATER_PRACTICES.md#working-notes) preserves the original text as a historical draft. Its in-period material has new destinations in S04-P014–P016; Gittings 1989, survey cessation, the 1990 reconstruction and 1995–1996 forecast scrutiny remain reserved. The assembler rejects S05 as an active module. The [scope/reserve guide](RESEARCH_RESERVE.md) maps every disposition. Previous plans and source notes retain their historical content, including broader research findings, without determining current article scope.
+ 
+ ## Evidence and citation navigation
+ 
+-- [Citation register: exact keys, editions, locators and admission](CITATION_REGISTER.md)
++- [Current citation locations and reserved references](CITATION_REGISTER.md)
+ - [Source registry and access history](../literature/SOURCE_REGISTRY.md)
+-- [Argument hub: routines, crisis and institutional change](../literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md)
+-- [Baran–Sweezy comparative assessment](../literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md)
+-- [Operational routines](../literature/concepts/Operational_routines.md)
+-- [Sedimentation and institutionalization](../literature/concepts/Sedimentation_and_institutionalization.md)
+-- [Current reconstruction brief, vault record](../literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md)
+-- [D01–D12 documentary repairs](../outputs/cu_reinterpretation_architecture_2026-10-30_01/02_MINIMUM_DOCUMENTARY_EVIDENCE.md)
++- [Baran–Sweezy verification](../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md)
++- [1976 reconstruction evidence](../literature/notes/SRC_raddock_forest1976_revision_vintage.md)
++- [Operational routines: research note](../literature/concepts/Operational_routines.md)
++- [Sedimentation: broader research note](../literature/concepts/Sedimentation_and_institutionalization.md)
++- [Historical revision-6 brief, superseded in aftermath scope](../literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md)
+ 
+-## Protected material and dependencies
++## Protected material
+ 
+-Accepted 3.2 is stored as [an exact TeX payload](_preserved/S03_2_ACCEPTED.tex) and a checked reading mirror. Both hashes are validated before assembly. Future LaTeX return must reuse the payload directly. Its SHA-256 is `91891D8B532F6E1647A3FBFF24960C73355923F04CDBEA6A8FEF064E0AE8F7CD`.
++Accepted §3.2 remains an [exact TeX payload](_preserved/S03_2_ACCEPTED.tex) and a protected Markdown reading mirror. Both hashes are checked before assembly. Its brief 1990 release-name clarification remains intact as a protection and dating requirement, not a later historical case. Payload SHA-256: `91891D8B532F6E1647A3FBFF24960C73355923F04CDBEA6A8FEF064E0AE8F7CD`.
+ 
+-The actual active source loads [figure1.png](../manuscript/figure1.png) and [references.bib](../manuscript/references.bib). [figure2.png](../manuscript/figure2.png) remains preserved but is unreferenced in the active source; README’s dependency description is older. Existing figures and bibliography were not moved or edited. New source identities remain proposed in the register.
++The active LaTeX, [references.bib](../manuscript/references.bib), [figure1.png](../manuscript/figure1.png), [figure2.png](../manuscript/figure2.png), editorial controls and literature notes remain preserved. New citations remain proposed; reserved references are not article citations.
+ 
+ ## Regeneration and later LaTeX return
+ 
+-Run the standard-library tool `python tools/assemble_review.py` from this folder. Use `--check` to validate without writing. It reads the ordered notes and writes only this map and the assembled review. Unsupported structures or source repairs belong in the section notes, not an edit to the generated copy.
+-
+-A later authorized writing pass should edit the Markdown notes, update their decisions and regenerate. After author review and citation normalization, a separately authorized LaTeX integration can return the coherent candidate to the publication format. Do not maintain two independently edited manuscript masters.
++Run `python tools/assemble_review.py` from this folder, or add `--check` for validation without writes. Only this map and the assembled review are generated. Edit section notes as the Markdown sources; the historical S05 is excluded. Later LaTeX integration requires a separate instruction and must reuse accepted §3.2 exactly.
+
+```
+
+## ASSEMBLED_REVIEW.md
+
+```diff
+--- before/ASSEMBLED_REVIEW.md
++++ after/ASSEMBLED_REVIEW.md
+@@ -1,4 +1,4 @@
+-> Staging reading copy: Section 2 and the Section 3 opening retain unresolved source/framing repairs. Section 3.1 has a bounded critical-appropriation rewrite for review; accepted 3.2 is a protected reading mirror. Sections 4–6 remain review-pending drafts; their notes record subsequent coordination. The abstract and introduction are aligned to the staged body for review. Edit the section notes and regenerate this view. Citation identities and proposed additions are in [the citation register](CITATION_REGISTER.md).
++> Review-pending Markdown article: scope is American Keynesianism and its crisis. The five-section reading sequence excludes the later research reserve. Accepted 3.2 is unchanged. Section 2 and the Section 3 opening retain source/framing repairs. Edit section notes and regenerate; see [the paper map](00_PAPER_MAP.md) and [citation register](CITATION_REGISTER.md).
+ 
+ # Capacity Utilization and the Political Economy of Macroeconomic Measurement during American Keynesianism [^F00-fn1]
+ 
+@@ -8,7 +8,7 @@
+ 
+ ## Abstract
+ 
+-This article examines how capacity-utilization measurement organized knowledge about accumulation within the development, crisis and aftermath of American Keynesianism. Drawing on statistical accounts, economic analyses and Federal Open Market Committee discussions, it traces a division of informational work: McGraw–Hill assembled managerial observations, while Federal Reserve staff transformed them into recurring public estimates. Baran and Sweezy's critical appropriation of corporate and official data shows how those sources also supported disagreement about surplus absorption and investment demand. The Fordist crisis sharpened the problem of relating unused facilities to profitable investment and constraints across industries, even as measurement routines continued and changed. Inflation studies attached different economic conditions to utilization ratios. The 1990 Fed revision maintained historical reference levels through adjustments after the survey's final observations for year-end 1988, while forecast discussions in 1995–1996 subjected utilization readings to judgments about investment, costs and prices. Institutional continuity depended on reconstructing usable measurements under changing conditions of accumulation. Corporate information persisted through public statistical mediation, while its economic interpretation remained contestable. This history clarifies why official ratios, firms' desired operating rates and estimated inflation benchmarks cannot be treated as interchangeable measures of theoretical normal utilization.
++This article examines how capacity-utilization measurement organized knowledge about accumulation during American Keynesianism and its crisis. Through conceptual history and institutional analysis, it reconstructs the division of informational work connecting McGraw–Hill's managerial surveys to Federal Reserve capacity estimates. Public statisticians transformed corporate observations into recurring estimates whose economic interpretation remained contested. Baran and Sweezy's selective use of corporate and official information supplies a critical comparison: they defended particular measurements while questioning the inference from replacement requirements to investment demand. The Fordist crisis sharpened the problem of relating unused facilities to profitable investment and constraints across industries. Reporting, classification and estimation continued within these strained relationships, with the statistical reconstructions of 1973–1977 changing both coverage and historical observations. Analyses of prices, inflation and profitability related utilization measures to distinct economic concepts and assumptions. The article locates sedimentation in the accumulated procedures and organizational responsibilities sustaining this work, while distinguishing their continuity from agreement over the conditions of expansion. Its contribution to contemporary heterodox debates is to show why official utilization ratios, firms' desired operating rates and estimated inflation benchmarks require different interpretations when used as evidence about theoretical normal utilization.
+ 
+ **Keywords:** Capacity Utilization; American Keynesianism; Fordism; Macroeconomic Measurement; Ideology.
+ 
+@@ -20,17 +20,17 @@
+ 
+ # 1. Introduction
+ 
+-Capacity-utilization estimates enter judgments about how far production can expand, which investments are needed and whether higher output will raise prices. Relating these judgments to a measured ratio requires specifying what counts as capacity and how observations have been made comparable. This requirement also matters for debates over normal utilization in heterodox macroeconomics (Trezzini and Pignalosa 2024; Nikiforos 2016). A published utilization rate, a firm's desired operating rate and an estimated inflation benchmark answer different questions. This article asks how corporate observations became public capacity estimates, how economists used them to interpret accumulation, and how those practices persisted or changed through the crisis and aftermath of American Keynesianism.
++Capacity-utilization estimates enter judgments about how far production can expand, which investments are needed and whether higher output will raise prices. Relating these judgments to a measured ratio requires specifying what counts as capacity and how observations have been made comparable. This requirement matters for debates over normal utilization in heterodox macroeconomics (Trezzini and Pignalosa 2024; Nikiforos 2016). A published utilization rate, a firm's desired operating rate and an estimated inflation benchmark answer different questions. This article examines how corporate observations became public capacity estimates and how their construction and interpretation were situated within the development and crisis of American Keynesianism.
+ 
+-The central historical finding concerns the division of informational work through which privately organized knowledge became available for public economic judgment. McGraw–Hill gathered and classified managerial assessments, while Federal Reserve staff constructed and maintained estimates through their own statistical procedures. Recurrent publication gave corporate observations a public role whose form depended on that transformation. I interpret this relationship through monopoly-capital analysis, locating corporate informational capabilities within the institutions of accumulation. Baran and Sweezy's own use of the measurements supplies a distinct critical comparison. They combined Fed production with McGraw–Hill capacity estimates and defended selected official measures, while questioning the inference from replacement requirements to effective investment demand under unchanged demand (1968, pp.95–99, especially pp.96–97 n.19; 246–247). Their practice shows how corporate and public information could support an inquiry into surplus absorption that disputed the investment interpretation offered by the corporate observers.
++The central historical finding concerns the division of informational work through which privately organized knowledge became available for public economic judgment. McGraw–Hill gathered and classified managerial assessments, while Federal Reserve staff constructed and maintained estimates through their own statistical procedures. Recurring publication gave corporate observations a public role whose form depended on that transformation. I interpret this relationship through monopoly-capital analysis, locating corporate informational capabilities within the institutions of accumulation. Baran and Sweezy's own use supplies a distinct critical comparison. They combined Fed production with McGraw–Hill capacity estimates and defended selected official measures, while questioning the inference from replacement requirements to effective investment demand under unchanged demand (1968, pp.95–99, especially pp.96–97 n.19; 246–247). Their inquiry into surplus absorption made the investment interpretation of corporate observations itself a subject of criticism.
+ 
+-The Fordist–Keynesian configuration connected the corporate organization of production and investment to public commitments to employment and expansion. Its crisis strained the relationship between growth, profitability and income distribution (Vidal 2015, pp.284–285, 299–301). Weisskopf's retrospective account identifies one longer-run mechanism in the US nonfinancial corporate sector: adverse sectoral relative prices reduced real income, while workers' defense of purchasing power transmitted part of that loss to profits (1979, pp.368, 372–373). This distributional explanation remains distinct from Baran and Sweezy's surplus-absorption argument. Capacity estimation continued within these strained relations. In the 1973 discussion, Perry's example showed why idle plant in an industry facing input shortages did not settle the investment question: relieving the constraint could require investment upstream (in Klein 1973, pp.761–762). The controversy made productive interdependence consequential for judging expansion through established measures. The crisis of the broader configuration and changes in particular statistical routines therefore require different historical explanations.
++The Fordist–Keynesian configuration connected the corporate organization of production and investment to public commitments to employment and expansion. Its crisis strained the relationship between growth, profitability and income distribution (Vidal 2015, pp.284–285, 299–301). Weisskopf's retrospective account identifies one longer-run mechanism in the US nonfinancial corporate sector: adverse sectoral relative prices reduced real income, while workers' defense of purchasing power transmitted part of that loss to profits (1979, pp.368, 372–373). This distributional explanation remains distinct from Baran and Sweezy's surplus-absorption argument. Capacity estimation continued within these strained relations. In the 1973 discussion, Perry showed why idle plant in an industry facing input shortages did not settle the investment question: relieving the constraint could require investment upstream (in Klein 1973, pp.761–762). The controversy connected disputes over measurement to the interdependence of productive activities and the economic conditions for expansion.
+ 
+-The later history gives this uneven persistence a concrete institutional form. After McGraw–Hill's final survey observations for year-end 1988, Federal Reserve staff maintained historical reference levels by adjusting estimates drawn from changed sources. The 1990 revision made continuity a task of statistical reconstruction (Raddock 1990, pp.425–428). Earlier observations remained active through the procedures connecting new estimates to past levels. This is the sedimentation of measurement practices examined here: accumulated references carried forward through revision. Forecast discussions at the Federal Open Market Committee in 1995–1996 then show utilization readings entering scrutiny of investment-created capacity, costs and pricing assumptions (FOMC 1995, pp.10–11; 1996, pp.27–28). The record establishes institutional use and contested economic judgment; it leaves the adoption of a particular model and the policy or distributive consequences as separate questions.
++Operational routines give this relationship an institutional history. Repeated reporting, classification and estimation made corporate observations available beyond the reporting firm. Their incorporation into public statistics accumulated procedures and organizational responsibilities, while the reconstructions of 1973–1977 altered coverage, publication and the representation of earlier conditions (Board of Governors 2017; Raddock and Forest 1976, pp.892, 894–897). Sedimentation refers here to that accumulated work and its reproduction through revision. The inquiry follows its development within American Keynesianism and the strains of the 1970s. The analytical comparisons reach McElhattan's 1978 study of inflation and Weisskopf's 1979 interpretation of profitability, whose uses of crisis-era observations illuminate different questions asked of the established measurements. This chronology connects institutional construction to economic judgment without requiring the statistical routines and the broader configuration to share a single date of breakdown.
+ 
+-The inquiry combines conceptual history with institutional analysis of corporate and public statistical accounts, published economic arguments and forecast discussions. Producer accounts identify reported procedures and rationales; model estimates specify conditional economic relationships; meeting transcripts document judgments made in an institutional setting. Reading these sources together connects the construction of measures to their uses while keeping claims about intentions and outcomes within the evidence. This history also sharpens the empirical question in normal-utilization debates. Eckstein and Fromm's roughly 82 percent concerned stable prices on a corrected Klein–Summers index, whereas McElhattan's similar value concerned unchanged inflation on the Fed index (1968, p.1181; 1978, pp.22–25). Their numerical proximity does not establish a common economic benchmark. Historical continuity adjustments add another reason to examine how a published series was maintained. Arguments about theoretical normal utilization must justify the correspondence between their proposition and the particular ratio or benchmark used as evidence.
++The inquiry combines conceptual history with institutional analysis of corporate and public statistical accounts and published economic arguments. Producer accounts identify reported procedures and rationales; analytical studies show how definitions and assumptions enter judgments about accumulation. Their comparison distinguishes the authors' interpretations from independent validation of the observations or evidence of policy effects. Eckstein and Fromm's roughly 82 percent concerned stable prices on a corrected Klein–Summers index, whereas McElhattan's similar value concerned unchanged inflation on the Fed index (1968, p.1181; 1978, pp.22–25). The numerical proximity therefore leaves the economic meaning of the benchmark to be explained. The contemporary contribution concerns this relation between theory and measurement. Arguments about normal utilization must justify their choice of ratio, its construction and its bearing on the behavior being explained; the historical inquiry does not adjudicate the endogenous or exogenous determination of a theoretical normal rate.
+ 
+-Section 2 examines the Brookings inquiries as antecedents to postwar measurement. Section 3 situates American Keynesianism, develops the critical interpretation and reconstructs corporate surveys and public statistical construction. Section 4 relates the structural crisis to productive constraints, investment judgments and the reconstruction of measurement routines. Section 5 follows analytical uses, the 1990 continuity adjustments and the 1995–1996 forecast discussions. Section 6 draws together the historical findings and their implications for interpreting evidence about normal utilization.
++Section 2 examines the Brookings inquiries as antecedents to postwar measurement. Section 3 situates American Keynesianism, develops the critical interpretation and reconstructs corporate surveys and public statistical construction. Section 4 relates the structural crisis to productive constraints, investment judgments and statistical reconstruction, then compares analytical uses of utilization within the period. Section 5 draws together the historical findings and their implications for interpreting evidence about normal utilization.
+ 
+ # 2. Pre-Keynesian Endeavors on Capacity Utilization Measurements
+ 
+@@ -157,38 +157,24 @@
+ 
+ Public statistical work changed during the same period. The Board reconstructed its major-materials measure in 1973 and expanded its coverage in 1974. The 1976 revision greatly enlarged the materials system and increased manufacturing detail, while a monthly capacity-utilization release began in January 1977 (Board of Governors 2017). Raddock and Forest describe how the reconstruction revised earlier manufacturing observations as well as the representation of recent conditions. The revised manufacturing rate for the third quarter of 1976 was about seven percentage points above the previously published rate (1976, pp.892, 894–897). This difference arose from revision of the estimate. It demonstrates the importance of the construction through which productive conditions became available for historical comparison. The public capability consisted of maintaining and reconstructing a series, including its past, as sources and methods changed.
+ 
+-The timing of these changes gives institutional continuity a specific meaning. The crisis strained the relationship among expansion, profitability and the distribution of income, while survey compilation and public estimation continued to organize knowledge about productive conditions. More detailed materials information and revised historical estimates altered what analysts could observe within that relationship. This coexistence connects the crisis of the broader configuration to the reconstruction of particular capabilities without assigning them a common date of breakdown. The later 1990 revision makes the distinction especially clear. After McGraw–Hill's survey ceased, public statisticians retained historical reference levels while changing sources and adjusting estimates to preserve comparability (Raddock 1990, pp.426–428). A collection procedure could end while elements of its statistical history remained active in public work. The connection was reproduced through identifiable adjustments. The durability of measurement thus depended on decisions about what to retain, how to reconcile different observations and how to represent past production. Institutional continuity had its own history of reconstruction within the changed setting of economic management.
++These revisions continued an established division of informational work. McGraw–Hill operating rates remained inputs to public capacity estimation, while Federal Reserve staff changed coverage, estimation and publication (Raddock and Forest 1976, pp.894–897). The relation between corporate reporting and public calculation carried forward even as the representation of industrial conditions was reconstructed. Sedimentation here describes the accumulation of procedures and organizational responsibilities that made recurring measurement possible. Its history runs through successive observations and estimates, including revisions of the past. Within the crisis of American Keynesianism, this statistical capability continued to supply information about expansion while the relations among profitability, income distribution and investment were under strain. Maintaining an estimate left its economic interpretation open to competing arguments.
+ 
+-These developments opened further possibilities for economic judgment. Published utilization ratios could inform inflation analysis, investment calculations or critical studies of profitability, with the purpose and transformations specified in each case. The significance of the 1973 controversy lies in making the relations among those judgments explicit during a crisis of economic management. Public estimation continued to represent productive possibilities, but a measured limit could imply different investment responses and different assessments of feasible expansion. The following section traces that relationship through later analytical work, the reconstruction of historical continuity and institutional forecast review. It follows the persistence of organized informational capabilities alongside changes in the conditions and purposes of their use. This is the institutional problem carried from the crisis into its aftermath.
++## 4.5. Inflation, investment and profitability
+ 
+-# 5. Analytical uses and constructed continuity
++The relation between utilization and price formation was already an analytical problem before the 1973 controversy. Eckstein and Fromm's 1968 investigation combined competitive and oligopolistic pricing mechanisms in manufacturing price equations, using quarterly observations for 1954Q1–1965Q4 and later observations to examine coefficient stability. Their operating-rate measure was the Wharton Klein–Summers index with the Klein–Preston correction. With stable labor costs and materials prices and an unchanged relationship between unfilled orders and sales, one specification yielded approximately 82 percent utilization consistent with stable prices. They emphasized uncertainty across specifications and stated that this value implied a Federal Reserve rate below 80 percent (1968, pp.1164–1172, 1181). The benchmark depended on a specified price relationship and a particular index. Corporate pricing practices entered that relationship. The comparison with critical political economy therefore concerns the economic relationships assigned to those practices and to utilization measures.
+ 
+-## 5.1. Utilization, inflation and accumulation
++McElhattan's 1978 study reconsidered room for expansion through the relationship between utilization and the change in inflation. She combined wage and price equations using annual Federal Reserve total-manufacturing observations, with principal estimates covering 1954–1973 and 1954–1977. The reported benchmark was approximately 82 percent, conditional on a model in which constancy of the equilibrium rate was maintained (1978, pp.22–25, 28). Inflation could remain positive at that rate while ceasing to accelerate. The criterion therefore differed from Eckstein and Fromm's stable-price condition, as did the utilization index. McElhattan acknowledged the predecessor and the obstacles to strict comparison created by different prices and revised series (pp.29–30 n.18). Her assessment of the scope for expansion followed from the estimated inflation relationship rather than the production peak reached in 1973 (p.27). A maintained public estimate thus entered an argument about expansion through additional economic assumptions.
+ 
+-Inflation analysis already formed part of capacity research before the crisis. Eckstein and Fromm fitted manufacturing price equations to quarterly observations for 1954Q1–1965Q4, using 1966–1967 to test coefficient stability. Their operating-rate measure was the Wharton Klein–Summers index with the Klein–Preston correction. Competitive and oligopolistic pricing mechanisms both entered their investigation, including target-return and full-cost pricing at a standard volume of output (1968, pp.1164–1168, 1170–1172). This approach allowed corporate pricing practices and demand pressures to contribute to the same explanation. Under stable labor costs and materials prices and an unchanged relationship between unfilled orders and sales, one quarterly price-change equation yielded an operating rate of approximately 82 percent consistent with stable prices. The authors emphasized uncertainty and variation across specifications. They also stated that this Klein–Summers value implied a Federal Reserve utilization rate below 80 percent (p.1181). Their result provides an antecedent for the later analytical problem while showing how the index and the economic conditions determine the meaning of a numerical benchmark.
++Weisskopf used official measurements for a different account of the crisis. His profitability study took the Board's November 1976 manufacturing revision as a proxy for the nonfinancial corporate sector and reconstructed utilization by smoothing sectoral potential output with a centered seven-quarter moving average. An assumed 90 percent planning benchmark entered the adjustment for overhead labor (1979, pp.376–377). This transformation served the distributional inquiry already discussed, while McElhattan's estimate served an inflation question. The two analyses gave different roles to their benchmarks and to the relationships imposed on observed utilization. Baran and Sweezy's earlier selection of public and corporate measurements likewise belonged to a specified problem of accumulation. Critical interpretation involved working upon organized information, with the transformation and its economic warrant requiring explanation in each case.
+ 
+-McElhattan's 1978 study asked which utilization rate was compatible with unchanged inflation. Combining wage and price equations, she related utilization to the change in inflation, using annual Federal Reserve total-manufacturing observations. Her principal estimates covered 1954–1973 and 1954–1977. The baseline price measure was the GNP implicit deflator, and the reported benchmark was approximately 82 percent (1978, pp.22–25, 28). Her preferred specification gave 81.86 percent, with reported 95 percent limits of 79.79–83.39 percent. Constancy of the equilibrium rate was a maintained hypothesis within the estimation (pp.22, 25). At this utilization level, inflation could remain positive while ceasing to accelerate. The benchmark therefore differed from Eckstein and Fromm's conditional price-stability solution. McElhattan acknowledged the predecessor and the obstacles to strict comparison created by different prices and revised series (pp.29–30 n.18). Her expansion assessment followed from the estimated inflation relationship, rather than the historical production peak of 1973 (p.27). This made the measured ratio part of a judgment about room for expansion. The article identifies the frequency and sample periods but leaves the exact dated input release unspecified.
++Capacity measurement consequently formed part of the practical work through which economists interpreted the crisis of American Keynesianism. Corporate reports and public estimation supplied recurring observations, while the choice of denominator, treatment of interindustry constraints and economic relationship determined what those observations could show about expansion. The statistical reconstructions of the 1970s and the different analytical uses of the estimates belong within this history of strained accumulation. They establish the continued organization of measurement alongside disagreement about investment, profitability and prices. A common statistical infrastructure could sustain that disagreement without resolving which account of productive possibilities should guide economic judgment.
+ 
+-Official information also entered a different assessment of accumulation. Weisskopf used the Board's November 1976 manufacturing revision as a proxy in reconstructing utilization for the nonfinancial corporate sector, smoothing sectoral potential output with a centered seven-quarter moving average. His assumed 90 percent planning benchmark entered an adjustment for overhead labor (1979, pp.376–377). This critical transformation served an inquiry into profitability, alongside McElhattan's inquiry into inflation. Each imposed additional economic relationships on measured utilization. Subsequent reception likewise involved further work. Gittings explicitly revisited McElhattan's 1978 and 1985 studies, updated the approach and produced a conditional inflation forecast, while stressing uncertainty and sector differences (1989, pp.2–3, 8–9). These practices extended the uses of public estimates through transformations and tests whose adequacy depended on the problem being investigated.
+-
+-## 5.2. Survey cessation and historical continuity
+-
+-The estimates available for such work themselves underwent reconstruction. Raddock reported that McGraw–Hill/DRI had discontinued its survey after the observations for year-end 1988, citing declining response and lack of profitability. He also reported inadequate Census funding for the late-1989 manufacturing-utilization survey (1990, p.426). Public estimation consequently continued under changing conditions of data supply. The Board's staff specified three operating guidelines: prioritize physical output and capacity information, retain pre-1967 two-digit manufacturing levels apart from rebasing, and align estimates based on Census utilization and capital stocks with the McGraw–Hill history. A level adjustment generally achieved the intended consistency, but some cases required trend adjustment as well because Census-based utilization trended lower (pp.427–428). The stated aim was that a given utilization reading should indicate roughly comparable tightness across cycles (p.426). Historical corporate observations thus retained a role through the public procedures connecting new estimates to earlier levels. The continuity of the series was actively constructed after the commercial collection ended.
+-
+-Reconstruction also changed the detail and circulation of the estimates. Manufacturing expanded from 24 to 54 series, and physical-volume components from the former materials system entered the integrated manufacturing and mining measures (Raddock 1990, pp.411–412, 425). The redesigned G.17 release combined production, capacity and utilization from April 1990 (Board of Governors 1990, p.448). Raddock distinguished preservation of historical comparability from choosing a utilization level intended to signal accelerating inflation (p.426). Inherited statistical levels and a model's inflation threshold therefore belong to different operations. Additional corrections for distortions caused by linking output and capacity across changing weights further illustrate the work required to maintain comparable histories (pp.432–434). Sedimentation, in this case, consisted of carrying specified historical references through changed sources, estimation and publication. It accommodated revision of the numbers through which earlier conditions were represented.
+-
+-## 5.3. Capacity utilization in forecast review
+-
+-Later forecast discussions show how maintained estimates entered an institutional practice of economic judgment. In May 1995, Governor Blinder questioned a staff forecast in which manufacturing utilization declined while unemployment and inflation remained stable. Prell explained that strong investment was adding capacity and helping moderate inflationary pressures. He connected the subsequent investment path to profits, cash flow and the lags involved in adding capacity, while Stockton assessed the projected utilization–unemployment relationship against historical experience. Asked where utilization might converge, Prell identified a price-behavior reference around 82 percent, possibly lower (FOMC 1995, pp.10–11). The exchange related a utilization reading to the production and investment processes expected to change it. Its practical significance lay in the scrutiny of a forecast and the explanation of expansion's inflation implications, with capacity-creating investment supplying one possible source of relief.
+-
+-In August 1996, Governor Kelley discussed a Greenbook outlook containing utilization near 82 percent through 1997 alongside rising core inflation. He questioned how compensation, productivity, profit margins and pricing conditions would generate the projected acceleration (FOMC 1996, pp.27–28). His assessment considered whether competitive conditions and resistance to price increases would permit firms to pass higher costs into prices or induce them to absorb costs through their margins. These conditions gave the measured operating rate its place within a wider account of price formation. Similar utilization levels could therefore enter an assessment whose outcome depended on additional assumptions. These exchanges document institutional forecast scrutiny without identifying McElhattan's equation as the source of the staff benchmark. Their historical significance lies in the continued use of publicly maintained information within conditional and contested judgments. The earlier survey history, the 1990 continuity adjustments and the forecast exchanges reveal different parts of this relationship. Together they show how durable statistical capabilities supported inquiry into accumulation and expansion while the economic meaning of their outputs continued to be worked out in particular analytical and institutional settings.
+-
+-# 6. Conclusion
++# 5. Conclusion
+ 
+ Capacity-utilization measurement became a means of organizing knowledge about accumulation through the interaction of corporate information production and public statistical work. Managerial observations assembled by McGraw–Hill acquired a broader role when Federal Reserve staff transformed them into recurring estimates of productive capacity. Public authority depended on operations of classification, estimation and revision that gave the observations a form usable beyond the reporting enterprise. The monopoly-capital interpretation developed here locates corporate informational capabilities within that organization of economic knowledge. Baran and Sweezy's selective construction and investment-demand critique show how the same sources also sustained critical inquiry into the conditions of accumulation (1968, pp.95–97, especially pp.96–97 n.19; 246–247). Their use of the information depended on an economic argument about surplus absorption. Organized information thus supported judgments whose grounds remained open to dispute, including disagreement with the interpretations offered by its corporate producers.
+ 
+ The crisis of American Keynesianism unsettled the relationship between the expansion of production and the reproduction of profitable accumulation. Weisskopf's relative-price and distributional interpretation gives one specified account of that strain, distinct from Baran and Sweezy's surplus-absorption problem. Within the strained configuration, unused plant could coexist with shortages, and an apparent productive limit could call for different investment responses. The 1973 controversy made these differences explicit. Perry's example separated spare fixed facilities in a user industry from unavailable intermediate inputs, while leaving investment upstream as a possible response. The dispute concerned the economic relationships represented by a measure and the decisions an analyst could infer from it. Statistical routines supplied recurring observations within these conflicts. Their maintenance and reconstruction belonged to the history of public economic management as officials and analysts assessed the possibilities of expansion under changed conditions of profitability, distribution and productive interdependence.
+ 
+-The subsequent history establishes uneven institutional persistence through concrete procedures. After McGraw–Hill's survey ended, historical manufacturing levels remained a reference in public estimation. Staff aligned Census-and-capital-stock estimates with that history while expanding industry detail and reorganizing publication (Raddock 1990, pp.425–428). Continuity therefore required work that could preserve a historical reference while changing its sources and representations. Later FOMC discussions brought utilization into scrutiny of forecasts, investment-created capacity and inflation pressures. These cases identify an institutional accomplishment: maintaining information that could support recurrent judgments about accumulation across changes in collection, construction and economic conditions. They also give the political-economic argument a precise form. Corporate observations continued to matter through public mediation, while the judgments made with the resulting estimates remained conditional and contestable. The documented persistence concerns specified statistical references and practices of evaluation. It leaves a separate question about shifts in policy priority and their distributive consequences.
++Institutionalization in this history took the form of recurrent reporting, public estimation and publication. The reconstructions of 1973–1977 changed industrial coverage and revised historical observations while maintaining the capacity to produce estimates. The roughly seven-percentage-point revision of the 1976 third-quarter manufacturing rate makes the distinction concrete: the published representation changed through statistical work (Raddock and Forest 1976, pp.892, 894–897). Sedimentation describes the accumulated procedures and responsibilities through which such work could recur. Its persistence within the crisis supplied information for different accounts of accumulation, including inflation analysis and critical studies of profitability. The historical result concerns the organization and interpretation of measurement during American Keynesianism. The evidence establishes these practices more directly than the policy decisions or distributive effects that might have followed from them.
+ 
+-For contemporary debates over normal utilization, this history makes the correspondence between theoretical propositions and empirical measures a substantive research problem. An official output-to-capacity ratio, a firm's desired operating rate and a model-derived inflation threshold embody different criteria. Baran and Sweezy's utilization index, rebased to 1950 = 100, also differs from an operating-rate percentage. The recurring 82 percent in inflation research illustrates the need to preserve these distinctions: Eckstein and Fromm's value used a different index and stability condition from McElhattan's later estimate. Historical continuity adjustments add a further consideration when interpreting the persistence of a published series. Assessing its statistical behavior requires examining the observations and transformations through which it was maintained. Evidence about firms' desired operating rates must also specify the investment or planning behavior being explained, while an inflation threshold remains conditional on its price relationship. The historical findings do not settle the endogenous or exogenous determination of theoretical normal utilization. They establish why empirical arguments must justify the relation between the economic proposition and the constructed ratio used to test it. Public explanation of those choices would make the grounds of macroeconomic judgment more open to scrutiny.
++For contemporary debates over normal utilization, this history makes the correspondence between theoretical propositions and empirical measures a substantive research problem. An official output-to-capacity ratio, a firm's desired operating rate and a model-derived inflation threshold embody different criteria. Baran and Sweezy's utilization index, rebased to 1950 = 100, also differs from an operating-rate percentage. The recurring 82 percent in inflation research illustrates the need to preserve these distinctions: Eckstein and Fromm's value used a different index and stability condition from McElhattan's estimate. Revisions to historical observations add a further consideration when comparing a published series across vintages. Evidence about firms' desired operating rates must specify the investment or planning behavior being explained, while an inflation threshold remains conditional on its price relationship. The historical findings do not settle the endogenous or exogenous determination of theoretical normal utilization. They establish why empirical arguments must justify the relation between the economic proposition and the constructed ratio used to test it. Public explanation of those choices would make the grounds of macroeconomic judgment more open to scrutiny.
+
+```
+
+## RESEARCH_RESERVE.md
+
+```diff
+--- before/RESEARCH_RESERVE.md
++++ after/RESEARCH_RESERVE.md
+@@ -0,0 +1,42 @@
++# Article scope and research reserve
++
++SC-R01 implements the author's instruction to refocus on **American Keynesianism and its crisis**. The title remains fixed. This is the current assembly scope; earlier six-section plans and aftermath briefs remain historical research/design records, not instructions to reintroduce later cases.
++
++## Active argument and assembly
++
++The article has five sections: introduction; antecedents; American Keynesianism, critical interpretation and public construction; the crisis and in-period analytical uses; conclusion. The 1968–1979 analytical comparison now sits in §4.5. Its subject is the interpretation of measurements within the period and its crisis, not subsequent policy adoption.
++
++The conclusion keeps its stable path `sections/06_CONCLUSION.md` and module ID S06, but its printed heading is **5. Conclusion**. Module IDs preserve provenance rather than prescribe current numbering. `ASSEMBLY_ORDER.json` is the sole reading-order authority. S05 is listed separately as excluded; the assembler rejects its return to the active sequence.
++
++## Findings set aside
++
++| Material | Preserved location | Role now |
++|---|---|---|
++| Gittings 1989 reception and forecast | [Former S05-P003](sections/05_LATER_PRACTICES.md#working-notes); [source record](../literature/notes/SRC_gittings1989_forecast_reception.md) | Later reception research; no article claim. |
++| Final year-end 1988 survey observations and 1990 reconstruction | [Former S05-P004/P005](sections/05_LATER_PRACTICES.md#working-notes); [continuity evidence](../literature/arguments/SURVEY_CESSATION_AND_MEASUREMENT_CONTINUITY_1990.md) | Separate institutional aftermath case. |
++| 1995–1996 forecast scrutiny | [Former S05-P006/P007](sections/05_LATER_PRACTICES.md#working-notes); [forecast evidence](../literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md) | Separate later-use finding; direct McElhattan transmission and consequences remain unresolved. |
++| Earlier scope-expanded synthesis and opening | [Full before-snapshots](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_execution_01/REVISION_REPORT.md); original writing_01 and F01-R01 records | Provenance only, superseded for this article's scope. |
++
++The former S05 text is preserved under historical-draft markers, with its old paragraph IDs. It is absent from the assembled reading copy. Existing literature notes, PDFs and previous outputs remain unchanged. Exclusion from this article does not retract the verified findings or establish unintended consequences by itself.
++
++## In-period material recovered
++
++| Former paragraph | Current paragraph | Treatment |
++|---|---|---|
++| S05-P001 | S04-P014 | Condensed Eckstein–Fromm 1968 price relationship, corrected Klein–Summers index and conditional benchmark. |
++| S05-P002 | S04-P015 | Condensed McElhattan 1978 analysis; annual Fed series, unchanged inflation and maintained constancy distinguished from the predecessor. |
++| First part of S05-P003 | S04-P016 | Weisskopf 1979 transformation of November 1976 official data for profitability; later reception removed. |
++| S04-P011/P012 | S04-P013/P017, with P014–P016 between | Replace aftermath dependence with accumulated measurement work and economic interpretation in the period. |
++| S06-P003 | S06-P005 | Replace the later-case result with the 1970s reconstruction and institutionalization argument. |
++
++## Scope rule and protected exception
++
++Ask what historical activity a claim explains, not merely when its source was published. Later scholarship may document earlier measurement, and contemporary utilization debates provide a bounded implication. They do not extend the case chronology.
++
++Accepted §3.2 remains wholly unchanged. Its short April 1990 G.17 naming clarification prevents retrospective misdating; it is not a historical sequel. The date is retained under the explicit preservation requirement. The article otherwise excludes survey cessation, the 1990 revision and the later forecast episodes from its historical argument.
++
++Sedimentation is developed through the 1960s public construction and the 1973–1977 reconstruction: recurring reports, inherited inputs, public procedures, revised histories and publication. No uniform rate of institutionalization or invariant series is asserted. Source verification is separate from the author's interpretation of these operations.
++
++## Status and next boundary
++
++The scope correction is implemented in Markdown and awaits author review. Earlier S02/S03P source and framing repairs remain open. Citation admission and LaTeX integration remain on hold; Gate A is not passed. [Current paper map](00_PAPER_MAP.md), [assembled article](ASSEMBLED_REVIEW.md), [citation register](CITATION_REGISTER.md), [execution report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/scope_execution_01/REVISION_REPORT.md).
+
+```
+

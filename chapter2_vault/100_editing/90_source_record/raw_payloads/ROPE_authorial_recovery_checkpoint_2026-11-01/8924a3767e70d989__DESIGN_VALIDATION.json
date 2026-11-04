@@ -1,0 +1,13 @@
+{
+  "status": "design_complete_not_executed",
+  "required_input_paths_checked": 17,
+  "all_required_paths_exist": true,
+  "pinned_reading_copy_sha256_matches_manifest": true,
+  "reading_copy_sha256": "e6710ccd5053959736609fc0f0d1fbeda496e4fbdbae325d245274854e497581",
+  "implementation_executed": false,
+  "next_prose_cycle_executed": false,
+  "design_files": {
+    "01_IMPLEMENTATION_PLAN.md": "9181efe84910714460b9557bfc7d60e9509a8f393a121223e27a689cac368b78",
+    "02_LAUNCH_PROMPT.md": "1328c1f39d025ceae60aacccd1373b2306a5f16271aa738cde03b1d3136f52c6"
+  }
+}

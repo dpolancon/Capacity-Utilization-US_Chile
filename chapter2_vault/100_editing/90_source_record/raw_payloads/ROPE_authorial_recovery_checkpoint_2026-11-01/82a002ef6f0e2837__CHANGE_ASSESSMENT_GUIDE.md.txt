@@ -1,0 +1,24 @@
+# Using the change-assessment record
+
+The template is deliberately unevaluated. A future pass must populate it from the actual named baseline and proposed candidate; null fields or `not_evaluated` are not successful checks. `REHEARSAL.json` shows a populated record based on exact, previously stored prose, without rewriting it.
+
+1. Load the current checkpoint, authorial locks, the selected argument records and relevant voice traits. Verify the reading-copy and paragraph hashes. Read the unit and its immediate boundaries.
+2. Record the actual difficulty. Distinguish a meaning/attribution defect from a preference for another rhythm. Select syntax, rhythm, citation placement or paragraph flow only. No reduction target or compression operation is enabled.
+3. Preserve the input and proposed output. Check the edited sentences against the ordered claim spans and source records, including any substantive assertion carried by a transition. Exact citation-string equality is a useful check, not proof that the source still supports the sentence.
+4. Populate direction, scope, quantity, qualification, agency, attribution and ownership checks with an observation and an exact span or stored pair reference. Read the candidate continuously, then compare it with the original. Keep explicit incoming and outgoing connective objects visible.
+5. Record voice traits actually used and the remaining preference. A clearer grammatical subject does not prove the historical claim. Sustained clauses, necessary repetition and useful parallelism may be retained.
+6. Record the outcome, action, authorization scope and author acceptance separately. The current setup authorizes no future prose edit. A later explicit invocation can authorize its named cycle without requiring permission between already-authorized steps. Editorial checking never becomes author acceptance by default.
+7. Permit at most one repair of a defect introduced by the editing attempt. If it still fails, restore that experiment's input and state the unresolved issue. Do not claim that restoring an input resolves any pre-existing defect. Keep optional preferences for author review rather than starting another loop.
+
+## State distinctions
+
+| Dimension | Example values | Meaning |
+|---|---|---|
+| Editorial outcome | not evaluated; preserved; defect found; preference remains | Judgment of this comparison. |
+| Action taken | none; revised externally; retained; input restored | What was actually done to the candidate. |
+| Authorization | setup only; explicitly authorized named unit; not established | Scope of the human instruction. |
+| Author acceptance | not inferred; explicitly accepted with evidence | The author's disposition of this exact version. |
+
+An unresolved historical question is not necessarily an editing defect. For example, keeping McElhattan's vintage unknown can be the correct outcome. Do not convert that limitation into an unsupported claim to make the paragraph read more smoothly.
+
+Keep the records compact. Reference immutable parent artifacts and source versions rather than embedding generations of logs. Add detailed source checks only when the edit or context raises a real issue. A full-paper claim cannot be made from this partial-paper reading copy.

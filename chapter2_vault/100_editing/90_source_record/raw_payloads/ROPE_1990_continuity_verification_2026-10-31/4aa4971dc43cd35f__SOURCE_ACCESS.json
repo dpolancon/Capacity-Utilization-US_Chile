@@ -1,0 +1,32 @@
+{
+  "fullIssue": {
+    "url": "https://fraser.stlouisfed.org/files/docs/publications/FRB/1990s/frb_061990.pdf",
+    "pages": 162,
+    "sha256": "8525BD102DFE2CAB2A41FB0653C18F55BF09906BB7139F70CFE5235E301C1BF9",
+    "bytes": 35881411
+  },
+  "article": {
+    "name": "Raddock1990_IndustrialCapacity_Continuity.pdf",
+    "printed": "411-435",
+    "fullIssuePdfPositions": [
+      4,
+      28
+    ],
+    "pages": 25,
+    "sha256": "3A3970FDC8C8A7E89293B910348DE069838009500F4AC3766C215C964A7CCB47",
+    "bytes": 27936464
+  },
+  "history": {
+    "url": "https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm",
+    "sha256": "AE10EC56016F03970C8AD2270E076AD59D87A5F9F8CF969947EF22E9EF56A281"
+  },
+  "localReadingCopy": {
+    "name": "Raddock1990_Revision_and_ReleaseNotice.pdf",
+    "pages": 26,
+    "content": "Article411-435, followed by separate Board release notice448 from same issue",
+    "articlePagesTextMatch": true,
+    "noticeTextMatchesIssue": true,
+    "sha256": "1945A0D54D3AB069A708E183B3DD8F394BB895AF544551B647383E66F5A99C6C",
+    "bytes": 28435459
+  }
+}

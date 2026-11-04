@@ -1,0 +1,59 @@
+# US gross-survival lineage and estimator stock audit
+
+Read-only inspection, 2026-11-01. R read existing CSV/RDS artifacts and compared their recorded inputs; no scientific producer, estimator or plotting script was sourced. Python handled source search, process orchestration and file fingerprints. All audit files are outside both inspected repositories.
+
+## Conclusion
+
+The repository contains distinct net-stock and gross-survival paths. The audited paper-facing S50/S61 IM-OLS results use net current-cost capital. The D12 preliminary restricted-DOLS family uses the D10 clean path whose ME/NRC stocks match D06 gross-survival stocks. “The US estimates use net stocks” is therefore too broad unless it names the S50/S61 family.
+
+This trace establishes stock lineage, not validation of R1 capacity identification, a preferred estimator, the physical-service interpretation, or permission to replace manuscript results.
+
+## Construction and dataset trace
+
+| Stage | What the code reads and does | Existing artifact evidence |
+|---|---|---|
+| D01 | [US_D01_gpim_gross_survival_remediation.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_D01_gpim_gross_survival_remediation.R:96) reads S29C real investment; lines125–128 sum investment vintages with Weibull survival; ME mean life14/shape1.7, NRC30/1.6 | Separate gross-survival repair artifacts exist. The script expressly withholds econometric/paper-facing authorization at lines314 and361 |
+| D05 → D06 | [US_D06_gpim_refreeze_with_guarded_pkn.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_D06_gpim_refreeze_with_guarded_pkn.R:85) reads D05 asset/price/coherence files. It derives real investment from current investment divided by guarded pKN/100 at line198 and sums real vintages with survival at lines242–250 | D06_capacity_refrozen_panel.csv contains separate real and current-valued ME/NRC stocks and their sums |
+| D01 relation to D06 | D06's line236 explicitly inherits D01's untruncated-Weibull convention; it does not simply import D01's completed stock series | This is a methodological dependency, not a direct D01-stock-to-D06-stock file-copy edge. D02–D05 changed the input/price/initialization context |
+| D06 → D07 | [US_D07_level_accounting_panel_consumption.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_D07_level_accounting_panel_consumption.R:99) reads the D06 panel; lines233–244 carry the real/current capital objects into its accounting panel | ME, NRC and total real stock match D06 exactly over94 complete year pairs per series |
+| D07/D06 → D09 | [US_D09_gpim_capital_output_distribution_visual_validation_report.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_D09_gpim_capital_output_distribution_visual_validation_report.R:93) reads D07 wide and D06 capital; its capital/output figure-data file preserves the real-stock fields | Three real stocks match D06 exactly over94 complete year pairs each |
+| Standard D10 | [US_D10_us_econometric_and_accounting_source_of_truth_dataset.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_D10_us_econometric_and_accounting_source_of_truth_dataset.R:30) reads D06 and D07, merging the panels and retaining existing nonmissing D07 values; lines99–102 create log stocks and composition | The three real-stock fields in D10_us_source_of_truth_panel_wide.csv match D06 exactly over94 pairs each. The equality was checked, not inferred from the merge |
+| Clean D10 | [US_D10_clean_build_source_of_truth_dataset.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_D10_clean_build_source_of_truth_dataset.R:61) reads D09 figure-data and maps K_real_ME_refrozen/K_real_NRC_refrozen to K_ME/K_NRC at lines141–149 | K_ME, K_NRC and K_capacity match the corresponding D06 real stocks exactly over94 pairs each. Here K_ME means gross-survival real capital, whereas the same variable name in the S20 path denotes net current-cost capital |
+
+D06's annual real stocks sum constant-price investment vintages weighted by survival, without an age-price depreciation factor in that stock sum. This is evidence of a gross-survival construction. Sector mapping, initialization, prices and adequacy as physical capital in operation remain substantive validation questions.
+
+## Which estimator uses which stock?
+
+| Estimator/model family | Input and capital variables | Level of verification and disposition |
+|---|---|---|
+| S50 aggregate IM-OLS:48 stored models, including M2.11a/M2.11b | [US_S50_section31_imols_estimation.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_S50_section31_imols_estimation.R:30) selects output/gpim_specB_components_long.csv, with S41 fallback only if absent; k_cap enters X_mat | Current preferred file exists. Every stored model's k_cap matches log(net ME+net NRC), maximum absolute numerical difference across models4.974e-14. **Net current-cost path**, confirmed in stored designs |
+| S61 heterogeneous IM-OLS:48 stored models, including M2.44b | [US_S61_section32_imols_specB.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_S61_section32_imols_specB.R:29) reads the same component file; k_NRC and composition are centered for the design | Stored structures and available composition columns match the corresponding net-stock logs; largest numerical difference1.759e-13. **Net current-cost path**, confirmed in stored designs |
+| D12C restricted-DOLS:2 stored model objects, LL11 and LL22 | [US_D12C_controlled_preliminary_rdols_estimation.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_D12C_controlled_preliminary_rdols_estimation.R:448) reads D10 clean; lines485–491 build log(K_ME), log(K_NRC) and wage interactions | Code, input-discovery ledger and existing model specifications identify the **D06 gross-survival path via clean D10**. Objects explicitly say CONTROLLED_PRELIMINARY and NOT_FINAL_MANUSCRIPT_ESTIMATION |
+| D12F robustness:15 stored objects | [US_D12F_controlled_rdols_robustness_execution.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_D12F_controlled_rdols_robustness_execution.R:99) locates D10 clean through the D12E discovery ledger; lines148–155 form capital logs and interactions | Recorded input ledger points to the same D10 clean file. Stored objects are restricted-DOLS controlled preliminary models. **Gross-survival path**, supported by code/recorded provenance |
+| D12F-R no-trend robustness:17 stored objects | [US_D12F_R_no_trend_rdols_robustness_reconciliation.R](C:/ReposGitHub/Capacity-Utilization-US_Chile/codes/US_D12F_R_no_trend_rdols_robustness_reconciliation.R:103) resolves clean D10 through prior discovery ledgers, then constructs its capital logs at lines143–150 | Same recorded clean-D10 input; objects retain preliminary/no-trend scope. **Gross-survival path**, supported by code/recorded provenance |
+| S15B/S15C/S15C2 demand-control regressions | These read D10 for real output but estimate output–demand relations | They do **not** establish capital-stock consumption merely because they read a D10 file; no capital regressor in their displayed output–demand equation |
+| S90 path-dependent robustness and beamer source audit | Read clean D10 and also frozen S34/S35 inputs | Mixed-source downstream checks. The D10 capital leg is gross; frozen coefficient/design inputs are a separate lineage. This audit does not certify the entire combined exercise or each reconstructed path |
+
+The 34 D12 objects were read, but they do not provide the same stored numerical design matrices as the S50/S61 objects. Their code, specifications and discovery ledgers support gross-stock consumption; the discovery ledgers inspected have file paths and dimensions, not input checksums. Exact byte identity of the historical fitting input cannot be certified from those ledgers alone.
+
+The primary scope is the requested D01/D06/D10 chain, all S50/S61 stored models and all locally present D12C/D12F/D12F-R objects. Other legacy S31/S35/S40 branches are not claimed fully closed by this report. The source-only inventory remains available for broader tracing.
+
+## Dependencies before adoption
+
+1. **Physical-stock compliance and model adoption are separate.** D12's gross-survival path is a candidate for satisfying the binding stock rule, not proof of final capacity identification or approval to replace the paper's results.
+2. **Warm-up versus estimation years:** D06's initialization ledger sets analysis_start_year_if_known=1947, with ME construction starting1925 and NRC1931, and calls earlier years warm-up, not modeled observations. D12C LL11 records a full1931–2024 sample and effective1933–2023 sample. Later authorizations and the adequacy of early stocks must be reconciled before final use.
+3. **Two D10 builds coexist.** Standard D10 and clean D10 have different inputs and roles; consumers must name the exact panel, not simply “D10.”
+4. **Valuation and coverage:** D06 distinguishes real gross-survival stocks from current-valued gross-survival stocks. These must also be distinguished from the S20 net current-cost series. K_ME/K_NRC names alone cannot establish meaning.
+5. **R1 and other open questions:** the accumulation closure must use compatible capital/investment/depreciation definitions; empirical correspondence, inference and the missing corrected2.5A package retain their status. No later empirical contract is silently adopted over the JMP authorial locks.
+
+## Evidence and reproducibility
+
+- [R read-only inspection code](inspect_existing_US_stock_artifacts.R)
+- [R artifact checks](artifact_checks.csv): dataset identity comparisons, one row set per stored S50/S61 model, and metadata for all34 preliminary D12 objects.
+- [Source fingerprints before verification](source_fingerprints_before.json)
+- [Preservation result](preservation.json)
+- [R stderr](R_inspection_stderr.txt): startup locale warnings; R inspection exited successfully.
+
+Before and after the verified R inspection pass,537 selected source/artifact files had identical SHA-256 fingerprints. The saved RDS files were read with readRDS; no lm, DOLS, IM-OLS, producer source(), download or plotting call was executed. No empirical output was regenerated. Numeric comparisons are identity diagnostics only, not significance or robustness tests.
+
+All files created by this task are management/audit artifacts in this inspection directory. The empirical and manuscript repositories remain unmodified. Git access to the empirical repository remains unavailable to the local Git process as recorded in the preceding inspection; source/artifact fingerprints provide the preservation evidence here. No re-estimation, plot regeneration, commit or push occurred.

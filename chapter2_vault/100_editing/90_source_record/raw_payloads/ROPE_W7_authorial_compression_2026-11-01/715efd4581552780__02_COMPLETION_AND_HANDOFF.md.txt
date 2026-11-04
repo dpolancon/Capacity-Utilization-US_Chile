@@ -1,0 +1,27 @@
+# W7 completion and handoff
+
+W7-R01 · 1 November 2026 · Installed in the actual local working tree, including uncommitted material
+
+The three revised compression examples are applied exactly to S032-P009, S032-P010 and S06-P010 in the Markdown notes. The [assembled review](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md) and staging map have been regenerated. The locked editorial principle is recorded in both changed notes, the §3.2 revision record, the generated map and readiness note.
+
+The article contains **7,624 approximate main-text words**, a 197-word abstract and a 671-word conclusion. The applied three-paragraph set has 570 words versus 659 in the fuller authorial proposals, and 467 in pre-application W6. The gain over W6 preserves the recovered development; no further trimming occurred during application.
+
+## Validation
+
+The prepared and live assemblies pass: **8 modules, 65 paragraph IDs, 19 reference identities, 57 recorded citation occurrences and 202 local links**. Only the three selected tagged paragraphs changed, verified against the exact revised external proposals. The other 62 paragraphs are unchanged. An unrecorded §3.2 prose change was rejected by the revision guard.
+
+The accepted §3.2 snapshot, TeX payload and manifest remain byte-identical, as do the six accepted paragraphs, the other unchanged §3.2 paragraphs and the full acquisitions exhibit. The [application report](01_APPLICATION_AND_PRESERVATION.md) maps the evidence commitments and locked principle. The provenance record retains the full previous W6 record, including W2 lineage.
+
+## Preservation
+
+Of 528 repository files, **7 existing staging files changed** and **521 remain byte-identical**. No repository file was added or deleted. The seven files comprise two section notes, the current §3.2 provenance record, the assembler's revision recognition/status text, two derived views and readiness note. Git HEAD, branch, index and staged diff are unchanged; nothing was staged or committed. LaTeX, the live bibliography, figures, literature and original editorial controls remain untouched.
+
+All prior fuller proposals and pilot files remain unchanged, with additional verified copies in `fuller_and_pilot_reserve/`. Full pre-change copies of all seven applied files are in `before_repository/`. Neither reserve enters the manuscript assembly.
+
+- [Exact changes and preservation rationale](01_APPLICATION_AND_PRESERVATION.md)
+- [Live assembly result](LIVE_ASSEMBLY_CHECK.json)
+- [Repository/Git preservation receipt](PRESERVATION_RECEIPT.json)
+- [Paragraph and count checks](VALIDATION.json)
+- [Fuller/pilot reserve manifest](RESERVE_MANIFEST.json)
+
+The applied passages are ready for reading in context. This installation does not declare whole-paper acceptance, admit sources, pass Gate A or integrate LaTeX. The remaining author-review items from W5/W6—including Figure 1 provenance and the assistance disclosure—remain open.

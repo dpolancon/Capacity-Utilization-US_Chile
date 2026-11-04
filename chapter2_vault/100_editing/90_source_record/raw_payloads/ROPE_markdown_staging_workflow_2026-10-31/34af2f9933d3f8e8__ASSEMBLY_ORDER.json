@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "modules": [
+    {
+      "id": "F00",
+      "path": "sections/00_FRONT_MATTER.md"
+    },
+    {
+      "id": "S01",
+      "path": "sections/01_INTRODUCTION.md"
+    },
+    {
+      "id": "S02",
+      "path": "sections/02_ANTECEDENTS.md"
+    },
+    {
+      "id": "S03P",
+      "path": "sections/03_SECTION_OPENING.md"
+    },
+    {
+      "id": "S031",
+      "path": "sections/03_1_FRAMING.md"
+    },
+    {
+      "id": "S032",
+      "path": "sections/03_2_ACCEPTED_INFRASTRUCTURE.md",
+      "protected_payload": "_preserved/S03_2_ACCEPTED.tex"
+    },
+    {
+      "id": "S04",
+      "path": "sections/04_CRISIS.md"
+    },
+    {
+      "id": "S05",
+      "path": "sections/05_LATER_PRACTICES.md"
+    },
+    {
+      "id": "S06",
+      "path": "sections/06_CONCLUSION.md"
+    }
+  ]
+}

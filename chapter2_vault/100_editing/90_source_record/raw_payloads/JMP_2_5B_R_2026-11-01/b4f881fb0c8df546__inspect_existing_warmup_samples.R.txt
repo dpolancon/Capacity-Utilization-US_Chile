@@ -1,0 +1,34 @@
+# Read existing sample/model metadata only. No estimation or model producer.
+b <- commandArgs(trailingOnly=TRUE)[1]
+rows <- list()
+scalar <- function(x, default=NA) if(length(x)) x[[1]] else default
+for(stage in c("D12C_CONTROLLED_PRELIMINARY_RDOLS_ESTIMATION",
+              "D12F_CONTROLLED_RDOLS_ROBUSTNESS_EXECUTION",
+              "D12F_R_NO_TREND_RDOLS_ROBUSTNESS_RECONCILIATION")) {
+ for(p in list.files(file.path(b,"output/US",stage,"rds"),pattern="\\.rds$",full.names=TRUE)) {
+  x<-readRDS(p)
+  cstage<-startsWith(stage,"D12C_")
+  s<-x$sample; r<-if(cstage)x$specification else x$run
+  start<-if(cstage)scalar(s$effective_start) else scalar(s$effective_start_year)
+  end<-if(cstage)scalar(s$effective_end) else scalar(s$effective_end_year)
+  lag<-scalar(r$n_lag);lead<-scalar(r$n_lead)
+  ccstart<-if(cstage)scalar(s$full_start) else scalar(s$complete_case_start_year)
+  if(is.na(ccstart))ccstart<-scalar(r$complete_case_start_year)
+  earliest<-start-lag-1
+  trend<-if(cstage)"TREND_INCLUDED" else scalar(x$deterministic_closure,
+               if(grepl("D12F_R_",stage))"NO_TREND" else "TREND_INCLUDED")
+  sf<-grepl("NO_TREND",trend)
+  permitted<-earliest>=1947
+  use<-if(!permitted)"SET_ASIDE_PRE_1947_STOCK_SUPPORT" else if(sf)
+       "CONDITIONAL_PAPER_CANDIDATE_NO_TREND" else "DIAGNOSTIC_TREND_COMPARATOR"
+  gates<-x$gates
+  df<-if(cstage)NA_character_ else scalar(gates$df_gate,NA_character_)
+  rows[[length(rows)+1L]]<-data.frame(stage=stage,model_id=sub("\\.rds$","",basename(p)),
+    effective_start=start,effective_end=end,n_effective=scalar(s$n_effective),
+    n_lag=lag,n_lead=lead,complete_case_start=ccstart,
+    earliest_stock_support=earliest,support_matches_complete_start=earliest==ccstart,
+    has_pre1947_support=!permitted,deterministic_closure=trend,df_gate=df,
+    preliminary_status=scalar(x$status),recommended_role=use,stringsAsFactors=FALSE)
+ }
+}
+write.csv(do.call(rbind,rows),stdout(),row.names=FALSE,na="")

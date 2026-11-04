@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "prior_run_manifests_checked": 7,
+  "prior_run_artifacts_hashed": 127,
+  "changed_run_artifacts": [],
+  "missing_run_artifacts": [],
+  "phase_one_artifacts_checked": 29,
+  "changed_phase_one_artifacts": [],
+  "missing_declared_completed_artifacts": [],
+  "scope": "Integrity checks only at deadline closure; no new scientific work",
+  "P9": "NOT_STARTED",
+  "P10": "FULL_COMPLETION_PENDING"
+}

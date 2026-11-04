@@ -1,0 +1,64 @@
+{
+  "method": "Whitespace count of tagged prose only, including in-text references, excluding headings/exhibit. Descriptive, no reduction target.",
+  "partial_paper": true,
+  "sections": {
+    "AR-031": {
+      "before": 896,
+      "after": 898,
+      "paragraphs": 7,
+      "share_of_available_prose_pct": 15.6
+    },
+    "AR-032": {
+      "before": 1455,
+      "after": 1455,
+      "paragraphs": 9,
+      "share_of_available_prose_pct": 25.2
+    },
+    "AR-041": {
+      "before": 518,
+      "after": 518,
+      "paragraphs": 3,
+      "share_of_available_prose_pct": 9.0
+    },
+    "AR-042": {
+      "before": 376,
+      "after": 380,
+      "paragraphs": 2,
+      "share_of_available_prose_pct": 6.6
+    },
+    "AR-043": {
+      "before": 669,
+      "after": 690,
+      "paragraphs": 4,
+      "share_of_available_prose_pct": 12.0
+    },
+    "AR-044": {
+      "before": 499,
+      "after": 499,
+      "paragraphs": 3,
+      "share_of_available_prose_pct": 8.6
+    },
+    "AR-045": {
+      "before": 677,
+      "after": 677,
+      "paragraphs": 4,
+      "share_of_available_prose_pct": 11.7
+    },
+    "AR-05": {
+      "before": 657,
+      "after": 657,
+      "paragraphs": 5,
+      "share_of_available_prose_pct": 11.4
+    }
+  },
+  "total_before": 5747,
+  "total_after": 5774,
+  "changed_ids": [
+    "AR-031-05",
+    "AR-041-03",
+    "AR-042-02",
+    "AR-043-01",
+    "AR-043-02",
+    "AR-043-03"
+  ]
+}

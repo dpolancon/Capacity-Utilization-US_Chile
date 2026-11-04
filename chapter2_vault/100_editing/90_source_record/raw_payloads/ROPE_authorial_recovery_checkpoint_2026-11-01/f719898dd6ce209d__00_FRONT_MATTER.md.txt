@@ -1,0 +1,68 @@
+---
+module_id: "F00"
+text_status: "W6_review_pending"
+protection: "editable"
+seed_path: "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex"
+seed_sha256: "CD9E75F2099335042A775E369ABCF7C197E0E50CBE27013CFD60352EB10C44F0"
+reconciliation_status: "W6_bounded_claims_selectivity_ownership_and_synthesis"
+revision_id: "W6-R01"
+assembly_role: "article"
+---
+<!-- manuscript:start -->
+# Capacity Utilization and the Political Economy of Macroeconomic Measurement during American Keynesianism [^F00-fn1]
+
+<!-- pid:F00-P001 -->
+Diego Polanco[^F00-fn2]  
+Department of Economics, University of Massachusetts Amherst  
+`dpolanconeco@umass.edu`
+
+## Abstract
+
+<!-- pid:F00-P007 -->
+Capacity-utilization measurement was reconstructed during the crisis of American Keynesianism, retaining survey inputs while changing coverage, estimation and publication. This article traces the formation of that statistical capability and its uses in judgments about expansion. Hansen's public-management program and Samuelson's methodological and pedagogical reformulations made productive possibilities a problem of economic knowledge within a commitment to stabilization and privately organized activity. McGraw–Hill collected corporate observations, which Federal Reserve staff transformed into recurring official estimates. Its corporate expansion locates the accumulation of informational ownership alongside this division of work. Strategic selectivity concerns the institutional support that made particular representations regularly available for economic judgment. Baran and Sweezy's critical appropriation is central: their use of corporate and public information distinguished productive improvements from the investment through which they might be realized, without requiring endorsement of monopoly-capital theory. During the Fordist crisis, investment disputes exposed the limits of utilization judgments, while the reconstruction of 1973–1977 supplied observations for inflation analysis and critical profitability research. The historical result is a maintained capability to produce authoritative, revisable measurements whose implications for accumulation remained contested. This distinction also qualifies the use of official ratios and inflation benchmarks in contemporary arguments about normal utilization.
+
+<!-- pid:F00-P003 -->
+**Keywords:** Capacity Utilization; American Keynesianism; Fordism; Macroeconomic Measurement; Ideology.
+
+<!-- pid:F00-P004 -->
+**JEL Codes:** E01; E32; B22; N12; P16.
+
+[^F00-fn1]: This paper benefited from AI-assisted editing using Qwen3.6 Plus for syntax refinement, structural suggestions, and stylistic consistency checks. All analytical arguments, historical interpretations, and substantive content remain the author's sole responsibility.
+
+[^F00-fn2]: Doctoral Candidate in Economics, Department of Economics, University of Massachusetts Amherst.
+<!-- manuscript:end -->
+
+# Working notes
+
+## Current W6 clarification
+
+W6-R01 is the current review-pending version, authorized by the author's bounded clarification instruction. Changed paragraphs: F00-P007. Stable paragraph IDs and existing citations remain in place. The pass aligns explanatory claims with documented formation, reconstruction and analytical use; it clarifies strategic selectivity as institutional support for representations available to economic judgment, and situates McGraw–Hill's expansion as ownership history alongside the corporate–public division of work. No new source, selection motive, acquisition effect or crisis-caused revision is asserted. The shortened conclusion retains the body distinctions without repeating every source limitation.
+
+The [W6 change and preservation report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W6_bounded_clarification_2026-11-01/01_CHANGE_AND_PRESERVATION_REPORT.md) maps the edits to retained evidence and records the §3.2 substance check. The [completion record](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W6_bounded_clarification_2026-11-01/02_COMPLETION_AND_HANDOFF.md) records validation and installation. Earlier pass notes below are historical accounts, not current completion status. W5 citation reconciliation remains in force. Author acceptance, source admission/Gate A and LaTeX integration do not follow from W6.
+
+
+W4 follows the consolidated five-section outline and the developed W1–W3 body. It is a review-pending Markdown writing pass, with no new author acceptance, source admission, Gate A decision or LaTeX integration. The entire §3.2 note, historical snapshot, TeX payload and revision record remain unchanged. W1–W3 body modules, exhibits, bibliography, literature notes and editorial controls are also unchanged.
+
+The [W4 alignment and source report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W4_opening_conclusion_2026-11-01/01_ALIGNMENT_AND_SOURCE_REPORT.md) maps promises to body evidence and records the theoretical-position correction. The [completion record](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_W4_opening_conclusion_2026-11-01/02_COMPLETION_AND_HANDOFF.md) gives preservation and assembly results. This pass rereads the developed notes and their recorded source limits; it does not newly authenticate original sources or normalize bibliography identities.
+
+## W4 abstract alignment
+
+F00-P007 replaces P006 after the body, conclusion and introduction have been read together. P002/P005 remain retired earlier abstract versions. Title, author, P001/P003/P004, keywords, JEL codes, footnote definitions and the existing disclosure are preserved exactly. The disclosure is not updated or certified as publication-ready in this pass; eventual author review remains open.
+
+| Abstract claim | Developed body basis | Boundary |
+|---|---|---|
+| Crisis puzzle and rise of government by numbers | S03P-P008–P018; S04-P018/P027–P033 | Institutional relationship and differing chronologies, not a complete explanation of the demise. |
+| Corporate expansion and selective institutionalization | S032-P002/P005/P009/P010 and Table 1 | Corporate expansion locates resources and ownership; no acquisition-caused uptake or unified survey network. |
+| Baran–Sweezy critical appropriation | S031-P009–P015 | Central inquiry, explicitly without theoretical endorsement. |
+| Investment, reconstruction and sedimentation | S04-P019–P029 | Distinct mechanisms and retained survey inputs. |
+| Different analytical judgments | S04-P030–P033 | Inflation warning and critical profitability use; no adopted rule or policy-effect claim. |
+| Contemporary implication | S06-P011; S032-P001/P004 | Distinctions among empirical objects; no determination of a theoretical normal rate. |
+
+## Handoff and provenance
+
+The abstract is excluded from the illustrative 8,000-word main-text allocation and follows the 180–220-word envelope. The seed hash remains the original import provenance. The before-copy preserves the previous full note. W5 citation/declaration readiness and author review remain separate; LaTeX integration stays on hold.
+
+- [Introduction](01_INTRODUCTION.md#working-notes)
+- [Conclusion](06_CONCLUSION.md#working-notes)
+- [Paper map](../00_PAPER_MAP.md)
+- [Research reserve](../RESEARCH_RESERVE.md)

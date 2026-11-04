@@ -1,0 +1,63 @@
+# P9 — Authorial editing readiness
+
+Prepared 2026-11-03 under the author's request to resume the unfinished pass. **Editing preparation is complete; manuscript implementation and adoption of the new prose are pending.** All earlier runs, authorial locks, source data and empirical results are preserved. The old automation remains deleted; this is a manual continuation in the current chat.
+
+The six-section plan remains suitable. Its economic argument is still the backbone: the internally divided firm connects market anarchy and distributive conflict to technique choice; technique and productive reinvestment condition capacity formation; effective demand conditions realization. The audit changes which empirical claims can carry that argument. It supplies no reason to replace the author's political-economic vocabulary or reorganize the locked sections.
+
+## Reviewable passage proposals
+
+1. [Capital measurement: original and restrained proposal](../proposals/MEASUREMENT_BEFORE_AFTER.md). Preserves the machine-in-service example, first-person measurement responsibility and the stock/capacity distinction. The source is manuscript section4.tex, lines 25–34. The net-stock statement is narrowed to the two traced US applications; sector, prices and survival remain explicit requirements. This is a substantive qualification under the existing measurement decision, not a claim of same-meaning copyediting.
+2. [Productive investment and distribution: accounting prose comparison](../proposals/PRODUCTIVE_REINVESTMENT_BEFORE_AFTER.md). Converts the checked 1959–1960 current-dollar observations into a concrete example of investment allocation and investment relative to surplus. Its “before” is P5's synthetic audit paragraph, not a human voice exemplar. All numbers are from the saved R-produced table, with display rounding traced separately.
+
+The adopted firm-to-R1 pair is retained **without another revision**. It already distinguishes managerial choice from implemented technique and states the counterfactual normal-path assumption. Rewriting it again would add no established improvement. Its prior independent review remains valid only at its documented passage/version scope.
+
+## Test of all six sections against the backbone
+
+| Locked section | Connection it must carry | Concrete source and next operation | Readiness and main-text responsibility |
+|---|---|---|---|
+| 1. Introduction | Capacity denominator → structural proposition → empirical contribution → aggregate/heterogeneous/external progression | Existing section1.tex 4–14, 36–65 and 91–118; micro-outline 1.1–1.6. Retain the direct capacity question and scholarly reconstruction; review categorical claims about all competing methods/statistical observation | Structure retained. The title, contribution and 133-word abstract stay verbatim. Their series-related empirical payload requires the existing measurement/recovery/inference work before manuscript use; this package does not silently change the lock |
+| 2. The Internally Divided Firm and Productive Capacity | Control/cooperation → desired technique → implementation assumption → normal capacity growth → reinvestment and realization | section2.tex 44–243; section3.tex 36–209 and adopted remark at 121–138. Retain source discussion and approved R1 derivation. Keep heterogeneous capital at 210–437 and external implementation at 438–848 in their locked order | Keep the choice domain, frontier, implemented-technique assumption, normal labor services and short capacity derivation in the body. State $g_{Y^p}^N=\theta^N(\omega)g_K^N$ with $\mu^N=1$ when the path is first constructed. Preserve the fixed-accumulation versus total-response distinction |
+| 3. Measurement and Empirical Construction | Capital concept → observables → conditional empirical relation → capacity law and normalization | section4.tex 9–87 and micro-outline 3.1a–3.3b. Insert the proposed measurement passage only after review; place the NFC accounting example after definitions in 3.1b. Use the P7 source-family map and P6 estimand distinction in 3.2 | This is the main empirical repair point. Main text must disclose sector/asset/valuation boundaries, productive investment versus stock weighting, the empirical estimand and the level anchor. Source and inference detail can support those statements in appendices |
+| 4. Capacity Utilization in the United States and Chile | Aggregate question → composition question → external-feasibility question, with each series attached to its actual construction | section4.tex 1128–1720; micro-outline 4.1a–4.3c; 2.5C model/state corrections. Keep contrary signs and specification-specific evidence visible. Keep Chile's parsimonious coefficients separate from its full-model capacity illustration | No new preferred US estimate selected. D12 gross-stock objects, older S50/S61 paths and isolated corrected candidates remain separate. A weighted-wage-pressure definition cannot relabel an old fitted coefficient. Chile remains exploratory |
+| 5. Unbalanced Growth and Historical Realization | Reproduction conditions → observed patterns/tensions → warranted comparative historical explanation | section5.tex 4–40; section2.tex 374–444; micro-outline 5.1–5.5. Retain actors and institutional relations where supported rather than substitute a generic “structural mechanism” paragraph | The theoretical causal proposition remains forceful. Historical interpretation has its own evidence burden. A theta unequal to one is not by itself a proof that demand fails to realize capacity; the reinvestment–realization relation must do that work |
+| 6. Conclusion | What the structural construction adds → what the series contribute → precise comparative research question | section6.tex 4–88; micro-outline 6.1–6.3; locked contribution. Retain the aggregate-to-heterogeneous-to-external progression and the proposed comparison with alternative methods | Do not conclude with unreconciled elasticities or validated-capacity claims. The comparative agenda specifies capacity concepts, coverage, valuation and normalization within each country and across cases |
+
+These are connected argumentative tasks, not a quota of paragraphs to generate independently. A suitable original passage is retained or moved before rewriting is considered. No new analytical theorem, organizational settlement mechanism, historical explanation or exact-nesting claim is supplied by an outline entry.
+
+## Essential derivations and appendix allocation
+
+The existing A–F arrangement is a **proposal**, not a newly ratified appendix lock. Preserve its distinction between economic argument and supporting detail:
+
+- **Main Section 2:** assumptions that make the technique-to-capacity step possible; its essential derivation; counterfactual normal utilization and minimal normal-reinvestment assumption; distributional comparative-static conditions; heterogeneous composition term; foreign-exchange-to-investment/implementation relation. A central persistence condition cannot first appear in an appendix.
+- **Main Section 3:** physical capital in operation, country/asset/sector/price boundaries, what the coefficient measures, the capacity growth law, normalization and consequential uncertainty. A gross operating inventory is an input to capacity construction; the two must remain distinct.
+- **A:** complete source and historical capital-construction records, including NFC selector corrections, investment-price vintage, survival/value assumptions and initialization sensitivity.
+- **B/C/D:** full US aggregate, US heterogeneous and Chile specification-specific supporting results. Preserve separate coefficient/state identities and exploratory Chile status.
+- **E:** exact estimator/inference implementation, critical-value provenance, retained covariance/design requirements and stochastic diagnostics. A detailed appendix does not replace the short interpretive qualification needed beside the result.
+- **F:** longer R1 proofs, auxiliary cases and recovery algebra once reconciled. Keep proof failures/counterexamples in the review record; relocating them cannot validate a claim.
+
+The exact lettering and placement remain for author review. No appendix, label, table, figure or cross-reference is edited.
+
+## How the voice is protected
+
+The Constitution and Authorial Model v0.2 govern meaning and voice. The manuscript is a working authorial source with an existing disclosure of AI-assisted editing, not a certified held-out sample of unaided English. The author decides which passages best realize the voice.
+
+The main local choices are preservation of the machine example, keeping “I” for measurement responsibility, naming the actual investment and surplus quantities, and ending the example with what changes its ratio. Political-economic terms remain where they perform analytical work. Repetition of units, denominators and the stock/capacity distinction is necessary when removing it would change the interpretation.
+
+ARS econ-write supplies mechanics: concrete quantities, clear subjects, defined variables and an argument the reader can follow. Its applied causal-inference template, generic section arrangement and blanket dislike of illustrative work do not override this paper's structural proposition, locked six sections or exploratory Chile decision. The generic humanize skill's detector objectives and artificial rhythm targets do not apply under Constitution §§8–9 and 16. No style score or AI-probability measure is produced.
+
+The prose-register critic is used to locate internal editing language in the extracted reader-facing proposals. Editorial terms remain in this review record, where they identify work and evidence. The check and its limits are documented in [the self-check](SELF_CHECK_AND_REVIEW_REQUIREMENTS.md).
+
+## Claim control and numerical trace
+
+`../output/claim_to_evidence_map.csv` maps each proposed claim and affected section to its source, evidentiary category, qualification and unresolved dependency. `../output/prose_number_trace.csv` traces every rounded numerical value in the new example to P5's existing R output. No new quantitative result, statistical test or chart is produced in P9.
+
+Notation remains A/a and B/b for productivity levels/growth, Q=K/L with q its growth rate, y and k for log levels, and g_Y/g_K for growth. Capital composition kappa remains distinct from mechanization growth q. The paper's theta, chi, mu and normal/potential qualifiers retain their agreed meanings. The normal chi/surplus/physical-withdrawal convention remains a substantive decision for the later empirical design, not a prose fix.
+
+## Adoption and next implementation decisions
+
+The Constitution states in §5: **“The rewrite model must not be the sole authority certifying fidelity.”** The new proposals are therefore self-checked preparation, with independent semantic verification and author adjudication still required before adoption. This continuation preserves the prior prohibition on new subagents or messages to other tasks; it does not label the writer's own review independent. The older SAFE reports are not extended to these new versions.
+
+For author review, the concrete decisions are whether to retain the new measurement passage's scoped input sentence, whether the 1960 example gives the intended intuitive account, and how to place it without duplicating the later results discussion. No title, contribution, abstract, section heading or authorial-model change is proposed.
+
+Scientific work remains separate: independent investment prices, empirical survival/composition, value kernel and annual timing; the R1 empirical target and total response; estimator/governance/calibration reconciliation; and a later authorized re-estimation. C4 versus C2 remains a conditional technical comparison, with all 11 candidates retained. The missing corrected 2.5A package stays pinned. Chile remains exploratory. P10 will verify preservation and present the combined review gate with these dependencies explicit.
+

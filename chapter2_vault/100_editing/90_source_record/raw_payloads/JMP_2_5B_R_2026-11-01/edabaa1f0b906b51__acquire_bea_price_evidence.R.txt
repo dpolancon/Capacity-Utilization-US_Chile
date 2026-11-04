@@ -1,0 +1,92 @@
+# Public BEA source acquisition and deterministic preparation in R.
+# Credentials remain in memory and are redacted from the saved API envelope.
+args<-commandArgs(trailingOnly=TRUE);if(length(args)!=1)stop("Usage: Rscript acquire_bea_price_evidence.R RUN_DIR")
+run<-normalizePath(args[1],winslash="/",mustWork=TRUE)
+options(timeout=60)
+lib<-file.path(run,"R_library");dir.create(lib,showWarnings=FALSE)
+.libPaths(c(lib,.libPaths()))
+if(!requireNamespace("jsonlite",quietly=TRUE)){
+ tryCatch(suppressWarnings(install.packages("jsonlite",repos="https://cloud.r-project.org",lib=lib,type="binary",quiet=TRUE)),
+  error=function(e)stop("JSON parser installation unavailable; no API request attempted."))
+}
+if(!requireNamespace("jsonlite",quietly=TRUE))stop("JSON parser unavailable")
+key<-Sys.getenv("BEA_API_KEY")
+if(!nzchar(key))stop("Configured BEA key unavailable; no credential requested in chat")
+manifest<-list();parsed<-list()
+for(table in c("FAAt407","FAAt408")){
+ endpoint<-"https://apps.bea.gov/api/data"
+ query<-paste0(endpoint,"?UserID=",utils::URLencode(key,reserved=TRUE),
+ "&method=GetData&datasetname=FixedAssets&TableName=",table,"&Frequency=A&Year=ALL&ResultFormat=JSON")
+ rawtext<-tryCatch(suppressWarnings({
+  con<-url(query,open="rb",method="libcurl");txt<-readLines(con,warn=FALSE);close(con);paste(txt,collapse="\n")
+ }),error=function(e)NULL)
+ if(is.null(rawtext)){
+  manifest[[table]]<-data.frame(table=table,status="TRANSPORT_FAILED",source=endpoint,query="Credential held in environment; never logged",
+   raw_file="",retrieved_utc=format(Sys.time(),tz="UTC",usetz=TRUE),credential_redacted=TRUE)
+  next
+ }
+ redacted<-gsub(key,"[REDACTED]",rawtext,fixed=TRUE)
+ redacted<-gsub(utils::URLencode(key,reserved=TRUE),"[REDACTED]",redacted,fixed=TRUE)
+ target<-file.path(run,"raw",paste0("BEA_",table,"_current_API_redacted.json"))
+ if(file.exists(target))stop("Preserve existing raw download; use another run folder")
+ writeLines(redacted,target,useBytes=TRUE)
+ obj<-tryCatch(jsonlite::fromJSON(redacted,simplifyVector=TRUE),error=function(e)NULL)
+ data<-if(!is.null(obj))obj$BEAAPI$Results$Data else NULL
+ if(is.null(data)||!is.data.frame(data)||!nrow(data)){
+  manifest[[table]]<-data.frame(table=table,status="NO_DATA_OR_API_ERROR",source=endpoint,query=paste0("FixedAssets/",table,"; Frequency=A; Year=ALL"),
+   raw_file=basename(target),retrieved_utc=format(Sys.time(),tz="UTC",usetz=TRUE),credential_redacted=TRUE)
+  next
+ }
+ needed<-c("LineNumber","LineDescription","TimePeriod","DataValue")
+ if(!all(needed%in%names(data)))stop("Unexpected BEA data schema")
+ data$year<-as.integer(data$TimePeriod);data$line<-as.integer(data$LineNumber)
+ data$value<-suppressWarnings(as.numeric(gsub(",","",data$DataValue,fixed=TRUE)))
+ write.csv(data,file.path(run,"output",paste0(table,"_current_full.csv")),row.names=FALSE,na="")
+ parsed[[table]]<-data
+ manifest[[table]]<-data.frame(table=table,status="ACQUIRED_CURRENT_PAIR",source=endpoint,query=paste0("FixedAssets/",table,"; Frequency=A; Year=ALL"),
+ raw_file=basename(target),retrieved_utc=format(Sys.time(),tz="UTC",usetz=TRUE),credential_redacted=TRUE)
+}
+write.csv(do.call(rbind,manifest),file.path(run,"output/raw_download_manifest.csv"),row.names=FALSE,na="")
+writeLines(paste("R:",R.version.string,"; jsonlite:",as.character(utils::packageVersion("jsonlite"))),file.path(run,"reports/runtime.txt"))
+if(length(parsed)!=2L)stop("Matched pair incomplete; consult manifest. No source substitution.")
+for(t in names(parsed)){
+ d<-parsed[[t]]
+ parent<-unique(d$LineDescription[d$line==37])
+ me<-unique(d$LineDescription[d$line==38]);nrc<-unique(d$LineDescription[d$line==39])
+ if(!any(grepl("^Nonfinancial",trimws(parent),ignore.case=TRUE))||!any(grepl("^Equipment",trimws(me),ignore.case=TRUE))||!any(grepl("^Structures",trimws(nrc),ignore.case=TRUE)))stop("Current legal-sector row mapping requires review")
+}
+extract<-function(d,line){x<-d[d$line==line&is.finite(d$value),c("year","value")];if(anyDuplicated(x$year))stop("Duplicate source year");x[order(x$year),]}
+source<-read.csv("C:/ReposGitHub/Capacity-Utilization-US_Chile/output/US/S21_PROVIDER_V1_SOURCE_OF_TRUTH_INTAKE/csv/S21_source_panel_long_v1.csv",check.names=FALSE)
+prices<-list();diffs<-list();metadata<-list()
+for(asset in c("ME","NRC")){
+ line<-if(asset=="ME")38 else 39
+ x<-extract(parsed$FAAt407,line);q<-extract(parsed$FAAt408,line)
+ names(x)[2]<-"I_current";names(q)[2]<-"investment_quantity_index"
+ z<-merge(x,q,by="year",all=FALSE)
+ if(any(z$I_current<=0|z$investment_quantity_index<=0)||sum(z$year==2017)!=1)stop("Nonpositive source/reference missing")
+ I0<-z$I_current[z$year==2017];Q0<-z$investment_quantity_index[z$year==2017]
+ z$investment_price_2017_100<-100*(z$I_current/I0)/(z$investment_quantity_index/Q0)
+ z$investment_real_2017_millions<-I0*z$investment_quantity_index/Q0
+ z$asset<-asset;z$sector<-"NFC";z$price_concept<-"Implied investment price from same-retrieval FAAt407/408"
+ z$status<-"CURRENT_MATCHED_PAIR_SEPARATE_FROM_FROZEN_VINTAGE"
+ prices[[asset]]<-z
+ old<-source[source$variable_id==paste0("NFC__",asset,"__gross_investment_current_cost"),c("year","value")]
+ zz<-merge(z[,c("year","I_current")],old,by="year");zz$asset<-asset
+ zz$nominal_difference<-zz$I_current-zz$value;zz$relative_difference<-zz$I_current/zz$value-1
+ diffs[[asset]]<-zz
+ metadata[[asset]]<-data.frame(asset=asset,sector="NFC",nominal_table="FAAt407",quantity_table="FAAt408",source_line=line,
+ nominal_unit=paste(unique(parsed$FAAt407$CL_UNIT[parsed$FAAt407$line==line]),collapse=";"),
+ nominal_UNIT_MULT=paste(unique(parsed$FAAt407$UNIT_MULT[parsed$FAAt407$line==line]),collapse=";"),
+ quantity_unit=paste(unique(parsed$FAAt408$CL_UNIT[parsed$FAAt408$line==line]),collapse=";"),
+ quantity_UNIT_MULT=paste(unique(parsed$FAAt408$UNIT_MULT[parsed$FAAt408$line==line]),collapse=";"),
+ paired_start=min(z$year),paired_end=max(z$year),paired_n=nrow(z),
+ frozen_overlap_n=nrow(zz),exact_nominal_overlap=sum(zz$nominal_difference==0),
+ max_absolute_relative_nominal_revision=max(abs(zz$relative_difference)),
+ vintage_disposition="Current paired source; do not label frozen-vintage match without explicit evidence")
+}
+write.csv(do.call(rbind,prices),file.path(run,"output/NFC_current_matched_investment_prices.csv"),row.names=FALSE,na="")
+write.csv(do.call(rbind,diffs),file.path(run,"output/current_vs_frozen_nominal_investment.csv"),row.names=FALSE,na="")
+write.csv(do.call(rbind,metadata),file.path(run,"output/price_source_metadata.csv"),row.names=FALSE,na="")
+cat("Matched current NFC investment-price evidence acquired. Source metadata:\n")
+print(do.call(rbind,metadata),row.names=FALSE)
+cat("No econometric fits or canonical source edits.\n")

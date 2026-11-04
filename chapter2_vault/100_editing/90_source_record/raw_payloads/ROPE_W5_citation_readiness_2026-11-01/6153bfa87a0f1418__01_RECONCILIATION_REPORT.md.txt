@@ -1,0 +1,63 @@
+# W5 — Citation reconciliation and assembly readiness
+
+1 November 2026 · W5-C01 · Reconciled for Markdown review. Author acceptance, Gate A and LaTeX transfer remain separate.
+
+## Result and authority
+
+W5 reconciles the 19 sources directly cited in the active article and records 57 citation occurrences, including Figure 1 and Table 1. It distinguishes publication identity, the edition or version actually accessed, and the locator system. The current register replaces the accumulated historical inventories, while a complete before-copy preserves those inventories and their earlier decisions.
+
+The [citation ledger](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/CITATION_LEDGER.json) is the structured reference source. The [reference list](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/REFERENCES.md) and its copy at the end of the [assembled review](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md) are generated from it. The [current register](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/CITATION_REGISTER.md) provides paragraph locations and version decisions; the [readiness note](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLY_READINESS.md) identifies the remaining author decisions and access limits.
+
+The sole change to active manuscript prose is **Trezzini and Pignalosa 2024 → 2026** in S01-P024. This adopts the final issue year while retaining the 2024 online publication date in the reference. All other manuscript-region text, paragraph IDs, §3.2's entire note and its preservation materials remain unchanged. W5 does not revise the W1–W4 argument.
+
+## Reconciled identities
+
+| Record | Reconciliation | Evidence and locator treatment |
+|---|---|---|
+| Backhouse 2015a | *Revisiting Samuelson's Foundations of Economic Analysis*, JEL 53(2), 326–350. | Accessed AAM version 3 remains the pinpoint source: pp.3, 21, 36–37. Its cover supplies final metadata and DOI. No guessed mapping into journal pages. |
+| Backhouse 2015b | *Samuelson, Keynes and the Search for a General Theory of Economics*, Italian Economic Journal 1(1), 139–153. | AAM version 2, pp.14–17; a separate work from the existing live Backhouse key. The a/b sequence follows title order. |
+| Baran–Sweezy 1968 | English First Modern Reader Paperback Edition, Monthly Review Press; original/copyright 1966. | Original title and edition leaves read. Retained English pp.95–99 and 246–247 remain separate from the Spanish 1988 entry. |
+| Board 2017 | Official capacity/CU history, last updated June 30, 2017. | Current official HTML and footer retrieved. Unpaginated construction/revision paragraphs supply textual locators. |
+| Eckstein–Fromm 1968 | AER 58(5), 1159–1183. | Original scan cover and final page confirm extent; retained pp.1164–1172 and 1181 are printed pages. The end-page discrepancy in McElhattan's reference does not override the original. |
+| Foss 1963 | Survey of Current Business 43(6), 8–16. | Original June issue extract retrieved. Printed p.10/PDF3 visually confirms the capacity/equipment-use distinction. |
+| Hansen 1965 reprint | Complete Senate reprint identity, pp.2081–2092. | Reprint title, heading and endpoint checked; the following item begins at p.2093. Current claims retain pp.2081–2087. Original 1942 pamphlet catalog and the reprint's 1943 heading are recorded separately. |
+| Klein 1958 | Cowles Discussion Paper 49, January 17; L. R. Klein with assistance of M. David. | Original cover visually checked. The 53-page scan includes exhibits, so a global page offset would be false. Printed pinpoints are retained. |
+| Klein 1973 | Main paper assisted by Virginia Long, with named comments/general discussion, pp.743–763. | The article's authorship presentation governs over a catalog's flattened contributor list. Greenwald, Edmonson, Perry and Greenspan remain named in the prose. |
+| McElhattan 1978 | Rose McElhattan, Fall Economic Review, 20–30. | Original title/p.20 checked; existing pp.22–25, 27–30 retained. Article identity is resolved independently of the unknown exact CU release. |
+| Munroe 2007 | Mary H. Munroe's NIU timeline within the publishing-industry project. | Project page confirms authorship and March 13, 2007 update; timeline rows locate the seven cited events. This is verification of the compilation, not independent transaction verification. |
+| Nerozzi 2007 | Sebastiano Nerozzi, Florence WP08/2007, November. | Accessed title leaf and W1 source identify author/version. The faulty live 2009 chapter record cannot receive these pp.5–6. |
+| Nikiforos 2016 | CJE 40(2), 437–467, DOI identified. | Publisher confirms issue year 2016 and online date January 22, 2015. Abstract checked for relevance; no new full-text empirical validation. |
+| Nourse and associates 1934 | Work identity and publication history reconciled; no invented complete author list. | Library of Congress record identifies first publication June 1934 and describes a fifth impression from 1938. It is not claimed to be the copy behind Figure 1. Its inherited p.229 attribution remains uncollated. |
+| Pearce–Hoover 1995 | Kerry A. Pearce and Kevin D. Hoover, *After the Revolution*, HOPE 27 Supplement, 183–216. | Author-hosted article and publisher-deposited metadata identify the article. The live *Principles of Economics* record has wrong authors, title and type. |
+| Raddock–Forest 1976 | Richard D. Raddock and Lawrence R. Forest, Bulletin 62, November, 892–905. | Signed note, issue headers and final page checked in local extract; current locators remain pp.892, 894–897. |
+| Trezzini–Pignalosa 2026 | Attilio Trezzini and **Daria** Pignalosa; ROPE 38(3), 1031–1056. | Publisher page and Crossref deposit confirm final issue and first online publication April 8, 2024. Only the prose citation year changes; no substantive attribution is added. |
+| Vidal 2015 | Printed chapter title and **283–305** extent. | Last local page is 305; publisher gives December 2015. Catalog variants with “Industrialization” are distinguished from the actual chapter title. |
+| Weisskopf 1979 | Thomas E. Weisskopf, CJE 3(4), 341–378, DOI identified. | Original title page visually checked and publisher issue record consulted. Existing printed locators retain W3's passage-support scope. |
+
+## Evidence access and freshness
+
+Local originals and W1–W3 source files were used wherever available, including uncommitted repository outputs. W5 freshly inspected identity/version leaves, page boundaries and the specific metadata described above. It did not reread every full source or replicate any empirical result. The ledger separates retained passage support from W5 identity checks.
+
+Public checks used the [Trezzini–Pignalosa publisher record](https://www.tandfonline.com/doi/abs/10.1080/09538259.2024.2332289), [publisher-deposited Trezzini–Pignalosa metadata](https://api.crossref.org/works/10.1080/09538259.2024.2332289), [Pearce–Hoover metadata](https://api.crossref.org/works/10.1215/00182702-27-Supplement-183), [Nikiforos publisher record](https://academic.oup.com/cje/article-abstract/40/2/437/2605022), [Weisskopf issue record](https://academic.oup.com/cje/issue/3/4), [Nourse catalog](https://www.loc.gov/item/39015233/), [SAGE book record](https://www.sagepub.com/shop/buy-a-book/the-sage-handbook-of-the-sociology-of-work-and-employment-1-241928), [Board history](https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm), [NIU project attribution](https://ulib.niu.edu/publishers/) and [timeline](https://ulib.niu.edu/publishers/McGraw-Hill.htm), and the [Foss original](https://fraser.stlouisfed.org/files/docs/publications/SCB/pages/1960-1964/6621_1960-1964.pdf).
+
+Some browser retrievals returned cache/403 errors. Direct retrieval recovered the Board, NIU and Foss files; the original Hansen pamphlet remained inaccessible. The accessed Senate reprint is fully identified and supports its own locators. The [evidence manifest](checks/EVIDENCE_MANIFEST.json) hashes local evidence files; `sources/` contains the new retrieved files, deposited metadata, selected rendered pages and retrieval logs. No failed access is represented as a successful source reading.
+
+## Active versus historical references
+
+The previous register mixed active citations with references already retired by W1–W4. W5 retains only current direct sources in References. Historical Keynes/TNEC strings, discarded review paraphrases and the later-period research dossier do not become unresolved active citations. Their record survives in the [before-copy](before_repository/manuscript_staging/CITATION_REGISTER.md) and unchanged library/bibliography.
+
+Samuelson's named books remain historical objects discussed through Backhouse and Pearce–Hoover; W5 does not imply newly accessed original editions. Jessop remains an organizing orientation without a newly attributed passage. No new Jessop citation is manufactured, and the two distinct 2002 identities are not merged.
+
+The current staged identities are ready for review without silently rewriting `manuscript/references.bib`, which is shared with the held LaTeX sources and older candidates. The ledger supplies exact later-transfer actions for retained keys, defective records and genuinely separate editions/works. This completes reconciliation at the requested Markdown stage, not a LaTeX bibliography installation.
+
+## Assembly and preservation checks
+
+The assembly now derives a reference list from the citation ledger and appends it after the five-section article. It verifies each recorded occurrence against its paragraph/exhibit and rejects duplicate IDs, missing paragraphs, stale citation text and empty reference records. Four deliberate malformed-input checks passed by being rejected. Existing §3.2 protection and module-structure functions are unchanged.
+
+The prepared package passed with eight active modules, 65 paragraph IDs, 19 reference identities, 57 recorded occurrences and 184 local-link checks. Citation-occurrence validation is bounded: it does not authenticate historical truth or guarantee detection of every possible new citation added in a future pass. [Readiness check](checks/READINESS_CHECK.json).
+
+All active manuscript regions were compared against the baseline. Only the one citation-year substitution differs; §3.2, its preservation records, figures and front-matter disclosure remain unchanged. The approximate main-text count remains 7,685 words with a 199-word abstract. Final live installation and complete repository/Git preservation results are in the [completion record](02_COMPLETION_AND_HANDOFF.md).
+
+## Readiness judgment
+
+The Markdown article is ready for author review with reconciled references. It is not automatically approved for publication or LaTeX integration. The concrete remaining issues are author acceptance of W1–W4, Figure 1's uncollated original-page provenance, and review of the unchanged disclosure against the actual assistance history. Later LaTeX transfer must apply the recorded bibliography crosswalk. McElhattan's exact data release and wider causal histories remain bounded research limits, not missing citation identities.

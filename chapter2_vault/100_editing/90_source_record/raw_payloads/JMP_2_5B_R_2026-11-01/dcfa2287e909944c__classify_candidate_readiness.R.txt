@@ -1,0 +1,41 @@
+# Transparent classification of preserved measurement definitions, without any estimator inputs.
+args<-commandArgs(trailingOnly=TRUE);stopifnot(length(args)==2L)
+loop<-normalizePath(args[1],winslash="/",mustWork=TRUE)
+dest<-normalizePath(args[2],winslash="/",mustWork=TRUE)
+defs<-read.csv(file.path(loop,"runs/002_candidate_reuse_and_validation/output/candidate_definitions.csv"),stringsAsFactors=FALSE)
+inventory<-read.csv(file.path(loop,"runs/002_candidate_reuse_and_validation/output/candidate_inventory.csv"),stringsAsFactors=FALSE)
+checks<-read.csv(file.path(loop,"runs/002_candidate_reuse_and_validation/output/reuse_validation_checks.csv"),stringsAsFactors=FALSE)
+stopifnot(nrow(defs)==11L,!anyDuplicated(defs$variant),setequal(defs$variant,inventory$variant),all(checks$passed))
+z<-merge(defs,inventory[,c("variant","start","end","n")],by="variant",sort=FALSE)
+z<-z[match(defs$variant,z$variant),]
+core<-z$variant%in%c("C2_FULL_HISTORY","C4_EARLIEST_ANCHOR")
+sensitivity<-grepl("^C2_(SEED_|L_|ALPHA_)",z$variant)
+z$technical_role<-ifelse(core,"CONDITIONAL_CORE_COMPARISON",ifelse(sensitivity,"CONDITIONAL_SENSITIVITY",ifelse(z$variant=="C3_COHORT_GEOMETRIC","VALUATION_INTERPRETATION_DIAGNOSTIC","IMPLEMENTATION_CONTROL")))
+z$disposition<-ifelse(core|sensitivity,"CONDITIONALLY_ELIGIBLE_FOR_TECHNICAL_COMPARISON","HELD_DIAGNOSTIC_ONLY")
+z$comparison_reference<-ifelse(sensitivity|z$variant%in%c("C3_COHORT_GEOMETRIC","C4_EARLIEST_ANCHOR"),"C2_FULL_HISTORY",ifelse(z$variant=="C2_FULL_HISTORY","C1_FULL_NET_KERNEL",ifelse(z$variant=="C1_FULL_NET_KERNEL","C0_SOURCE_ONLY","Legacy FIN control under same algorithm; source sector changes jointly")))
+rationale<-c(
+ C0_SOURCE_ONLY="Corrected NFC sources under retained extra value cutoff and incomplete emitted gross history; control only",
+ C1_FULL_NET_KERNEL="Removes extra value cutoff but retains incomplete emitted gross history; control only",
+ C2_FULL_HISTORY="Full observed gross history with asset-specific legacy recovery starts under maintained manual product rule",
+ C3_COHORT_GEOMETRIC="Separate cohort-value interpretation; requires explicit adjudication, not selection by CFC fit",
+ C4_EARLIEST_ANCHOR="Full observed history and earliest available 1925 anchors for both assets; implementation reference, not preferred estimate")
+z$rationale<-unname(rationale[z$variant])
+z$rationale[sensitivity]<-"C2-based initialization or survival sensitivity; joint recovered-price/kernel effects explicitly distinguished from fixed-price comparisons"
+z$nfc_source_boundary_checked<-TRUE
+z$reproducibility_hashes_checked<-TRUE
+z$physical_stock_arithmetic_checked<-TRUE
+z$independent_investment_prices_validated<-FALSE
+z$empirical_NFC_survival_validated<-FALSE
+z$valuation_timing_reconciled<-FALSE
+z$R1_capacity_mapping_validated<-FALSE
+z$inference_implementation_validated<-FALSE
+z$warmup_exclusion_applied<-FALSE
+z$eligible_to_fit_now<-FALSE
+z$final_preferred_estimate_adopted<-FALSE
+z$unresolved_gates<-"Matched investment prices/vintage; empirical survival/composition; valuation and annual timing; initialization limits; R1 estimand; inferential design; authorial ratification and later estimation authorization"
+write.csv(z,file.path(dest,"output/candidate_readiness.csv"),row.names=FALSE,na="")
+summary<-data.frame(preserved_candidates=nrow(z),conditionally_nominated=sum(core|sensitivity),core_comparison=sum(core),sensitivity_comparison=sum(sensitivity),held_diagnostics=sum(!(core|sensitivity)),currently_fit_eligible=sum(z$eligible_to_fit_now),final_preferred_estimates=sum(z$final_preferred_estimate_adopted),coverage_exclusions=sum(z$warmup_exclusion_applied),new_fits=0)
+write.csv(summary,file.path(dest,"output/readiness_summary.csv"),row.names=FALSE)
+stopifnot(all(z$n==94L),all(z$start==1931L),all(z$end==2024L),all(!is.na(z$rationale)),!any(z$eligible_to_fit_now),!any(z$final_preferred_estimate_adopted))
+writeLines(c(R.version.string,"Classification uses only predeclared measurement/provenance rules; no model coefficients, stars or fit statistics read"),file.path(dest,"reports/R_runtime.txt"))
+cat("Classified all 11 preserved NFC definitions; none eligible for fitting now.\n")

@@ -1,0 +1,71 @@
+# Final review gate — documentation completed, adoption and scientific holds retained
+
+2026-11-03. **The resumed P9/P10 documentation pass is complete.** It delivers the authorial editing package and closes the preservation review. It does not adopt new prose, resolve open scientific dependencies or authorize manuscript implementation. The earlier deadline checkpoint remains preserved as a partial historical record; this gate records the later human-authorized continuation.
+
+The old automation remains deleted. No replacement schedule or other chat was created. R1 remains principal, with the normal path constructed counterfactually. Chile remains exploratory; the corrected 2.5A package remains pinned. The title, contribution, abstract, six-section structure, notation and Authorial Constitution remain unchanged.
+
+## Start the review here
+
+- [Editing readiness package](../009_authorial_editing_2026-11-03/reports/EDITING_READINESS_PACKAGE.md): tests all six sections and appendix responsibilities against the argumentative backbone; states the adoption boundary.
+- [Capital measurement comparison](../009_authorial_editing_2026-11-03/proposals/MEASUREMENT_BEFORE_AFTER.md): original manuscript beside a restrained, empirically scoped proposal.
+- [Productive reinvestment comparison](../009_authorial_editing_2026-11-03/proposals/PRODUCTIVE_REINVESTMENT_BEFORE_AFTER.md): the checked 1959–1960 example rendered for a reader, with its definition and evidentiary limits.
+- [Self-check and review requirements](../009_authorial_editing_2026-11-03/reports/SELF_CHECK_AND_REVIEW_REQUIREMENTS.md): changes of meaning are identified, rather than disguised as style; independent verification remains pending.
+- [Claim/evidence map](../009_authorial_editing_2026-11-03/output/claim_to_evidence_map.csv) and [number trace](../009_authorial_editing_2026-11-03/output/prose_number_trace.csv): exact routes from proposed claims and rounded values to existing evidence.
+
+The adopted firm-to-R1 before-after pair is retained without another rewrite. The new proposals do not alter or inherit its independent SAFE verdict. The machine example and first-person measurement responsibility remain in the measurement proposal. ARS examples supply craft comparisons, not new data or voice authority.
+
+## What is completed
+
+| Package | Disposition | Principal artifact |
+|---|---|---|
+| P0 | Complete | Starting state and authorization in `000_preflight/PREFLIGHT.json` |
+| P1 | Held after bounded source attempts | [Price/vintage review](../001_price_sources_and_assumptions/reports/PRICE_SOURCE_AND_VINTAGE_REVIEW.md) |
+| P2 | Provenance review complete; empirical gates open | [Survival/value assumptions](../001_price_sources_and_assumptions/reports/SURVIVAL_AND_VALUATION_ASSUMPTIONS.md) |
+| P3/P4 | Reuse and arithmetic/source validation complete | [Candidate reuse](../002_candidate_reuse_and_validation/reports/CANDIDATE_REUSE_AND_REPRODUCTION.md) and [validation matrix](../002_candidate_reuse_and_validation/reports/MEASUREMENT_VALIDATION_MATRIX.md) |
+| P5 | Descriptive accounting review complete | [NFC accounting/distribution review](../004_nfc_accounting_distribution_corrected_scope/reports/NFC_ACCOUNTING_AND_DISTRIBUTION_REVIEW.md); first failed pass preserved in run 003 |
+| P6 | Later-estimation protocol complete | [Inference protocol](../005_inference_protocol/reports/REESTIMATION_AND_INFERENCE_PROTOCOL.md) |
+| P7 | Result/document mapping complete | [Impact map](../006_result_document_impact/reports/RESULT_AND_DOCUMENT_IMPACT_MAP.md) |
+| P8 | Technical nomination complete; no current fitting eligibility | [Candidate comparison set](../007_candidate_readiness/reports/CANDIDATE_SHORTLIST_FOR_REESTIMATION.md) |
+| P9 | Editing preparation complete; adoption pending | Linked passage comparisons, section/appendix test, evidence trace and self-check |
+| P10 | Closure review complete | This gate, preservation/integrity records and file manifest |
+
+## Findings that govern the next implementation
+
+**Capital inputs.** The 34 gross-stock D12 objects inherit the FIN-input lineage through D05/D06/D09/D10. The older S50/S61 family is separate: its retained staged component stocks match NFC net current-cost sources. Selected older model objects retain design matrices; D12 objects do not retain the same complete fitting/covariance payloads. Neither family becomes a repaired physical-capacity estimate through a new label.
+
+**Measurement candidates.** C4 versus C2 is a conditional core comparison, accompanied by six C2 sensitivities and three held controls. All 11 definitions and early observations remain preserved. No final preferred estimate is adopted. Independent investment-price evidence, empirical survival/composition support, value-kernel interpretation, annual timing and initialization limitations remain explicit. Warm-up alone is not an exclusion rule.
+
+**Accounting and wage pressure.** Productive investment is equipment plus structures within NFC nonresidential investment. The new C=omega*s_P differs from the old IPP-stock-weighted construction. Direct NFC accounting separates production/import taxes at row 23 from income taxes at row 28. The staged unadjusted profit labels use corporate addenda 32–34; correct NFC PBT/PAT use 37/38, and unadjusted NFC undistributed profits are derived from 38 minus NFC dividends at 30. Adjusted undistributed profits remain separate.
+
+**Intuitive magnitudes.** In 1960, about $84.6 of each $100 of NFC nonresidential investment went to equipment and structures. The compensation share was 63.9%, giving a weighted index of 54.0%. Between 1959 and 1960, nominal productive investment rose while both NOS and GOS fell. The proposed passage explains why investment relative to surplus rises through both numerator and denominator changes. The numbers reuse saved R outputs. No capacity elasticity is supplied by this example.
+
+**Inference and the R1 bridge.** The D12 interaction sum, an E10V composition interaction, a conditional output elasticity and the total R1 capacity response are distinct targets. Exact coefficient mapping, common trends, full covariance, polynomial/deterministic design and valid calibration remain necessary. The stale common-file critical values and the E10V/local-skill FWL conflict are documented with bounded source evidence. Importing a revised table module does not alone resolve those issues.
+
+## Authorial and scientific decisions still open
+
+1. **Passage adoption.** Review the precise new wording against its original and evidence. Constitution §5 states: “The rewrite model must not be the sole authority certifying fidelity.” Independent semantic verification and author adjudication remain required. This package provides self-checks and source traces; it claims no new independent SAFE verdict. The earlier instruction prohibiting new subagents/messages is preserved.
+2. **Measurement convention.** Decide the defensible price/vintage and survival/value/timing assumptions before adopting a stock benchmark. The failed source request is not a reason to substitute a net-stock index for an investment deflator. Do not retry the unchanged API blocker without genuinely new source access or secure configuration.
+3. **Normal reinvestment.** Specify the surplus concept and the relation between nominal investment/surplus ratios, real accumulation and physical withdrawals. Retain the minimal normal-path assumption without treating an observed annual ratio as its behavioral derivative.
+4. **Empirical estimand and C.** Decide whether the target is proportional aggregate expansion, composition-mediated capacity change or a total response including reinvestment. Keep raw omega beside C and defend timing. Existing coefficients cannot be transferred to the new measure.
+5. **Inference implementation.** Reconcile the governed estimator with its actual implementation and matched calibration; retain the complete future design/covariance/contrast payload. This requires a later authorized scientific pass.
+6. **Empirical contribution and comparison.** Keep the locked abstract and contribution intact while their series-related empirical payload receives the required repair. Chile's parsimonious coefficients and full-model illustration remain separate. Comparisons across countries or alternative methods need compatible concepts, coverage, valuation and normalization.
+
+These are implementation/adoption decisions, not invitations to reopen settled R1, title, notation, causal-theoretical contribution, section order or exploratory Chile preferences.
+
+## Exact next actions
+
+First, review the two bounded comparisons linked above. In the measurement proposal, adjudicate the scoped net-stock sentence and the placement of the machine example. In the investment example, adjudicate the definition, order-of-magnitude explanation and placement in Section 3.1b. Confirm or revise the proposed A–F supporting allocation; essential assumptions and derivations stay in the main text.
+
+Next, complete independent semantic verification for any passage to be adopted. Preserve the exact reviewed version and record the author's adjudication before expanding the voice example. Do not automatically update the Authorial Model from these generated proposals.
+
+Scientific implementation should then follow the existing repair gates: acquire/reconcile independent prices; resolve survival/value/timing; specify the R1 empirical target; validate the estimator/calibration design; and retain all required inputs and covariance. Re-estimation, plot regeneration and manuscript changes require their own later scope. All estimation and scientific plotting remain R-produced.
+
+## Validation and changed-file scope
+
+The closure records are [preservation](final_preservation.json), [artifact integrity](artifact_integrity.json), [documentation checks](documentation_validation.json) and [the complete run-file inventory](new_file_manifest.json). Their actual recorded results govern the preservation claim.
+
+The resumed pass adds files only in `runs/009_authorial_editing_2026-11-03/` and `runs/010_final_review_2026-11-03/`, and updates the existing `work_queue.json`, `loop_state.json` and `PROGRESS.md`. Earlier run folders, the delivered phase-one bundle, consolidated audit, authorial governance/ARS files, source repositories and manuscript files are preserved. The file manifest enumerates every run artifact and its hash; the integrity record checks prior delivery manifests and declared completed-package paths.
+
+The two extracted reader-facing after-texts pass the prose-register scan. This is a limited jargon check, not a certification of fidelity or writing quality. The number trace checks display rounding against the existing R table. No new empirical estimates, probabilities, capacity/utilization paths or charts are produced in the resumed pass. No manuscript edit, commit, push, merge or PR is performed.
+
+**Closure checks: PASS.** All 9,194 pre-existing baseline files are unchanged and present. The 140 files recorded in the prior deadline checkpoint remain unchanged, as do all 29 checked phase-one artifacts. Eight run manifests validate 140 covered artifacts, including the new P9 delivery. Six documentation checks pass, covering original/after text extraction, the exact abstract/lock source, numerical display traces and 21 local links. Independent semantic verification and prose adoption remain pending, as stated above.

@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-01",
+  "timezone": "America/Santiago",
+  "status": "AUDIT_CONSOLIDATED_IMPLEMENTATION_NOT_EXECUTED",
+  "R_exit_code": 0,
+  "R_integrity_checks": 14,
+  "all_R_integrity_checks_passed": true,
+  "source_evidence_records": 14,
+  "source_lines_and_hashes_verified": true,
+  "local_document_links_checked": 21,
+  "broken_local_links": [],
+  "preservation": {
+    "protected_input_snapshot": {
+      "files_checked": 742,
+      "all_unchanged": true,
+      "changed_files": []
+    },
+    "prior_empirical_snapshot": {
+      "files_checked": 444,
+      "all_unchanged": true,
+      "changed_files": []
+    },
+    "prior_checkpoint_snapshot": {
+      "files_checked": 21,
+      "all_unchanged": true,
+      "changed_files": []
+    }
+  },
+  "manuscript_HEAD": "6e382857f8cb7725dec0b6cdcdf6a06cebb5aca2",
+  "branch": "feat/jmp-2-5b-r-structural-capacity-bridge-2026-11-01",
+  "empirical_git_state_newly_verified": false,
+  "model_refits": 0,
+  "inferential_tests": 0,
+  "bootstrap_runs": 0,
+  "capacity_reconstructions": 0,
+  "plots": 0,
+  "repository_edits": 0,
+  "commits": 0,
+  "pushes": 0,
+  "new_audit_files": [
+    "CONSOLIDATED_US_AUDIT_AND_REPAIR_SPECIFICATION.md",
+    "R_audit_stderr.txt",
+    "R_audit_stdout.txt",
+    "affected_models.csv",
+    "audit_existing_us_inputs.R",
+    "checkpoint_review_scope.csv",
+    "existing_inference_audit.csv",
+    "historical_examples.csv",
+    "input_fingerprints_before.json",
+    "reinvestment_counts.csv",
+    "source_evidence_ledger.csv",
+    "source_identity_checks.csv",
+    "source_inventory.csv",
+    "validation.json",
+    "validation_r.csv"
+  ],
+  "artifact_sha256_except_validation": {
+    "affected_models.csv": "bf03364389be895bf1e79109ed8a53884f047615a90d25b2e28af836401c8136",
+    "audit_existing_us_inputs.R": "1c630590c6dd29c8cf3c6723b642d4347157f88016c4c0a201a548df2409bf6a",
+    "checkpoint_review_scope.csv": "df6c9408cd247b09f1b998a91c2740624981aa5b8b2e5e523a6ba3f7e9a28d8b",
+    "CONSOLIDATED_US_AUDIT_AND_REPAIR_SPECIFICATION.md": "5c9e7f592649e6ca43253f9d804993e737e9f61146113b3808289e9042385efe",
+    "existing_inference_audit.csv": "38e24187f45132bc5ef1da0013d58780921b79e0d0c7f9188f7860a8ebd86163",
+    "historical_examples.csv": "f41bdda980a8d8216279fe5977a2c23208f0a5f6958566ab355e7a74f86c55b4",
+    "input_fingerprints_before.json": "be1d4722d0a14af0f90887785587d7e246659d084a2849382a10b1214d3266a9",
+    "R_audit_stderr.txt": "b3aad99a991f98252f3a0842635009f1fbec82b901a63d11a0168dadc69467cb",
+    "R_audit_stdout.txt": "7ee0cfd30cd86630e3dc9037b238c4c7273002660c49dba2d7281bf429ca9bed",
+    "reinvestment_counts.csv": "845ced639df2cb6553b251b4abf45db2ee6ba9edd461951493f583db7a4e679f",
+    "source_evidence_ledger.csv": "96cd3602f5cacbeb260df808d95f39fc1c05b7fd08c5bb7859acfbe917469c63",
+    "source_identity_checks.csv": "308a02e51d47d1a153acde62ed314eafc3ba7e42e6ce7ace8ec1dcb402ce69d1",
+    "source_inventory.csv": "2741a8dfa3ba12cb9518a4630ab99f9c2c7ba4ea5c99643de35c1aec6eda1d1a",
+    "validation_r.csv": "76175646462f25b6e1648f9388332223df4da8f87a67227e07837902cc6425c4"
+  }
+}

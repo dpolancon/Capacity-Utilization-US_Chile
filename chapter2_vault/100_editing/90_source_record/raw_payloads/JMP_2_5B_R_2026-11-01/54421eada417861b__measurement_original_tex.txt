@@ -1,0 +1,10 @@
+Productive capacity depends on capital goods still physically in
+	operation. The capital stock measure adequate for estimating
+	capacity is the gross real stock $K^{G,R}_{j,t}$, weighted
+	exclusively by a physical survival schedule. Productive capacity
+	$Y^p_t$ is itself a latent variable, recovered through the
+	estimation of the transformation elasticity $\theta$
+	(\cref{sec:3:analytical_framework}); the gross real GPIM stock is
+	the accumulation variable $k_t$ included in my estimation
+	equation, not a measure of capacity itself. A machine whose book value has
+	fallen to zero, but remains in service until it is physically retired, still should be counted as physical capital in operation. 

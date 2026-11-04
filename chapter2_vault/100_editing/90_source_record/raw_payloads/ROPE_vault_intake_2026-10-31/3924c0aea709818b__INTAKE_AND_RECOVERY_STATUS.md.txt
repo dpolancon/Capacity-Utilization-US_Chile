@@ -1,0 +1,38 @@
+---
+type: intake-record
+status: partial-conversation-access
+created: 2026-10-31
+tags: [ROPE, provenance, literature-recovery]
+---
+# Work intake and earlier conversation recovery
+
+The repository root is the Obsidian vault. Its `.obsidian` folder contains settings; research notes belong in the ordinary literature folders. Backlinks, outgoing links and graph support were already enabled. No settings were changed.
+
+## Earlier conversation access
+
+Referenced chat: [CU_AK_Editing_ClossedSession](chatgpt-conversation://6ac55180-494c-83e9-85a6-916c786cc769).
+
+The reader returned five recent turns, despite requesting ten, and supplied no older-page cursor. Those turns concern the six-section proposal and the Work handoff. They do not expose the earlier literature-review discussions. This is a limitation of the retrievable view, not evidence that the older discussions are absent. No full-chat recovery or import is claimed.
+
+The retrieved handoff content is already represented by the architecture package and the supplied continuation launcher. It has not been duplicated as new source evidence. Recovering the inaccessible reading discussions requires their actual text or an export later; do not reconstruct their wording from scoped availability records.
+
+## Existing material and pending information
+
+| Reading or record | Existing vault position | Pending work |
+|---|---|---|
+| Baran–Sweezy, Phillips appendix, Boumans, Stapleford, Duarte–Sergi | Detailed notes already present; several include preserved intake provenance. | Preserve reading boundaries. Some originals or edition-specific windows remain unavailable; another copy of the note adds no evidence. |
+| Johnson | Scoped record reports earlier conversational reading, with no recovered original or standalone passage note. | Recover actual earlier notes and identify the source version and passages. |
+| Jessop | Scoped record; original and exact passage note absent. | Recover the reading and resolve the work meant by the bibliography key. |
+| Arrighi | Scoped record preserves page leads, not authenticated passages. | Recover the source or original reading record before using those locators as evidence. |
+| Shenk; Backhouse–Cherrier | Local PDFs and scoped availability records. | Recover any earlier substantive reading; otherwise undertake only the specific passage check needed. Do not label availability as completed reading. |
+| Krippner and wider histories | Material remains parked in the earlier registry. | No new reading is implied by this intake. |
+| Latest Section 4 reconstruction | Previously outside the repository in Editing_Center. | Exact copy imported here as a proposal, not an approved manuscript revision. |
+| Vidal 2015; McElhattan 1978 | Targeted Work readings and originals were outside the vault. | Imported with explicit provenance and reading boundaries; new manuscript citations remain an author decision. |
+
+## New linked material
+
+Start at [[literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE|the argument map]]. It joins two working concept notes, the two targeted source notes, existing readings and the [[literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF|reconstruction brief]]. Follow the links by claim and outline position rather than creating a separate literature summary for every manuscript paragraph.
+
+The copied brief originated at `C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_section4_reconstruction_2026-10-31\execution_01\RECONSTRUCTION_BRIEF.md`, SHA-256 `41A785A392CC40152CDCB2D659D15E354DAA85D00D0472833452CA99FDE4E388`. Its earlier preservation receipt remains at that origin. This intake does not alter the completed run.
+
+The earlier [[literature/SOURCE_REGISTRY|source registry]] and [[literature/synthesis/CU_ARGUMENT_INTEGRATION|integration record]] remain historical records. The new hub records the additions and later direction without silently rewriting their previous statuses. No manuscript, bibliography, accepted note, editorial control, Git index or Gate A decision is changed by this intake.

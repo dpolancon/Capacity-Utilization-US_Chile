@@ -1,0 +1,39 @@
+---
+type: source-verification
+status: targeted-original-verified
+created: 2026-10-31
+source_year: 1966
+edition: First Modern Reader Paperback Edition 1968
+full_book_read: false
+tags: [ROPE, monopoly-capital, critical-appropriation]
+---
+# Baran and Sweezy original passage verification
+
+The recovered English scan confirms the two examples central to the reconstruction brief: selective combination of corporate and public measurements, and rejection of an investment inference drawn from accepted corporate observations. This is direct verification of the authors' arguments and construction, rather than independent validation of the data or their crisis theory.
+
+## Identity and scope
+
+[[literature/BaranSweezy1968_MonopolyCapital.pdf|Local original]], 416 PDF pages; title PDF2, edition statement PDF3. Copyright 1966; First Modern Reader Paperback Edition 1968. SHA-256: `83F51F31556D9669D5A8C9AD059457B2B95FDD2F0DBF38878C35A197E9213279`. The file recovered from the user's Downloads matches the earlier intake provenance exactly.
+
+Fresh text reading: printed p.82, pp.91–99 and 241–248. Fresh visual checks: pp.82, 95–97, 242–243 and 246–247. Printed page +13 gives the one-based PDF position in these windows. The [[literature/notes/SRC_baran_sweezy_monopoly_capital_targeted_reading|earlier 49-page assessment]] remains a separate inherited record; its expertise and acquisition windows were not newly reread.
+
+## Verified findings
+
+| Passage | Finding | Consequence for the paper |
+|---|---|---|
+| pp.246–247, n.25; Table 14 p.247 (PDF259–260) | The authors combine Fed industrial production with McGraw–Hill industrial capacity. They favor sensitivity to technological and organizational productive effectiveness, acknowledge questionnaire weaknesses, and invoke agreement with largely engineering-based Fed estimates for 17 materials. | Critical appropriation includes selection and defense of particular measurements. It is not a wholesale rejection of Fed evidence or independent certification of the preferred method. |
+| Table 14 p.247 | Utilization is indexed to **1950 = 100**. The 1963 entry is 83. | Report relative movement, not an 83-percent utilization level. The hybrid is not automatically the Board's official utilization construction. |
+| pp.96–97, n.19, in pp.91–99 (PDF109–110) | They retain McGraw–Hill observations on obsolete equipment but contest replacement requirements becoming effective investment demand. The footnote continues onto p.97. | Establish their specific surplus-absorption question. Keezer's original remains uninspected; attribute its rationale through Baran and Sweezy. |
+| pp.91, 94–95, 97–99 | The argument excludes epoch-making innovations from this exercise, assumes unchanged demand in the replacement case, and allows low-investment innovations and new-product qualifications. | Avoid an unconditional claim that innovation cannot generate investment. |
+| p.82 (PDF95) | Firm capacity is conditionally defined by profit maximization at given costs and prices. | Do not equate their theory with a purely engineering ceiling or silently identify this definition with Table 14's denominator. |
+| pp.242–243 (PDF255–256) | They argue that wartime expansion reveals understated productive possibilities, acknowledge that wartime intensity cannot continue indefinitely, and give an ideological explanation of understatement. | Authenticate their critical interpretation while keeping mobilization distinct from sustainable operation. This does not establish deliberate agency manipulation or validate the wartime counterfactual. |
+
+The book's source trail identifies Keezer et al., *New Forces in American Business*, p.23; the 1962 Joint Economic Committee *Measures of Productive Capacity*, p.11; and McGraw–Hill releases of 26 April 1963 and 24 April 1964. These underlying documents were not inspected here.
+
+## Verification result and argumentative use
+
+Q1's original-availability and passage-authentication dependency is resolved for these examples. English pagination belongs to this edition; the existing Spanish 1988 bibliography entry remains unchanged and cannot silently receive these locators.
+
+Use the verified findings in proposed 3.1, the investment comparison in 4.3, and the conclusion. They establish the historical practice of critical measurement. They do not establish that surplus absorption explains every subsequent profitability crisis, or that Baran–Sweezy and [[literature/notes/SRC_weisskopf1979_profitability_targeted_reading|Weisskopf]] share one causal account.
+
+[[literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT|Comparative assessment]]; [[literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES|Investment inferences]]; [[literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF|Reconstruction brief]].

@@ -1,0 +1,33 @@
+---
+type: source-note
+status: targeted-reading
+created: 2026-10-31
+source_year: 1978
+source_available_local: true
+manuscript_admission: pending-author-decision
+tags: [ROPE, capacity-utilization, econometric-interpretation]
+---
+# McElhattan on stable inflation and capacity utilization
+
+Rose McElhattan, “Estimating a Stable-Inflation Capacity-Utilization Rate,” *Economic Review*, Federal Reserve Bank of San Francisco, Fall 1978, pp.20–30. [[literature/McElhattan1978_Stable_Inflation_CU.pdf|Local original]]; [publisher file](https://www.frbsf.org/wp-content/uploads/78-4_20-30.pdf).
+
+## Provenance and reading scope
+
+Publisher PDF downloaded for the 31 October 2026 Work reconstruction. SHA-256: `FB485774E880A8C111CCC4A994751C0AFCC9C3E895B10205BAFB516C49CAB9F1`. Twelve PDF pages, including a cover; printed p.20 is PDF page 2.
+
+Selected text checked: pp.20–22, 27, 29–30, including notes 18–19. Visual checks: pp.22 and 27. This records a targeted reading, not model replication or complete verification of the data and estimates.
+
+## Findings and exact uses
+
+- **p.22:** CU is the Federal Reserve total-manufacturing utilization series. The measured rate and the model's equilibrium benchmark perform different roles. The page states a 1953–1977 assumption period; do not confuse it automatically with a table's effective estimation window.
+- **p.27:** the author derives a judgment about room for non-inflationary expansion and a policy recommendation. This documents an economist's analysis and recommendation, not adoption by the institution or an implemented decision.
+- **note 18, pp.29–30:** the paper reports a 1968 Eckstein–Fromm predecessor and differences in measures, prices and revisions. That original was not inspected. The comparison prevents treating this as the first inflation-related CU practice.
+- **note 19, p.30:** the author discusses simultaneity and alternative estimation. Reporting the analysis does not certify its econometric validity.
+
+No numerical threshold is imported into the manuscript by this note. The historical data vintage and a matched comparison of construction and use remain to be recovered.
+
+## Connection to the historical argument
+
+Section 5 can follow how a recurring official measure enters a particular analytical judgment. The relationship between the measured ratio and a model-derived criterion helps distinguish persistence of statistical capabilities from continuity of economic meaning. A claim about a changed institutional routine needs the additional record identified as G3 in the reconstruction brief.
+
+[[literature/concepts/Operational_routines|Operational routines]]; [[literature/concepts/Sedimentation_and_institutionalization|Persistence and changed interpretation]]; [[literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE|Argument map]]; [[literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF|Section 5 and G2–G3]].

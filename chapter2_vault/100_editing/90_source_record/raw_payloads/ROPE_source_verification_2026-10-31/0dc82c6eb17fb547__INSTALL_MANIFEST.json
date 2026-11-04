@@ -1,0 +1,116 @@
+{
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "operations": [
+    {
+      "path": "literature/BaranSweezy1968_MonopolyCapital.pdf",
+      "operation": "create-new",
+      "sha256": "83F51F31556D9669D5A8C9AD059457B2B95FDD2F0DBF38878C35A197E9213279",
+      "bytes": 9708049
+    },
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "operation": "update",
+      "sha256": "5E6B1E38419E6EEE04827AE73E2FB4298DA2A576825700DA6063C248F73A984D",
+      "bytes": 8565,
+      "expectedOriginalSha256": "F53030C3056784D286973955571E97A2EE2C62165D2EA8C5D45FD9D0E81F9F6B",
+      "annotationMode": "prepend",
+      "annotationBytes": 1361,
+      "originalBodyPreserved": true
+    },
+    {
+      "path": "literature/Weisskopf1979_Marxian_Crisis_Theory.pdf",
+      "operation": "create-new",
+      "sha256": "FDA71366B3421CEE0E4C8D8B937EF546ADC5AFE293DE88848DAAFCA2C61E5283",
+      "bytes": 2246215
+    },
+    {
+      "path": "literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+      "operation": "update",
+      "sha256": "8EB7215E05899A72C66564FD9F3129B3B92816DA527549E92DE84B5722E01334",
+      "bytes": 6995,
+      "expectedOriginalSha256": "D13EC6AF8ABBDEA577CDA1719EA5AB6A904EAB20DD5E0F153B527C0C14DF3827"
+    },
+    {
+      "path": "literature/arguments/FORDIST_CRISIS_PROFITABILITY_AND_ROUTINES.md",
+      "operation": "create-new",
+      "sha256": "6168453EAF0CCAB802ABBBF2F945705030FCFEEE4EEE62DEB3D2AC2277B34E3C",
+      "bytes": 5274
+    },
+    {
+      "path": "literature/arguments/SHARED_DATA_AND_DIVERGENT_ECONOMIC_JUDGMENTS.md",
+      "operation": "update",
+      "sha256": "E33CE42878C132A48A0A770CC6F45846B2D75A62D46FA2EF21368196410A76C1",
+      "bytes": 6809,
+      "expectedOriginalSha256": "E8E8AF0F13BB08FB525261B0DB14DD85F1485BECF1D89DA2FCDA6CC03710D61D"
+    },
+    {
+      "path": "literature/notes/SRC_baran_sweezy_monopoly_capital_targeted_reading.md",
+      "operation": "update",
+      "sha256": "4F4BC26266FD85AD816457928054810AD1109BEEE428B79218310FEF1D1D28C5",
+      "bytes": 28628,
+      "expectedOriginalSha256": "DFBAA02D6DE767F92450534FAA44EC7F8569F9AE931928B5B1A8A4C3218D6AE2",
+      "annotationMode": "prepend",
+      "annotationBytes": 610,
+      "originalBodyPreserved": true
+    },
+    {
+      "path": "literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md",
+      "operation": "create-new",
+      "sha256": "A73B573FFA425E1FB79B757F63A79681CE8D937F557184F1FDD4E82BBE8AA3AE",
+      "bytes": 4847
+    },
+    {
+      "path": "literature/notes/SRC_moos2021_social_reproduction_targeted_reading.md",
+      "operation": "create-new",
+      "sha256": "D90944635B82A4513FE7AF779C12D883C6F1A7DE8A7DE1DE875A2D2170877E18",
+      "bytes": 3311
+    },
+    {
+      "path": "literature/notes/SRC_vidal2015_fordism_targeted_reading.md",
+      "operation": "update",
+      "sha256": "09A1688ACDEDAEF33A1C657185B358F0D23F94282A0B89918981D18067E5FD6B",
+      "bytes": 3300,
+      "expectedOriginalSha256": "698BF6E72965D45D48E7F0D933D580372CCEA93A6AB98DD16CDE3C6B6FB5D6E5"
+    },
+    {
+      "path": "literature/notes/SRC_weisskopf1979_profitability_targeted_reading.md",
+      "operation": "create-new",
+      "sha256": "6F3B49E214B272451B45566CEC860F7FE07D963E7E8121CEA004E22423956E13",
+      "bytes": 5242
+    },
+    {
+      "path": "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "operation": "update",
+      "sha256": "4C2BEDCBD244689B581F44B09BD59CE3A7DA76E4CA67F489AD092A7ACCD2517B",
+      "bytes": 20962,
+      "expectedOriginalSha256": "636074ED7556FD7AC8FF369D9F7A149D7F9C97FFAFDDD12AB5D1FC3DF9536590"
+    },
+    {
+      "path": "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "operation": "update",
+      "sha256": "F8290FE52825AF72590C9D78F0B1FC7A3B93E43822B6597068684322DF8710AB",
+      "bytes": 8246,
+      "expectedOriginalSha256": "40B9970AADC01C7C408BD8C4128999544C7902E78BC15EB51C22E710BD23D6F2"
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "operation": "update",
+      "sha256": "E9A795E39458532896EAC0AE99C4FD3FA448AFB578E7B8784E78D80436AF70CF",
+      "bytes": 5240,
+      "expectedOriginalSha256": "3924C0AEA709818B89F83E90E0870C424D394DE69619592E7148CB4B16A22DD0",
+      "annotationMode": "append",
+      "annotationBytes": 1158,
+      "originalBodyPreserved": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+      "operation": "update",
+      "sha256": "062049490AD58F3CF9275161BFB0015A9CACF05EE5356ADF20F569ACD90CF652",
+      "bytes": 28285,
+      "expectedOriginalSha256": "AECE209A226CCF4C2D703DBB73465923D6FD6C4800CC1E9615580EA4A521DF3F"
+    }
+  ],
+  "wikiLinksChecked": 131,
+  "brokenLinks": [],
+  "protected": "Manuscript, bibliography, editorial controls, all other preexisting files and Git index"
+}

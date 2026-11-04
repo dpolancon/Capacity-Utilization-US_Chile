@@ -1,0 +1,54 @@
+# Additional deterministic validation of already constructed measurement candidates.
+args<-commandArgs(trailingOnly=TRUE)
+if(length(args)!=1)stop("Usage: Rscript validate_measurement_assumptions.R REPAIR_ROOT")
+dest<-normalizePath(args[1],winslash="/",mustWork=TRUE);od<-file.path(dest,"output")
+rd<-function(f)read.csv(file.path(od,f),check.names=FALSE)
+emit<-function(x,f)write.csv(x,file.path(od,f),row.names=FALSE,na="")
+st<-rd("asset_operating_stock_candidates.csv");pr<-rd("asset_prices_and_investment_candidates.csv")
+su<-rd("price_survival_summary.csv");sv<-rd("survival_validation.csv")
+core<-su[su$sector=="NFC"&su$variant%in%c("C0_SOURCE_ONLY","C1_FULL_NET_KERNEL","C2_FULL_HISTORY","C3_COHORT_GEOMETRIC","C4_EARLIEST_ANCHOR"),]
+emit(core,"core_candidate_comparison.csv")
+warm<-st[st$sector=="NFC"&st$variant=="C4_EARLIEST_ANCHOR"&st$year%in%c(1931,1947,1973,2024),c("asset","year","seed_priced_vintage_share","unobserved_pre1901_cohort_attenuation","gross_history_start","recovery_start")]
+emit(warm,"initial_history_diagnostics.csv")
+effect<-list()
+for(a in c("ME","NRC")){
+ old<-su[su$sector=="FIN"&su$asset==a&su$variant=="C0_SOURCE_ONLY",]
+ new<-su[su$sector=="NFC"&su$asset==a&su$variant=="C0_SOURCE_ONLY",]
+ effect[[a]]<-data.frame(asset=a,old_FIN_K2024=old$K_2024,new_NFC_K2024=new$K_2024,
+ ratio_NFC_to_FIN=new$K_2024/old$K_2024,old_FIN_price2024=old$price_2024,new_NFC_price2024=new$price_2024,
+ interpretation="Same legacy algorithm; source sector changes nominal investment, anchors and price reconstruction jointly")
+}
+emit(do.call(rbind,effect),"source_correction_effect_2024.csv")
+# Hold C4 real investment prices fixed to distinguish survival-only from joint price/kernel sensitivity.
+fixed<-list()
+for(a in c("ME","NRC")){
+ base<-su[su$sector=="NFC"&su$asset==a&su$variant=="C4_EARLIEST_ANCHOR",]
+ ip<-pr[pr$sector=="NFC"&pr$asset==a&pr$variant=="C4_EARLIEST_ANCHOR",]
+ choices<-data.frame(scenario=c("BASE","L_MINUS20PCT","L_PLUS20PCT","ALPHA_MINUS03","ALPHA_PLUS03"),
+ L=c(base$L,base$L*.8,base$L*1.2,base$L,base$L),
+ alpha=c(base$alpha,base$alpha,base$alpha,base$alpha-.3,base$alpha+.3))
+ for(j in seq_len(nrow(choices)))for(t in c(1931,1947,1973,2024)){
+  z<-ip[ip$year<=t,];ages<-t-z$year;L<-choices$L[j];al<-choices$alpha[j]
+  S<-exp(-(ages/(L/gamma(1+1/al)))^al)
+  k<-sum(z$I_real_2017_millions*S)
+  orig<-st$K_operating_real_2017_millions[st$sector=="NFC"&st$asset==a&st$variant=="C4_EARLIEST_ANCHOR"&st$year==t]
+  fixed[[length(fixed)+1]]<-data.frame(asset=a,year=t,scenario=choices$scenario[j],L=L,alpha=al,
+   K_fixed_price=k,ratio_to_base=k/orig,price_path="C4_EARLIEST_ANCHOR_HELD_FIXED",interpretation="Mechanical survival sensitivity only; no parameter fit")
+ }
+}
+emit(do.call(rbind,fixed),"survival_fixed_price_sensitivity.csv")
+cat("Core candidate comparison:\n")
+print(core[,c("asset","variant","price_1931","price_2024","benchmark_price_2024","median_model_to_BEA_CFC","median_abs_relative_CFC_gap","K_2024")],digits=7,row.names=FALSE)
+cat("\nInitial history diagnostics:\n");print(warm,digits=7,row.names=FALSE)
+cat("\nSurvival-only sensitivity, prices held fixed, 2024:\n")
+f<-do.call(rbind,fixed);print(f[f$year==2024,c("asset","scenario","ratio_to_base")],digits=7,row.names=FALSE)
+cat("\nBaseline survival schedule:\n")
+print(sv[sv$sector=="NFC"&sv$variant=="C2_FULL_HISTORY",c("asset","L","alpha","lambda","continuous_mean_life","S_L","S_Lplus1","S200","S600")],digits=7,row.names=FALSE)
+
+core$benchmark_price_1931<-vapply(core$asset,function(a){
+ z<-pr[pr$sector=="NFC"&pr$asset==a&pr$variant=="C4_EARLIEST_ANCHOR"&pr$year==1931,]
+ z$net_stock_price_benchmark[1]
+},numeric(1))
+emit(core,"core_candidate_comparison.csv")
+cat("\nIndependent stock-price benchmark in 1931 (diagnostic, not an investment deflator):\n")
+print(unique(core[,c("asset","benchmark_price_1931","benchmark_price_2024")]),digits=7,row.names=FALSE)

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "snapshots": "W5 fuller staging, W6 clarified staging, two earlier manuscript references",
+  "preserved_files": 46,
+  "W5_staging_files_match_pre_W6_baseline": true,
+  "repository_files_unchanged": 528,
+  "repository_writes": 0,
+  "Git_operations": "none",
+  "LaTeX_integration": "none; earlier sources copied only",
+  "active_version": "W6 unchanged; no rollback or further compression",
+  "Astra_run": "not_started"
+}

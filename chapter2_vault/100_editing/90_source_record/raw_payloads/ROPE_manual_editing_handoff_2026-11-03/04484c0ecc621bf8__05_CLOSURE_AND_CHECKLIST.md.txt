@@ -1,0 +1,68 @@
+# Closure, outstanding work and handoff checklist
+
+## What closes here
+
+The requested synthesis and manual-editing handoff are delivered. This closes this assessment task, not the paper, source verification, authorial recovery or the pending prose work. No subsequent editing pass is started automatically.
+
+| Item | Actual status | Treatment at handoff |
+|---|---|---|
+| Three external pilot proposals and their initial audit | Completed and available | Preserve as comparison material; no author acceptance inferred |
+| Comparative assessment of those proposals | Completed and available | Hansen original preferred; two local repair recommendations remain pending |
+| Hansen–Samuelson map and paired reading | Completed and available | Use as the first manual unit's reference; it is not a connected reconstructed draft |
+| AR-031-04 pilot final-sentence repair | Recommended, not executed | Keep in the repair note; may be taken up manually or through a later scoped request |
+| AR-044-01 pilot opening repair | Recommended, not executed | Keep pending; the earlier ending repair already exists only inside the external pilot |
+| Hansen P009 wording preference | Awaiting author choice | Current original remains in the manuscript; no restoration operation is needed |
+| Hansen thematic versus historical entry | Awaiting author choice | Preserve both current and existing alternative; neither was selected by these assessments |
+| Connected P008–P014 reconstruction | Proposed, not executed | Can become the author's first manual unit; no automated reconstruction is required first |
+| Earlier Hansen biography/conversion and legislative trajectory | Requires separate verification if restored | Optional research; not a prerequisite to editing the current evidence-based unit |
+| §4.4 extension to AR-044-02–03 | Conditional recommendation, not executed | Preserve as an optional later unit; do not automatically start it |
+| Figure 1 original-page collation and assistance disclosure | Existing unresolved items | Remain pending outside this unit; the handoff does not resolve them |
+| Fed selection motive, acquisition effects, McElhattan exact vintage and standing-rule adoption | Existing evidence limits | Preserve limitations; no new authentication or causal conclusion here |
+| Compression, source admission, §3.2 editing, broader integration, release promotion, submission | Outside current authorization | Remain on hold unless a future instruction supplies the relevant scope |
+
+No task is marked complete because the proposed workflow changes. No pending repair is silently canceled. The author can defer optional work without losing it.
+
+## Authoritative files and comparisons
+
+All links resolve from this handoff directory to the existing repository.
+
+| Purpose | File or location | Use |
+|---|---|---|
+| Live source map | [assembly.json](../../../manuscripts/working/assembly.json) | Establish which Markdown files form the working paper |
+| First manual unit | [03_opening.md](../../../manuscripts/working/sections/03_opening.md) | P008–P014 only once the manual workflow is chosen; preserve ID comments |
+| Incoming boundary | [02_antecedents.md](../../../manuscripts/working/sections/02_antecedents.md) | Read S02-P011 |
+| Outgoing relation | [03_1_critical_inquiry.md](../../../manuscripts/working/sections/03_1_critical_inquiry.md) | Read AR-031-01; P015–P018 are in the same opening file |
+| Voice reference | [AK_workingpaper.tex](../../../archive/original-manuscripts/AK_workingpaper.tex) | Read; do not treat old factual claims as freshly established |
+| Frozen argument baseline | [2.0 source/review.md](../../../manuscripts/versions/2.0-reconstruction/capture/source/review.md) | Compare; never edit capture bytes |
+| Existing opening alternative | [ALTERNATIVE_PARAGRAPHS.json](../../../manuscripts/versions/2.0-reconstruction/capture/source/ALTERNATIVE_PARAGRAPHS.json) | Read unselected P008 alternative; not a second master |
+| Source identities and bindings | [references.bib](../../../manuscripts/working/references.bib), [citation_bindings.json](../../../manuscripts/working/citation_bindings.json) | Retained identities/locators and scoped freshness; no edits in this handoff |
+| Reading-copy entry | [builds/INDEX.md](../../../manuscripts/builds/INDEX.md) | Current generated view; becomes outdated relative to any later manual source edits until regenerated |
+| Authorial decisions | [workflow/DECISIONS.md](../../DECISIONS.md) | Append actual decisions only after made; unchanged here |
+| Project constraints | [AUTHORIAL_CONTRACT.md](../../AUTHORIAL_CONTRACT.md) | Existing protection and scope |
+
+## Minimal governance update proposal — not applied
+
+The current state files still summarize structural migration authority. Subsequent user-authorized external assessments are recorded in their pass briefs and the pass register; the current user instruction governs this handoff. Do not misread the older state summary as proof that these assessments did not occur, or as authorization for a new prose pass.
+
+If the author chooses manual editing, the smallest useful update is:
+
+1. Add an actual dated decision to workflow/DECISIONS.md: manual mode chosen, initial unit, exact baseline, assistant support allowed, and holds retained. Do not preselect the Hansen opener or accept proposals within that mode decision.
+2. Update workflow/CURRENT_STATE.md and the description of current_authorization in workflow/STATE.json to name author-led manual editing and its scope, with a link to this handoff. Keep author_acceptance, promotion_authorized and compression_authorized false unless the author separately changes them. Leave assembly and source authority unchanged.
+3. Add this closing assessment's navigation entry to workflow/PASS_REGISTER.md and, if helpful, one link from workflow/HOME.md. A handoff entry records delivery, not completion of the pending repairs.
+
+No new directory hierarchy, second master, new skill, automation or manuscript version is necessary. AGENTS.md and the authorial contract already provide the preservation rules; no broad rewrite of governance is proposed. None of these existing-file changes is applied here because the executed prompt explicitly reserves workflow changes for author decision. This package's own brief records the current authorized task.
+
+## Handoff checklist
+
+- [x] Current originals and proposal identities checked; no intervening drift found in the assessed passages.
+- [x] Frozen 2.0, current Markdown, AK and unselected alternatives distinguished.
+- [x] Findings, retention categories, exact locators and open choices consolidated.
+- [x] First manual unit and read-only boundaries specified as a proposal.
+- [x] Pending work carried forward without completion or rejection claims.
+- [x] No replacement paragraphs, manuscript changes, citation changes, compilation or Git operations performed.
+- [x] Assistant's future role limited to requested support; no automatic rewriting loop activated.
+- [ ] Author chooses the manual workflow and first unit.
+- [ ] Author chooses or defers the Hansen entry and optional earlier-history research.
+- [ ] Any subsequently authorized governance update records those actual choices.
+
+**Next author action:** use [Start here](00_START_HERE.md) and the paired reading to mark the connected unit, then choose whether to begin manual source editing. No additional automated prose pass is a prerequisite. Current preservation results are in [checks.json](checks.json).

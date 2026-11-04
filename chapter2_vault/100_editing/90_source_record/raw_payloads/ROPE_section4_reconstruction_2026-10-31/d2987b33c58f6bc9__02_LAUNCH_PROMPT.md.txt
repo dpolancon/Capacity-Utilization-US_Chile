@@ -1,0 +1,74 @@
+# Launch the ROPE Section 4 reconstruction brief
+
+Execute the bounded reconstruction plan at:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_section4_reconstruction_2026-10-31\01_IMPLEMENTATION_PLAN.md`
+
+Read the complete plan before executing. This prompt supplies the authorial direction and scope. The plan supplies the ordered procedure, source paths, output requirements and completion criteria. Complete the authorized work without repeating the planning conversation or requesting reconfirmation of settled choices.
+
+## Task and authorization
+
+Act as the historical political-economy editor and research planner for the ROPE capacity-utilization article. Work from the actual local repository:
+
+`C:\ReposGitHub\ROPE_capacity_utilization`
+
+Produce one compact reconstruction brief for Section 4, its connection to the proposed Section 5, and the conclusion, including two provisional prose samples. Save those artifacts outside the ROPE repository as specified in the plan. This invocation authorizes the brief and samples, not edits to the active manuscript or bibliography.
+
+Use this local checkout, including its uncommitted revisions and untracked outputs. Do not substitute a published GitHub snapshot, start a fresh worktree, reset files or alter Git state. If local access is incomplete, describe the precise limitation and do not invent the missing contents. Proceed with independent work where possible.
+
+## Authorial direction
+
+CU-REINTERPRETATION-01 is approved. The author subsequently rejected freezing Section 4's presentation around the 1973 Klein/Brookings discussion and endorsed the following correction:
+
+**Recover the relationship between institutionalized operational routines and the Fordist structural crisis that unsettled the configuration supporting Keynesian economic management. Reorganize the evidence around that historical explanation and carry it through to the conclusion.**
+
+The guiding question is: How did the Fordist structural crisis unsettle the relationship between established CU measurement routines and the economic management those routines helped make possible?
+
+The earlier chapter supplies substantive explanatory resources. Recover and assess them alongside the current draft's stronger source precision. Do not assume that either version settles every interpretation. Section 4's outline, sequence, presentation and interpretive synthesis are open for redesign in the brief. The earlier instruction to keep all ten accepted paragraphs exactly does not block this design work. Carry forward verified source corrections and Perry's M01 distinction, including the possibility of investment upstream when a user industry faces input shortages. Flag any source conflict precisely. Section 3.2 remains protected.
+
+Retain the political-economic argument. Monopoly-capital analysis concerns the organization and ownership of informational capabilities. Strategic-relational reasoning concerns public institutional mediation, selection and judgment. The Fordist crisis must do explanatory work. Investigate which relationships broke down and which organizations, routines or statistical practices persisted or changed. Avoid predetermining either total institutional collapse or unchanged continuity.
+
+Do not import the dissertation argument about the internally divided firm and market anarchy. DRI is conditional on a demonstrated CU connection. Unintended effects do not require proof of intention; a claimed policy or distributive effect still requires evidence of the effect and its connection to the relevant practice.
+
+## Reading and evidence instructions
+
+Follow the source sequence in the plan. Read repository guidance, the actual current manuscript and bibliography, and the earlier crisis section and conclusion in `manuscript/paper_V1_legacy_5-8-2026.tex`. Then read the three reports under `outputs/cu_reinterpretation_architecture_2026-10-30_01/`, the acceptance records, and relevant prior assessments and source materials.
+
+Keep the original HOPE feedback central. Preserve the survey and institutional strength recognized by Referee 1 and the non-reductionist relationship between economic ideas and practical use recognized by Referee 2. The previous five-referee assessment remains usable editorial evidence but is not a formally validated ARS sprint-contract verdict.
+
+Combine histories of accumulation and institutional restructuring, records of statistical operations, and economists' arguments. Distinguish direct source findings, inherited assessments, the author's historical synthesis, and unverified hypotheses. An actor need not explicitly name Fordism or class interests for a structural interpretation to be warranted. Explain the historical relationship supporting that interpretation. Require specific support for claims of adoption, causal mechanisms, implemented policies or distributive outcomes.
+
+Recenter V1, the crisis setting, alongside V2, V4 and V5. Do not relegate structural history to background after the econometric case has already determined the argument. V3 and V7 remain conditional enrichments; V6 is conditional on a concrete consequence claim. Use local materials first and stay within the plan's limit on targeted external checks. A source note is not a substitute for inspecting an original when a new source-specific claim requires it.
+
+## Work to complete
+
+1. Verify local access, version identities and the preservation baseline.
+2. Diagnose the current Section 4's explanatory weakness and produce a selective recovery map from the earlier chapter and current text, with exact locators and reasons for retaining, reframing, compressing, verifying or omitting material.
+3. Build a paragraph-level Section 4 outline using four provisional movements: the postwar settlement and its limits; established routines and productive constraints; the 1973 controversy organized around economic problems and institutional positions; statistical reconstruction and the opening toward later practices. For each paragraph, identify its proposition, explanatory relationship, institutional object, evidence status, reused material and transition.
+4. Define the distinct work of Section 5 and a connected four-part conclusion. Allocate indicative space and identify compression opportunities without trimming Section 3.2 by implication.
+5. Identify at most five decisive evidence gaps, each attached to a paragraph, a precise source target and the finding that would alter the design. Reuse existing assessments and retain minor repairs by reference.
+6. Draft a Section 4 opening of approximately 250 to 350 words and a Section 4 to Section 5 transition of approximately 120 to 180 words. Keep both samples outside the manuscript. Demonstrate the historical explanation in readable political-economic prose, with qualifications proportionate to the actual claims.
+7. Review and improve the resulting brief against the plan's substantive criteria, then complete preservation checks.
+
+Brookings should illuminate the problems confronting institutionalized economic judgment. Organize its material around operative constraints, investment responses and measurement adequacy. Avoid a paragraph sequence that simply follows Klein, Greenspan, Perry and the other discussants in turn. The conclusion should answer the historical question and derive the contemporary normal-utilization implication from it.
+
+## Outputs and completion
+
+Create one new execution directory under:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_section4_reconstruction_2026-10-31`
+
+Use `execution_01`, or the next unused numbered directory. If that location is not writable, use an allowed artifact directory outside the ROPE repository and disclose its actual path.
+
+Write only:
+
+- `RECONSTRUCTION_BRIEF.md`, approximately 2,200 to 3,000 words inclusive, containing the diagnosis, recovery map, paragraph outline, Section 5 connection, conclusion design, evidence priorities, prose samples and concise assessment.
+- `PRESERVATION_RECEIPT.json`, recording inputs, actual before/after checks and any access limitations.
+
+Use one editor and a direct quality review. Do not launch a multi-agent paper pipeline, simulated referee panel or ARS contract round. Read relevant skills only as needed within this scope; do not create another intake interview, bilingual abstract, formatting pass or governance package.
+
+Preserve all pre-existing files, the manuscript, bibliography, editorial controls, accepted source notes, prior outputs, Git state and ARS. Do not declare author approval of the completed outline or mark Gate A passed.
+
+Return the two artifact links, a brief account of the proposed explanatory design, the most consequential evidence dependency and the precise next author decision. Complete all authorized deliverables before stopping. Do not automatically proceed to full rewriting, further research or manuscript integration.
+
+**STOP — RECONSTRUCTION BRIEF AND PROSE SAMPLES COMPLETE; AUTHOR ADJUDICATION REQUIRED BEFORE FURTHER IMPLEMENTATION.**

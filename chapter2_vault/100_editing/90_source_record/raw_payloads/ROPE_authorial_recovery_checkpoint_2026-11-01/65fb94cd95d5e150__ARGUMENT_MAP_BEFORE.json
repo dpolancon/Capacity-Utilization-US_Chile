@@ -1,0 +1,76 @@
+{
+  "paragraph_id": "S01-P021",
+  "baseline_text": "McGraw–Hill occupied a position in both economic education and business information, as publisher of Samuelson's introductory text and organizer of corporate surveys. Its expansion locates the accumulation of informational ownership within that corporate setting. The Fed's incorporation of survey inputs establishes a separate institutional relationship: public staff transformed privately organized observations into estimates for which the Board assumed responsibility. The acquisition history does not establish a coordinated textbook–survey strategy or explain official uptake. Strategic selectivity concerns the support that made certain representations regularly available for judgments about expansion, while others remained proposals or research constructions. Recurrent public work gave those estimates a standing that analytical elaboration alone did not confer, without fixing the conclusions users would draw from them.",
+  "baseline_sha256": "ae257678c17dbed5a6f8d6402ee235ff27ecd090044fcd2d97e014539f1ebe12",
+  "diagnosed_problem": "The explicit definition of strategic selectivity foregrounds the framework. Name the Board’s recurring operations and contrast their institutional responsibility with analytical proposals, preserving the explanation and limits.",
+  "body_dependencies": [
+    "S03P-P017",
+    "AR-032-02",
+    "AR-032-03",
+    "AR-032-04",
+    "AR-032-08",
+    "AR-043-04"
+  ],
+  "source_support": [
+    {
+      "source_id": "board2017",
+      "container_identity": "Board of Governors of the Federal Reserve System. 2017. \"History of the Capacity and Capacity Utilization Index.\" *Industrial Production and Capacity Utilization (G.17)*. Last updated June 30, 2017. Accessed November 1, 2026. [Source](https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm).",
+      "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+      "exact_locator": "Unpaginated initial manufacturing construction/publication and bounded 1973–1977 history",
+      "retained_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+      "limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+      "verification": "inherited_project_findings_not_new_primary_reading"
+    },
+    {
+      "source_id": "klein1958",
+      "container_identity": "Klein, Lawrence R. 1958. *The Measurement of Capacity*. With the assistance of M. David. Cowles Foundation Discussion Paper 49, January 17. [Local original](../literature/Klein-TheMeasurementofCapacity-1958.pdf).",
+      "accessed_version": "Cowles DP49 original scan, 53 PDF pages; printed narrative through p.34 with inserted exhibits.",
+      "exact_locator": "Printed p.5; pp.33–34",
+      "retained_source_locators": "Printed pp.3–6, 8–15, 15–22, 22–25 (especially 23), 26–29, 33–34. Verified mappings: p.3/PDF4, p.5/PDF6, pp.33–34/PDF52–53; there is no single global PDF offset.",
+      "limits": "Title leaf verified in W5. Pinpoint support inherits accepted §3.2 and W1/W2 checks; no new full reading is claimed.",
+      "verification": "inherited_project_findings_not_new_primary_reading"
+    },
+    {
+      "source_id": "klein1973",
+      "container_identity": "Klein, Lawrence R. 1973. \"Capacity Utilization: Concept, Measurement, and Recent Estimates.\" Assisted by Virginia Long. *Brookings Papers on Economic Activity* 1973 (3): 743–763, including comments by Alan Greenspan, Douglas Greenwald, Nathan Edmonson and George Perry, and general discussion. [Stable record](https://www.jstor.org/stable/2534206).",
+      "accessed_version": "Published paper with comments/discussion; JSTOR cover metadata lists contributors together.",
+      "exact_locator": "Greenwald, printed pp.759–760; general discussion pp.762–763",
+      "retained_source_locators": "Klein pp.743–749; Greenspan 757–759; Greenwald 759–760; Edmonson 760–761; Perry 761–762; general discussion 762–763. PDF page = printed page −741.",
+      "limits": "Comments remain attributed to their speakers, not silently reassigned to Klein. Virginia Long is assisted-by on the article title page.",
+      "verification": "inherited_project_findings_not_new_primary_reading"
+    },
+    {
+      "source_id": "munroe2007",
+      "container_identity": "Munroe, Mary H. 2007. \"The McGraw-Hill Companies Timeline.\" In *The Academic Publishing Industry: A Story of Merger and Acquisition*. Northern Illinois University Libraries. Project last updated March 13, 2007. Accessed November 1, 2026. [Timeline](https://ulib.niu.edu/publishers/McGraw-Hill.htm); [project attribution](https://ulib.niu.edu/publishers/).",
+      "accessed_version": "NIU timeline plus project home page crediting Mary H. Munroe and update date.",
+      "exact_locator": "Unpaginated selected acquisition timeline entries 1953–1972; no effects established",
+      "retained_source_locators": "Timeline heading “1930–1980”; retained event rows 1953, 1954, 1961, 1965, 1966 (two), 1972. No invented page number.",
+      "limits": "W5 checked cited compilation rows; this does not independently authenticate transactions or causal effects. The original table wording remains unchanged.",
+      "verification": "inherited_project_findings_not_new_primary_reading"
+    },
+    {
+      "source_id": "pearcehoover1995",
+      "container_identity": "Pearce, Kerry A., and Kevin D. Hoover. 1995. \"After the Revolution: Paul Samuelson and the Textbook Keynesian Model.\" *History of Political Economy* 27 (Supplement): 183–216. [Published record](https://doi.org/10.1215/00182702-27-Supplement-183).",
+      "accessed_version": "Published article scan from Kevin Hoover’s Duke faculty site; publisher-deposited Crossref metadata checked.",
+      "exact_locator": "Printed pp.184–185, 193, 210; inherited textbook history",
+      "retained_source_locators": "Printed pp.184–185, 193, 210; PDF page = printed page −182.",
+      "limits": "The existing Principles of Economics entry is not a variant of this source.",
+      "verification": "inherited_project_findings_not_new_primary_reading"
+    }
+  ],
+  "connective_object": {
+    "incoming": "Hansen–Samuelson and the informational requirements of public management",
+    "outgoing": "Different analytical uses of corporate/public observations in Baran–Sweezy and Klein"
+  },
+  "required_qualifications": {
+    "causal_direction": "The relation remains recurrent public work → continuing availability/standing. No original selection motive, acquisition effect or crisis-caused revision is added.",
+    "scope": "The contrast is between maintained official estimates and proposals/research constructions, not a universal exclusion of every alternative or a statistical ranking.",
+    "quantity": "No date, quantity or visible citation changes.",
+    "qualification": "The preceding no-coordinated-textbook–survey-strategy/no-uptake-explanation sentence stays exact; official standing still does not determine interpretation.",
+    "agency": "The Board now performs calculation, revision and publication explicitly. Corporate survey organization and private ownership remain distinct in the preceding sentences.",
+    "attribution": "These are the paper’s synthesis of the established construction history, not an added claim or quotation attributed to Jessop.",
+    "concept_ownership": "Strategic selectivity remains the explanatory relation among differentiated capacities and responsibilities; its explicit definition is replaced by the historical operations that ground it."
+  },
+  "author_acceptance": "not_inferred",
+  "source_verification": "inherited_project_findings_not_new_primary_reading"
+}

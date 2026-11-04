@@ -1,0 +1,116 @@
+{
+  "status": "passed",
+  "modules": 9,
+  "paragraph_ids": 59,
+  "seed_checks": [
+    {
+      "module": "F00",
+      "non_citation_lexical_counts_identical": true,
+      "source_tokens": 294,
+      "mirror_tokens": 294,
+      "lost": {},
+      "added": {}
+    },
+    {
+      "module": "S01",
+      "non_citation_lexical_counts_identical": true,
+      "source_tokens": 681,
+      "mirror_tokens": 681,
+      "lost": {},
+      "added": {}
+    },
+    {
+      "module": "S02",
+      "non_citation_lexical_counts_identical": true,
+      "source_tokens": 781,
+      "mirror_tokens": 781,
+      "lost": {},
+      "added": {}
+    },
+    {
+      "module": "S03P",
+      "non_citation_lexical_counts_identical": true,
+      "source_tokens": 892,
+      "mirror_tokens": 892,
+      "lost": {},
+      "added": {}
+    },
+    {
+      "module": "S031",
+      "non_citation_lexical_counts_identical": true,
+      "source_tokens": 328,
+      "mirror_tokens": 328,
+      "lost": {},
+      "added": {}
+    },
+    {
+      "module": "S032",
+      "non_citation_lexical_counts_identical": true,
+      "source_tokens": 1462,
+      "mirror_tokens": 1462,
+      "lost": {},
+      "added": {}
+    },
+    {
+      "module": "S04",
+      "normalized_seed_text_identical": true
+    },
+    {
+      "module": "S05",
+      "normalized_seed_text_identical": true
+    },
+    {
+      "module": "S06",
+      "normalized_seed_text_identical": true
+    }
+  ],
+  "accepted_sha256": "91891D8B532F6E1647A3FBFF24960C73355923F04CDBEA6A8FEF064E0AE8F7CD",
+  "source_map_rows": 23,
+  "reconciliation_rows": 41,
+  "documentary_dependencies_recorded": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05a",
+    "D05b",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10",
+    "D11",
+    "D12"
+  ],
+  "verification_questions_recorded": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5"
+  ],
+  "local_links_and_anchors_checked": 207,
+  "table_rows_preserved": 7,
+  "list_items_preserved": 7,
+  "footnote_definitions_preserved": 3,
+  "disclosure_preserved": true,
+  "live_bib_keys_inventoried": 110,
+  "proposed_records": 9,
+  "repeat_assembly_identical": true,
+  "assembler_check": {
+    "status": "passed",
+    "mode": "check",
+    "modules": 9,
+    "paragraph_ids": 59,
+    "local_links_checked": 207,
+    "protected_payload_and_mirror": "unchanged",
+    "writes": []
+  },
+  "guard_rejections": {
+    "changed_protected_tex": true,
+    "changed_accepted_mirror": true,
+    "duplicate_manuscript_regions": true
+  },
+  "lexical_comparison_normalization": "Excludes citation display substitutions and structural formatting labels, including the explicit Abstract heading corresponding to the source abstract environment.",
+  "validation_scope": "Source/Markdown content inspection, lexical retention, exact draft comparison, file/link/anchor checks and deterministic assembly. No Obsidian UI render, LaTeX build, new research or model replication."
+}

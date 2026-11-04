@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "article_sections": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "active_modules": 8,
+  "active_paragraph_ids": 53,
+  "local_links_checked": 205,
+  "abstract_words": 189,
+  "introduction_words": 710,
+  "S04_paragraphs": 15,
+  "S031_region_S04_first_ten_S06_first_two": "unchanged",
+  "S05_historical_region": "preserved and excluded",
+  "protected_S032_entire_note_and_payload": "unchanged",
+  "other_front_matter": "unchanged",
+  "out_of_scope_episode_hits": [],
+  "retained_1990s_year_mentions": {
+    "S03P": [
+      "1995",
+      "1996"
+    ],
+    "S032": [
+      "1990"
+    ]
+  },
+  "reserve_reentry_guard": "passed",
+  "proposed_active_sources": 4,
+  "reserved_sources": 5,
+  "source_identities_and_limits": "unchanged",
+  "reading_view_deterministic": true,
+  "prose_register_label_hits": [],
+  "native_Obsidian_UI_rendered": false
+}

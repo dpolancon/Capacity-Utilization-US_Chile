@@ -1,0 +1,51 @@
+{
+  "method": "Tagged prose, whitespace split; excludes metadata, headings, captions, exhibits, footnotes and references. No reduction target.",
+  "main_before": 8187,
+  "main_after": 8187,
+  "abstract_before": 215,
+  "abstract_after": 219,
+  "sections": {
+    "Introduction": {
+      "paragraphs": 7,
+      "before": 793,
+      "after": 793,
+      "share_main_pct": 9.7
+    },
+    "Antecedent": {
+      "paragraphs": 5,
+      "before": 489,
+      "after": 489,
+      "share_main_pct": 6.0
+    },
+    "Hansen–Samuelson opening": {
+      "paragraphs": 11,
+      "before": 1131,
+      "after": 1131,
+      "share_main_pct": 13.8
+    },
+    "§3.1": {
+      "paragraphs": 7,
+      "before": 898,
+      "after": 898,
+      "share_main_pct": 11.0
+    },
+    "§3.2": {
+      "paragraphs": 9,
+      "before": 1455,
+      "after": 1455,
+      "share_main_pct": 17.8
+    },
+    "Section 4": {
+      "paragraphs": 16,
+      "before": 2764,
+      "after": 2764,
+      "share_main_pct": 33.8
+    },
+    "Conclusion": {
+      "paragraphs": 5,
+      "before": 657,
+      "after": 657,
+      "share_main_pct": 8.0
+    }
+  }
+}

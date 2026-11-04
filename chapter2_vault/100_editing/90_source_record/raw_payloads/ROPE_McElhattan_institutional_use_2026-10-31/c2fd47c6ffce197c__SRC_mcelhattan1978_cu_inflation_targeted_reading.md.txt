@@ -1,0 +1,67 @@
+---
+type: source-note
+status: original-checked-vintage-partially-identified
+created: 2026-10-31
+source_year: 1978
+source_available_local: true
+manuscript_admission: pending-author-decision
+tags: [ROPE, capacity-utilization, econometric-interpretation, data-vintage]
+---
+# McElhattan on stable inflation and capacity utilization
+
+Rose McElhattan, “Estimating a Stable-Inflation Capacity-Utilization Rate,” *Economic Review*, Federal Reserve Bank of San Francisco, Fall 1978, pp.20–30. [[literature/McElhattan1978_Stable_Inflation_CU.pdf|Local original]]; [publisher file](https://www.frbsf.org/wp-content/uploads/78-4_20-30.pdf).
+
+## Provenance and renewed reading
+
+SHA-256: `FB485774E880A8C111CCC4A994751C0AFCC9C3E895B10205BAFB516C49CAB9F1`. Twelve PDF pages including a cover; printed p.20 is PDF2.
+
+The initial targeted reading covered pp.20–22, 27, 29–30. The current check reread printed pp.20–30, with visual checks of pp.22, 24–25 and 28–30. The new check authenticates definitions, published sample labels, table entries and the predecessor attribution. It does not reconstruct the observation file or replicate the regressions.
+
+## Distinguish the sample from the release vintage
+
+| Component | Verified finding | Limit |
+|---|---|---|
+| Measured CU, p.22 | Federal Reserve total-manufacturing utilization series; annual observations in the estimations. | This is not an identified modern total-industry series or an independently measured theoretical normal rate. |
+| General specification, p.22; Appendix Table 1, p.28 | The discussion assumes constant equilibrium rates over 1953–1977. Appendix Table 1 is headed 1953–1977; starred rows explicitly specify 1954–1977. | Do not assign one common effective window to every reported equation. |
+| Main Table 1, pp.24–25 | Line 1 uses 1954–1973. Lines 2–6 use 1954–1977. | A sample ending in 1973 is an estimate published in 1978, not evidence by itself of pre-1973 analytical practice. |
+| Inflation measure, pp.22, 25 | Baseline GNP implicit deflator; manufacturing wholesale prices and fourth-quarter-to-fourth-quarter price changes are alternatives. | The Q4-to-Q4 variant does not make the regression a quarterly estimation. |
+| Publication horizon, p.21 | The discussion includes a recent August utilization observation in the 1978 setting. | This observation is not part of the main regression's 1954–1977 window. |
+| Exact release snapshot | No dated CU input release, full observation array or extraction date is specified in the article. | The precise as-of vintage and annual CU aggregation rule remain unrecovered. A modern download cannot stand in for the historical inputs. |
+
+The [[literature/notes/SRC_raddock_forest1976_revision_vintage|1976 revision account]] establishes the relevant revision context. The study postdates that reconstruction, but publication timing alone does not authenticate which post-revision release supplied its regression observations. The article does not identify a November 1976 input file.
+
+## Published estimates and their roles
+
+Visually checked Table 1, p.25:
+
+| Equation | Sample | CU benchmark | 95% limits |
+|---|---|---:|---:|
+| Line 1, initial estimate | 1954–1973 | 81.95 | 79.62–83.53 |
+| Line 2, extended sample | 1954–1977 | 81.92 | 74.86–86.02 |
+| Line 6, preferred specification with 1974/1976 dummies | 1954–1977 | 81.86 | 79.79–83.39 |
+
+These are reported model estimates, not a freshly estimated series or validated constants of production. The paper's rounded “82 percent” should retain this model context. Its equation relates a utilization level to the **change in inflation**, rather than identifying a unique inflation rate at each utilization level (pp.23–24). The maintained constant-equilibrium hypothesis is not proof of stationarity or an observed managerial target.
+
+## What the article says about Eckstein and Fromm
+
+Note 18, pp.29–30, reports a 1968 structural price-equation study using quarterly 1954Q1–1965Q4 data, wholesale prices and a Klein–Summers utilization index. McElhattan attributes an 82% equilibrium value and a price response of .03% per quarter to it. She reports an approximately two-point difference between the utilization measures and explicitly warns about different price aggregates and subsequent revisions.
+
+The [[literature/notes/SRC_eckstein_fromm1968_price_equation|user-supplied original]] now independently confirms the fit sample, manufacturing wholesale prices, Wharton Klein–Summers index with Klein–Preston correction, and the conditional 82% solution (pp.1167–1172, 1181). It explicitly associates its 82% with a contemporaneous Fed rate **below 80**, while emphasizing considerable uncertainty. Preserve this historical comparison without turning its average index difference into a conversion rule for later vintages.
+
+The original solves quarterly-change equation 2-(5) for **stable prices** under stable labour/material costs and an unchanged orders-to-sales relationship. McElhattan's equation concerns **unchanged inflation**, which can be positive. Her retrospective comparison is documented, but neither matching rounded values nor the reported price-effect comparison makes the models' equilibria identical. No matched-input numerical replication was performed.
+
+JSTOR's publisher record gives the predecessor's pages as **1159–1183**. McElhattan's bibliography prints 1159–84; preserve the distinction between the cited source's identity and her printed reference.
+
+## Economic judgment and paper placement
+
+At p.27 the author recommends limiting expansion in the 1978 setting. This is a documented analysis and recommendation, not an adopted institutional decision. Note 19, p.30, discusses simultaneity and alternative estimation; the source check does not certify econometric validity.
+
+Section 5 can now identify the measured family, annual frequency and equation-specific samples accurately. The direct predecessor check is complete at the recorded passage level. Q3 remains partly open for the exact release snapshot. Q4 now verifies a related benchmark in later institutional forecast review, while direct adoption of this 1978 estimate remains unproven. The [[literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE|comparison note]] separates those questions.
+
+[[literature/concepts/Operational_routines|Operational routines]]; [[literature/concepts/Sedimentation_and_institutionalization|Persistence and revised historical observations]]; [[literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE|Argument map]]; [[literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF|Section5 and Q3–Q4]].
+
+## Subsequent institutional-use check —31 October 2026
+
+[[literature/notes/SRC_gittings1989_forecast_reception|Gittings]] explicitly reuses the research approach. In [[literature/notes/SRC_fomc1995_1996_capacity_forecast_review|FOMC forecast review]], Prell discusses a manufacturing price-behavior reference near 82% in May 1995. In August 1996, Kelley examines a Greenbook outlook with utilization near 82% and rising inflation. These records document analytical reception and institutional use of a related concept; neither transcript names McElhattan or authenticates the 1978 equation's adoption.
+
+The [[literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW|new argument note]] separates these evidentiary links. The later cases do not recover this article's exact input vintage or establish that 82% operated as a policy target. Manuscript edits remain on hold.

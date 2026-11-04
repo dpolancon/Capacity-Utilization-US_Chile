@@ -1,0 +1,31 @@
+# Astra pilot: completion and preservation
+
+1 November 2026 · External comparison completed with GPT-6 Astra
+
+The three requested artifacts are complete:
+
+- [Voice and recovery assessment](01_VOICE_AND_RECOVERY_ASSESSMENT.md): a provisional profile grounded in earlier passages and a review of all 15 W5–W6 changes.
+- [Compression and retention map](02_COMPRESSION_AND_RETENTION_MAP.md): each passage's function, evidence boundaries, proposed treatment and argumentative/style costs.
+- [Side-by-side pilot](03_SIDE_BY_SIDE_PILOT.md): exact current text, a fuller proposal and a light alternative for S032-P009, S032-P010 and conclusion S06-P010.
+
+Astra recommends using the fuller alternatives to calibrate development before compression. The current strategic-selectivity paragraph remains a strong option. The recommendation is selective recovery of connective reasoning, not restoration of W5 wholesale. The inferred voice remains provisional because earlier drafts include mixed authorship and assistance.
+
+## Independent checks
+
+The coordinating agent read all three artifacts. Each current sample matches its live Markdown paragraph exactly; counts were independently recalculated. The original acquisitions exhibit was appended verbatim to the pilot to make the samples' unchanged table links usable. The proposals remain external and uninstalled.
+
+| Passage | Current | Fuller | Light |
+|---|---:|---:|---:|
+| S032-P009: corporate expansion | 199 | 229 | 171 |
+| S032-P010: strategic selectivity | 165 | 201 | 141 |
+| S06-P010: reconstruction and analytical uses | 103 | 151 | 113 |
+
+Both §3.2 alternatives retain the corporate/public division of work, ownership/network/concentration distinctions, acquisition timing and unestablished effects, public agency, alternative-source uncertainty and non-endorsement. Selectivity remains an institutional interpretation, without a recovered motive or a statistical ranking. Conclusion alternatives preserve the distinct uses, unidentified McElhattan vintage and limits on rule adoption and survey displacement.
+
+The complete before/after comparison confirms **all 528 repository files and Git HEAD, branch, index, staged diff and status unchanged**. The entire active §3.2 note and historical preservation artifacts are unchanged. All **46 preserved packet files** still match their recorded fingerprints, and live staging still matches the W6 snapshot. No active-note edit, assembly regeneration, source admission, Gate A decision or LaTeX integration occurred.
+
+- [Pilot and word-count verification](PILOT_CHECK.json)
+- [Preserved-material verification](PACKET_CHECK.json)
+- [Repository/Git preservation receipt](PRESERVATION_RECEIPT.json)
+
+The author can now compare A/B/C in the pilot. This completion does not select or install an alternative and does not authorize a whole-paper compression pass.

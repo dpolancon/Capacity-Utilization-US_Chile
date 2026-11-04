@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "rendering": "C:\\ReposGitHub\\ROPE_capacity_utilization\\renderings\\2.0-natbib",
+  "input_source_sha256": "aca6b3dff210c6ee7cb333572a54d9885a6580b352c75d7fbd673c14d6803aeb",
+  "pdf_sha256": "012e62d133cf516beea32a0d59a329e4e1ac4b45444d6dccdf50567013978ba3",
+  "citation_locations": 59,
+  "sources": 19,
+  "pages": 19,
+  "all_original_files_preserved_except_authorized_vault_appends": true,
+  "vault_appends": [
+    "C:\\ReposGitHub\\ROPE_capacity_utilization\\vault\\00_HOME.md",
+    "C:\\ReposGitHub\\ROPE_capacity_utilization\\vault\\03_PASS_REGISTER.md",
+    "C:\\ReposGitHub\\ROPE_capacity_utilization\\vault\\01_CURRENT_STATE.md"
+  ],
+  "frozen_snapshots_preserved": true,
+  "previous_manual_rendering_preserved": true,
+  "legacy_bibliography_preserved": true,
+  "Git_operations": false,
+  "source_verification": "inherited records; not new primary authentication",
+  "author_acceptance": false,
+  "promotion": false
+}

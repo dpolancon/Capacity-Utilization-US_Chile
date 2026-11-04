@@ -1,0 +1,43 @@
+---
+type: source-note
+status: original-checked-targeted-reading
+created: 2026-10-31
+source_year: 1968
+source_available_local: true
+manuscript_admission: pending-author-decision
+tags: [ROPE, price-equation, predecessor, inflation, measurement]
+---
+# Eckstein and Fromm The Price Equation
+
+**Otto Eckstein and Gary Fromm (1968), “The Price Equation,” *The American Economic Review* 58(5), December, pp.1159–1183.** [[literature/Eckstein-PriceEquation-1968.pdf|User-supplied local original]]; [publisher's JSTOR record](https://www.jstor.org/stable/1814023).
+
+## Provenance and reading scope
+
+The author supplied the original to the working tree during this check, after the initial access search. SHA-256: `1705D3263CD92BFD12DF01772FFF5DBDB2612A8CACB647E487029AEB7CA1F312`. The 26-page PDF includes a JSTOR cover; printed p.1159 is PDF2, so PDF position = printed page −1157. The cover and last article page confirm the extent 1159–1183. McElhattan's bibliography prints 1159–84; no manuscript bibliography was edited.
+
+Targeted text reading: pp.1159, 1163–1165, 1167–1168, 1170–1171 and 1181–1182. Visual checks: pp.1168, 1170, Table 2 at 1172 and the equilibrium discussion at 1181. This checks the series, estimation period, model comparison and benchmark derivation; it is not a full article review or econometric replication.
+
+Earlier access record: scoped local/Drive searches initially found no copy; the JSTOR browser page exposed a preview with library sign-in, and ordinary PDF retrieval did not return the article. Those limits were superseded by the author's local addition. The reference entered the evidence plan through McElhattan's note 18, rather than an earlier authenticated reading.
+
+## Verified findings
+
+| Object | Direct finding and locator | Interpretive limit |
+|---|---|---|
+| Price data | Quarterly wholesale-price indexes for all manufacturing, durables and nondurables, computed from monthly BLS series (p.1167). | These are list-price indexes; the authors discuss their imperfect relation to transaction prices. They are not McElhattan's baseline GNP deflator. |
+| Utilization | Wharton operating-rate indexes prepared by Klein and Summers, using the Klein–Preston correction (pp.1167–1168). Note 10 identifies Klein's provision of all-manufacturing corrections and the authors' durable/nondurable disaggregation. | The correction is named; its underlying calculation and a uniquely dated input snapshot were not reconstructed here. |
+| Estimation | Fit period 1954Q1–1965Q4; 1966–1967 used to test coefficient stability (p.1170). Price levels, quarterly first differences and overlapping four-quarter changes are examined. | Distinguish the fit sample from later test observations and the auxiliary cost-equation period. |
+| Pricing theory | Tests competitive and target-return/full-cost oligopolistic mechanisms; discusses corporate discretion and standard-volume costing (pp.1159, 1163–1165). Results favor combining mechanisms (p.1171). | A mainstream comparator here does not assume away corporate pricing institutions. The contrast with Baran–Sweezy must concern explanatory problem and inference. |
+| Benchmark derivation | Section VI uses quarterly-change equation 2-(5), Table 2, to solve for an operating rate leaving prices stable when labour/material costs are stable and unfilled orders grow with sales: 82% (pp.1172, 1181). | A conditional solution of an estimated equation, not an imposed capacity definition, observed desired rate, or independently established theoretical normal rate. |
+| Uncertainty | The authors describe considerable standard error and differing equilibrium solutions across equation forms (p.1181). | Do not present 82% as an invariant or precisely estimated production constant. No confidence interval is supplied in the checked passage. |
+| Index comparison | They state that Klein–Summers indexes average more than two points above Fed indexes and that their equilibrium implies a Fed rate below 80 (p.1181). | This is the authors' contemporaneous approximate comparison, not a conversion rule for later vintages. Their 82% cannot be equated with McElhattan's roughly 82% Fed estimate. |
+| Price effect | Under the linear specification, one additional operating-rate point raises prices by .03% per quarter; the ten-point example gives .3% per quarter or 1.2% a year (p.1181). | This conditional price response differs from a relation between utilization and the change in inflation. The authors themselves call fixed other factors unrealistic in the ten-point illustration. |
+
+At p.1182 they argue that a larger capital stock could permit full employment at a lower operating rate and temper price increases. This connects the measure to a judgment about accumulation and inflation; it does not establish an implemented investment policy. The 86% illustration there is not the 82% equilibrium solution.
+
+## Relation to McElhattan and the article
+
+[[literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading|McElhattan's note18]], pp.29–30, is now checkable against the original. Its reported fit sample, broad price/index identity, rounded 82% and quarterly price effect agree with these primary passages. The original adds the correction's provenance, model-conditional derivation, explicit uncertainty and Fed-below-80 comparison. McElhattan also warns about different prices and subsequent revisions.
+
+The analytical object changes: this 1968 solution asks for stable prices under stated cost/order conditions; McElhattan's semi-reduced-form relation asks for a utilization level compatible with an unchanged inflation rate, which can be positive. Similar numbers and verbal labels cannot erase that distinction.
+
+For Section 5, direct evidence now establishes a pre-1973 inflation-analysis antecedent. It rules out a narrative in which such use first appears after the crisis. It does not by itself establish continuous organizational use, causal influence on McElhattan, policy adoption, a complete lineage, or numerically matched historical inputs. See [[literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE|the comparison argument]] and [[literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF|Q3 and Section5 in the brief]].

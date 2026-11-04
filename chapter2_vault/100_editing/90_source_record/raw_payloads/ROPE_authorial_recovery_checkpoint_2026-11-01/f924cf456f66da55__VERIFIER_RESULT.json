@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "verifier_version": "1.0.0",
+  "governance_id": "ROPE-TEN-TASK-04",
+  "assurance_scope": "CHANGE_CONTROL",
+  "release_certified": false,
+  "release_policy": "optional",
+  "overall": "PASS",
+  "verdict": "PASS",
+  "passport_summary": {
+    "governance_id": "ROPE-TEN-TASK-04",
+    "verification_verdict": "PASS",
+    "active_decision_count": 1,
+    "unresolved_decision_count": 0,
+    "source_hash": "204947a0140188a5095e354d19771aaae674d0a4a9c82fe271728af38d8f4ddc"
+  },
+  "summary": {
+    "governance_id": "ROPE-TEN-TASK-04",
+    "verification_verdict": "PASS",
+    "active_decision_count": 1,
+    "unresolved_decision_count": 0,
+    "source_hash": "204947a0140188a5095e354d19771aaae674d0a4a9c82fe271728af38d8f4ddc"
+  },
+  "freshness": "NOT_EVALUATED",
+  "bindings": {
+    "governance": "70f8692997322edf8046c4f4a4219ebf8c8312200c266ae66722abb996a12d5f",
+    "baseline_source_hash": "204947a0140188a5095e354d19771aaae674d0a4a9c82fe271728af38d8f4ddc",
+    "current_source_hash": "ab97fcbeeb517060501129fb38c44e4da338f6dbb60da1d8c36ae87f8618c61c"
+  },
+  "active_invariant_ids": [],
+  "unresolved_decisions": [],
+  "checks": [
+    {
+      "check_id": "change_control",
+      "status": "PASS",
+      "detail": "All change-control conditions satisfied."
+    }
+  ],
+  "evidence": []
+}

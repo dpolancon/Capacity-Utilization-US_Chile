@@ -1,0 +1,3 @@
+"table","status","source","query","raw_file","retrieved_utc","credential_redacted"
+"FAAt407","NO_DATA_OR_API_ERROR","https://apps.bea.gov/api/data","FixedAssets/FAAt407; Frequency=A; Year=ALL","BEA_FAAt407_current_API_redacted.xml","2026-11-01 15:57:48 UTC",TRUE
+"FAAt408","NO_DATA_OR_API_ERROR","https://apps.bea.gov/api/data","FixedAssets/FAAt408; Frequency=A; Year=ALL","BEA_FAAt408_current_API_redacted.xml","2026-11-01 15:57:49 UTC",TRUE

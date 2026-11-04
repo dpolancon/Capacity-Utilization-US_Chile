@@ -1,0 +1,141 @@
+# Implementation plan: lightweight ARS protections for the ROPE editing loop
+
+Status: design only. This document does not execute the setup or authorize the next prose pass.
+
+## Objective and scope
+
+Add a small, reusable voice profile, argument map and change-assessment record to the existing external editing loop. Adapt selected ARS protocols to this paper, then produce updated copies of the three existing loop prompts. Keep the current prose, repositories and all previous packets unchanged.
+
+Implementation is a setup task. It must not edit §§4.2–4.3 or any other manuscript passage, run a full research/review pipeline, create a new skill, delegate a panel, install software, modify the ARS repository or launch an automation. Its output prepares the next authorized cycle; it does not execute that cycle.
+
+## 1. Establish a pinned baseline and input index
+
+Use this existing checkpoint as the starting authority:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_authorial_recovery_checkpoint_2026-11-01\syntax_referencing_conclusion_01\CURRENT_CHECKPOINT.json`
+
+The prose baseline is its `03_CONNECTED_SECTIONS3_5_REVIEW.md`. Verify its recorded hash before using paragraph records. It contains 37 paragraphs from §§3.1–3.2, Section 4 and the conclusion, not the full article. Do not substitute an active staged manuscript or select a version by modification time. If the pinned file differs, identify the actual change; stop only work dependent on an unresolved authoritative version, while continuing independent read-only inspection.
+
+Read the current workflow and prompts 05–08 from the same packet. Index the relevant source logs and W5 reference copy without recursively copying their histories. Read actual local files, including uncommitted outputs, from `C:\ReposGitHub\ROPE_capacity_utilization`. Use `manuscript\AK_workingpaper.tex` as the primary voice reference. Locate `paper_V1_legacy_5-8-2026.tex` as a secondary reference if needed; do not treat its older claims as authoritative evidence.
+
+Create a new external implementation directory under the recovery-checkpoint root, using an unused name such as `ars_loop_protection_implementation_01`. Record hashes for the pinned draft, relevant source/voice inputs, ARS protocol versions and protected material. Keep the existing repository/Git preservation check. No old checkpoint is overwritten.
+
+## 2. Select and adapt the ARS components explicitly
+
+Inspect these resources under `C:\ReposGitHub\academic-research-skills`:
+
+- `shared\style_calibration_protocol.md`
+- `literature-review\references\argument_assembly_protocol.md`
+- `literature-review\references\cross_literature_hinge_protocol.md`
+- `literature-review\references\humanization_and_claim_immobility_protocol.md`
+- `shared\protocols\historical_source_criticism_protocol.md`
+- `shared\protocols\prose_discipline_protocol.md`
+- `scripts\revision_guard.py`
+- `shared\contracts\passport\editorial_governance.schema.json`
+- `shared\contracts\passport\revision_verification.schema.json`
+
+Retain the already-selected bounded use of `econ-write`, the `prose-register-critic` redirect and the user-specified UMass skill. Read relevant instructions if they are not already available. Do not invoke every lifecycle stage of the skills containing these protocols.
+
+Create `ARS_ADAPTATION.md` recording each component's use, exclusions and limits. The following adaptations are mandatory:
+
+| Component | Adopt | Exclude or qualify |
+|---|---|---|
+| Style calibration | Passage-grounded traits, citation integration, rhythm, section-specific register. | No generic discipline-first rule overriding the author's explicit voice instructions; no citation-ratio or sentence-length quotas. Excerpts from one manuscript are not independent writing samples. |
+| Argument assembly | Paragraph job, dependencies, order, protected terms, connective objects and forbidden stronger claims. | No redesign of the locked architecture; no claim that this lightweight adaptation implements the full ARS literature-review lifecycle. |
+| Cross-literature relationships | Identify the concrete basis, interpretive purpose and boundaries of each comparison. | No conversion of authorial comparison into source consensus or historical influence; no new ratification ceremony for relationships already explicitly authorized by the author. |
+| Claim preservation | Check causal direction, scope, qualifiers, attribution and ownership of synthesis after a style edit. | Compression and redundancy-removal permissions remain disabled. A transition can carry a substantive claim and must be checked accordingly. |
+| Historical source criticism | Evaluate a source relative to the specific claim; record relevant provenance and inferential limits. | No universal official/primary-source superiority; no new econometric testing or blanket re-verification of the corpus. |
+| Revision verification | Map baseline identity, authorized text spans and out-of-scope preservation to the actual local verifier. | Do not claim it validates voice, historical truth, author acceptance or release readiness. Do not manufacture approval events. |
+
+These are ROPE-specific adaptations, not assertions that the ARS resources themselves already enforce every project lock.
+
+## 3. Create the reusable voice profile
+
+Produce `VOICE_PROFILE.json` and a short readable `VOICE_PROFILE.md`.
+
+For each trait, record: trait ID; description; reference file/version and exact excerpt location; a short supporting excerpt; intended application; possible conflict; confidence/limits. Select representative passages from the author's historical development, institutional account and economic interpretation. Use the primary reference already supplied; do not interrupt setup to request more samples merely to satisfy a generic recommendation.
+
+Include how the author:
+
+- develops a process through actors, operations and economic implications;
+- uses sustained clauses, qualifications and meaningful parallelism;
+- distinguishes an author's intervention from the paper's synthesis;
+- introduces narrative versus parenthetical references;
+- names the objects of connective claims;
+- changes register between historical exposition and conclusion.
+
+Separate observed traits from explicit author instructions. For example, “Jessop under the hood” is an authorial lock, not a statistical property inferred from the sample. Keep the primary manuscript's current provenance explicit; do not certify every line as untouched original authorship. Earlier failed/repaired pilots can supply counterexamples of weakened cadence or agency, identified as editorial examples rather than authentic voice samples.
+
+Do not create a numerical voice score or add rules such as “always use active voice.” The profile is evidence for judgment, not an automatic rewriting template.
+
+## 4. Build an argument map at two levels
+
+Produce `ARGUMENT_MAP.json` and a concise readable map.
+
+First, record the existing section-level chain across the available external draft. Preserve the established architecture; this is a reconstruction of the approved direction, not a fresh outline. Mark coverage accurately and do not claim full-paper alignment.
+
+Second, populate detailed paragraph records for the next six-paragraph unit only:
+
+`AR-042-01`, `AR-042-02`, `AR-043-01`, `AR-043-02`, `AR-043-03`, `AR-043-04`.
+
+Read `AR-041-03` and `AR-044-01` as boundary context. Use the existing source map at:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_authorial_recovery_checkpoint_2026-11-01\section4_extension_01\03_SOURCE_AND_AUTHORIAL_HANDOFF.md`
+
+Each detailed record must contain:
+
+- paragraph ID and baseline hash;
+- argumentative job and reason for its placement;
+- incoming dependency and the explicit object passed to the next paragraph;
+- ordered substantive claims, conditions and qualifications;
+- source IDs, actual speaker versus containing publication, accessed versions and exact locators;
+- relation type: direct source account, authorial synthesis, explicit comparison or transition, allowing distinct spans within one paragraph;
+- basis of any cross-source comparison, differences that must remain separate and whether authorization is explicit or merely proposed;
+- protected historical process/terminology and the prohibited stronger claim;
+- any pre-existing uncertainty, without pretending setup has resolved it.
+
+Examples of boundaries to preserve include Edmonson's rationale versus conjecture; unused automobile facilities versus a steel bottleneck; useful investment location versus conditions generating expenditure; and an intellectual alternative versus continuing official responsibility. Do not create consensus or official uptake from shared vocabulary.
+
+For historical support, add compact source–claim notes only where needed. Distinguish evidence that an operation occurred from evidence explaining a selection motive or policy effect. Preserve mediated access and retrospective-source limitations. Do not fabricate new evidence assessments from titles alone.
+
+## 5. Add a change-assessment record and bounded verification mapping
+
+Create `CHANGE_ASSESSMENT_TEMPLATE.json` plus clear usage instructions. It must support populated future records with:
+
+- input/output version and paragraph hashes;
+- diagnosed problem and permitted operation;
+- before/after text or references to immutable stored text;
+- claim direction, scope, quantity, qualification, agency and attribution checks;
+- source locators before/after and reason for any placement decision;
+- connective referents and neighboring-paragraph check;
+- voice-profile traits used and remaining preference;
+- reviewer outcome, action taken, authorization scope and author acceptance as separate fields;
+- repair count, retained/restored outcome and unresolved pre-existing issue.
+
+Allowed routine operations are syntax, rhythm, citation placement and paragraph flow within the authorized unit. No compression class is enabled. A stylistic preference or checker warning does not automatically become a repair requirement.
+
+Provide `ARS_VERIFICATION_MAPPING.md` grounded in the actual schema and script. Explain which existing ROPE records map to baseline identity, scope anchors and change-control decisions, and which remain manual semantic checks. A proposal to edit a future unit is not present authorization to edit it. Do not label editorial success as author acceptance or invent trusted approvals.
+
+Use the smallest feasible external adapter/input builder only if the actual verifier requires it. Do not modify ARS or install dependencies. Test the mapping on isolated fixtures: unchanged input, an outside-scope change, and a mismatched baseline. Record expected and actual outcomes. These fixtures must not alter manuscript files or create a production approval. If the verifier cannot run or cannot express a requirement, document the exact limitation and retain the existing preservation checks; do not present an unavailable or indeterminate check as passed. The three core protection records and updated prompts must still be completed.
+
+## 6. Populate a read-only rehearsal and update the prompts
+
+Do not deliver only empty templates. Populate voice and argument records from actual material. Demonstrate the assessment record on one historical, already-stored before/after pair—for example the repaired AR-05-04—and clearly label it a retrospective rehearsal. Use the exact preserved texts; do not rewrite them, infer author acceptance, or claim a new independent source verification. Show how the checks preserve separate analytical actors, exact locators and the unresolved-vintage boundary.
+
+Create new copies of the three current loop prompts:
+
+1. `LAUNCH_BOUNDED_LOOP.md`: load the voice profile and selected argument records; execute only the named six-paragraph unit when separately invoked; assess changed claims and connections; allow at most one local repair; deliver and stop.
+2. `TARGETED_REPAIR_PROMPT.md`: repair a specifically identified defect without expanding scope or repeatedly reopening adequate prose.
+3. `COHERENCE_CHECKPOINT_PROMPT.md`: assess the connected sequence at a milestone without rewriting or treating it as the complete article.
+
+All three must identify their exact checkpoint inputs, carry project locks, distinguish semantic assessment from automated checks, and preserve author-acceptance status. Keep instructions readable; use references to the new compact records rather than repeating the entire conversation or embedding every old log.
+
+Create a new packet-local `CURRENT_CHECKPOINT.json` that references the unchanged current reading copy, the new protection records, the suggested future unit and the parent checkpoint. Mark the protection setup as complete separately from verifier availability, future editing authorization and author acceptance. Do not update the prior checkpoint in place.
+
+## 7. Validate, deliver and stop
+
+Verify that the mapped paragraph IDs and source IDs resolve, locator strings match their source records, the voice excerpts have real locations, the rehearsal uses exact historical text, and the new prompts agree on scope and stopping rules. Verify all pre-existing prose, §3.2, the exhibit, previous packets, repository files and Git state are unchanged.
+
+Deliver a concise `IMPLEMENTATION_REPORT.md` stating what is operational, what remains manual, any verifier limitation and how to launch the next cycle. Link the voice profile, argument map, populated rehearsal, mapping and updated launch prompt. Record file preservation and actual checks in `VALIDATION_AND_PRESERVATION.json`.
+
+Completion means the lightweight records and prompts are populated and usable, the mapping has been honestly assessed, and preservation is verified. It does not mean the next prose unit has been edited. Stop before that unit, compression, source admission, Gate A, active manuscript/bibliography/control changes or LaTeX integration.

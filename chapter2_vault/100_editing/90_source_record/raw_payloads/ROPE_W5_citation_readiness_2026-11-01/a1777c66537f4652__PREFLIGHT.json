@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "existing_file_allowlist": [
+    "manuscript_staging/sections/01_INTRODUCTION.md",
+    "manuscript_staging/CITATION_REGISTER.md",
+    "manuscript_staging/tools/assemble_review.py",
+    "manuscript_staging/00_PAPER_MAP.md",
+    "manuscript_staging/ASSEMBLED_REVIEW.md"
+  ],
+  "new_file_allowlist": [
+    "manuscript_staging/CITATION_LEDGER.json",
+    "manuscript_staging/REFERENCES.md",
+    "manuscript_staging/ASSEMBLY_READINESS.md"
+  ],
+  "prepared_sha256": {
+    "manuscript_staging/sections/01_INTRODUCTION.md": "5FD3D29271C35F35938E89C34180709A9AA8BBDDCB33B09A79C2EE7DB3029FA2",
+    "manuscript_staging/CITATION_REGISTER.md": "7F5C0FDFE0F6F899DF189B51FA1412F0DF77188158EEDE0C9940339BD73B0EC2",
+    "manuscript_staging/tools/assemble_review.py": "44A9F36240A326FF760DEDF63C94D0543886640AC39C22D3FB2DB0B62EA8296A",
+    "manuscript_staging/00_PAPER_MAP.md": "1922DE97E5434F83B3FF9AC5235CA23AE02577BA2C8797A53389BFD08BF29AAF",
+    "manuscript_staging/ASSEMBLED_REVIEW.md": "8AA9EC65BCBD572F0CB697C99C3F654333F60C58774E1F2A0A7AB5DAFBD253CF",
+    "manuscript_staging/CITATION_LEDGER.json": "3F276500E5C9470D59518AFEBA9BC0268F10F1402548435359634BD292B9B480",
+    "manuscript_staging/REFERENCES.md": "68CD8D13D65416B220738A651C90373F71DB1317970F1950AFB97945EC338532",
+    "manuscript_staging/ASSEMBLY_READINESS.md": "AECB7305D20FFA704E3BEFC75C2CDE2C0E31A607ABAD200202E164F5E45D2B9E"
+  },
+  "readiness_check": {
+    "status": "passed",
+    "source_identities": 19,
+    "recorded_occurrences": 57,
+    "module_prose": {
+      "F00": "entire manuscript region unchanged",
+      "S01": "one citation-year substitution only",
+      "S02": "entire manuscript region unchanged",
+      "S03P": "entire manuscript region unchanged",
+      "S031": "entire manuscript region unchanged",
+      "S032": "entire manuscript region unchanged",
+      "S04": "entire manuscript region unchanged",
+      "S06": "entire manuscript region unchanged"
+    },
+    "existing_protection_and_structural_functions": "unchanged",
+    "negative_cases": [
+      {
+        "case": "duplicate_reference",
+        "status": "rejected_as_expected",
+        "message": "Missing or duplicate reference identity."
+      },
+      {
+        "case": "unknown_paragraph",
+        "status": "rejected_as_expected",
+        "message": "Citation occurrence missing or stale: backhouse2015a / S03P-P999"
+      },
+      {
+        "case": "stale_citation_text",
+        "status": "rejected_as_expected",
+        "message": "Citation occurrence missing or stale: backhouse2015a / S03P-P013"
+      },
+      {
+        "case": "empty_reference",
+        "status": "rejected_as_expected",
+        "message": "Incomplete reference record: backhouse2015a"
+      }
+    ],
+    "reference_list": "19 records; included exactly once at end of review",
+    "assembly_check": {
+      "status": "passed",
+      "mode": "check",
+      "modules": 8,
+      "paragraph_ids": 65,
+      "local_links_checked": 184,
+      "reference_identities": 19,
+      "recorded_citation_occurrences": 57,
+      "accepted_payload_and_snapshot": "unchanged",
+      "current_S032_draft": "matches_review_pending_revision_record",
+      "writes": []
+    },
+    "limitations": "Recorded occurrence checks do not guarantee discovery of every possible future new citation or authenticate historical claims."
+  },
+  "final_documentation_sync": "Stale W1 citation-pending sentence synchronized after initial install; final live check passed."
+}

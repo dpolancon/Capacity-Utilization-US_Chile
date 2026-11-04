@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "model_objects_inspected": 34,
+  "copied_numeric_fields_verified_in_R": 34,
+  "named_full_covariance_payloads": 0,
+  "named_design_matrix_payloads": 0,
+  "input_hashes": 45,
+  "inputs_verified_against_phase_one_baseline": 44,
+  "changed_baseline_inputs": [],
+  "new_model_fits": 0,
+  "new_covariances": 0,
+  "new_probabilities": 0,
+  "inferential_tests": 0,
+  "plots": 0,
+  "manuscript_edits": 0,
+  "commits": 0,
+  "pushes": 0,
+  "initial_inspection_schema_error": "Preserved v1 code/log; corrected only table-column union, with original numeric values verified"
+}

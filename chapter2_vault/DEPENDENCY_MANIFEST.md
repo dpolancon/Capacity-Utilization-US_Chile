@@ -3,7 +3,8 @@ type: research_note
 status: active
 country: US_CL
 stage_scope: N/A
-last_updated: '2026-07-29'
+last_updated: '2026-11-03'
+updated_by: EDITING_CENTER_VAULT_DEPLOYMENT_2026_11_03
 depends_on: []
 blocks: []
 layer: design
@@ -54,3 +55,21 @@ Consult C06 before changing any script's output path, and re-run the scanner aft
 Not yet written for the theory chain above. For the empirical layer, the reverse direction is
 already answerable: `output/artifact_routing/artifact_routing_reverse.csv` maps each artifact
 back to its producing script(s) and flags artifacts with none.
+
+## Editing and human-mediation layer
+
+The editing layer is downstream of the constitutional and empirical infrastructure:
+
+```text
+06_paper_facing authority + explicit author decisions + verified audit evidence
+    └─→ 100_editing/00_control/
+          ├─→ 100_editing/01_argument_backbone/
+          ├─→ 100_editing/02_measurement_accounting/
+          ├─→ 100_editing/03_econometrics_inference/
+          ├─→ 100_editing/04_empirical_cases/
+          ├─→ 100_editing/05_paper_architecture/
+          ├─→ 100_editing/06_authorial_voice/
+          └─→ 100_editing/09_handoffs_and_review_gates/
+```
+
+`100_editing/90_source_record/` preserves the Editing_Center provenance record. It is evidentiary and historical, not a second authority hierarchy. Resolve disagreements through **[[100_editing/00_control/AUTHORITY_RECONCILIATION]]** before amending native locks, code, data or manuscript files.

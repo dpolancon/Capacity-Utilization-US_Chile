@@ -1,0 +1,77 @@
+# Read-only verification of existing US artifacts; no producer is sourced.
+args <- commandArgs(trailingOnly=TRUE)
+b <- args[1]
+res <- list()
+emit <- function(kind, object, field, value) {
+ res[[length(res)+1L]] <<- data.frame(kind=kind,object=object,field=field,
+   value=paste(value,collapse="; "),stringsAsFactors=FALSE)
+}
+rd <- function(p) read.csv(file.path(b,p),check.names=FALSE)
+compare <- function(id,x,cx,y,cy) {
+ m <- match(x$year,y$year)
+ a <- as.numeric(x[[cx]]);z <- as.numeric(y[[cy]][m])
+ ok <- is.finite(a)&is.finite(z)
+ emit("series_comparison",id,"complete_pairs",sum(ok))
+ emit("series_comparison",id,"max_absolute_difference",if(any(ok))max(abs(a[ok]-z[ok])) else NA)
+}
+gross <- rd("output/US/D06_GPIM_REFREEZE_WITH_GPIM_GUARDED_pKN/csv/D06_capacity_refrozen_panel.csv")
+paths <- c(D07="output/US/D07_LEVEL_ACCOUNTING_PANEL_CONSUMPTION/csv/D07_level_accounting_panel_wide.csv",
+ D09="output/US/D09_GPIM_CAPITAL_OUTPUT_DISTRIBUTION_VISUAL_VALIDATION_REPORT/figure_data/D09_figdata_output_capital_relations.csv",
+ D10="output/US/D10_US_ECONOMETRIC_AND_ACCOUNTING_SOURCE_OF_TRUTH_DATASET/csv/D10_us_source_of_truth_panel_wide.csv",
+ D10_clean="output/US/D10_CLEAN_US_ECONOMETRIC_AND_ACCOUNTING_SOURCE_OF_TRUTH_DATASET/csv/D10_clean_us_source_of_truth_panel_wide.csv")
+for(n in names(paths)) {
+ if(!file.exists(file.path(b,paths[n]))) {emit("missing",n,"path",paths[n]);next}
+ x<-rd(paths[n]);emit("dataset",n,"rows",nrow(x));emit("dataset",n,"years",range(x$year))
+ for(asset in c("ME","NRC","capacity")) {
+  gc<-paste0("K_real_",asset,"_refrozen")
+  col<-if(n=="D10_clean")paste0("K_",asset) else gc
+  if(col%in%names(x))compare(paste(n,col,"vs_D06",sep=":"),x,col,gross,gc)
+ }
+}
+net<-rd("output/gpim_specB_components_long.csv")
+a<-readRDS(file.path(b,"output/US/S50_SECTION31_IMOLS/rds/s50_fitted_models.rds"))
+bb<-readRDS(file.path(b,"output/US/S61_SECTION32_IMOLS/rds/s61_fitted_models.rds"))
+for(fam in c("S50","S61")) {
+ store<-if(fam=="S50") a else bb
+ for(id in names(store)) {
+  x<-store[[id]];ix<-match(x$years,net$year)
+  if(fam=="S50") {
+   expected<-log(net$K_ME[ix]+net$K_NRC[ix])
+   actual<-x$X_mat[,"k_cap"]
+   err<-max(abs(actual-expected),na.rm=TRUE)
+   emit("stored_design",paste(fam,id,sep=":"),"net_total_log_max_error",err)
+  } else {
+   kn<-log(net$K_NRC[ix]);kp<-log(net$K_ME[ix]/net$K_NRC[ix])
+   err<-max(abs(x$X_mat[,"k_NRC"]-(kn-kn[1])),na.rm=TRUE)
+   emit("stored_design",paste(fam,id,sep=":"),"net_structures_centered_max_error",err)
+   if("kappa"%in%colnames(x$X_mat))
+    emit("stored_design",paste(fam,id,sep=":"),"net_composition_centered_max_error",
+      max(abs(x$X_mat[,"kappa"]-(kp-kp[1])),na.rm=TRUE))
+  }
+  emit("stored_design",paste(fam,id,sep=":"),"years",range(x$years))
+ }
+}
+for(stage in c("D12C_CONTROLLED_PRELIMINARY_RDOLS_ESTIMATION",
+ "D12F_CONTROLLED_RDOLS_ROBUSTNESS_EXECUTION","D12F_R_NO_TREND_RDOLS_ROBUSTNESS_RECONCILIATION")) {
+ folder<-file.path(b,"output/US",stage)
+ files<-list.files(file.path(folder,"rds"),pattern="\\.rds$",full.names=TRUE)
+ for(p in files) {
+  x<-readRDS(p);id<-basename(p)
+  emit("preliminary_model",id,"stage",stage)
+  emit("preliminary_model",id,"model_id",x$model_id)
+  emit("preliminary_model",id,"status",x$status)
+  emit("preliminary_model",id,"terminal_scope",x$terminal_scope)
+  emit("preliminary_model",id,"level_terms",x$specification$level_base_terms)
+  emit("preliminary_model",id,"sample_metadata",capture.output(str(x$sample,max.level=1)))
+  emit("preliminary_model",id,"top_fields",names(x))
+ }
+ discovery<-list.files(file.path(folder,"csv"),pattern="INPUT_DISCOVERY_LEDGER\\.csv$",full.names=TRUE)
+ for(p in discovery) {
+  x<-read.csv(p,check.names=FALSE)
+  if("file_path"%in%names(x)) {
+   z<-x[grepl("D10_clean_us_source_of_truth_panel_wide",x$file_path),,drop=FALSE]
+   for(i in seq_len(nrow(z)))emit("recorded_input",stage,"D10_path",z$file_path[i])
+  }
+ }
+}
+write.csv(do.call(rbind,res),stdout(),row.names=FALSE,na="")

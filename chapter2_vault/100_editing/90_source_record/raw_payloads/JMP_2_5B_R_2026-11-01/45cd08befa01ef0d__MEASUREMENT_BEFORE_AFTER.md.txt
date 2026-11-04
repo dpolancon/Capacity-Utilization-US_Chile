@@ -1,0 +1,38 @@
+# Capital in operation: a scoped passage proposal
+
+Prepared 2026-11-03. Documentation only. **Proposed; independent semantic verification and author adjudication pending.** The adopted firm-to-R1 example guides restraint and argumentative continuity. No manuscript or previous before-after artifact is changed.
+
+Placement: locked Section 3.1a, replacing the bounded passage in `jobmkt_paper/section4.tex`, lines 25–34, ending before the OECD sentence. The exact original is saved in `../output/measurement_original_tex.txt`. The readable transcription below joins source lines, renders symbols and replaces the section reference by “[section reference].”
+
+## Original and proposed wording
+
+| Original manuscript | Proposed revision |
+|---|---|
+| Productive capacity depends on capital goods still physically in operation. The capital stock measure adequate for estimating capacity is the gross real stock Kᴳᴿⱼ,ₜ, weighted exclusively by a physical survival schedule. Productive capacity Yᵖₜ is itself a latent variable, recovered through the estimation of the transformation elasticity θ [section reference]; the gross real GPIM stock is the accumulation variable kₜ included in my estimation equation, not a measure of capacity itself. A machine whose book value has fallen to zero, but remains in service until it is physically retired, still should be counted as physical capital in operation. | Productive capacity depends on capital goods still physically in operation. A machine whose book value has fallen to zero, but remains in service until it is physically retired, should still be counted as physical capital in operation. I therefore distinguish the surviving stock from its depreciated monetary value.<br><br>A gross real stock weighted by a physical survival schedule would measure accumulated capital still in operation. Its construction requires real investment for the same producing sector, with explicit prices and retirement assumptions. The aggregate and heterogeneous-capital US estimates use net current-cost stocks.<br><br>Productive capacity itself remains unobserved. Its construction also depends on the technique implemented, potential productivity and labor services under normal operating conditions. |
+
+## What this proposal preserves and changes
+
+The opening and machine example remain the author's. The first-person sentence follows the source's nearby “I therefore distinguish” and the previously reviewed measurement proposal. The distinction between surviving capital and latent capacity remains explicit. The extra sentence identifies sector, prices and retirement assumptions because the source audit shows that each affects the meaning of the stock.
+
+The sentence about the two US applications refers specifically to the older S50/S61 empirical family traced in 2.5C and P7. It is not a census of every US estimator. P7 independently compares its retained staged capital components with NFC current-cost net-stock sources. The later D12 gross-survival family instead inherits FIN-sector inputs; corrected NFC measurement candidates exist separately but retain price, parameter and interpretation holds.
+
+That lineage detail belongs in the empirical source note and supporting measurement record. It is not inserted as code-stage jargon in the passage. If the paper later adopts estimates from a repaired operating-stock construction, the sentence reporting the net-stock inputs must be revised with evidence from that new implementation. Disclosure here does not satisfy the binding physical-capital requirement or make the existing estimates eligible as final capacity estimates.
+
+The claim that the gross stock already enters the estimation equation is corrected. The original's suggestion that estimating an output relation recovers latent capacity is replaced by the already approved R1 assumptions. These are **substantive, source-authorized corrections**, not meaning-invariant copyediting. No new production function, retirement rate, productivity result or coefficient is supplied.
+
+## Comparison with the previous pilot and ARS
+
+The previous reviewed measurement pilot ends with “The US estimates, however, use net current-cost stocks.” This proposal narrows that sentence to the two traced applications and adds the consequential measurement assumptions. The previous Markdown/HTML pair and its SAFE verdict remain unchanged. That verdict applies to its submitted version, not automatically to this proposal.
+
+The adopted firm-to-R1 pair supplies a useful decision rule: preserve the author's economic relation and identify an authorized assumption where it changes the argument. Its sentence sequence is not a reusable paragraph template. This passage retains the author's machine example rather than replacing it with generic measurement language.
+
+ARS `econ-write` Examples 6 and 9 illustrate direct explanation and explicit measurement definitions. Their added empirical detail is not evidence for this paper. Every new factual statement here is supported by the local source audit; no outside example's numbers, citations or voice are imported. The Constitution takes precedence over generic rhythm, detector, blacklist or wholesale-restyling instructions.
+
+## Evidence and adoption boundary
+
+- Source wording: unchanged `jobmkt_paper/section4.tex`, lines 25–34.
+- Authorial requirement: `2_5D_PHYSICAL_CAPITAL_INPUT_AUDIT.md`, “Binding rule.”
+- Measurement evidence: P4's `MEASUREMENT_VALIDATION_MATRIX.md` and P7's `legacy_net_input_identity.csv` / `RESULT_AND_DOCUMENT_IMPACT_MAP.md`.
+- Capacity assumptions: approved R1 diagnostics and the bounded firm-to-R1 example.
+
+The self-check finds no new numerical or citation claim. **Authorial distance remains UNCERTAIN pending independent review and author adjudication.** Constitution §5 states: “The rewrite model must not be the sole authority certifying fidelity.” This package prepares the comparison for that review and makes no new independent SAFE claim.

@@ -1,0 +1,8 @@
+# SYS-2026-11-03 — LaTeX and Obsidian organization
+
+Authorization: author requested a .tex version of 2.0 and organization of repository Markdown into an Obsidian vault for pass governance on 3 November 2026.
+
+Result: [[renderings/2.0-latex/README|LaTeX companion]] and [[vault/00_HOME|vault navigation]]. LaTeX compiled successfully with the desktop editor. Printed citations, exact locators and paragraph text are retained; title metadata is typeset in the title block. No new BibTeX reconciliation or PDF export is claimed.
+
+All 200 pre-existing Markdown notes were catalogued without moving them or changing their contents. The repository was already the vault root; .obsidian settings were preserved. New navigation separates current state from historical controls and reports. Future passes use a template and explicit author decision fields. No source acceptance, active-manuscript replacement, version-snapshot modification, compression or Git operation is part of this pass.
+

@@ -1,0 +1,24 @@
+{
+  "status": "external_revision_loop_complete_editorially_checked",
+  "date": "2026-11-02",
+  "reading_copy": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_revision_loop_execution_2026-11-02_01\\01_INTEGRATED_WHOLE_PAPER_REVIEW.md",
+  "reading_copy_sha256": "04f01311aa3d5e6611087b0c9633226c328af991ad4c1c70400625f1ae9aa5bd",
+  "baseline": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_revision_loop_execution_2026-11-02_01\\00_BASELINE_WHOLE_PAPER.md",
+  "baseline_sha256": "e1cb6de022f68caab94382a0d02b6fade5cbb2ed75baedc022b73fe9aae3371a",
+  "assessment": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_revision_loop_execution_2026-11-02_01\\00_READ_ME_AND_ASSESSMENT.md",
+  "authorial_alternative": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_revision_loop_execution_2026-11-02_01\\03_AUTHORIAL_ALTERNATIVE.md",
+  "alternative_disposition": "not_integrated_pending_author_preference",
+  "integrated_changed_paragraphs": [
+    "F00-P007"
+  ],
+  "main_text_paragraphs_unchanged": 60,
+  "abstract_words": 219,
+  "next_action": "author_reading_and_choice_of_Hansen_entry",
+  "author_acceptance": false,
+  "promotion_authorized": false,
+  "next_prose_pass_authorized": false,
+  "compression_authorized": false,
+  "latex_authorized": false,
+  "gate_A_changed": false,
+  "verification_limit": "Inherited evidence; current scope and preservation checks do not authenticate primary sources or certify voice."
+}

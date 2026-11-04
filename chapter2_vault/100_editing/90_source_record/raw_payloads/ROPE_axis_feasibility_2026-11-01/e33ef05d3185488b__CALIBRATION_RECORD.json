@@ -1,0 +1,49 @@
+{
+  "checkpoint": "ROPE-R2-AXIS-EXPLORATION-01",
+  "update": "government-by-numbers-selectivity",
+  "date": "2026-11-01",
+  "artifact_path": "C:\\Users\\User\\.codex\\visualizations\\2026\\10\\31\\01a1903a-e9c2-7713-b355-8521e260a8bf\\rope-government-by-numbers-outline.html",
+  "artifact_sha256": "C7E6B7D67298AD3E7B0DCE4CD74D533887009123218878BE82C841E1B3EFD4E2",
+  "status": "interactive_outline_updated_for_author_calibration",
+  "manuscript_acceptance": "not_implied",
+  "default_route": "crisis",
+  "default_route_label": "Fall as the puzzle; rise as the explanation",
+  "default_breadth": "full",
+  "preserved_earlier_checkpoints": [
+    {
+      "path": "C:\\Users\\User\\.codex\\visualizations\\2026\\10\\31\\01a1903a-e9c2-7713-b355-8521e260a8bf\\rope-rise-and-fall-outline.html",
+      "sha256": "F115E57D5EDF02E399583358D656DBDB8290F35DE689B4C0CA0B21D1D79AD11D",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_axis_feasibility_2026-11-01\\REVISION_2_CHECKPOINT.html",
+      "sha256": "F115E57D5EDF02E399583358D656DBDB8290F35DE689B4C0CA0B21D1D79AD11D",
+      "unchanged": true
+    }
+  ],
+  "assessments_integrated": [
+    "Rise as government by numbers through pedagogy, expertise and corporate information",
+    "McGraw–Hill publishing role distinguished from Harvard publication of Foundations",
+    "Public incorporation through recurring routines and cumulative sedimentation",
+    "Strategic selectivity: intellectual availability, operational incorporation, official standing",
+    "Baran and Sweezy as recurring critical appropriation and accumulation argument",
+    "Survey authority distinguished from later displacement; neither automatically established",
+    "Johnson as intellectual-history frame; CU-specific relationship remains to test",
+    "Inflation sentinel qualified; coloniality and imperial hierarchy exploratory"
+  ],
+  "narrative_steps": 12,
+  "author_choices_carried_forward": {
+    "problem": "develop"
+  },
+  "earlier_checkpoint_intervention": "Assess coloniality, full-employment politics and the inflation sentinel without locking the direction; return to revision 2. The intervening assessments are integrated without treating the axis as adopted.",
+  "new_choices": "Unselected; no new author approval inferred",
+  "preservation": [
+    "Accepted §3.2 whole note and payload",
+    "Five-section in-period scope",
+    "1988–1996 reserve",
+    "No manuscript, bibliography, controls, notes or Git changes",
+    "No Gate A or LaTeX integration"
+  ],
+  "validation": "INTERACTION_CHECK.json",
+  "repository_comparison": "PRESERVATION_RECEIPT.json"
+}

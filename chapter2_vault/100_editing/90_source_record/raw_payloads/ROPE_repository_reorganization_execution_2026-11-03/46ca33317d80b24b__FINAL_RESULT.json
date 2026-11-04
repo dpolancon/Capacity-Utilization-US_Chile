@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "date": "2026-11-03",
+  "original_files_accounted": 1190,
+  "original_file_results": {
+    "byte_exact_at_destination": 1094,
+    "original_backed_up_for_documented_change": 96
+  },
+  "Git_metadata_files_unchanged": 574,
+  "frozen_payload_files_verified": 27,
+  "all_64_tagged_blocks_exact": true,
+  "main_paragraphs": 60,
+  "main_words": 8187,
+  "abstract_words": 219,
+  "protected_section_3_2_and_exhibit_exact": true,
+  "working_sections": 12,
+  "citation_locations": 59,
+  "bibliography_identities": 19,
+  "pdf": {
+    "status": "PASS",
+    "pages": 19,
+    "pdf": "manuscripts/builds/working/20261103T042047794612Z/reading-copy.pdf",
+    "pdf_sha256": "e7ae858f086d50e03ec5016462bba4c541e3dbe75714f72a66c43f357e07310a",
+    "links": 124,
+    "blue_color_operations": 111,
+    "citation_destinations": 19,
+    "broken_internal_destinations": [],
+    "visual_review": "All 19 pages reviewed in rendered contact sheets; no clipping, overlap, missing glyph or separated Figure 1 caption identified."
+  },
+  "parsed_link_destinations_repaired": 809,
+  "live_navigation_links_checked": 488,
+  "broken_live_links": 0,
+  "preserved_link_context_exceptions": 81,
+  "exception_classes": {
+    "external_capture_path": 57,
+    "historical_build": 10,
+    "frozen_capture": 14
+  },
+  "obsolete_live_roots_removed": [
+    "manuscript",
+    "manuscript_staging",
+    "literature",
+    "editorial",
+    "outputs",
+    "renderings",
+    "vault",
+    "versions"
+  ],
+  "obsidian_changes": "Workspace path strings only; all other values verified equal. Native Templates folder configured.",
+  "all_other_settings_preserved": true,
+  "note_catalogue_count": 358,
+  "author_acceptance": false,
+  "promotion": false,
+  "compression": false,
+  "Git_operations": false,
+  "source_verification": "Inherited evidence, not new primary-source authentication."
+}

@@ -1,0 +1,53 @@
+# Preserve the fuller argument; calibrate voice before compression
+
+1 November 2026 · Preparation for an Astra editing pass; no Astra pass launched
+
+The aim is to retain the material from which the author can choose a final expression of the argument. Word reduction is subordinate to argumentative development and voice. W6 remains the active clarified draft, while the fuller W5 text is preserved as a recoverable writing resource. Neither version is automatically preferred sentence by sentence.
+
+## Preserved material and its authority
+
+| Material | Use |
+|---|---|
+| [W5 fuller staging](preserved/W5_fuller/manuscript_staging/ASSEMBLED_REVIEW.md) | Complete pre-W6 reading draft and companion staging files. Contains the 777-word conclusion and fuller versions of the passages clarified in W6. |
+| [W6 clarified staging](preserved/W6_clarified/manuscript_staging/ASSEMBLED_REVIEW.md) | Complete current checkpoint and companion files, including the 608-word conclusion. Preserves the clarified evidentiary boundaries. |
+| [Exact passage comparison](03_W5_W6_PASSAGE_COMPARISON.md) | All 15 edited paragraphs shown in both versions, identified by stable IDs. A starting point for recovering useful development or cadence. |
+| [Earlier legacy manuscript](preserved/earlier_style_references/paper_V1_legacy_5-8-2026.tex) | Historical reference for possible features of authorial voice. Its older claims and architecture are not current instructions or established findings. |
+| [Earlier working manuscript](preserved/earlier_style_references/AK_workingpaper.tex) | Additional reference for expression and development. Includes earlier assistance; it is not an unmediated record of the author's voice. |
+
+The staging snapshots preserve exact file contents. Their original relative links may depend on repository locations, so use the live repository for source documents and exhibits. The [manifest](PRESERVED_FILE_MANIFEST.json) records each source and fingerprint. W5 staging was reconstructed from the pre-W6 copies plus unchanged files and checked against the pre-W6 baseline. The [receipt](PRESERVATION_RECEIPT.json) records preservation. Nothing was rolled back, deleted or further compressed.
+
+## Proposed working sequence
+
+### 1. Establish a provisional voice profile
+
+Astra reads the current article as a whole and compares selected earlier passages. It identifies a small set of specific features, supported by quotations and locations: how the author develops a historical claim, connects institutional detail to political economy, uses longer sentences, returns to a central tension, and moves between evidence and interpretation. These are hypotheses for the author's judgment, not declarations of an authentic style inferred from mixed-provenance drafts.
+
+The profile should distinguish purposeful development from duplication. A recurring term or extended sentence is not automatically a defect. Generic instructions to simplify, shorten or vary sentence lengths must not flatten the disciplinary register.
+
+### 2. Recover material worth retaining before proposing cuts
+
+Use the W5–W6 comparison to identify explanations, qualifications, connective reasoning and cadence that deserve retention or restoration. For each candidate, record its paragraph ID and source version, its argumentative function, current evidence status, and suggested destination. Preserve the full passage in a reserve even if only part is recommended for the reading draft.
+
+Restoring fuller expression must retain W6's clarified claim boundaries. Earlier assertions of completed survey displacement, policy-rule adoption, acquisition-caused Fed uptake, or theory endorsement cannot return merely because their prose is more forceful. Distinguish historical claims from the author's interpretive stakes.
+
+### 3. Test the approach on three passages
+
+Prepare external, side-by-side alternatives for the corporate-expansion paragraph S032-P009, strategic-selectivity paragraph S032-P010 and one conclusion paragraph selected for its synthesizing role. For each, show the current text, a fuller voice-preserving proposal and an optional light compression. Explain what each gains or loses. A proposal may be longer where the argument needs room.
+
+There is no percentage-cut target. The 8,000-word outline allocation remains a planning envelope, not an instruction to reach it or cut below it. Judge the pilot by whether its historical interpretation, evidence boundaries and authorial cadence survive together.
+
+### 4. Let the author select the editing principle
+
+Review the concrete pilot before extending it across the article. The author can prefer a fuller or more compact form, retain the current form, or combine them. This is a proposed calibration checkpoint, not a claim that every future reversible edit needs renewed permission. A later instruction can authorize the whole pass with a chosen approach.
+
+### 5. Apply the selected approach with a recoverable reserve
+
+In a later authorized pass, edit the Markdown section notes, preserving original passages in a clearly excluded reserve with paragraph IDs, citations and reasons for movement. Regenerate the reading draft and check preserved substance, citation scope and whole-paper continuity. Do not put the reserve inside active manuscript regions or silently promote it into the assembly.
+
+§3.2's accepted substance remains protected, with prose flexibility. Hansen's role, the Hansen–Samuelson connection, central Baran–Sweezy critical inquiry without theory endorsement, strategic selectivity and the crisis/reconstruction distinction remain part of the argument. LaTeX integration remains on hold.
+
+## Using Astra
+
+Select GPT-6 Astra for the next pass and use the [launch prompt](02_LAUNCH_PROMPT.md). The prompt asks for a completed diagnostic and pilot, not wholesale compression. This packet does not change the model or launch a separate chat.
+
+OpenAI's current guidance recommends specifying the required writing style and structure and evaluating prompts on the actual workload. The comparison pilot applies that advice to this paper; it is not a guarantee that a model will preserve voice without author judgment. [Official Astra guidance](https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6-astra#prompting-best-practices).

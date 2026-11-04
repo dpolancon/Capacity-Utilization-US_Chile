@@ -1,0 +1,73 @@
+{
+  "date": "2026-10-31",
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "scope": "Three new argument/synthesis notes and three navigation links in the existing hub",
+  "baselineFileCount": 482,
+  "afterFileCount": 485,
+  "unchangedBaselineFiles": 481,
+  "changed": [
+    "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md"
+  ],
+  "missing": [],
+  "newFiles": [
+    "literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+    "literature/arguments/SHARED_DATA_AND_DIVERGENT_ECONOMIC_JUDGMENTS.md",
+    "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md"
+  ],
+  "hashChecks": [
+    {
+      "path": "literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+      "sha256": "D13EC6AF8ABBDEA577CDA1719EA5AB6A904EAB20DD5E0F153B527C0C14DF3827",
+      "matchesStaged": true
+    },
+    {
+      "path": "literature/arguments/SHARED_DATA_AND_DIVERGENT_ECONOMIC_JUDGMENTS.md",
+      "sha256": "E8E8AF0F13BB08FB525261B0DB14DD85F1485BECF1D89DA2FCDA6CC03710D61D",
+      "matchesStaged": true
+    },
+    {
+      "path": "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "sha256": "636074ED7556FD7AC8FF369D9F7A149D7F9C97FFAFDDD12AB5D1FC3DF9536590",
+      "matchesStaged": true
+    },
+    {
+      "path": "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "sha256": "40B9970AADC01C7C408BD8C4128999544C7902E78BC15EB51C22E710BD23D6F2",
+      "matchesStaged": true
+    }
+  ],
+  "navigationOnlyConfirmed": true,
+  "wikiLinksChecked": 53,
+  "brokenLinks": [],
+  "git": {
+    "headUnchanged": true,
+    "branchUnchanged": true,
+    "indexUnchanged": true,
+    "stagedFiles": [],
+    "preexistingStatusRemoved": [],
+    "statusAdded": [
+      "?? literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+      "?? literature/arguments/SHARED_DATA_AND_DIVERGENT_ECONOMIC_JUDGMENTS.md",
+      "?? literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md"
+    ],
+    "beforeStatusCount": 473,
+    "afterStatusCount": 476
+  },
+  "sourceAccess": {
+    "baranSweezy": "Inherited targeted reading; English original absent; new citation requires specified original windows",
+    "klein1958": "Fresh visual checks printed pp.8,26,34; other findings inherited",
+    "backhouseCherrier": "Fresh scoped text reading pp.425-426,443-444; bibliographic check p.445",
+    "shenk": "Fresh abstract/first page1194 and closing pp.1217-1218 only",
+    "krippner": "Title/abstract p.477 only",
+    "otherSources": "Existing assessed records and previously targeted originals, distinguished in comparative note"
+  },
+  "preservation": {
+    "manuscriptUnchanged": true,
+    "bibliographyUnchanged": true,
+    "editorialControlsUnchanged": true,
+    "canonicalSourceNotesUnchanged": true,
+    "obsidianSettingsUnchanged": true,
+    "gateA": "Unchanged; no PASS authorized or recorded"
+  },
+  "passed": true
+}

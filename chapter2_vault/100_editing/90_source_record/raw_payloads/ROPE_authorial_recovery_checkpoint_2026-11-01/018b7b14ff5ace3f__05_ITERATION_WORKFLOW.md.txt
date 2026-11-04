@@ -1,0 +1,65 @@
+# A bounded loop for further authorial editing
+
+## Recommendation
+
+Use one cycle that includes diagnosis, external editing, a changed-lens assessment and, only if needed, one targeted repair. Return a complete packet at the end of that cycle. Do not require a separate user turn for every routine comparison or ask again for work already authorized within the named unit.
+
+Our recent sequence has been useful for calibrating voice, but repeatedly alternating a small edit with a full assessment has diminishing returns. It duplicates reading and artifacts, encourages reopening already adequate prose, and can mistake visible variation for improvement. The better next step is to carry the learned protections into a small connected unit, assess it immediately, and stop with a stable external candidate.
+
+This proposal is a workflow, not a scheduled automation or authorization to edit all remaining sections. Invoking a launch prompt authorizes its named unit and bounded repair step. It does not authorize compression, manuscript installation, bibliography changes, Gate A or LaTeX work.
+
+## The cycle
+
+| Stage | Work | Output and stopping rule |
+|---|---|---|
+| Establish the baseline | Read the supplied checkpoint, verify the named reading copy, inspect the selected unit and its boundary paragraphs, and use current local files including uncommitted material. | Record the actual input hash and scope. Never select an authoritative version merely because its filename or date looks newest. |
+| Diagnose | Identify concrete difficulties in agency, syntax, connective references or attribution. Map the claims, conditions and exact source locators before editing. | Separate necessary repairs from optional preferences and deliberate retention. No minimum edit count. |
+| Edit externally | Change only sentences that address a recorded difficulty; preserve full originals and update a candidate reading copy. | One unit of roughly 3–8 paragraphs; no new argument, reduction target or source claim. |
+| Assess with a different focus | First read the candidate continuously for voice and reasoning; then compare claims and source scope with the original. | Identify meaning/attribution defects separately from stylistic preferences. Do not use the drafting rationale as proof that the edit succeeded. |
+| Repair once if needed | Correct a specific defect introduced by the pass within the authorized unit. Recheck only the affected paragraph and relevant transitions. | At most one repair round. If the experiment still loses meaning or attribution, restore its input text and log why. Do not conceal a pre-existing issue as solved. |
+| Deliver and stop | Record changes, retained decisions, remaining limitations and the candidate's state. | The author reviews a stable external result. Further units proceed only within an explicit multi-unit instruction or a subsequent launch. |
+
+A defect is something such as lost agency, an omitted condition, a broken connective referent, altered scope, an unsupported causal implication or a citation now covering the wrong claim. Sentence length, repeated technical vocabulary, a checker warning, or preference for another rhythm is not automatically a defect. Unknown historical facts remain unknown; an editing cycle cannot repair them by inference.
+
+## Boundaries that persist across every cycle
+
+The article remains about American Keynesianism and its crisis. Keep Hansen's substantive public-management program connected to Samuelson's methodological/pedagogical role. Preserve McGraw–Hill's organization and ownership of information separately from the Fed's active construction and publication. Do not infer acquisitions caused Fed uptake, corporate indispensability, statistical superiority, uniform state intention, or revision causation from chronology.
+
+Baran and Sweezy's critical inquiry remains central without endorsement of their theory. Jessop remains under the hood. Preserve the specific crisis mechanism and distinguish retrospective explanation from participants' contemporary knowledge. Keep manufacturing and materials constructions distinct. Do not transfer Weisskopf's dated input to McElhattan, equate rounded benchmarks, or turn an inflation criterion into an adopted policy rule. The inflation sentinel remains one use. Excluded later-period and coloniality branches do not return through stylistic edits.
+
+Protect explicit historical processes and the objects of connective claims. §3.2 remains outside the proposed syntax units and unchanged, including its acquisitions exhibit. Its substance is not generally frozen for all future work, but no present loop authorizes editing it. Compression and LaTeX remain on hold.
+
+## Efficient context and artifact handling
+
+Use one manifest, one candidate reading copy, the selected source records, the authorial reference excerpts and adjacent paragraphs. Do not reread every historical packet or import every previous report into each turn. Read more only when a source mapping, revision identity or transition is actually unresolved.
+
+Maintain a short decision history with paragraph ID, input/output hashes, purpose, exact locator decisions, preserved claims and outcome. Carry source identities and version distinctions forward by reference; do not silently replace page systems or remove needed visible attribution because an internal log exists. Reuse earlier decisions when the exact paragraph and its argumentative context remain unchanged.
+
+Create a new external packet for each executed cycle. Preserve the prior baseline once; keep before/after text for changed paragraphs and concise records for retained ones. Use file hashes for preservation and stale-input detection, not as substitutes for editorial judgment. Avoid nesting entire generations of old prose inside every new log. A manifest can point to immutable parent packets.
+
+Run the prose diagnostic only on newly edited units when useful, with protected terminology and manual disposition of flags. Do not repeatedly rerun an unchanged check or add more reviewers merely because a decision feels consequential. Token economy comes from bounded reading and avoiding repeated work, not from shortening the manuscript or hiding reasoning needed for review. No exact token savings are claimed.
+
+## Proposed queue
+
+The current external reading copy contains 37 paragraphs from §§3.1–3.2, Section 4 and the conclusion. It is not the whole article. Reviewed syntax coverage includes the repaired AR-031-04, §§4.4–4.5 and the conclusion.
+
+1. **Next cycle: §§4.2–4.3, six paragraphs.** Review reporting/classification, interindustry investment and institutional standing together. This is the default scope of prompt 06.
+2. **Next cycle: §4.1, three paragraphs.** Protect the specified crisis mechanism and the Hansen/public-expenditure correction. Read the §3.2 boundary without changing it.
+3. **Next cycle: §3.1, seven paragraphs.** Carry AR-031-04 forward by default. Preserve the critical inquiry and its distinct objects; do not reopen theory allegiance.
+4. **Milestone: assess the 37-paragraph external sequence as a whole.** Use prompt 08 once the chosen units have been reviewed, or sooner if a cross-section problem emerges. Assess coherence, tone and proportions without compression or installation.
+
+Abstract, introduction, antecedents and other material outside this reading copy require a separately identified current baseline before any later extension. Do not label completion of these cycles as full-paper assembly readiness.
+
+## Status and author involvement
+
+Use distinct states: `reviewed-retained`, `externally-revised`, `editorially-checked`, `input-restored-after-unsuccessful-edit`, and `author-accepted` only when the author actually accepts the relevant version. Do not treat an instruction to continue as retroactive acceptance of every sentence. An unresolved source or scope problem can be recorded without stopping independent authorized work.
+
+Stop a cycle when the named unit is edited or deliberately retained, meanings and sources are checked, and the packet is reviewable. Do not continue making optional changes to obtain a spotless report. Whole-unit author review should decide rhythm and preference; technical preservation checks should not manufacture extra approval ceremonies.
+
+Prompt 06 combines the usual edit/assess/conditional-repair sequence in one instruction. Prompt 07 is reserved for a later specific defect identified by the author or milestone review, not a routine extra round. Prompt 08 assesses the connected argument at a milestone; it does not automatically trigger a rewriting cycle.
+
+## Reusable prompts
+
+- [Launch the next bounded cycle: §§4.2–4.3](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/syntax_referencing_conclusion_01/06_LAUNCH_BOUNDED_LOOP.md)
+- [Repair a specifically identified defect](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/syntax_referencing_conclusion_01/07_TARGETED_REPAIR_PROMPT.md)
+- [Assess the connected draft at a milestone](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_authorial_recovery_checkpoint_2026-11-01/syntax_referencing_conclusion_01/08_COHERENCE_CHECKPOINT_PROMPT.md)

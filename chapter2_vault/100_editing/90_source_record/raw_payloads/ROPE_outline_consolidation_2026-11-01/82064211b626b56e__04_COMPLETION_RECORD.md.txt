@@ -1,0 +1,37 @@
+# Consolidation completion record
+
+1 November 2026 · ROPE-R2-CONSOLIDATION-01
+
+Completed the working outline, paragraph-function map, provisional budget, decisions/evidence/handoff note and current interactive outline. This package specifies later work; it contains no new manuscript prose.
+
+## Checks completed
+
+- Five sections and the agreed fall-as-puzzle/rise-as-explanation route retained.
+- 41 planned writing functions map all 49 active body paragraph IDs. Four front-matter IDs are separately accounted for.
+- Proposed section totals reconcile to 800 / 560 / 3,360 / 2,480 / 800 = 8,000 words. Main-text counting exclusions are explicit.
+- Hansen receives 450 words, Samuelson 400, and their connection/informational transition 350. Later returns are assigned within existing section budgets.
+- §3.2's accepted argument and evidentiary commitments are protected, with future prose and length editable. Its existing repository note and payload are unchanged now.
+- Corporate expansion/Fed institutionalization, historical strategic selectivity and central critical inquiry without theory endorsement remain explicit.
+- Theoretical-application reconciliation, retained source repairs and optional extensions are distinguished. No historical gap was marked resolved by consolidation alone.
+- No 1990s case was reintroduced. The survey-displacement question remains distinct from the reconstruction established in period.
+- Interactive state restoration, every argument step, choices, notes, budget consistency and discussion prompts pass the isolated interaction check. Earlier choices and available notes are retained. No saves occur on initial loading or restoration.
+- The original revision 2 checkpoint hash is unchanged. The previous current interactive view is preserved in `INTERACTIVE_BEFORE.html`.
+- All **523 repository files**, Git HEAD, branch, index, staged difference and status are unchanged. Actual uncommitted outputs were available; the baseline contains 514 status entries.
+
+Validation is recorded in [PACKAGE_CHECK.json](PACKAGE_CHECK.json), [INTERACTION_CHECK.json](INTERACTION_CHECK.json) and [PRESERVATION_RECEIPT.json](PRESERVATION_RECEIPT.json). The interaction check is not a browser layout inspection. No fresh original-source authentication, bibliography admission, Gate A decision, repository edit or LaTeX integration occurred.
+
+## Remaining decisions
+
+The 8,000-word scenario and internal envelopes remain proposed. The optional 1978 political bridge is not adopted. Before any substantive change to S032-P006, distinguish its current theoretical application from the author's commitment to critical inquiry without theoretical endorsement. Existing exact-preservation metadata/checks must be reconciled explicitly within a later authorized implementation scope, retaining the historical accepted snapshot.
+
+## Next bounded pass
+
+Recommend **W1: existing-source repair and connected development of Section 2 and the Section 3 opening**. Its boundaries and completion criteria are recorded in [the handoff](03_DECISIONS_EVIDENCE_AND_HANDOFF.md). It has not begun.
+
+## Deliverables
+
+1. [Working outline](01_WORKING_OUTLINE.md)
+2. [Paragraph-function map and word budget](02_PARAGRAPH_MAP_AND_BUDGET.md)
+3. [Decisions, evidence gaps and writing handoff](03_DECISIONS_EVIDENCE_AND_HANDOFF.md)
+
+The current interactive version is displayed in the conversation. All new documents are stored outside the repository.

@@ -1,0 +1,20 @@
+{
+  "codes/repair_nfc_measurement.R": "268fb46ff87cf7a12987bcf1fbdd0d9b4c381400ab674470e0a98fa97d5ce3bf",
+  "codes/validate_measurement_assumptions.R": "9e00241fe8029b5a0ea4648d65ec93313741fdbdeedffd001bf4426a62717be6",
+  "codes/validate_reused_candidates.R": "3de039438982549a40153d83e5001a44d27b9c05f63c37e5cfdaa9be8123cb97",
+  "output/candidate_definitions.csv": "32f7a90877ffb97f06e02055ffbc01f53d6d2af7cdad74ddf00c7e1c804229b6",
+  "output/candidate_input_manifest.csv": "ba6622ec9bb3f0a714ca5d972705350ed2e3c12d4982ee79e6694dc9c1b80c4f",
+  "output/candidate_inventory.csv": "04247d954a9eadc0eba29f51b44e54224623e70af93cf872e9d4db2bc827c6c2",
+  "output/initialization_review.csv": "ceaa2f89076ec84a05efff6cd6b651722a622c83d14fbef53e94851658fafe6f",
+  "output/measurement_gates.csv": "045a4d5c11c363e747d504fb40651c2506bec8784cca5756f03e376de3318aa5",
+  "output/reuse_validation_checks.csv": "455eff48ea97c602eef7c7131e89cff470306c07b6e097694cc8995a6ec182fa",
+  "output/sensitivity_review.csv": "413ba95cb385ffaf91e7bf79f29a85c9387ee61beab68718c6728485fc681369",
+  "output/verified_source_contract.csv": "d9e046811091b7cf209bc15850ea6b17a8125549f8073f1b48d76b64163afd84",
+  "reports/CANDIDATE_REUSE_AND_REPRODUCTION.md": "f159e3ad50edc2706fe283ec3be7f573032faf984b5c266391a4048de0ab9936",
+  "reports/MEASUREMENT_VALIDATION_MATRIX.md": "0ed7f73e043b0426a3404096984ca50b0ded4dc2865eb8b0ab297ca193f5472e",
+  "reports/package_validation.json": "e8903d9c095e728275509fb7de062b7f405361fbafce485d3c648a824d5e8da2",
+  "reports/R_validation_runtime.txt": "eb247a0bd408a3cf2151c09e35e99f86c2764891bc345c742f52bdda694df3f5",
+  "reports/R_validation_stderr.txt": "b3aad99a991f98252f3a0842635009f1fbec82b901a63d11a0168dadc69467cb",
+  "reports/R_validation_stdout.txt": "5ea1cdb40d586a89649316e6e075344541c1012d6a20c68ebca3e66edf152069",
+  "reports/reuse_eligibility.json": "f7ab4e937c7c77e0baaf5fd74ec710ea164edcdfa0719d08f625006ee0b2aec7"
+}

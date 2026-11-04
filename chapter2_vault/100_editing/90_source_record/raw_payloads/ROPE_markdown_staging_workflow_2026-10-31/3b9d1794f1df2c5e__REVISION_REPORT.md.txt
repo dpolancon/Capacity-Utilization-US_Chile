@@ -1,0 +1,43 @@
+# Bounded §3.1 rewrite and coordination: S031-R01
+
+2026-10-31. Prepared from the actual local working tree, including uncommitted Markdown staging. Authority: the author's instruction to develop Baran and Sweezy's critical interpretation and coordinate Sections 4–6 while preserving accepted §3.2 and withholding LaTeX integration.
+
+## Result and reading route
+
+[§3.1](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/03_1_FRAMING.md) now develops three connected propositions: privately organized productive knowledge entered public estimation; Baran and Sweezy selected and defended measurements for their account of surplus absorption; observations of technical obsolescence did not themselves establish effective demand for investment. Klein's entrepreneurial-belief warrant identifies a different economic reason to use corporate responses. This comparison motivates the unchanged institutional construction account in §3.2.
+
+The rewrite replaces five imported paragraphs with three new paragraphs, S031-P006–P008. P001–P005 are retired, with their wording preserved in the before-snapshot and previous staging package. The heading changes to “Critical appropriation and the investment question.” The existing anchor remains available. Seed hashes and the original preservation manifest still identify the initial import, not the new prose.
+
+Only two later prose paragraphs change. S04-P003 replaces the repeated obsolete-equipment exposition with a shorter callback and retains Weisskopf's distinct profitability mechanism. S06-P001 condenses the repeated measurement detail into the conclusion's institutional answer. S04's remaining eleven paragraphs, including Perry's upstream-investment qualification, and S06-P002–P004 remain unchanged. Section 5 receives working-note links and a status update only; its manuscript region remains unchanged.
+
+## Argument and source handoff
+
+| Location | Work performed | Source / limit |
+|---|---|---|
+| S031-P006 | Connect the division of informational work to critical interpretation. | Institutional connection is the article's synthesis of S03P-P007 and accepted S032-P002/P005/P006. It is not a mechanism attributed to Baran and Sweezy. |
+| S031-P007 | Explain the Fed-production/McGraw–Hill-capacity hybrid and the authors' favorable materials comparison. | English 1968 edition, pp.246–247 n.25 and Table 14. Index 1950=100; 83 is not 83% utilization. The hybrid differs from official implied-capacity construction. |
+| S031-P008 | Develop replacement timing under unchanged demand and compare Klein's warrant. | Baran–Sweezy pp.95–99, especially pp.96–97 n.19; Klein 1958 p.34. Innovations and new products qualify the argument. Keezer remains mediated through Baran and Sweezy. |
+| S04-P003/P006/P008/P009 | Move from this prior question to the crisis, materials constraints, investment location and adequacy. | Only P003 is shortened. Weisskopf, Perry and Baran–Sweezy retain different economic mechanisms. No influence claim is added. |
+| S05-P001–P003 | Compare different model conditions and transformations of observations. | Working notes only. Eckstein–Fromm includes oligopolistic pricing, preventing a blanket opposition between critical inquiry and all mainstream analysis. |
+| S05-P004–P007 | Connect continuing interpretation to reconstructed statistical references and documented forecast scrutiny. | Working notes only. Exact McElhattan vintage and author-specific transmission remain unresolved; no formal policy target or distributive effect is inferred. |
+| S06-P001/P004 | Synthesize institutional organization and interpretation, then state the empirical/theoretical correspondence problem. | Only P001 condensed. P004's distinction among index, official ratio, desired rate and model threshold is unchanged. |
+
+Fresh text extraction/rereading during this pass covered the local English Baran–Sweezy original at printed pp.95–97 and 246–247 (one-based PDF108–110 and 259–260). These are previously authenticated windows. No fresh visual PDF inspection or full-book reading occurred. The broader pp.91–99 qualifications, Klein comparison and later source windows retain the earlier verification scope recorded in the literature notes. No new internet research or independent validation of underlying survey data occurred.
+
+The citation register now points to the new paragraphs, removes retired S031 citation locations and adds Klein 1958 p.34 to S031-P008. The English 1968 edition remains a proposed addition, distinct from the live Spanish 1988 entry. The active bibliography is unchanged. The original citation-occurrence record remains intact as import provenance.
+
+## Reading views and remaining work
+
+The [paper map](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/00_PAPER_MAP.md) and [assembled review](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md) are regenerated from the notes. Their generator now uses S031's current status to avoid advertising an already completed rewrite as pending. Working notes and paragraph IDs remain excluded from the reading copy.
+
+This is a review-pending draft, not new author acceptance. The subsequent bounded decision is alignment of the abstract/introduction with the staged body, alongside separately scoped source/framing repairs in S02 and S03P. Pearce–Hoover's identity problem survives in S03P. No additional writing, bibliography admission, LaTeX return or Gate A decision is performed here.
+
+## Verification and preservation
+
+Installation completed in the actual repository. The before/after comparison covers 521 repository files: exactly eight allowed staging files changed, 513 remained byte-identical, and no repository file was added or deleted. The full accepted S032 Markdown note and its preserved TeX payload are unchanged, as are the active manuscript, bibliography, editorial controls, literature notes and all prior outputs. HEAD, branch, index bytes, staged diff and all 512 status entries are unchanged. The eight content changes are within previously uncommitted staging files; preservation of Git status does not mean their contents were left unchanged.
+
+The rewritten subsection contains 438 words in three paragraphs. Checks passed for nine modules, 57 unique paragraph IDs and 235 local links/anchors. Comparison of later manuscript regions confirms only S04-P003 and S06-P001 changed; S05's full region and every other later paragraph remain unchanged. The assembled view is deterministic and contains no working-note scaffolding. Both old and rewritten S031 status notices were checked. Native Obsidian UI rendering was not performed.
+
+The changed files are `sections/03_1_FRAMING.md`, `sections/04_CRISIS.md`, `sections/05_LATER_PRACTICES.md`, `sections/06_CONCLUSION.md`, `CITATION_REGISTER.md`, `tools/assemble_review.py`, `00_PAPER_MAP.md` and `ASSEMBLED_REVIEW.md`, all under `manuscript_staging/`. The generator change is limited to preventing stale progress descriptions after the rewrite.
+
+Audit records: [preservation receipt](PRESERVATION_RECEIPT.json), [validation results](PACKAGE_QA.json), [exact before/after changes](CHANGE_REVIEW.md) and [initial snapshot](BASELINE.json). These new records are external to the repository. LaTeX integration was not performed, and Gate A remains unpassed.

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "copied_producers_and_grid_byte_identical": true,
+  "declared_artifacts_exist": true,
+  "R_validation_exit_code": 0,
+  "source_artifacts_changed": [],
+  "source_preservation_scope": "29 immutable phase-one artifacts and five source inputs verified before reuse; comprehensive repository check remains P10",
+  "new_reconstructions": 0,
+  "new_candidate_definitions": 0,
+  "model_fits": 0,
+  "manuscript_edits": 0,
+  "plots": 0,
+  "commits": 0,
+  "pushes": 0
+}

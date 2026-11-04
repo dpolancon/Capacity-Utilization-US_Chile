@@ -1,0 +1,8 @@
+"check_id","n","max_abs_difference","exact_equal_years","meaning"
+"D07_FLOW_VS_FIN_ME",94,0,94,"Confirms financial-sector source"
+"D07_FLOW_VS_NFC_ME",94,901226,0,"Rejects NFC source identity"
+"D07_FLOW_VS_FIN_NRC",94,0,94,"Confirms financial-sector source"
+"D07_FLOW_VS_NFC_NRC",94,597567,0,"Rejects NFC source identity"
+"D10_STOCK_VS_D06_ME",94,0,94,"Confirms propagation of D06 capital into estimator input"
+"D10_STOCK_VS_D06_NRC",94,0,94,"Confirms propagation of D06 capital into estimator input"
+"D10_WAGE_SHARE_VS_DIRECT_NFC",94,4.44089209850063e-16,8,"Arithmetic agreement up to text precision; not a statistical test"

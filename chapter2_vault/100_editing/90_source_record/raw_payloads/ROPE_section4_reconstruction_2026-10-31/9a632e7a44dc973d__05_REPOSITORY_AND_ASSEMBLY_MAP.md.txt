@@ -1,0 +1,102 @@
+# Repository structure and manuscript assembly map
+
+31 October 2026. Snapshot of the actual local working tree, including uncommitted and untracked material. This is a navigation and integration artifact. No source was reorganized, modularized or assembled by this pass.
+
+## Read the project in four layers
+
+```text
+C:/ReposGitHub/ROPE_capacity_utilization/
+├── manuscript/       live flat LaTeX project and preserved assets
+├── editorial/        constraints, review record and historical control decisions
+├── literature/       originals plus the Obsidian argument/evidence system
+│   ├── notes/        source identities, inspected passages and access limits
+│   ├── concepts/     working concepts and their empirical applications
+│   ├── arguments/    source-supported relationships developed for the paper
+│   ├── synthesis/    cross-source argument maps and comparisons
+│   └── _inbox/       intake/provenance; current vault reconstruction brief
+├── outputs/          accepted fragments, frozen candidates and prior assessments
+├── .obsidian/        vault settings, preserved
+└── README.md         orientation; some dependency/status descriptions are older
+
+Editing_Center/ROPE_section4_reconstruction_2026-10-31/
+├── execution_01…06/  preserved reconstruction briefs and receipts
+└── writing_01/       current EXTERNAL review package
+    ├──01_SECTION_4_DRAFT.md
+    ├──02_SECTION_5_DRAFT.md
+    ├──03_CONCLUSION_DRAFT.md
+    ├──04_SOURCE_AND_HANDOFF.md
+    ├──05_REPOSITORY_AND_ASSEMBLY_MAP.md
+    ├──06_PRESERVATION_RECEIPT.json
+    └── _verification/ baseline, source/module inventory and audit data
+```
+
+The article currently compiles from one [active LaTeX file](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex). There are no section input/include commands. The modules below are logical sections and external review files, rather than an existing automated assembly system. Git had 0 staged entries at the baseline. The external drafts have not been staged or committed.
+
+## Proposed six-section assembly
+
+| Module | Exact current / proposed location | Status | Later integration job |
+|---|---|---|---|
+| 1 Introduction | [Current§1](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:54) | Current integrated working text; not redrafted | Later align scope, new§ 5, ending and roadmap after module approval. |
+| 2 Antecedents | [Current§2](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:68) | Current integrated working text; not redrafted | Preserve now; carry earlier source repairs into a separately authorized whole-paper pass. |
+| 3 Main framing | [Current§3 prelude](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:104) | Current working text | Preserve now; assess duplication when§ 3.1 is separately handled. |
+| 3.1 Critical appropriation | [Current§3.1](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:121); [Proposed jobs in revision6](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/execution_06/RECONSTRUCTION_BRIEF.md) | Current text exists; revised Baran–Sweezy module is planned only | No standalone replacement delivered. Resolve before final assembly; do not imply it is already integrated. |
+| 3.2 Survey infrastructure | [Live protected§3.2](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:134); [accepted standalone fragment](C:/ReposGitHub/ROPE_capacity_utilization/outputs/phase2a_r1_2026-10-30_01/SECTION_3_2.tex) | AUTHOR-ACCEPTED; exact current/standalone match | Keep bytes 134–174 intact, including the acquisition table and outgoing seam. |
+| 4 Crisis reconstruction | [Current§4](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:175) → [external proposed§4](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/01_SECTION_4_DRAFT.md) | Existing accepted body preserved in live source; new presentation is REVIEW-PENDING | Future replace§ 4 only after review, retaining M01 and verified source corrections. |
+| 5 Later practices | [external proposed§5](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/02_SECTION_5_DRAFT.md) | NEW EXTERNAL DRAFT; no current§ 5 body for this topic | Future insert between§ 4 and conclusion; resolve new citations and transitions. |
+| 6 Conclusion | [Current conclusion](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/AK_workingpaper.tex:198) → [external proposed§6](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/03_CONCLUSION_DRAFT.md) | Current conclusion is fifth main section; replacement is REVIEW-PENDING | Future replace the ending; LaTeX numbering becomes 6 when the new§ 5 is inserted. |
+
+```mermaid
+flowchart TD
+  R6["Revision6: architecture and evidence boundaries"] --> D4["External Section4: review pending"]
+  R6 --> D5["External Section5: review pending"]
+  R6 --> D6["External conclusion: review pending"]
+  S32["Accepted Section3.2: preserve exact bytes"] -. "future opening seam" .-> D4
+  OLD4["Current Section4: source corrections and M01"] --> D4
+  D4 -. "proposed reading sequence" .-> D5
+  D5 -. "proposed reading sequence" .-> D6
+  E["Originals → source notes → argument notes"] --> D4
+  E --> D5
+  H["Source/handoff note: citations and unresolved joins"] --> A["Future integration requires author release"]
+  D6 --> A
+```
+
+Arrows describe evidence and future text joins. They do not mean that these files are loaded by the active manuscript.
+
+## Accepted text and provenance
+
+- The protected§ 3.2 occupies current source lines 134–174, ending immediately before the§ 4 command at 175. Its exact SHA-256 is `91891D8B532F6E1647A3FBFF24960C73355923F04CDBEA6A8FEF064E0AE8F7CD`. The live bytes match the accepted standalone fragment. Acceptance is recorded in [Phase2A author closure](C:/ReposGitHub/ROPE_capacity_utilization/outputs/phase2a_r1_2026-10-30_01/closure_2026-10-30_01/PHASE2A_AUTHOR_CLOSURE.md).
+- [Phase2B author closure](C:/ReposGitHub/ROPE_capacity_utilization/outputs/phase2b_r1_m01_2026-10-30_01/closure_integration_prep_2026-10-30_01/PHASE2B_AUTHOR_CLOSURE.md) preserves the earlier§ 4 acceptance and M01. The later whole-paper integration changed its heading. The current§ 4 body matches that earlier accepted body: **True**. The author's 31 October direction opens its presentation for the present external reconstruction.
+- The live whole manuscript matches the [whole-manuscript frozen integration candidate](C:/ReposGitHub/ROPE_capacity_utilization/outputs/whole_manuscript_integration_2026-10-30_01/frozen-source/AK_workingpaper.tex): **True**. Its [implementation report](C:/ReposGitHub/ROPE_capacity_utilization/outputs/whole_manuscript_integration_2026-10-30_01/IMPLEMENTATION_REPORT.md) records the earlier scope and the then-pending assessment. A freeze or active working file is not whole-manuscript author acceptance.
+- The [legacy chapter](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/paper_V1_legacy_5-8-2026.tex) supplies recovery material and voice/context. It is not a second source to splice into the active build wholesale.
+
+## Construction, evidence and interpretation: where to look
+
+| Integration question | Working resource | Role |
+|---|---|---|
+| Why this architecture? | [Revision6 brief](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/execution_06/RECONSTRUCTION_BRIEF.md) and [author direction](C:/ReposGitHub/ROPE_capacity_utilization/outputs/cu_reinterpretation_architecture_2026-10-30_01/03_AUTHOR_DIRECTION_AND_NEXT_DECISION.md) | Governing design under the later crisis-centered instruction. Older freeze wording is historical. |
+| What supports each new paragraph? | [Source and handoff note](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md) | Passage-level map and bibliography admission dependencies. |
+| What are the original reading limits? | [Source registry](C:/ReposGitHub/ROPE_capacity_utilization/literature/SOURCE_REGISTRY.md) and the linked source notes | Distinguish direct checks, inherited readings and unresolved references. |
+| How does the crisis connect to routines? | [Crisis/profitability argument](C:/ReposGitHub/ROPE_capacity_utilization/literature/arguments/FORDIST_CRISIS_PROFITABILITY_AND_ROUTINES.md) | Structural interpretation alongside named measurement problems. |
+| What persisted after the survey? | [1990 continuity argument](C:/ReposGitHub/ROPE_capacity_utilization/literature/arguments/SURVEY_CESSATION_AND_MEASUREMENT_CONTINUITY_1990.md) | Retained levels, changed sources and explicit adjustments. |
+| What was actually used institutionally? | [Forecast-review argument](C:/ReposGitHub/ROPE_capacity_utilization/literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md) | FOMC use of a related benchmark, with transmission limits. |
+| Where are cross-source connections? | [Main argument hub](C:/ReposGitHub/ROPE_capacity_utilization/literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md) and [Baran–Sweezy comparative assessment](C:/ReposGitHub/ROPE_capacity_utilization/literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md) | Navigation across construction, critical interpretation and later use. |
+| What remains binding? | [Claim/evidence contract](C:/ReposGitHub/ROPE_capacity_utilization/editorial/04_CLAIM_EVIDENCE_CONTRACT.md), [GateA record](C:/ReposGitHub/ROPE_capacity_utilization/editorial/07_GATE_A_HUMAN_ADJUDICATION.md) and later author decisions | Claim strength, preservation and scope. No Gate A PASS is created here. |
+
+The note system supports the text through these relationships. Source notes, concepts and synthesis files are not manuscript paragraphs ready for automatic concatenation. The new drafts likewise remain review candidates until the author accepts or amends them.
+
+## Bibliography and figures at the join
+
+The active [bibliography](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/references.bib) is the only bibliography file loaded by the live source. Several references in the external drafts do not yet have entries. The handoff lists them individually. The English 1968 Baran–Sweezy edition must remain distinct from the existing Spanish 1988 record, and the Vidal end-page discrepancy remains a later bibliographic repair. No evidence note is an automatic bibliography admission.
+
+The actual live source loads [figure1.png](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/figure1.png) in§ 2 at source line 93. [figure2.png](C:/ReposGitHub/ROPE_capacity_utilization/manuscript/figure2.png) remains present and preserved but has no includegraphics reference in the current source. README's description of it as an active dependency is therefore older than the present source state. This map records the discrepancy and authorizes no deletion. The external drafts introduce no new figures or tables. The acquisition table inside accepted§ 3.2 remains protected.
+
+## Later assembly sequence
+
+1. Review the three prose modules together, especially the crisis-to-judgment bridge, M01 and the weight given to the 1990/FOMC comparisons.
+2. Decide the pending§ 3.1 framing and admit the required references. Preserve the distinction between current prose, accepted text and new proposals.
+3. Under a new integration release, use the active manuscript as the base, preserve§ 3.2 exactly, replace reviewed§ 4, insert§ 5 and replace the conclusion. Do not restore an older whole-paper freeze over the working tree.
+4. Align abstract, introduction, roadmap, section labels and title/end-period framing. Check overlaps with§ 3.1 and the outgoing§ 3.2 seam. No such alignment is performed by this pass.
+5. Compile the future integrated candidate, check citations and loaded figures, and run a fresh inclusive word count. Revision 6's 9000-word reference is a planning allocation, not journal-rule verification. Protect§ 3.2 when selecting compression elsewhere.
+6. Verify the exact protected bytes and other authorized boundaries, then return the integrated candidate for the required author decisions. Manuscript integration and Gate A adjudication remain separate actions.
+
+The [preservation receipt](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/06_PRESERVATION_RECEIPT.json) and [machine module inventory](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/_verification/ASSEMBLY_MANIFEST.json) make the current file identities and statuses available to a later local work session. Access here includes the uncommitted outputs that a remote GitHub snapshot may omit.

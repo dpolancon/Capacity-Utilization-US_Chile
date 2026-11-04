@@ -1,0 +1,37 @@
+{
+  "runtime": "C:\\Python314\\python.exe",
+  "guard_path": "C:\\ReposGitHub\\academic-research-skills\\scripts\\revision_guard.py",
+  "guard_sha256": "d72ae55e7dd09883113000dffbea4b0af4f5cb3f68434ad0350d6567ed5c71bd",
+  "scope": "Synthetic change-control fixtures only; no production authorization or author acceptance.",
+  "all_expected_outcomes_matched": true,
+  "cases": [
+    {
+      "case": "unchanged",
+      "expected": "PASS",
+      "actual": "PASS",
+      "expected_check": null,
+      "matched": true
+    },
+    {
+      "case": "allowed_inside_span",
+      "expected": "PASS",
+      "actual": "PASS",
+      "expected_check": null,
+      "matched": true
+    },
+    {
+      "case": "outside_scope",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "expected_check": "unauthorized_change_outside_scope",
+      "matched": true
+    },
+    {
+      "case": "mismatched_baseline",
+      "expected": "INDETERMINATE",
+      "actual": "INDETERMINATE",
+      "expected_check": "source_identity",
+      "matched": true
+    }
+  ]
+}

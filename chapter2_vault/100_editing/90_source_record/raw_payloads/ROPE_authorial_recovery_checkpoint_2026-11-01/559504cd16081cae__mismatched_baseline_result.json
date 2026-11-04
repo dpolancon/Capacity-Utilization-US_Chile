@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "verifier_version": "1.0.0",
+  "governance_id": "FIXTURE-ONLY-NOT-PRODUCTION",
+  "assurance_scope": "CHANGE_CONTROL",
+  "release_certified": false,
+  "release_policy": "optional",
+  "overall": "INDETERMINATE",
+  "verdict": "INDETERMINATE",
+  "passport_summary": {
+    "governance_id": "FIXTURE-ONLY-NOT-PRODUCTION",
+    "verification_verdict": "INDETERMINATE",
+    "active_decision_count": 1,
+    "unresolved_decision_count": 0,
+    "source_hash": "d0d1fff59bb539ed09a190e8932512252ae75fea0d27f61c95d85f184bf27b50"
+  },
+  "summary": {
+    "governance_id": "FIXTURE-ONLY-NOT-PRODUCTION",
+    "verification_verdict": "INDETERMINATE",
+    "active_decision_count": 1,
+    "unresolved_decision_count": 0,
+    "source_hash": "d0d1fff59bb539ed09a190e8932512252ae75fea0d27f61c95d85f184bf27b50"
+  },
+  "freshness": "NOT_EVALUATED",
+  "bindings": {
+    "governance": "da1a0b408d1ac13dc1615183b47f85e90388de70f9ebe2498c646d4ad6db895f",
+    "baseline_source_hash": "d0d1fff59bb539ed09a190e8932512252ae75fea0d27f61c95d85f184bf27b50",
+    "current_source_hash": "d0d1fff59bb539ed09a190e8932512252ae75fea0d27f61c95d85f184bf27b50"
+  },
+  "active_invariant_ids": [],
+  "unresolved_decisions": [],
+  "checks": [
+    {
+      "check_id": "source_identity",
+      "status": "INDETERMINATE",
+      "detail": "Source hash mismatch: contract expected 0000000000000000000000000000000000000000000000000000000000000000, baseline observed d0d1fff59bb539ed09a190e8932512252ae75fea0d27f61c95d85f184bf27b50"
+    }
+  ],
+  "evidence": []
+}

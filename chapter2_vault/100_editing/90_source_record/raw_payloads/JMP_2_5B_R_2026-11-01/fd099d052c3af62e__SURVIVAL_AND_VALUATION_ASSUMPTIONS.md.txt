@@ -1,0 +1,49 @@
+# P2 — Survival and valuation provenance
+
+Disposition: **review complete; empirical parameter and valuation interpretation gates remain open**. This review records inherited choices and their limits; it does not replace an authorial lock or estimate parameters.
+
+## Chain of authority
+
+All paths below are relative to the named read-only repository unless stated otherwise.
+
+| Link | Verified role | Remaining limitation |
+|---|---|---|
+| Provider `docs/Weibull_Retirement_Distributions.md` | Triangulates broad asset evidence; selects ME L=14, alpha=1.7 and NRC L=30, alpha=1.6 | Methodological choices; neither a fitted US NFC survival distribution nor reproducible NFC composition weighting |
+| Empirical `output/US/S12C_CAPITAL_INPUT_GPIM_PROTOCOL/csv/S12C_gpim_parameter_metadata.csv` | Inherits L and alpha as provider methodological metadata | Metadata continuity does not add empirical identification |
+| Empirical `output/US/S12D_A3_EXTERNAL_DEPRECIATION_ANCHOR/csv/S12D_A3_external_anchor_registry.csv` | ME d=.110 and NRC d=.024 as broad declining-balance anchors; registry says robustness only and not automatically lockable | Broad evidence does not identify a conditional-survivor value profile combined with Weibull survival |
+| Empirical `codes/US_S12D_A4_manual_gpim_net_value_theory_lock.R` | Explicit manual choice: V(a)=S(a)(1-d)^a; distinguishes age-price anchors from retirement, efficiency and price indexes | The product is an inherited theoretical assumption, not a uniquely inferred BEA procedure |
+| Empirical `output/US/S29B_FIXED_ASSETS_AND_CAPITAL_STOCK_VARIABLES_CONSTRUCTION_SETUP/csv/S29B_gpim_parameter_lock_ledger.csv` | Carries those values and A4 commit f506afd2da9888938ad05f8578d984b8523e014d | An implementation lock does not close empirical validation |
+| D05 → D06 and phase-one measurement repair | D05 price recovery used a terminal value cutoff at mean life; D06 carries those prices into physical survival reconstruction. Phase-one C1/C2/C4 remove the extra cutoff | Price, value and physical-survival changes must remain distinguishable |
+
+Provider root: `C:/ReposGitHub/US-BEA-Income-FixedAssets-Dataset`. Empirical root: `C:/ReposGitHub/Capacity-Utilization-US_Chile`. Exact inspected local-file hashes are retained in `provenance_input_manifest.json`.
+
+## Primary-source checks
+
+[Fraumeni (1997)](https://apps.bea.gov/scb/pdf/national/niparel/1997/0797fr.pdf), printed pp. 8–10 and discussion of censored used-asset samples, distinguishes revaluation from aging and discusses depreciation inclusive of retirements. Table 3 provides detailed asset assumptions, not a single identified NFC equipment/structures pair. These findings support checking whether a cited geometric rate describes surviving assets or an entire cohort. They do not establish that the project's .110/.024 are conditional-survivor rates. The provider's weighted-life summaries still require weights and coverage before being described as NFC aggregate evidence.
+
+[Nomura (2005), Table 7, printed p. 26](https://www.sanken.keio.ac.jp/publication/KEO-dp/99/fulltext.pdf), reports heterogeneous Japanese asset results. The provider's selected Case-3 shapes are confirmed: machine tools 2.12, metal processing 1.61, construction machinery 1.82, chemical machinery 1.91; storehouses 1.72, offices 1.81, factories 1.69 and roads 1.28. Corresponding means vary substantially: storehouses 39.9 years, offices 24.9, factories 29.4 and roads 19.8. These examples do not establish a common structures mean of 25–30. The paper identifies the SASD survey as implemented in 2003; the provider's shorthand “2002-SASD” needs clarification of reference period versus implementation year. Japanese evidence supports sensitivity choices; transfer to US NFC composition remains an assumption. No newly fitted survival evidence is claimed.
+
+The [official BEA depreciation schedule](https://apps.bea.gov/national/pdf/BEA_depreciation_rates.pdf) is a detailed asset schedule. Mapping broad project parameters to its exact assets, weights and time variation remains open. Shaikh's implicit aggregate lifetime, as summarized in the provider narrative, supplies no Weibull shape; the underlying book appendix was not independently retrieved in this run.
+
+## Distinct economic objects
+
+Physical survival S(a) answers whether a cohort remains in operation. In the fixed-quality inventory construction, K_operating(t)=sum I_real(v)S(t-v); treating each survivor as one unit does not separately identify its productive-efficiency profile. A wealth value weight V(a) answers a different question. If h(a) is value conditional on survival, V(a)=S(a)h(a) is coherent. If a geometric profile already describes the cohort including withdrawals, multiplying it by S(a) introduces a second survival effect. Which interpretation applies to the inherited d values remains unresolved.
+
+The manual product rule is therefore retained as a candidate. C3, V(a)=(1-d)^a, is a separate cohort-value diagnostic. Neither is promoted by how closely its implied CFC matches BEA. Dividing cohort-geometric value by S(a) to infer a conditional h(a) can imply increasing or above-new survivor values at long ages; that algebra is a diagnostic of joint assumptions, not a recommended replacement schedule. Saved R checks expose this implication without estimating any parameter.
+
+For Weibull S(a)=exp[-(a/lambda)^alpha], lambda=L/Gamma(1+1/alpha) makes the continuous mean exactly L. L is not a terminal retirement age. An extra cutoff at L changes both value weights and price recovery and cannot be justified by calling L a mean life. Narrative rounded Gamma/scale values in the provider note should not substitute for the exact R calculation.
+
+## Timing, history and uncertainty
+
+The phase-one annual convention places current investment at age zero, with S(0)=V(0)=1. Physical withdrawals in t are the decline in survival weights of earlier cohorts; the resulting stock-flow identity is mechanical. BEA annual investment is a flow and its year-end stock/CFC conventions require explicit reconciliation before claiming observational agreement. A half-year sensitivity may be specified later, with its own coherent stock-flow timing; it must not be silently mixed into this convention.
+
+Full observed investment history starts in 1901. It does not observe older cohorts. Pre-recovery prices are initialization assumptions and can affect later stocks, especially structures. The provider's older mean-age-hazard approximation and its assertion that warm-up is negligible by 1947 do not validate the later exact-cohort implementation. Warm-up is a disclosed limitation, not an automatic observation or candidate exclusion. Fixed-price survival sensitivity must be separated from joint changes in survival, recovered prices and anchors.
+
+## Decisions carried to candidate review
+
+1. Preserve inherited L/alpha and the manual product valuation as transparent benchmark assumptions; compare alternatives rather than silently rewrite their authority.
+2. Keep independent investment-price evidence held under P1. Exact net-stock anchor reproduction is an identity by construction.
+3. Hold empirical US NFC survival/composition validation, conditional-versus-cohort rate interpretation and annual timing reconciliation as separate gates.
+4. Do not choose parameters by coefficient signs, significance, CFC fit or favorable capacity paths. No candidate obtains final preferred-estimate status here.
+
+R producer: `../codes/check_parameter_definitions.R`; result: `../output/parameter_definition_checks.csv`. Numerical checks establish definition consistency only. P3–P4 should reuse verified unchanged phase-one results and add only justified, separately named comparisons.

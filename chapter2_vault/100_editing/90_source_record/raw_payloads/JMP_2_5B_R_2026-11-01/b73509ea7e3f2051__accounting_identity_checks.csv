@@ -1,0 +1,10 @@
+"identity","max_abs_million_dollars","permitted_rounding_million_dollars","passes_rounding"
+"gap_investment_components",1,5,TRUE
+"gap_NVA",1,5,TRUE
+"gap_value_added",1,5,TRUE
+"gap_NOS_ladder",1,5,TRUE
+"gap_adjusted_aftertax",1,5,TRUE
+"gap_adjusted_undistributed",1,5,TRUE
+"gap_unadjusted_aftertax",140140,5,FALSE
+"gap_unadjusted_retained",386516,5,FALSE
+"adjustment_gap",511611,5,FALSE

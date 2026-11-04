@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "modified_files": [
+    "manuscript_staging/sections/03_1_FRAMING.md",
+    "manuscript_staging/sections/03_2_ACCEPTED_INFRASTRUCTURE.md",
+    "manuscript_staging/CITATION_REGISTER.md",
+    "manuscript_staging/tools/assemble_review.py",
+    "manuscript_staging/00_PAPER_MAP.md",
+    "manuscript_staging/ASSEMBLED_REVIEW.md"
+  ],
+  "added_files": [
+    "manuscript_staging/_preserved/S03_2_ACCEPTED.md",
+    "manuscript_staging/S03_2_REVISION_RECORD.json"
+  ],
+  "prepared_hashes": {
+    "manuscript_staging/sections/03_1_FRAMING.md": "1529742DAB71887B8CDAAD2E0DF61EC8E21092429DC56ABDC9E9E6D6C8E6DF39",
+    "manuscript_staging/sections/03_2_ACCEPTED_INFRASTRUCTURE.md": "564D02258A6679A0556303CB29BF0C53E1248141A021E683AEB2CE0213F6AE64",
+    "manuscript_staging/CITATION_REGISTER.md": "A8E0C658FE6E6AC0043E02BCA36AEF3B93E984B3F081B0E34FDDA793D77A8279",
+    "manuscript_staging/tools/assemble_review.py": "B37EB70694FDEA312327A20676DCD1403FD4D82B89753DA1F92652FE8BA367DB",
+    "manuscript_staging/00_PAPER_MAP.md": "95FAB80311227F32D973D3507E594E4E75E22237B364C6937593E7EB58C84944",
+    "manuscript_staging/ASSEMBLED_REVIEW.md": "3D557652A9F6C4F46C6BB0C349DCE34859AAA3ED88DEBFDD497346941F4EDFBA",
+    "manuscript_staging/_preserved/S03_2_ACCEPTED.md": "4B009B0E42EA62776007DB08B9041DB0E9244F81F88E7911E5357868E0E1D166",
+    "manuscript_staging/S03_2_REVISION_RECORD.json": "964E130A1CED8B94D4C431237D82959CD87055949845E097B6351266D137E0F2"
+  },
+  "assembly": {
+    "status": "passed",
+    "mode": "check",
+    "modules": 8,
+    "paragraph_ids": 61,
+    "local_links_checked": 192,
+    "accepted_payload_and_snapshot": "unchanged",
+    "current_S032_draft": "matches_review_pending_revision_record",
+    "writes": []
+  },
+  "attribute_change": "Active S032 made writable; historical accepted Markdown snapshot made read-only. Original accepted TeX attribute unchanged."
+}

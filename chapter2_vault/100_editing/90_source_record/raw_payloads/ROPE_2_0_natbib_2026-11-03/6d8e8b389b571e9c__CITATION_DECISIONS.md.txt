@@ -1,0 +1,487 @@
+# Citation decisions — 2.0 natbib pass
+
+3 November 2026. Format migration authorized by the author’s “proceed.” Exact substitution reversal restores the original document body. Source checks are inherited, not new authentication.
+
+## Bibliography reconciliation
+
+The 19 keys correspond to the frozen 2.0 list. The older manuscript .bib is preserved. English 1968 Baran–Sweezy, the 1965 Hansen reprint, Nerozzi 2007, corrected Pearce–Hoover authors/article and Daria Pignalosa are separate from misleading legacy records. Book dates and online/issue dates remain distinguished.
+
+## Per-location changes
+
+Only the citation spans below changed. Explanatory wording, connective reasoning, §3.2 substance and source qualifications remain. Numbering as 2.0 is retained for this rendering variant; no new scholarly version or author acceptance is inferred.
+
+### 01 — S01-P019
+
+Before: `(Board of Governors 2017; Raddock and Forest 1976, pp.892, 894–897)`
+
+After: `\citetext{\citetalias{board2017}; \citealp[pp.892, 894–897]{raddockforest1976}}`
+
+Source keys: board2017, raddockforest1976. Separate citation chunks: only Raddock–Forest receives these pages. Preserve the short Board display through an alias.
+
+### 02 — S01-P020
+
+Before: `(Backhouse 2015b, accepted manuscript, pp.14–17)`
+
+After: `\citep[accepted manuscript, pp.14–17]{backhouse2015b}`
+
+Source keys: backhouse2015b. Citation syntax only; same source and locator.
+
+### 03 — S01-P022
+
+Before: `(1968, pp.95–99, 246–247)`
+
+After: `\citeyearpar[pp.95–99, 246–247]{baransweezy1968}`
+
+Source keys: baransweezy1968. Citation syntax only; same source and locator.
+
+### 04 — S01-P024
+
+Before: `(Trezzini and Pignalosa 2026; Nikiforos 2016)`
+
+After: `\citep{trezzinipignalosa2026,nikiforos2016}`
+
+Source keys: trezzinipignalosa2026, nikiforos2016. Citation syntax only; same source and locator.
+
+### 05 — S02-P007
+
+Before: `(1934)`
+
+After: `\citeyearpar{nourse1934}`
+
+Source keys: nourse1934. Book date becomes a linked year; not evidence of a new 1934 claim.
+
+### 06 — S02-P007
+
+Before: `Klein (1958, p.3)`
+
+After: `\citet[p.3]{klein1958}`
+
+Source keys: klein1958. Narrative author and date stay together.
+
+### 07 — S02-P008
+
+Before: `Nourse et al. (1934, p.229)`
+
+After: `\citet[p.229]{nourse1934}`
+
+Source keys: nourse1934. Figure source retained; original-page collation remains pending.
+
+### 08 — S03P-P008
+
+Before: `(Hansen, in U.S. Senate 1965, pp.2081–2082)`
+
+After: `\citetext{Hansen, in U.S. Senate \citeyear{hansen1965reprint}, pp.2081–2082}`
+
+Source keys: hansen1965reprint. Preserve Hansen ownership, Senate reprint container and exact printed pages; no transfer to an original pamphlet edition.
+
+### 09 — S03P-P009
+
+Before: `(Hansen, in U.S. Senate 1965, pp.2082–2085)`
+
+After: `\citetext{Hansen, in U.S. Senate \citeyear{hansen1965reprint}, pp.2082–2085}`
+
+Source keys: hansen1965reprint. Preserve Hansen ownership, Senate reprint container and exact printed pages; no transfer to an original pamphlet edition.
+
+### 10 — S03P-P010
+
+Before: `(Hansen, in U.S. Senate 1965, pp.2085–2087)`
+
+After: `\citetext{Hansen, in U.S. Senate \citeyear{hansen1965reprint}, pp.2085–2087}`
+
+Source keys: hansen1965reprint. Preserve Hansen ownership, Senate reprint container and exact printed pages; no transfer to an original pamphlet edition.
+
+### 11 — S03P-P011
+
+Before: `(Nerozzi 2007, pp.5–6)`
+
+After: `\citep[pp.5–6]{nerozzi2007}`
+
+Source keys: nerozzi2007. Citation syntax only; same source and locator.
+
+### 12 — S03P-P012
+
+Before: `(Backhouse 2015b, accepted manuscript, pp.14–15)`
+
+After: `\citep[accepted manuscript, pp.14–15]{backhouse2015b}`
+
+Source keys: backhouse2015b. Citation syntax only; same source and locator.
+
+### 13 — S03P-P013
+
+Before: `(Backhouse 2015a, accepted manuscript, pp.3, 21, 36–37)`
+
+After: `\citep[accepted manuscript, pp.3, 21, 36–37]{backhouse2015a}`
+
+Source keys: backhouse2015a. Citation syntax only; same source and locator.
+
+### 14 — S03P-P014
+
+Before: `(Pearce and Hoover 1995, pp.184–185, 193, 210)`
+
+After: `\citep[pp.184–185, 193, 210]{pearcehoover1995}`
+
+Source keys: pearcehoover1995. Citation syntax only; same source and locator.
+
+### 15 — S03P-P016
+
+Before: `(Backhouse 2015b, accepted manuscript, pp.15–17)`
+
+After: `\citep[accepted manuscript, pp.15–17]{backhouse2015b}`
+
+Source keys: backhouse2015b. Citation syntax only; same source and locator.
+
+### 16 — S03P-P017
+
+Before: `(p.5)`
+
+After: `\hyperlink{cite.klein1958}{(p.5)}`
+
+Source keys: klein1958. Page-only display retained with explicit bibliography destination; source/date already identified in this sentence.
+
+### 17 — AR-031-01
+
+Before: `(Hansen, in U.S. Senate 1965, pp.2082–2085)`
+
+After: `\citetext{Hansen, in U.S. Senate \citeyear{hansen1965reprint}, pp.2082–2085}`
+
+Source keys: hansen1965reprint. Preserve Hansen ownership, Senate reprint container and exact printed pages; no transfer to an original pamphlet edition.
+
+### 18 — AR-031-02
+
+Before: `(Baran and Sweezy 1968, pp.246–247 n.25 and Table 14)`
+
+After: `\citep[pp.246–247 n.25 and Table 14]{baransweezy1968}`
+
+Source keys: baransweezy1968. Citation syntax only; same source and locator.
+
+### 19 — AR-031-03
+
+Before: `(1968, pp.246–247 n.25)`
+
+After: `\citeyearpar[pp.246–247 n.25]{baransweezy1968}`
+
+Source keys: baransweezy1968. Citation syntax only; same source and locator.
+
+### 20 — AR-031-04
+
+Before: `(1968, pp.95–97, especially pp.96–97 n.19)`
+
+After: `\citeyearpar[pp.95–97, especially pp.96–97 n.19]{baransweezy1968}`
+
+Source keys: baransweezy1968. Citation syntax only; same source and locator.
+
+### 21 — AR-031-05
+
+Before: `(1968, pp.97–99)`
+
+After: `\citeyearpar[pp.97–99]{baransweezy1968}`
+
+Source keys: baransweezy1968. Citation syntax only; same source and locator.
+
+### 22 — AR-031-06
+
+Before: `(1958, p.34)`
+
+After: `\citeyearpar[p.34]{klein1958}`
+
+Source keys: klein1958. Citation syntax only; same source and locator.
+
+### 23 — AR-032-01
+
+Before: `(1958, pp.3–6)`
+
+After: `\citeyearpar[pp.3–6]{klein1958}`
+
+Source keys: klein1958. Citation syntax only; same source and locator.
+
+### 24 — AR-032-02
+
+Before: `(1958, p.5)`
+
+After: `\citeyearpar[p.5]{klein1958}`
+
+Source keys: klein1958. Citation syntax only; same source and locator.
+
+### 25 — AR-032-02
+
+Before: `(in Klein 1973, pp.759–760)`
+
+After: `\citetext{in \citealp[pp.759–760]{klein1973}}`
+
+Source keys: klein1973. The speaker remains in the unchanged prose; Klein is the container, not the owner of the comment.
+
+### 26 — AR-032-03
+
+Before: `(Munroe 2007)`
+
+After: `\citep{munroe2007}`
+
+Source keys: munroe2007. Citation syntax only; same source and locator.
+
+### 27 — AR-032-03
+
+Before: `Munroe (2007)`
+
+After: `\citet{munroe2007}`
+
+Source keys: munroe2007. Table source remains compilation evidence only.
+
+### 28 — AR-032-04
+
+Before: `(Board of Governors of the Federal Reserve System 2017)`
+
+After: `\citep{board2017}`
+
+Source keys: board2017. Citation syntax only; same source and locator.
+
+### 29 — AR-032-05
+
+Before: `(1958, pp.8–15)`
+
+After: `\citeyearpar[pp.8–15]{klein1958}`
+
+Source keys: klein1958. Citation syntax only; same source and locator.
+
+### 30 — AR-032-05
+
+Before: `(pp.15–22)`
+
+After: `\hyperlink{cite.klein1958}{(pp.15–22)}`
+
+Source keys: klein1958. Page-only follow-up retained; destination explicitly identifies Klein 1958.
+
+### 31 — AR-032-05
+
+Before: `(pp.22–25, especially p.23)`
+
+After: `\hyperlink{cite.klein1958}{(pp.22–25, especially p.23)}`
+
+Source keys: klein1958. Page-only follow-up retained; destination explicitly identifies Klein 1958.
+
+### 32 — AR-032-05
+
+Before: `(Klein 1973, pp.744–745)`
+
+After: `\citep[pp.744–745]{klein1973}`
+
+Source keys: klein1973. Citation syntax only; same source and locator.
+
+### 33 — AR-032-06
+
+Before: `(1963, p.10)`
+
+After: `\citeyearpar[p.10]{foss1963}`
+
+Source keys: foss1963. Citation syntax only; same source and locator.
+
+### 34 — AR-032-07
+
+Before: `(1958, pp.26–29)`
+
+After: `\citeyearpar[pp.26–29]{klein1958}`
+
+Source keys: klein1958. Citation syntax only; same source and locator.
+
+### 35 — AR-032-07
+
+Before: `(p.34)`
+
+After: `\hyperlink{cite.klein1958}{(p.34)}`
+
+Source keys: klein1958. Citation syntax only; same source and locator.
+
+### 36 — AR-032-08
+
+Before: `(1958, pp.33–34)`
+
+After: `\citeyearpar[pp.33–34]{klein1958}`
+
+Source keys: klein1958. Citation syntax only; same source and locator.
+
+### 37 — AR-032-09
+
+Before: `(Klein 1973, pp.743–749, 757–763)`
+
+After: `\citep[pp.743–749, 757–763]{klein1973}`
+
+Source keys: klein1973. Citation syntax only; same source and locator.
+
+### 38 — AR-041-01
+
+Before: `(Vidal 2015, pp.284–285, 299–301)`
+
+After: `\citep[pp.284–285, 299–301]{vidal2015}`
+
+Source keys: vidal2015. Citation syntax only; same source and locator.
+
+### 39 — AR-041-02
+
+Before: `(1979, pp.357, 360–361, 368, 372–373)`
+
+After: `\citeyearpar[pp.357, 360–361, 368, 372–373]{weisskopf1979}`
+
+Source keys: weisskopf1979. Citation syntax only; same source and locator.
+
+### 40 — AR-041-03
+
+Before: `(1979, pp.354–357)`
+
+After: `\citeyearpar[pp.354–357]{weisskopf1979}`
+
+Source keys: weisskopf1979. Citation syntax only; same source and locator.
+
+### 41 — AR-041-03
+
+Before: `(p.373)`
+
+After: `\hyperlink{cite.weisskopf1979}{(p.373)}`
+
+Source keys: weisskopf1979. Citation syntax only; same source and locator.
+
+### 42 — AR-042-01
+
+Before: `(in Klein 1973, pp.759–760)`
+
+After: `\citetext{in \citealp[pp.759–760]{klein1973}}`
+
+Source keys: klein1973. The speaker remains in the unchanged prose; Klein is the container, not the owner of the comment.
+
+### 43 — AR-042-02
+
+Before: `(in Klein 1973, pp.760–761)`
+
+After: `\citetext{in \citealp[pp.760–761]{klein1973}}`
+
+Source keys: klein1973. The speaker remains in the unchanged prose; Klein is the container, not the owner of the comment.
+
+### 44 — AR-043-01
+
+Before: `(in Klein 1973, pp.757–759)`
+
+After: `\citetext{in \citealp[pp.757–759]{klein1973}}`
+
+Source keys: klein1973. The speaker remains in the unchanged prose; Klein is the container, not the owner of the comment.
+
+### 45 — AR-043-01
+
+Before: `(1973, pp.744–749)`
+
+After: `\citeyearpar[pp.744–749]{klein1973}`
+
+Source keys: klein1973. Citation syntax only; same source and locator.
+
+### 46 — AR-043-02
+
+Before: `(in Klein 1973, pp.761–762)`
+
+After: `\citetext{in \citealp[pp.761–762]{klein1973}}`
+
+Source keys: klein1973. The speaker remains in the unchanged prose; Klein is the container, not the owner of the comment.
+
+### 47 — AR-043-04
+
+Before: `(general discussion, in Klein 1973, pp.762–763)`
+
+After: `\citetext{general discussion, in \citealp[pp.762–763]{klein1973}}`
+
+Source keys: klein1973. Citation syntax only; same source and locator.
+
+### 48 — AR-044-01
+
+Before: `(Board of Governors 2017)`
+
+After: `\citepalias{board2017}`
+
+Source keys: board2017. Citation syntax only; same source and locator.
+
+### 49 — AR-044-01
+
+Before: `(1976, pp.894–895)`
+
+After: `\citeyearpar[pp.894–895]{raddockforest1976}`
+
+Source keys: raddockforest1976. Citation syntax only; same source and locator.
+
+### 50 — AR-044-02
+
+Before: `(1976, pp.894–896)`
+
+After: `\citeyearpar[pp.894–896]{raddockforest1976}`
+
+Source keys: raddockforest1976. Citation syntax only; same source and locator.
+
+### 51 — AR-044-03
+
+Before: `(Raddock and Forest 1976, pp.892, 897)`
+
+After: `\citep[pp.892, 897]{raddockforest1976}`
+
+Source keys: raddockforest1976. Citation syntax only; same source and locator.
+
+### 52 — AR-045-01
+
+Before: `(1968, pp.1164–1172, 1181)`
+
+After: `\citeyearpar[pp.1164–1172, 1181]{ecksteinfromm1968}`
+
+Source keys: ecksteinfromm1968. Citation syntax only; same source and locator.
+
+### 53 — AR-045-02
+
+Before: `(1978, pp.22–25, 28)`
+
+After: `\citeyearpar[pp.22–25, 28]{mcelhattan1978}`
+
+Source keys: mcelhattan1978. Citation syntax only; same source and locator.
+
+### 54 — AR-045-02
+
+Before: `(p.27)`
+
+After: `\hyperlink{cite.mcelhattan1978}{(p.27)}`
+
+Source keys: mcelhattan1978. Page-only follow-up explicitly linked to McElhattan, not the nearby Eckstein–Fromm reference.
+
+### 55 — AR-045-02
+
+Before: `(pp.29–30 n.18)`
+
+After: `\hyperlink{cite.mcelhattan1978}{(pp.29–30 n.18)}`
+
+Source keys: mcelhattan1978. Page-only follow-up explicitly linked to McElhattan, not the nearby Eckstein–Fromm reference.
+
+### 56 — AR-045-03
+
+Before: `(1979, pp.376–377)`
+
+After: `\citeyearpar[pp.376–377]{weisskopf1979}`
+
+Source keys: weisskopf1979. Citation syntax only; same source and locator.
+
+### 57 — AR-05-03
+
+Before: `(1968, pp.95–99, 246–247)`
+
+After: `\citeyearpar[pp.95–99, 246–247]{baransweezy1968}`
+
+Source keys: baransweezy1968. Citation syntax only; same source and locator.
+
+### 58 — AR-05-04
+
+Before: `Weisskopf (1979, pp.376–377)`
+
+After: `\citet[pp.376–377]{weisskopf1979}`
+
+Source keys: weisskopf1979. Citation syntax only; same source and locator.
+
+### 59 — AR-05-04
+
+Before: `McElhattan (1978, pp.22–25, 27)`
+
+After: `\citet[pp.22–25, 27]{mcelhattan1978}`
+
+Source keys: mcelhattan1978. Citation syntax only; same source and locator.
+
+## Verification
+
+All 19 bibliography entries and destinations exist. Backhouse 2015a identifies Revisiting; 2015b identifies Samuelson, Keynes. There are no unresolved citations, references or BibTeX warnings. The PDF contains 124 links, including 19 bibliography destinations, with no broken internal targets. Blue color operations are present. All rendered pages were reviewed.

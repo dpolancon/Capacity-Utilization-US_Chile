@@ -1,0 +1,1019 @@
+{
+  "capture_date": "2026-11-03",
+  "vault_root": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "pre_existing_markdown_count": 200,
+  "groups": {
+    "Current versions": [
+      "versions/1.0/reading.md",
+      "versions/1.0/README.md",
+      "versions/1.1/reading.md",
+      "versions/1.1/README.md",
+      "versions/2.0/manuscript.md",
+      "versions/2.0/README.md",
+      "versions/2.0/source/review.md",
+      "versions/DECISIONS.md",
+      "versions/README.md"
+    ],
+    "Editorial controls": [
+      "editorial/00_ROPE_TARGET.md",
+      "editorial/01_HOPE_REPORTS.md",
+      "editorial/02_HOPE_TO_ROPE_REPAIR_LEDGER.md",
+      "editorial/03_ARGUMENT_ARCHITECTURE_LOCK.md",
+      "editorial/04_CLAIM_EVIDENCE_CONTRACT.md",
+      "editorial/05_REVISION_QUEUE.md",
+      "editorial/06_ARS_EXECUTION_MAP.md",
+      "editorial/07_GATE_A_HUMAN_ADJUDICATION.md",
+      "editorial/ROPE_PHASE2B_M01_2026-10-30/ADJUDICATION_PROPOSAL.md",
+      "editorial/ROPE_PHASE2B_M01_2026-10-30/LATER_INTEGRATION_HANDOFF.md",
+      "editorial/ROPE_PHASE2B_M01_2026-10-30/M01_IMPLEMENTATION_LAUNCHER.md",
+      "editorial/ROPE_PHASE2B_M01_2026-10-30/START_HERE.md"
+    ],
+    "Staging notes": [
+      "manuscript_staging/00_PAPER_MAP.md",
+      "manuscript_staging/_preserved/S03_2_ACCEPTED.md",
+      "manuscript_staging/ASSEMBLED_REVIEW.md",
+      "manuscript_staging/ASSEMBLY_READINESS.md",
+      "manuscript_staging/CITATION_REGISTER.md",
+      "manuscript_staging/REFERENCES.md",
+      "manuscript_staging/RESEARCH_RESERVE.md",
+      "manuscript_staging/sections/00_FRONT_MATTER.md",
+      "manuscript_staging/sections/01_INTRODUCTION.md",
+      "manuscript_staging/sections/02_ANTECEDENTS.md",
+      "manuscript_staging/sections/03_1_FRAMING.md",
+      "manuscript_staging/sections/03_2_ACCEPTED_INFRASTRUCTURE.md",
+      "manuscript_staging/sections/03_SECTION_OPENING.md",
+      "manuscript_staging/sections/04_CRISIS.md",
+      "manuscript_staging/sections/05_LATER_PRACTICES.md",
+      "manuscript_staging/sections/06_CONCLUSION.md"
+    ],
+    "Historical output records": [
+      "outputs/architecture_reconciliation_2026-10-30_01/01_SOURCE_AND_AUTHORITY_RECONCILIATION.md",
+      "outputs/architecture_reconciliation_2026-10-30_01/02_HOPE_TO_ARCHITECTURE_MATRIX.md",
+      "outputs/architecture_reconciliation_2026-10-30_01/03_THEORETICAL_FIDELITY_DIAGNOSIS.md",
+      "outputs/architecture_reconciliation_2026-10-30_01/04_ALTERNATIVE_ARTICLE_ARCHITECTURES.md",
+      "outputs/architecture_reconciliation_2026-10-30_01/05_RECOMMENDED_ARCHITECTURE_AND_MIGRATION_MAP.md",
+      "outputs/architecture_reconciliation_2026-10-30_01/06_ARGUMENT_PROTOTYPES.md",
+      "outputs/architecture_reconciliation_2026-10-30_01/07_AUTHOR_DECISION_AND_DEPLOYMENT_READINESS.md",
+      "outputs/architecture_reconciliation_2026-10-30_01/PRESERVATION_RECEIPT.md",
+      "outputs/BASELINE_AUDIT.md",
+      "outputs/cu_reinterpretation_architecture_2026-10-30_01/01_REVISED_ARTICLE_OUTLINE.md",
+      "outputs/cu_reinterpretation_architecture_2026-10-30_01/02_MINIMUM_DOCUMENTARY_EVIDENCE.md",
+      "outputs/cu_reinterpretation_architecture_2026-10-30_01/03_AUTHOR_DIRECTION_AND_NEXT_DECISION.md",
+      "outputs/PHASE1_ARGUMENT_DIAGNOSTIC.md",
+      "outputs/PHASE1_EVIDENCE_REQUESTS.md",
+      "outputs/phase1b_assessment_2026-10-29_1/PHASE1B_EVIDENCE_FINDINGS.md",
+      "outputs/phase1b_assessment_2026-10-29_1/PHASE1B_GATE_A_REASSESSMENT.md",
+      "outputs/phase1b_assessment_2026-10-29_1/PHASE1B_SOURCE_CLAIM_MATRIX.md",
+      "outputs/PHASE1B_EVIDENCE_FINDINGS.md",
+      "outputs/PHASE1B_GATE_A_REASSESSMENT.md",
+      "outputs/PHASE1B_RECONCILED_EVIDENCE_QUEUE.md",
+      "outputs/PHASE1B_SOURCE_CLAIM_MATRIX.md",
+      "outputs/phase1c_cu_2026-10-30_01/ANCHOR_APPEND.md",
+      "outputs/phase1c_cu_2026-10-30_01/CONSOLIDATION_REPORT.md",
+      "outputs/phase1c_cu_2026-10-30_01/guard/backups/editorial/07_GATE_A_HUMAN_ADJUDICATION.md",
+      "outputs/phase1c_cu_2026-10-30_01/PHASE2A_REVISION_PACKET.md",
+      "outputs/phase2a_cu_2026-10-30_01/AUTHOR_RELEASE_APPEND.md",
+      "outputs/phase2a_cu_2026-10-30_01/CHANGE_MAP.md",
+      "outputs/phase2a_cu_2026-10-30_01/DEFERRED_ITEMS.md",
+      "outputs/phase2a_cu_2026-10-30_01/guard/backups/editorial/07_GATE_A_HUMAN_ADJUDICATION.md",
+      "outputs/phase2a_cu_2026-10-30_01/PRESERVATION_REPORT.md",
+      "outputs/phase2a_cu_2026-10-30_01/SECTION_3_2_REVIEW.md",
+      "outputs/phase2a_cu_2026-10-30_01/VALIDATION.md",
+      "outputs/phase2a_independent_review_2026-10-30_01/PHASE2A_BOUNDED_REPAIR_RECOMMENDATIONS.md",
+      "outputs/phase2a_independent_review_2026-10-30_01/PHASE2A_CLAIM_EVIDENCE_AUDIT.md",
+      "outputs/phase2a_independent_review_2026-10-30_01/PHASE2A_HOPE_REPAIR_VERIFICATION.md",
+      "outputs/phase2a_independent_review_2026-10-30_01/PHASE2A_INDEPENDENT_REVIEW.md",
+      "outputs/phase2a_r1_2026-10-30_01/AUTHOR_RELEASE.md",
+      "outputs/phase2a_r1_2026-10-30_01/CHANGE_MAP.md",
+      "outputs/phase2a_r1_2026-10-30_01/CLAIM_AUDIT.md",
+      "outputs/phase2a_r1_2026-10-30_01/closure_2026-10-30_01/PHASE2A_AUTHOR_CLOSURE.md",
+      "outputs/phase2a_r1_2026-10-30_01/closure_2026-10-30_01/PHASE2B_EXECUTION_BRIEF.md",
+      "outputs/phase2a_r1_2026-10-30_01/DEFERRED_ITEMS.md",
+      "outputs/phase2a_r1_2026-10-30_01/INDEPENDENT_REVIEW_HANDOFF.md",
+      "outputs/phase2a_r1_2026-10-30_01/PRESERVATION_REPORT.md",
+      "outputs/phase2a_r1_2026-10-30_01/README.md",
+      "outputs/phase2a_r1_2026-10-30_01/SECTION_3_2_REVIEW.md",
+      "outputs/phase2a_r1_2026-10-30_01/VALIDATION.md",
+      "outputs/phase2a_r1_independent_review_2026-10-30_01/PHASE2A_R1_BOUNDED_REPAIR_RECOMMENDATIONS.md",
+      "outputs/phase2a_r1_independent_review_2026-10-30_01/PHASE2A_R1_CLAIM_EVIDENCE_AUDIT.md",
+      "outputs/phase2a_r1_independent_review_2026-10-30_01/PHASE2A_R1_HOPE_REPAIR_VERIFICATION.md",
+      "outputs/phase2a_r1_independent_review_2026-10-30_01/PHASE2A_R1_INDEPENDENT_REVIEW.md",
+      "outputs/phase2b_cu_2026-10-30_01/AUTHOR_EDITING_RELEASE.md",
+      "outputs/phase2b_cu_2026-10-30_01/CONTINUITY_DISCONTINUITY_MATRIX.md",
+      "outputs/phase2b_cu_2026-10-30_01/IMPLEMENTATION_REPORT.md",
+      "outputs/phase2b_cu_2026-10-30_01/INDEPENDENT_REVIEW_HANDOFF.md",
+      "outputs/phase2b_cu_2026-10-30_01/PHASE2_CLAIM_AUDIT.md",
+      "outputs/phase2b_cu_2026-10-30_01/PHASE2_SECTION4_CHANGELOG.md",
+      "outputs/phase2b_cu_2026-10-30_01/PRESERVATION_REPORT.md",
+      "outputs/phase2b_cu_2026-10-30_01/SECTION4_REVIEW.md",
+      "outputs/phase2b_cu_2026-10-30_01/SOURCE_WINDOWS_AND_DEFERRED_CLAIMS.md",
+      "outputs/phase2b_cu_2026-10-30_01/VALIDATION.md",
+      "outputs/phase2b_independent_review_2026-10-30_01/PHASE2B_BOUNDED_REPAIR_RECOMMENDATIONS.md",
+      "outputs/phase2b_independent_review_2026-10-30_01/PHASE2B_CLAIM_EVIDENCE_AUDIT.md",
+      "outputs/phase2b_independent_review_2026-10-30_01/PHASE2B_HOPE_REPAIR_VERIFICATION.md",
+      "outputs/phase2b_independent_review_2026-10-30_01/PHASE2B_INDEPENDENT_REVIEW.md",
+      "outputs/phase2b_independent_review_2026-10-30_01/PHASE2B_INTEGRATION_RESIDUALS.md",
+      "outputs/phase2b_r1_m01_2026-10-30_01/closure_integration_prep_2026-10-30_01/PHASE2B_AUTHOR_CLOSURE.md",
+      "outputs/phase2b_r1_m01_2026-10-30_01/closure_integration_prep_2026-10-30_01/WHOLE_MANUSCRIPT_INTEGRATION_EXECUTION_BRIEF.md",
+      "outputs/phase2b_r1_m01_2026-10-30_01/integration_scope_clarification_2026-10-30_01/WHOLE_MANUSCRIPT_INTEGRATION_EXECUTION_BRIEF_REVISED.md",
+      "outputs/phase2b_r1_m01_2026-10-30_01/M01_CANDIDATE_REVIEW.md",
+      "outputs/phase2b_r1_m01_2026-10-30_01/M01_CHANGE_REPORT.md",
+      "outputs/phase2b_r1_m01_2026-10-30_01/M01_FOCUSED_ARS_REVIEW_HANDOFF.md",
+      "outputs/phase2b_r1_m01_2026-10-30_01/M01_PRESERVATION_REPORT.md",
+      "outputs/phase2b_r1_m01_2026-10-30_01/M01_VALIDATION.md",
+      "outputs/phase2b_r1_m01_focused_review_2026-10-30_01/M01_FOCUSED_ARS_VERIFICATION.md",
+      "outputs/POST_GATE_A_RECONCILIATION_REPORT.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/00_COLD_EDITORIAL_ASSESSMENT.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/01_REVIEW_PROTOCOL_AND_PANEL.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/02_EDITORIAL_DECISION.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/03_HISTORICAL_CLAIM_EVIDENCE_AUDIT.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/04_HOPE_OBJECTION_RECONCILIATION.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/05_INTEGRATION_AND_GATE_A_AUDIT.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/06_THEORETICAL_DISTINCTIVENESS_AND_PERIODIZATION.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/07_RANKED_BOUNDED_RECOMMENDATIONS.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/08_SUBCLAIM_INVENTORY.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/09_PROTOCOL_VALIDATION_AND_LIMITS.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/10_PRESERVATION_RECEIPT.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/contracts/DA_PHASE1.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/contracts/DOMAIN_PHASE1.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/contracts/EIC_PHASE1.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/contracts/METHOD_PHASE1.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/contracts/PERSPECTIVE_PHASE1.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/FULL_INDEPENDENT_ASSESSMENT.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/README.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/DA_COLD.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/DA_REPORT.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/DOMAIN_COLD.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/DOMAIN_REPORT.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/EIC_COLD.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/EIC_REPORT.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/METHOD_COLD.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/METHOD_REPORT.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/PERSPECTIVE_COLD.md",
+      "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/PERSPECTIVE_REPORT.md",
+      "outputs/whole_manuscript_integration_2026-10-30_01/CLAIM_DISPOSITION_MAP.md",
+      "outputs/whole_manuscript_integration_2026-10-30_01/COMPILATION_RESULTS.md",
+      "outputs/whole_manuscript_integration_2026-10-30_01/IMPLEMENTATION_REPORT.md",
+      "outputs/whole_manuscript_integration_2026-10-30_01/INCLUSIVE_LENGTH_ASSESSMENT.md",
+      "outputs/whole_manuscript_integration_2026-10-30_01/INDEPENDENT_ARS_REVIEW_HANDOFF.md",
+      "outputs/whole_manuscript_integration_2026-10-30_01/IR_RESPONSE_MATRIX.md",
+      "outputs/whole_manuscript_integration_2026-10-30_01/PRESERVATION_REPORT.md",
+      "outputs/whole_manuscript_integration_2026-10-30_01/SOURCE_AND_CITATION_AUDIT.md"
+    ],
+    "Other notes": [
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/01_CU_SCOPE_ANCHOR.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/02_INTEGRATION_SEED.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/CLEAN_PASS_CONTRACT.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/phase1b/PHASE1B_EVIDENCE_FINDINGS.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/phase1b/PHASE1B_EXTERNAL_EDITORIAL_REVIEW_2026-10-29.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/phase1b/PHASE1B_GATE_A_REASSESSMENT.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/phase1b/PHASE1B_SOURCE_CLAIM_MATRIX.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/SRC_baran_sweezy_monopoly_capital_targeted_reading.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/SRC_boumans2001_measure_for_measure.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/SRC_duarte_sergi2023_dri_published_web_transcription.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/SRC_phillips_estimating_economic_surplus_targeted_reading.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/SRC_stapleford_aftershocks_2009_draft.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/LAUNCHER.md",
+      "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/START_HERE.md",
+      "literature/_inbox/ROPE_PHASE2A_ADJUDICATION/NEXT_STEP_NOTE.md",
+      "literature/_inbox/ROPE_PHASE2A_ADJUDICATION/PHASE2A_HUMAN_ADJUDICATION_PROPOSAL.md",
+      "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+      "literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+      "literature/arguments/FORDIST_CRISIS_PROFITABILITY_AND_ROUTINES.md",
+      "literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md",
+      "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+      "literature/arguments/SHARED_DATA_AND_DIVERGENT_ECONOMIC_JUDGMENTS.md",
+      "literature/arguments/SURVEY_CESSATION_AND_MEASUREMENT_CONTINUITY_1990.md",
+      "literature/concepts/Operational_routines.md",
+      "literature/concepts/Sedimentation_and_institutionalization.md",
+      "literature/notes/SRC_arrighi1978.md",
+      "literature/notes/SRC_backhouse_cherrier2019.md",
+      "literature/notes/SRC_baran_sweezy_monopoly_capital_targeted_reading.md",
+      "literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md",
+      "literature/notes/SRC_boumans2001_measure_for_measure.md",
+      "literature/notes/SRC_duarte_sergi2023_dri_published_web_transcription.md",
+      "literature/notes/SRC_eckstein_fromm1968_price_equation.md",
+      "literature/notes/SRC_fomc1995_1996_capacity_forecast_review.md",
+      "literature/notes/SRC_gittings1989_forecast_reception.md",
+      "literature/notes/SRC_jessop.md",
+      "literature/notes/SRC_johnson.md",
+      "literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading.md",
+      "literature/notes/SRC_moos2021_social_reproduction_targeted_reading.md",
+      "literature/notes/SRC_phillips_estimating_economic_surplus_targeted_reading.md",
+      "literature/notes/SRC_raddock1990_revision_and_continuity.md",
+      "literature/notes/SRC_raddock_forest1976_revision_vintage.md",
+      "literature/notes/SRC_shenk.md",
+      "literature/notes/SRC_stapleford_aftershocks_2009_draft.md",
+      "literature/notes/SRC_vidal2015_fordism_targeted_reading.md",
+      "literature/notes/SRC_weisskopf1979_profitability_targeted_reading.md",
+      "literature/SOURCE_REGISTRY.md",
+      "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "literature/synthesis/CU_ARGUMENT_INTEGRATION.md",
+      "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "README.md"
+    ]
+  },
+  "notes": [
+    {
+      "path": "editorial/00_ROPE_TARGET.md",
+      "sha256": "5030b7214ef13f0214d8d4540ff1abba5432c22be3d3fa79a22089f55ed85d50"
+    },
+    {
+      "path": "editorial/01_HOPE_REPORTS.md",
+      "sha256": "98dd75b96bd3188d7ec35e9451b85d1cdff1ef19845db5fbc90acb4b9d164f7a"
+    },
+    {
+      "path": "editorial/02_HOPE_TO_ROPE_REPAIR_LEDGER.md",
+      "sha256": "f77f1207c20b35899d441eb3b772b0711e7dce7fe0527a65def1e26f43494215"
+    },
+    {
+      "path": "editorial/03_ARGUMENT_ARCHITECTURE_LOCK.md",
+      "sha256": "e7109e5504be559bb7b56d6d76c9fb503f73ed50138926689ba9c4e0e4e8b2d2"
+    },
+    {
+      "path": "editorial/04_CLAIM_EVIDENCE_CONTRACT.md",
+      "sha256": "a71a3b5f9d170169799037677df98a5bdad0dbde9a804d741224c2aaccc2981e"
+    },
+    {
+      "path": "editorial/05_REVISION_QUEUE.md",
+      "sha256": "b63843f9536cfaf9d3fad279872119928ba9010457d92ad68d25b0c5bc4d209c"
+    },
+    {
+      "path": "editorial/06_ARS_EXECUTION_MAP.md",
+      "sha256": "5153ef059b5c16e1c512a1eb3f434c5f7bb352e86611afa1e3a8c63b5a9cc39e"
+    },
+    {
+      "path": "editorial/07_GATE_A_HUMAN_ADJUDICATION.md",
+      "sha256": "124ecaf4a3cff2b8b14b1bbb92f91c9ebe96cbfa848924bf2699cb5a2eccc836"
+    },
+    {
+      "path": "editorial/ROPE_PHASE2B_M01_2026-10-30/ADJUDICATION_PROPOSAL.md",
+      "sha256": "18b37e0e485aba333388e06625760810d0705dac9f114aa6dc8e00d4cce118d0"
+    },
+    {
+      "path": "editorial/ROPE_PHASE2B_M01_2026-10-30/LATER_INTEGRATION_HANDOFF.md",
+      "sha256": "82ef8650d16595301d016c727a1150da4530d3ebcbe713a3034988ad16c49611"
+    },
+    {
+      "path": "editorial/ROPE_PHASE2B_M01_2026-10-30/M01_IMPLEMENTATION_LAUNCHER.md",
+      "sha256": "c18306761d0e808ebbc24085cfea38477e4df995200527ff79d35c6db00dc234"
+    },
+    {
+      "path": "editorial/ROPE_PHASE2B_M01_2026-10-30/START_HERE.md",
+      "sha256": "73e3ec74770051cf54239ecea65694234b41eb3f75eece42629f4cf4efbc44f6"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/01_CU_SCOPE_ANCHOR.md",
+      "sha256": "92b451556690588991b05de3df861fef5955156348074382fcae46aacda71845"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/02_INTEGRATION_SEED.md",
+      "sha256": "79d8005f54299b5076747e66a07edb1c252b06b11099a0cdb1db4fc8d5953b86"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/CLEAN_PASS_CONTRACT.md",
+      "sha256": "0e6cda95cbe5ab72582933cde3c7dcfea07ec6b463a2e1273d8cc742062de6a9"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/phase1b/PHASE1B_EVIDENCE_FINDINGS.md",
+      "sha256": "9ecfa64adbefbd2f49874d8edb4fd1b39d82efd54d8a23b5b92e04d195dd753f"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/phase1b/PHASE1B_EXTERNAL_EDITORIAL_REVIEW_2026-10-29.md",
+      "sha256": "4df18530b18d8e09611fd56b2e2ce0e40470cc0df479985c5fc068b23a5f93ed"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/phase1b/PHASE1B_GATE_A_REASSESSMENT.md",
+      "sha256": "bea0bd74412e59565db02cf8e2a1eacb29cfb9745f1ab01843b952d0be6a9974"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/phase1b/PHASE1B_SOURCE_CLAIM_MATRIX.md",
+      "sha256": "76a72b996c0af7a1a90d83d4b534ce812713fde3ea96b170a42df0017bef55fd"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/SRC_baran_sweezy_monopoly_capital_targeted_reading.md",
+      "sha256": "c9930f3a8cde18a1ecb288d94a9a3407741d10b9072bdedde4a0fe3e09ff24e4"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/SRC_boumans2001_measure_for_measure.md",
+      "sha256": "aaae310309ce553eeb7714156a0958a8766ac9e566228c6bf683abb4035b744b"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/SRC_duarte_sergi2023_dri_published_web_transcription.md",
+      "sha256": "6fafebdf5db62ca30c309d03851b2f42ca86dc3748eb37888376faa96e175adb"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/SRC_phillips_estimating_economic_surplus_targeted_reading.md",
+      "sha256": "0d5e63eb39cd71f455ff6997a291b91b8577ddd3b62a83472362972dfe5ce02b"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/inputs/source_notes/SRC_stapleford_aftershocks_2009_draft.md",
+      "sha256": "c3dd6d1169cd5f50da2f12bd44e307dcb935694396cc66fab7a942f094880a96"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/LAUNCHER.md",
+      "sha256": "5b43195db7fc1647ee7137112c45a24f07c686a3b8a63aa512481dd015342c2c"
+    },
+    {
+      "path": "literature/_inbox/ROPE_CU_PHASE1C_2026-10-30_v2/START_HERE.md",
+      "sha256": "270234897b84924a72d3d12e0b5233ad963bb8ca00bf2f719f72e93ad75f258a"
+    },
+    {
+      "path": "literature/_inbox/ROPE_PHASE2A_ADJUDICATION/NEXT_STEP_NOTE.md",
+      "sha256": "a46bcfa050103fe8303d3212a6e32065e86e834e117d04126282b3a62a9cbed5"
+    },
+    {
+      "path": "literature/_inbox/ROPE_PHASE2A_ADJUDICATION/PHASE2A_HUMAN_ADJUDICATION_PROPOSAL.md",
+      "sha256": "b75f8dadd4ab18a356b42b981a6d1623c7f303fc5d358fe9db44f1b3c8000f5c"
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "sha256": "62367c06a5d3c7b0406ef09fa1aa77c1a7bb7ef9db2e9ee949199d2a07013112"
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+      "sha256": "9e45f1561b7c012c86483ce8d8e26c517e1780c48c8beee62406842b3e75ee24"
+    },
+    {
+      "path": "literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+      "sha256": "d1c43bfb96c33b607ffdc9dd9c8d61bf1541b3bc85aabfa42b57343af64d98bc"
+    },
+    {
+      "path": "literature/arguments/FORDIST_CRISIS_PROFITABILITY_AND_ROUTINES.md",
+      "sha256": "6168453eaf0ccab802abbbf2f945705030fcfeee4eee62deb3d2ac2277b34e3c"
+    },
+    {
+      "path": "literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md",
+      "sha256": "0c32b6e9f88faa2ccab513c6748c31c35848bcc16ad3d8a81b477fd42ac210c0"
+    },
+    {
+      "path": "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+      "sha256": "6f04a1bb0128367d08109650af94d1e2afe034951e37ce8bae0746dbb1c40da2"
+    },
+    {
+      "path": "literature/arguments/SHARED_DATA_AND_DIVERGENT_ECONOMIC_JUDGMENTS.md",
+      "sha256": "e33ce42878c132a48a0a770cc6f45846b2d75a62d46fa2ef21368196410a76c1"
+    },
+    {
+      "path": "literature/arguments/SURVEY_CESSATION_AND_MEASUREMENT_CONTINUITY_1990.md",
+      "sha256": "263c4795b1aa3a29b2eee01c82a300915e4c797bbd0c6d4a6b5762feca2d9191"
+    },
+    {
+      "path": "literature/concepts/Operational_routines.md",
+      "sha256": "0d07b038b618e6b365d5b35a3313553654b43b820ce1a8ebeb31f1c4bb4a163c"
+    },
+    {
+      "path": "literature/concepts/Sedimentation_and_institutionalization.md",
+      "sha256": "fe69d92af90bd6fa03166738ae26993c4824acd5f606b097d1f0c23cdb95bb3f"
+    },
+    {
+      "path": "literature/notes/SRC_arrighi1978.md",
+      "sha256": "670c64e4e1a9b67895c8dbd531665239722357ce48689426ff3ba29a44765b36"
+    },
+    {
+      "path": "literature/notes/SRC_backhouse_cherrier2019.md",
+      "sha256": "80b25355e76b13658e101c50fba254de19931aa931eadee0050bdb6e246b2753"
+    },
+    {
+      "path": "literature/notes/SRC_baran_sweezy_monopoly_capital_targeted_reading.md",
+      "sha256": "4f4bc26266fd85ad816457928054810ad1109beee428b79218310fef1d1d28c5"
+    },
+    {
+      "path": "literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md",
+      "sha256": "a73b573ffa425e1fb79b757f63a79681ce8d937f557184f1fdd4e82bbe8aa3ae"
+    },
+    {
+      "path": "literature/notes/SRC_boumans2001_measure_for_measure.md",
+      "sha256": "328603d6a1cf3de2091458520cbd49df725e51efc68bdf1c0ddc8f7d5b561787"
+    },
+    {
+      "path": "literature/notes/SRC_duarte_sergi2023_dri_published_web_transcription.md",
+      "sha256": "fe60d9bf72122436657f0aea33ff4d24bb6e74a0874432d317a27c9c996b9b9c"
+    },
+    {
+      "path": "literature/notes/SRC_eckstein_fromm1968_price_equation.md",
+      "sha256": "30a27c396da41d6bf71d3119c4a58b62d9f3f5844c52ad8bb4da3912a4f45cce"
+    },
+    {
+      "path": "literature/notes/SRC_fomc1995_1996_capacity_forecast_review.md",
+      "sha256": "6ac97f930ef32a27445f8065503fd825ae08497f53b0aa99456b950869176c67"
+    },
+    {
+      "path": "literature/notes/SRC_gittings1989_forecast_reception.md",
+      "sha256": "79ec4bff79831aa39bace40bc96bbc3dc99b368bb152deffbea006ba2e50d1bf"
+    },
+    {
+      "path": "literature/notes/SRC_jessop.md",
+      "sha256": "7cf841a5074734f7a5ee8af05d7726d2f11cc97a46b60c7e6fd002ecd5e6e8af"
+    },
+    {
+      "path": "literature/notes/SRC_johnson.md",
+      "sha256": "ad933fc8e23248e637ec67df662c4c13e5d8c9ec9e95c573177760ac2ba86bc4"
+    },
+    {
+      "path": "literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading.md",
+      "sha256": "c2fd47c6ffce197cf26182e837356446fd37ac88aca7736f3570292b7b292f23"
+    },
+    {
+      "path": "literature/notes/SRC_moos2021_social_reproduction_targeted_reading.md",
+      "sha256": "d90944635b82a4513fe7af779c12d883c6f1a7de8a7de1de875a2d2170877e18"
+    },
+    {
+      "path": "literature/notes/SRC_phillips_estimating_economic_surplus_targeted_reading.md",
+      "sha256": "0dfe6787e39dcefe447210669fc91de439e3ddde315633871da9e95083406e5c"
+    },
+    {
+      "path": "literature/notes/SRC_raddock1990_revision_and_continuity.md",
+      "sha256": "373a73f746a6c3e82b08a94b2f72c6996371a888fdc3dddcf007e386a88c597f"
+    },
+    {
+      "path": "literature/notes/SRC_raddock_forest1976_revision_vintage.md",
+      "sha256": "651cc31e40c16fe0676e37974465d0fcfabbbdf4869d1eb772134d8bb45f8ac9"
+    },
+    {
+      "path": "literature/notes/SRC_shenk.md",
+      "sha256": "52a4db88d0bbba0e291a4e98b0b10882472011cbba9c4f677bbddf53ebce8a37"
+    },
+    {
+      "path": "literature/notes/SRC_stapleford_aftershocks_2009_draft.md",
+      "sha256": "1ab9f8c7456671afa9d7d061147091d1afb5d1254c8e94f6e3c0f5d7bd31a3be"
+    },
+    {
+      "path": "literature/notes/SRC_vidal2015_fordism_targeted_reading.md",
+      "sha256": "09a1688acdedaef33a1c657185b358f0d23f94282a0b89918981d18067e5fd6b"
+    },
+    {
+      "path": "literature/notes/SRC_weisskopf1979_profitability_targeted_reading.md",
+      "sha256": "6f3b49e214b272451b45566cec860f7fe07d963e7e8121cea004e22423956e13"
+    },
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "sha256": "8fcab83295b9bf968d7eee6b0d77a9cb73c611f54e0f7ce5dff5ef08b22932f9"
+    },
+    {
+      "path": "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "sha256": "ea47e01821ad006b7baae680309ea2265344218d43835fbd39c24a26e78e67fb"
+    },
+    {
+      "path": "literature/synthesis/CU_ARGUMENT_INTEGRATION.md",
+      "sha256": "4649983bbb883e00c9324b9a0ff1573aac1b866019ee43d6d139720bded9285f"
+    },
+    {
+      "path": "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "sha256": "b39b6c8729f73fd3bd732f0feecd65212d2ef6007b7d118043d7f60184997b56"
+    },
+    {
+      "path": "manuscript_staging/00_PAPER_MAP.md",
+      "sha256": "7a55559c4939ec12716a28629d541b62d3b7d94062fddb2a2caa3e731d3d2291"
+    },
+    {
+      "path": "manuscript_staging/_preserved/S03_2_ACCEPTED.md",
+      "sha256": "4b009b0e42ea62776007db08b9041db0e9244f81f88e7911e5357868e0e1d166"
+    },
+    {
+      "path": "manuscript_staging/ASSEMBLED_REVIEW.md",
+      "sha256": "97a9114afa47d4e5c575ce3acb35a22c62f85acda24d71232f95955887d72440"
+    },
+    {
+      "path": "manuscript_staging/ASSEMBLY_READINESS.md",
+      "sha256": "a1945e53fc94bdc7db77f5b48eaaea5a7f1425b44ee17ef0d6345eb8af5c0ba5"
+    },
+    {
+      "path": "manuscript_staging/CITATION_REGISTER.md",
+      "sha256": "7f5c0fdfe0f6f899df189b51fa1412f0df77188158eede0c9940339bd73b0ec2"
+    },
+    {
+      "path": "manuscript_staging/REFERENCES.md",
+      "sha256": "68cd8d13d65416b220738a651c90373f71db1317970f1950afb97945ec338532"
+    },
+    {
+      "path": "manuscript_staging/RESEARCH_RESERVE.md",
+      "sha256": "6a4b51e8ac22bedeb0873c9e18a87b0266d8eaeced404a2aa509a2714c678538"
+    },
+    {
+      "path": "manuscript_staging/sections/00_FRONT_MATTER.md",
+      "sha256": "f719898dd6ce209d2ecc10dc0dff2ec2f5b7b321d691a9bbcd62389e1f2844e9"
+    },
+    {
+      "path": "manuscript_staging/sections/01_INTRODUCTION.md",
+      "sha256": "bcd4ec9c2b32472ce98f207ba77f34abeaa7b9a1c3698f5226ec5c7476acb73a"
+    },
+    {
+      "path": "manuscript_staging/sections/02_ANTECEDENTS.md",
+      "sha256": "8bf1f06b5286bc04d3d8790c5f7dd9575862419225e2c0ad90be2b2214babbb5"
+    },
+    {
+      "path": "manuscript_staging/sections/03_1_FRAMING.md",
+      "sha256": "1529742dab71887b8cdaad2e0df61ec8e21092429dc56abdc9e9e6d6c8e6df39"
+    },
+    {
+      "path": "manuscript_staging/sections/03_2_ACCEPTED_INFRASTRUCTURE.md",
+      "sha256": "78db0a6eee392ffcce78330829d24861fac4b0c86fa095cca6fbaeaf731fd547"
+    },
+    {
+      "path": "manuscript_staging/sections/03_SECTION_OPENING.md",
+      "sha256": "757b83aa791a4d8921d555bf1bf11355cb45f76f3fe938918333610cadb411e5"
+    },
+    {
+      "path": "manuscript_staging/sections/04_CRISIS.md",
+      "sha256": "b4ba4e271ab13de4d4cb4e21f6e8c8ed19a1c35c0dbc354eb17eb4300bbbcb08"
+    },
+    {
+      "path": "manuscript_staging/sections/05_LATER_PRACTICES.md",
+      "sha256": "2dff1b0805634941fbf5c69cc44fdcb074fe9e87400b1b0204786a07b10fde9c"
+    },
+    {
+      "path": "manuscript_staging/sections/06_CONCLUSION.md",
+      "sha256": "1ddaa830ed41dd6c1c36bc6b8573c641d97cc7d79881d1f198c6c3b67f9d268d"
+    },
+    {
+      "path": "outputs/architecture_reconciliation_2026-10-30_01/01_SOURCE_AND_AUTHORITY_RECONCILIATION.md",
+      "sha256": "009c5ff171edef74471f594b1a813afab87792868e427fa905978eee86899d77"
+    },
+    {
+      "path": "outputs/architecture_reconciliation_2026-10-30_01/02_HOPE_TO_ARCHITECTURE_MATRIX.md",
+      "sha256": "eb5015491fe240fed595d1d106535dcb9a61cd13430cb8ff58a22ef1dd576e7f"
+    },
+    {
+      "path": "outputs/architecture_reconciliation_2026-10-30_01/03_THEORETICAL_FIDELITY_DIAGNOSIS.md",
+      "sha256": "070480814dfb877c4508a95e583c4418537bd505f776ad930a6e81d6ba9cc55f"
+    },
+    {
+      "path": "outputs/architecture_reconciliation_2026-10-30_01/04_ALTERNATIVE_ARTICLE_ARCHITECTURES.md",
+      "sha256": "25d3ada42098e6f62b036263239f0bfbbc9894b26dac9eaaa4ec60519718cf89"
+    },
+    {
+      "path": "outputs/architecture_reconciliation_2026-10-30_01/05_RECOMMENDED_ARCHITECTURE_AND_MIGRATION_MAP.md",
+      "sha256": "f50cda0c09478b7017f063ab075b3c7d83542b55e519378e3b09e1cdebfcf0b6"
+    },
+    {
+      "path": "outputs/architecture_reconciliation_2026-10-30_01/06_ARGUMENT_PROTOTYPES.md",
+      "sha256": "40e3bc0baa5c18d68e149a21f31a72e7d4d5ea41e5ee19b12639cf719e5abe1a"
+    },
+    {
+      "path": "outputs/architecture_reconciliation_2026-10-30_01/07_AUTHOR_DECISION_AND_DEPLOYMENT_READINESS.md",
+      "sha256": "ab575273e40f76730c942a9efcb7eefcb01c906ae22a560440ec82735bca586a"
+    },
+    {
+      "path": "outputs/architecture_reconciliation_2026-10-30_01/PRESERVATION_RECEIPT.md",
+      "sha256": "d58d7426c56c4f4c2d120c6bd465c5cb5efd70915d1252be0a683f415eddc6ce"
+    },
+    {
+      "path": "outputs/BASELINE_AUDIT.md",
+      "sha256": "479e5aa1101e7085fb2bba7a49716d515cb0ab482507ed9509b515920898c2b9"
+    },
+    {
+      "path": "outputs/cu_reinterpretation_architecture_2026-10-30_01/01_REVISED_ARTICLE_OUTLINE.md",
+      "sha256": "313b078f27f20e69d83f0a5912cf84b259dcd0781a4eae72fed206e1fae2d695"
+    },
+    {
+      "path": "outputs/cu_reinterpretation_architecture_2026-10-30_01/02_MINIMUM_DOCUMENTARY_EVIDENCE.md",
+      "sha256": "1f54c8d700b8914d6ca7127e82b026a16d8d9b2f2a4bc0cf578c3a9ed49af5d3"
+    },
+    {
+      "path": "outputs/cu_reinterpretation_architecture_2026-10-30_01/03_AUTHOR_DIRECTION_AND_NEXT_DECISION.md",
+      "sha256": "190ce7675c5d6b39610d9b4c772d022e5ff4c76f9f4fb7e2e4541f2114f4063b"
+    },
+    {
+      "path": "outputs/PHASE1_ARGUMENT_DIAGNOSTIC.md",
+      "sha256": "0b1eb190f9efb8741f2f03b0453b8dfb8f7b33cf7e65ca363270466e8245cd16"
+    },
+    {
+      "path": "outputs/PHASE1_EVIDENCE_REQUESTS.md",
+      "sha256": "44d44868f104b9de9111ae7c56e46f0f53737217a467b20b3607d674a3cad010"
+    },
+    {
+      "path": "outputs/phase1b_assessment_2026-10-29_1/PHASE1B_EVIDENCE_FINDINGS.md",
+      "sha256": "9ecfa64adbefbd2f49874d8edb4fd1b39d82efd54d8a23b5b92e04d195dd753f"
+    },
+    {
+      "path": "outputs/phase1b_assessment_2026-10-29_1/PHASE1B_GATE_A_REASSESSMENT.md",
+      "sha256": "bea0bd74412e59565db02cf8e2a1eacb29cfb9745f1ab01843b952d0be6a9974"
+    },
+    {
+      "path": "outputs/phase1b_assessment_2026-10-29_1/PHASE1B_SOURCE_CLAIM_MATRIX.md",
+      "sha256": "76a72b996c0af7a1a90d83d4b534ce812713fde3ea96b170a42df0017bef55fd"
+    },
+    {
+      "path": "outputs/PHASE1B_EVIDENCE_FINDINGS.md",
+      "sha256": "2d2eb7c2e081205d262f32930ec185f070511cd2604ff6ed28ba9a7f54768fe2"
+    },
+    {
+      "path": "outputs/PHASE1B_GATE_A_REASSESSMENT.md",
+      "sha256": "d535597ad388237af53765431b7a4da0f05477b0ac1ee3b4e121f15d08903699"
+    },
+    {
+      "path": "outputs/PHASE1B_RECONCILED_EVIDENCE_QUEUE.md",
+      "sha256": "ee7566e1911c91c349b82c1b39dcc9cb08ae6ecd57281d2a809626b9e878a733"
+    },
+    {
+      "path": "outputs/PHASE1B_SOURCE_CLAIM_MATRIX.md",
+      "sha256": "d17e61b4db0c2c23a6b19c60fb9b516768557c44afdab492f7bfafbfa7ecb5f8"
+    },
+    {
+      "path": "outputs/phase1c_cu_2026-10-30_01/ANCHOR_APPEND.md",
+      "sha256": "9f5a6d89f3d037abdb1e85363d5f9546773000e55bbee521d8ff04c1b429c172"
+    },
+    {
+      "path": "outputs/phase1c_cu_2026-10-30_01/CONSOLIDATION_REPORT.md",
+      "sha256": "1a1f3196cea770175fe76b9d18b52771db171ff61db968bf9451a37a8409147f"
+    },
+    {
+      "path": "outputs/phase1c_cu_2026-10-30_01/guard/backups/editorial/07_GATE_A_HUMAN_ADJUDICATION.md",
+      "sha256": "786508883d25fc6e5a0bb2b84ec1676a03239e661c0cd1554743498a90c0ae64"
+    },
+    {
+      "path": "outputs/phase1c_cu_2026-10-30_01/PHASE2A_REVISION_PACKET.md",
+      "sha256": "5aa9d350a33e6615547530412fc420cf8f1cb3a83cfb1a393a410185fae2bb82"
+    },
+    {
+      "path": "outputs/phase2a_cu_2026-10-30_01/AUTHOR_RELEASE_APPEND.md",
+      "sha256": "b12b99075636255f530f2aa514ced278b107ff86e64d9d59de972b80e7642f3b"
+    },
+    {
+      "path": "outputs/phase2a_cu_2026-10-30_01/CHANGE_MAP.md",
+      "sha256": "00361d29c51e944dc73c98173527e7d7310c650d8afcd1bd300ab1abf4f0ee39"
+    },
+    {
+      "path": "outputs/phase2a_cu_2026-10-30_01/DEFERRED_ITEMS.md",
+      "sha256": "4b06366a1bd7215523dbfba1d79c8949bb6fcab213f2bc25ede2fc5c259454c5"
+    },
+    {
+      "path": "outputs/phase2a_cu_2026-10-30_01/guard/backups/editorial/07_GATE_A_HUMAN_ADJUDICATION.md",
+      "sha256": "63c4770eee655bde2e7b76fd2c406ee5f3d978a85f708337987b0a6fbcfc2656"
+    },
+    {
+      "path": "outputs/phase2a_cu_2026-10-30_01/PRESERVATION_REPORT.md",
+      "sha256": "720f97e163afd995bab735925924ad220431fc7ca1166a53362938594112828d"
+    },
+    {
+      "path": "outputs/phase2a_cu_2026-10-30_01/SECTION_3_2_REVIEW.md",
+      "sha256": "bcf313d45d9f1e3d936091e00810321d2a310bf7df618b87edf954acd3179fc6"
+    },
+    {
+      "path": "outputs/phase2a_cu_2026-10-30_01/VALIDATION.md",
+      "sha256": "7f71d0c1677c6269dad9e19bdc5a76d654b08e79b48391751c2b580abefa5972"
+    },
+    {
+      "path": "outputs/phase2a_independent_review_2026-10-30_01/PHASE2A_BOUNDED_REPAIR_RECOMMENDATIONS.md",
+      "sha256": "45ebf170399ef186e3a4ba8f307ed8999271cdfa234c994dfebb82f517bbf88c"
+    },
+    {
+      "path": "outputs/phase2a_independent_review_2026-10-30_01/PHASE2A_CLAIM_EVIDENCE_AUDIT.md",
+      "sha256": "c9cd6d86a6a48dbcd6311704a738da491cf301cc3acc796f7178619120581a14"
+    },
+    {
+      "path": "outputs/phase2a_independent_review_2026-10-30_01/PHASE2A_HOPE_REPAIR_VERIFICATION.md",
+      "sha256": "1d159037ce0b99bb9a6ee8a8fe78b26aed01fa12bdabbc285f87ecf691a9513a"
+    },
+    {
+      "path": "outputs/phase2a_independent_review_2026-10-30_01/PHASE2A_INDEPENDENT_REVIEW.md",
+      "sha256": "0caa438b7ebc64562766bd331e12c94cf440a9bb46c967f9932e09171ef03f8f"
+    },
+    {
+      "path": "outputs/phase2a_r1_2026-10-30_01/AUTHOR_RELEASE.md",
+      "sha256": "6a86a3176721ee54be0fd663558458e34995f0a50787698491a6faa6a21f08d7"
+    },
+    {
+      "path": "outputs/phase2a_r1_2026-10-30_01/CHANGE_MAP.md",
+      "sha256": "1da060d31470073616c2609c04faaaaa6d9fcb12fdee51f57747686458a6f02d"
+    },
+    {
+      "path": "outputs/phase2a_r1_2026-10-30_01/CLAIM_AUDIT.md",
+      "sha256": "16fecd51e3b786c31ce3d163f33f802cd94c3b70410187b136b782ad12b7d081"
+    },
+    {
+      "path": "outputs/phase2a_r1_2026-10-30_01/closure_2026-10-30_01/PHASE2A_AUTHOR_CLOSURE.md",
+      "sha256": "1a448da29d37378e06550ef1396b06271eb4ca069170f5006329f20c6c827ee5"
+    },
+    {
+      "path": "outputs/phase2a_r1_2026-10-30_01/closure_2026-10-30_01/PHASE2B_EXECUTION_BRIEF.md",
+      "sha256": "3d766c26a9d1e55a483f04ce965fd3cad00fc651812ed0224958c7542933cf79"
+    },
+    {
+      "path": "outputs/phase2a_r1_2026-10-30_01/DEFERRED_ITEMS.md",
+      "sha256": "8b389eb3edfb8a7e2bf15655555fdb0b274be9aad1cfa4733ca0731297a6bc5c"
+    },
+    {
+      "path": "outputs/phase2a_r1_2026-10-30_01/INDEPENDENT_REVIEW_HANDOFF.md",
+      "sha256": "cc7e78f81ee7cc1e4a5a876e4395f1dfbf12c3c677d2550f84c9d24f2b169d13"
+    },
+    {
+      "path": "outputs/phase2a_r1_2026-10-30_01/PRESERVATION_REPORT.md",
+      "sha256": "49f3f7a441b30d17629a7a8cace3b99c37a3138228205faa39626532c5e689d2"
+    },
+    {
+      "path": "outputs/phase2a_r1_2026-10-30_01/README.md",
+      "sha256": "525a199342a194d79c4aa4b0d646f7e8d7cce1a857d3ad6c6503ccdbc313be33"
+    },
+    {
+      "path": "outputs/phase2a_r1_2026-10-30_01/SECTION_3_2_REVIEW.md",
+      "sha256": "9cd7426b3f76f0f337cebd8eaeeec41d7ded2c3e240d7f54ad6faf184f9e3332"
+    },
+    {
+      "path": "outputs/phase2a_r1_2026-10-30_01/VALIDATION.md",
+      "sha256": "7182c9b9410797383ded848b531d60323278642c6d256b8fa17fc020524a158d"
+    },
+    {
+      "path": "outputs/phase2a_r1_independent_review_2026-10-30_01/PHASE2A_R1_BOUNDED_REPAIR_RECOMMENDATIONS.md",
+      "sha256": "d9be87271bf69bda3ca8108d4d07dcf5b26508dedc22181b55f56ff8e1ec65d9"
+    },
+    {
+      "path": "outputs/phase2a_r1_independent_review_2026-10-30_01/PHASE2A_R1_CLAIM_EVIDENCE_AUDIT.md",
+      "sha256": "890fdcef650f7cbc4541c150a5aa7e662db73129a06d224635c6b96aed85d3e9"
+    },
+    {
+      "path": "outputs/phase2a_r1_independent_review_2026-10-30_01/PHASE2A_R1_HOPE_REPAIR_VERIFICATION.md",
+      "sha256": "83e1949e240f869ac367b2daf7bbad0bfe3ca89ad0bfd21e4f0d6fece903a4dc"
+    },
+    {
+      "path": "outputs/phase2a_r1_independent_review_2026-10-30_01/PHASE2A_R1_INDEPENDENT_REVIEW.md",
+      "sha256": "89499557900f7cbc194511a27a0c849fe7c868c074a2cac8d745e2df59ccd638"
+    },
+    {
+      "path": "outputs/phase2b_cu_2026-10-30_01/AUTHOR_EDITING_RELEASE.md",
+      "sha256": "205febf965af8efd6723118f62dd369cb5632e00b1b4f1e75b14b90a927af4cd"
+    },
+    {
+      "path": "outputs/phase2b_cu_2026-10-30_01/CONTINUITY_DISCONTINUITY_MATRIX.md",
+      "sha256": "7f3cb8594c8deadaf304c2b44532409e1e14c8bebc72e999f1de6cdc0501b26e"
+    },
+    {
+      "path": "outputs/phase2b_cu_2026-10-30_01/IMPLEMENTATION_REPORT.md",
+      "sha256": "aa34e36cea93485cd7a5da99cefb5da514f6de3c627c73c55aaaaac77d1efaad"
+    },
+    {
+      "path": "outputs/phase2b_cu_2026-10-30_01/INDEPENDENT_REVIEW_HANDOFF.md",
+      "sha256": "f809aa42d66a230507f5b135b7dc7458e78b86d1a569264dd0819996b5020923"
+    },
+    {
+      "path": "outputs/phase2b_cu_2026-10-30_01/PHASE2_CLAIM_AUDIT.md",
+      "sha256": "1eeb716f433b95d091210e331ba49b993b3cf3e7b9256d12591cc7edd25717e9"
+    },
+    {
+      "path": "outputs/phase2b_cu_2026-10-30_01/PHASE2_SECTION4_CHANGELOG.md",
+      "sha256": "8a12a614d44185664e40cd47d68eda8e99d95cc84738cf51dec52580a3a017f0"
+    },
+    {
+      "path": "outputs/phase2b_cu_2026-10-30_01/PRESERVATION_REPORT.md",
+      "sha256": "3dc9634835341994961d2a6750f9ef73df14eda2d50bb3d04ad5dad809ffd9a8"
+    },
+    {
+      "path": "outputs/phase2b_cu_2026-10-30_01/SECTION4_REVIEW.md",
+      "sha256": "0ac42ae8926bd4b192be40220d69639d3ce505e3e385c1c6431ea2d7693a6f64"
+    },
+    {
+      "path": "outputs/phase2b_cu_2026-10-30_01/SOURCE_WINDOWS_AND_DEFERRED_CLAIMS.md",
+      "sha256": "2183346dd276e548841faf30be75cac69d1ac4ed43672c9386d2f037265352cc"
+    },
+    {
+      "path": "outputs/phase2b_cu_2026-10-30_01/VALIDATION.md",
+      "sha256": "7159219b9c9f588e02a6da5da86cedf005297f950db4210eae53029ea20b3457"
+    },
+    {
+      "path": "outputs/phase2b_independent_review_2026-10-30_01/PHASE2B_BOUNDED_REPAIR_RECOMMENDATIONS.md",
+      "sha256": "b981ad6ef33a9a8eb1fce2c6450936a46e907e891423959adc7f3a127c49a68f"
+    },
+    {
+      "path": "outputs/phase2b_independent_review_2026-10-30_01/PHASE2B_CLAIM_EVIDENCE_AUDIT.md",
+      "sha256": "e6ac07fd984b1b43fcf277ee418f2da2bd8f17d5a272f3983fd0565c359172ff"
+    },
+    {
+      "path": "outputs/phase2b_independent_review_2026-10-30_01/PHASE2B_HOPE_REPAIR_VERIFICATION.md",
+      "sha256": "914a0de18691aa0a410edb6c5b16fd0713cc3b7a099325d5ee740e2ef08b710d"
+    },
+    {
+      "path": "outputs/phase2b_independent_review_2026-10-30_01/PHASE2B_INDEPENDENT_REVIEW.md",
+      "sha256": "7dc55d83ccdd57d983ddb4fb4efc893d69f5e265599e53311fbb82b775d3447b"
+    },
+    {
+      "path": "outputs/phase2b_independent_review_2026-10-30_01/PHASE2B_INTEGRATION_RESIDUALS.md",
+      "sha256": "1993440f6ce6a4f404416fa6b181c0849c4aee7cdf320f38766de783f569b2b7"
+    },
+    {
+      "path": "outputs/phase2b_r1_m01_2026-10-30_01/closure_integration_prep_2026-10-30_01/PHASE2B_AUTHOR_CLOSURE.md",
+      "sha256": "0a86a83014e7f8e46158ebf3f43699dfb0d790ef05cf47bcf6057251089c25b8"
+    },
+    {
+      "path": "outputs/phase2b_r1_m01_2026-10-30_01/closure_integration_prep_2026-10-30_01/WHOLE_MANUSCRIPT_INTEGRATION_EXECUTION_BRIEF.md",
+      "sha256": "8958d9e425af765ee54023764229349136b7570065300b324933a5b45168b56b"
+    },
+    {
+      "path": "outputs/phase2b_r1_m01_2026-10-30_01/integration_scope_clarification_2026-10-30_01/WHOLE_MANUSCRIPT_INTEGRATION_EXECUTION_BRIEF_REVISED.md",
+      "sha256": "c09bef38067a00049142293cc60f46b8cfc0536cc0dece8da5cdde3564cd331a"
+    },
+    {
+      "path": "outputs/phase2b_r1_m01_2026-10-30_01/M01_CANDIDATE_REVIEW.md",
+      "sha256": "7e1866015992f5c8b5479274bd52a53941fbba7a63c6facaa47163a587929e93"
+    },
+    {
+      "path": "outputs/phase2b_r1_m01_2026-10-30_01/M01_CHANGE_REPORT.md",
+      "sha256": "865d99bc99f1b14a248463f98858b5aac6c0af36519e3249f6688555ff3fd3a5"
+    },
+    {
+      "path": "outputs/phase2b_r1_m01_2026-10-30_01/M01_FOCUSED_ARS_REVIEW_HANDOFF.md",
+      "sha256": "18dd388d69c0af927247df2c8ca69f95427e4421b7adb89982fa9f915a88b5b7"
+    },
+    {
+      "path": "outputs/phase2b_r1_m01_2026-10-30_01/M01_PRESERVATION_REPORT.md",
+      "sha256": "722d352d8426c823c3c6e188e64adc6fd91862107647082b020511edfc2c2c25"
+    },
+    {
+      "path": "outputs/phase2b_r1_m01_2026-10-30_01/M01_VALIDATION.md",
+      "sha256": "62354f838718ce09ef6b7294c055b5e34ffb0d25f514c8d4532bfa79c492896d"
+    },
+    {
+      "path": "outputs/phase2b_r1_m01_focused_review_2026-10-30_01/M01_FOCUSED_ARS_VERIFICATION.md",
+      "sha256": "c7d451ce07c04a653845141aa0e973f1a2a85433a6b8a2d0d2d361038cfc5e80"
+    },
+    {
+      "path": "outputs/POST_GATE_A_RECONCILIATION_REPORT.md",
+      "sha256": "7bf43d3b09c30db9234aea43f341293442d837d994b325bbdf404c2cf46bef8b"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/00_COLD_EDITORIAL_ASSESSMENT.md",
+      "sha256": "9f13f63c4361ff7cf4180047b9d3dd51ca5bd6abbf20d3d96bed8c7da3a891ef"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/01_REVIEW_PROTOCOL_AND_PANEL.md",
+      "sha256": "5bd2c4fc89251d33f6324cb584acdb2b75fe38cce6ea759b43ba4c90336e43e3"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/02_EDITORIAL_DECISION.md",
+      "sha256": "47ae73f1660ede1ec28d756d878dc14ea3b44d1e8a9348e65e97e5ec32836d9d"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/03_HISTORICAL_CLAIM_EVIDENCE_AUDIT.md",
+      "sha256": "f73e2d3413ad6a1a69ae57cb6f9356e2219073b4b0120cebe38d9ffc6594dc8f"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/04_HOPE_OBJECTION_RECONCILIATION.md",
+      "sha256": "d4e45033f740ec6ea252723a78fc483e3ab20dec40f30174467cedf27a3baf9d"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/05_INTEGRATION_AND_GATE_A_AUDIT.md",
+      "sha256": "43cef7ec2e988d013bdd74ea619fb1e2aeeb850fc6ab8789a44914fe4bb8c8ed"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/06_THEORETICAL_DISTINCTIVENESS_AND_PERIODIZATION.md",
+      "sha256": "5060980896599890c0dfb99547e498dc49d783e84597b931d0c05cf199555930"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/07_RANKED_BOUNDED_RECOMMENDATIONS.md",
+      "sha256": "5265d1d7f9edfa4a006171b840cdc1b3caf33c5e1f36de6b224bdc2f4d8a6048"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/08_SUBCLAIM_INVENTORY.md",
+      "sha256": "03aefe4adeca952dbe84ca8ae4b7f89e6bf359111ca03092e8edb7efce013f4b"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/09_PROTOCOL_VALIDATION_AND_LIMITS.md",
+      "sha256": "907b338dba018413ab747ca3eebffee7878cd552f481987b41436cfb9c0b51ce"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/10_PRESERVATION_RECEIPT.md",
+      "sha256": "2555b89e0c6402f55e7c0ad2d413fa4b1bd675a0888c1e118b5f12e9693b4891"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/contracts/DA_PHASE1.md",
+      "sha256": "a0cbeb32aa3863c466565ad83a94a372dcf7171742b33ace0805a15081959e32"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/contracts/DOMAIN_PHASE1.md",
+      "sha256": "ec2b9626c46546203aa5f0babc48b3ba76ece618f0235ee3a38bbdc1ecf0a059"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/contracts/EIC_PHASE1.md",
+      "sha256": "c48c57a3beee3de38e311c765c88918072c687c9f3031a7bb8986faccea36857"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/contracts/METHOD_PHASE1.md",
+      "sha256": "a334e35441c843128a3b6285b906eeb08da4259c4692865cd38371b12fd66466"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/contracts/PERSPECTIVE_PHASE1.md",
+      "sha256": "52c8ddcc5773b740b2fa771ee6efb6d3f857240270c1065839e25d243dbdfdc9"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/FULL_INDEPENDENT_ASSESSMENT.md",
+      "sha256": "5a4043193d542600a20422f33205d3c7ed8a1aec1b54355d06bc387d54dd2270"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/README.md",
+      "sha256": "a5da39978ab3bc6fb3ca7a273f8373fd6509f5ba9fe49a04142f8b837ba576dc"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/DA_COLD.md",
+      "sha256": "f9dce1099209dfee9f0fb4bd903ce8d642e38a41638ee8da2c75deca8116b266"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/DA_REPORT.md",
+      "sha256": "1ca69574241f1558d080d615f92e08968d105e54ab5ba81f0aeac61c1759279a"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/DOMAIN_COLD.md",
+      "sha256": "f22d07fef0ae4730967a5a53f05dc3de400b3cddc634fb7bba0665d5c5df3268"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/DOMAIN_REPORT.md",
+      "sha256": "2a728367766f8743bb96f3456f37c311e5098644a435dede89ce035192e76503"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/EIC_COLD.md",
+      "sha256": "aa96b312b39588235ab1bf871a812c0131c04695c8e5f7548a800eb88920f4ea"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/EIC_REPORT.md",
+      "sha256": "6708122fad04c3ef21575c2676e025fa1cc52115408ad1ff49ac2418c1532c31"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/METHOD_COLD.md",
+      "sha256": "047137d21d4c109690b20aa3ede675a587e5748d4599a6db9aaaa4c0d00e6ddb"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/METHOD_REPORT.md",
+      "sha256": "d79d38ded2fa880d3444a8ec6fc16805564555befc5828126995edfe810556b7"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/PERSPECTIVE_COLD.md",
+      "sha256": "21f8cfb5c1f044a38f95dfb6068fbb14fbb2f18e3fe75989861b6e7309115aba"
+    },
+    {
+      "path": "outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers/PERSPECTIVE_REPORT.md",
+      "sha256": "c2eb688125b42dd6fb1c63203410ad1457442c13c75152ee8246b6f0cf25a921"
+    },
+    {
+      "path": "outputs/whole_manuscript_integration_2026-10-30_01/CLAIM_DISPOSITION_MAP.md",
+      "sha256": "e2e79955cc00ac32b910d7ea515c93a4b046c9e655639f8187c9c709bc604c9a"
+    },
+    {
+      "path": "outputs/whole_manuscript_integration_2026-10-30_01/COMPILATION_RESULTS.md",
+      "sha256": "0064d9df1c668ce49c9d2cebb011cd5495bca4a09716b030b2e4bf8563f4027f"
+    },
+    {
+      "path": "outputs/whole_manuscript_integration_2026-10-30_01/IMPLEMENTATION_REPORT.md",
+      "sha256": "2a5ae1d79c35b110f34c388ca001db703b050fc3af96613f8d1205a54489adbe"
+    },
+    {
+      "path": "outputs/whole_manuscript_integration_2026-10-30_01/INCLUSIVE_LENGTH_ASSESSMENT.md",
+      "sha256": "e8117cc122fceb53c071fba011d81fd8956451c7fee4c34e4922e5b2805913a1"
+    },
+    {
+      "path": "outputs/whole_manuscript_integration_2026-10-30_01/INDEPENDENT_ARS_REVIEW_HANDOFF.md",
+      "sha256": "42cfd7a7c26e5286b5200ed9fe15086c232d60c332b1994d81a7bc73969105f7"
+    },
+    {
+      "path": "outputs/whole_manuscript_integration_2026-10-30_01/IR_RESPONSE_MATRIX.md",
+      "sha256": "eb3a38b528829ac366e18a4430c6db74960c0dbc457e2a14e51c5256899df43b"
+    },
+    {
+      "path": "outputs/whole_manuscript_integration_2026-10-30_01/PRESERVATION_REPORT.md",
+      "sha256": "bd852dc48f4141a86498bdc5c85eaedd6eba01e51e301f9a43eec52c61d6c466"
+    },
+    {
+      "path": "outputs/whole_manuscript_integration_2026-10-30_01/SOURCE_AND_CITATION_AUDIT.md",
+      "sha256": "f6094a44317af98a3780064c98695818dbe3aa5fc44060717efa3c8c674f504a"
+    },
+    {
+      "path": "README.md",
+      "sha256": "7744d5d9bf370676d97a78c3086947aa84880bdc8d8ab6cb238f1d2e7c6832d7"
+    },
+    {
+      "path": "versions/1.0/reading.md",
+      "sha256": "cf40de418f79ebb9e7921f769f91760dab1fcb281d6b1fb23b8dc8a259a56f12"
+    },
+    {
+      "path": "versions/1.0/README.md",
+      "sha256": "1e61f4164dd7c1141ea428a20df4fb2d736b6a06ec6e023db1dde8cebd973a60"
+    },
+    {
+      "path": "versions/1.1/reading.md",
+      "sha256": "7eada0c3f3b7adda85fbdf4c18786adb27fc745790d45a2620681c3ba2cb8183"
+    },
+    {
+      "path": "versions/1.1/README.md",
+      "sha256": "190604d5ad49cbb20f7ab75551e3822f62cee03ee766ec751b64e4bc3c5b0bb2"
+    },
+    {
+      "path": "versions/2.0/manuscript.md",
+      "sha256": "f6687347684e2abee0e7be3b3d57cfcb079195686546ebfbfc4492f6ae41e8b0"
+    },
+    {
+      "path": "versions/2.0/README.md",
+      "sha256": "d7f866ef78b152b59564621d048d033216c78450ff6a2afc569e070a4eb953de"
+    },
+    {
+      "path": "versions/2.0/source/review.md",
+      "sha256": "04f01311aa3d5e6611087b0c9633226c328af991ad4c1c70400625f1ae9aa5bd"
+    },
+    {
+      "path": "versions/DECISIONS.md",
+      "sha256": "fd536b9e14f7d19cb3c969300a37527c2e15710b05fc22b7b5d3ce24799904d8"
+    },
+    {
+      "path": "versions/README.md",
+      "sha256": "2f16565fdf00d1c64c80411149f015509bed6b4b5431eb78806e2981fcefae62"
+    }
+  ]
+}

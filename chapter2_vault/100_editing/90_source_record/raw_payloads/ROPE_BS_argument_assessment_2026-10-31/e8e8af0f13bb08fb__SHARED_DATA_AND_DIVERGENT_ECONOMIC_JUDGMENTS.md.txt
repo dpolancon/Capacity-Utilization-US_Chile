@@ -1,0 +1,56 @@
+---
+type: argument-note
+status: working-paper-argument
+created: 2026-10-31
+source_access: mixed-fresh-and-inherited
+tags: [ROPE, critical-appropriation, information-infrastructure]
+aliases: [Shared information and conflicting economic judgments]
+---
+# Shared information and divergent economic judgments
+
+**Working claim:** organized corporate information and public statistical work could support conflicting economic interpretations. Their institutional organization helps explain what knowledge became recurrently available; a particular construction and analytical purpose determine what inference a user seeks to draw from it.
+
+The [[literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT|comparative assessment]] connects this claim to the whole curated corpus and the new outline. It is a historical political-economy argument about specified relations, not an assertion that every analyst used an identical indicator.
+
+## Reconstruct the statistical objects
+
+The following schematic separates construction routes. It uses the inherited Baran–Sweezy reading and the documented Board procedure. The arrows identify inputs and transformations, not policy causation or identity across datasets and vintages.
+
+```mermaid
+flowchart LR
+    A[McGraw Hill capacity estimates] --> B[Baran and Sweezy utilization index]
+    P[Federal Reserve production index] --> B
+    R[McGraw Hill operating rate observations] --> C[Board capacity estimation and revision]
+    P --> C
+    C --> D[Official utilization estimates]
+    D --> E[Identified later analytical model]
+```
+
+The reported Baran–Sweezy index joins corporate capacity estimates to public production information. The Board's account uses reported operating rates to derive implied capacity and applies further estimation. Related informational sources do not make those procedures equivalent. Their dates, industry coverage and transformations require their own comparison.
+
+## Evidence supporting interpretive diversity
+
+1. The [[literature/notes/SRC_baran_sweezy_monopoly_capital_targeted_reading|Baran–Sweezy assessment]], pp.246–247 n.25/Table 14, reports selective construction and defense of a hybrid index. Their critical interpretation includes a favorable reference to a Federal Reserve engineering-based measure. The English original still needs recovery for new manuscript citation.
+2. [[literature/Klein-TheMeasurementofCapacity-1958.pdf|Klein 1958]], p.26, uses McGraw–Hill and Federal Reserve material in a numerical aggregation example. At p.34 he explains why businessmen's estimates may be useful in studying investment because they express their judgments, independently of whether they are good technical capacity estimates. Both pages were visually checked in this assessment.
+3. The 1973 discussion connects different capacity concepts to constraints, investment and model evaluation. Public statistician Edmonson and survey producer Greenwald expose operations within the knowledge being discussed; they are not merely representatives of an abstract doctrine.
+4. The [[literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading|McElhattan reading]] identifies a later analytical role for an official utilization measure. It establishes an author's use; an institutional adoption claim requires the additional record.
+
+These are different evidentiary relations. Baran–Sweezy's evaluation of productive effectiveness and Klein's use of entrepreneurial judgments are especially informative because they show why the same broad informational domain can be useful for different reasons.
+
+## What makes the claim political economy
+
+The question extends beyond the observation that analysts disagree. Corporate organizations assembled information about production and investment; public statisticians transformed it into recurrent estimates; users related those estimates to different problems of accumulation. Ownership, access, professional work and public responsibility formed the conditions under which economic judgments became possible. The interpretations concern investment outlets, unused productive resources and limits to expansion, not merely alternative labels on a neutral number.
+
+The strongest alternative explanation is institutional specialization and practical adequacy: organizations produced information suited to their respective tasks. That account can explain part of the record. The political-economic interpretation asks how those tasks and capabilities were organized within capitalist economic management and how their relationship changed. It does not claim to have established an exclusive monopoly mechanism of public selection.
+
+## Routines and historical carryover
+
+[[literature/concepts/Operational_routines|Operational routines]] specify the actual work. [[literature/concepts/Sedimentation_and_institutionalization|Sedimentation]] asks which categories, procedures and capabilities were carried through subsequent change. Interpretive diversity can coexist with institutional stabilization: a recurring procedure may remain established while the judgments attached to its results are contested.
+
+Section 4 should explain how the Fordist crisis disturbed the relationship between those capabilities and the management of expansion. Section 5 should identify which later changes in use or construction can be demonstrated. Persistence of a source family alone does not establish either unchanged policy purposes or completed institutional conversion.
+
+## Use in the paper and note system
+
+Use this claim to join Section 3.1's critical-appropriation example to the unchanged Section 3.2 reconstruction. Return to it through the problems organizing Section 4 and the particular later practice in Section 5. The conclusion can then explain why institutional authority does not settle an indicator's economic meaning.
+
+Each attached source should support a named part of this relation: observations, construction, adequacy, interpretation, institutional use or consequence. Do not attach a general literature list as pooled proof of the whole argument. For the investment and normal-utilization distinction, continue to [[literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES|capacity measures and investment inferences]].

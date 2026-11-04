@@ -3,7 +3,8 @@ type: research_note
 status: active
 country: US_CL
 stage_scope: N/A
-last_updated: '2026-08-07'
+last_updated: '2026-11-03'
+updated_by: EDITING_CENTER_VAULT_DEPLOYMENT_2026_11_03
 depends_on: []
 blocks: []
 layer: design
@@ -118,3 +119,14 @@ See `06_paper_facing/00S_Chapter2_Symbology_and_Notation_Lock.md` for full refer
 - **Writing prose?** → See chapter2_paper/ + 07_WrittingSkills_and_Rules/
 
 ---
+
+## Editing and human-mediation layer
+
+The Editing_Center documentation, audits, authorial decisions and unresolved gates are consolidated in:
+
+- **[[100_editing/00M_Editing_Home|Chapter 2 editing home]]** — current state, working maps and provenance
+- **[[100_editing/00_control/AUTHORITY_RECONCILIATION|Authority reconciliation]]** — later decisions awaiting comparison with native locks
+- **[[100_editing/00_control/AUTHORIAL_DECISION_REGISTER|Authorial decision register]]** — explicit human decisions and adoption boundaries
+- **[[100_editing/09_handoffs_and_review_gates/PARKED_WORKFLOW_GATE|Parked workflow gate]]** — resumption point
+
+This layer does not replace the locked constitution, paper map, notation lock or implementation contracts. Imported material retains its status as adopted, proposed, held, superseded or historical.

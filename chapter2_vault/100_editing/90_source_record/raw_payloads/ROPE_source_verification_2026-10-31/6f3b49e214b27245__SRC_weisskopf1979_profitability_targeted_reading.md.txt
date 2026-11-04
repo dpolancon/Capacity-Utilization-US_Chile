@@ -1,0 +1,44 @@
+---
+type: source-note
+status: targeted-original-verified
+created: 2026-10-31
+source_year: 1979
+source_available_local: true
+full_article_read: false
+tags: [ROPE, Fordism, profitability, capacity-utilization]
+---
+# Weisskopf on profitability and the structural crisis
+
+Thomas E. Weisskopf, “Marxian crisis theory and the rate of profit in the postwar U.S. economy,” *Cambridge Journal of Economics* 3(4), 1979, pp.341–378. [[literature/Weisskopf1979_Marxian_Crisis_Theory.pdf|Local original]]; [author's university copy](https://sites.lsa.umich.edu/tomweisskopf/wp-content/uploads/sites/278/2015/08/MARXIAN-CRISIS-THEORY-AND-THE-RATE-OF-PROFIT.pdf).
+
+## Verification and scope
+
+The university-hosted 38-page scan was downloaded directly. SHA-256: `FDA71366B3421CEE0E4C8D8B937EF546ADC5AFE293DE88848DAAFCA2C61E5283`. Printed page = PDF position +340.
+
+Targeted reading: pp.341–342, 345–348, 351–357, 360–373 and 376–378. Visual checks: pp.341, 357, 366–368, 372–373 and 376–377. Windows OCR supplied a reading aid; checked images govern the central findings and numerical convention. No data reconstruction, sensitivity analysis or independent replication was performed.
+
+## Source findings
+
+Weisskopf studies the nonfinancial corporate business sector, 1949–1975. His adjusted decomposition favors distributional over realization or capital-composition explanations of the longer-run profit decline. He distinguishes cyclical offensive wage gains from predominantly defensive longer-run labour strength: adverse sectoral relative prices depress real income, with labour transmitting part of that loss to profits (pp.357, 368, 370–373). His terms-of-trade concept concerns the sector's relation to the rest of the economy, including domestic activities, rather than foreign trade alone (pp.360–361). He leaves the underlying causes of that deterioration unresolved (p.373).
+
+For capacity, he uses the Board's November 1976 manufacturing revision as a proxy, constructs and smooths sectoral potential output with a centered seven-quarter moving average, and recomputes utilization (p.376). His 90% overhead-labour planning benchmark is a stated modelling choice, not an estimated official normal rate (p.377).
+
+## Corrections to the earlier chapter
+
+The utilization adjustment matters to the interpretation: overhead labour makes the raw wage share responsive to output changes. A falling unadjusted profit share therefore cannot by itself identify stronger labour. The model separates these effects using specified assumptions (pp.354–357). This is a reason to examine the reconstruction, rather than treating a critical interpretation as automatically validated by official inputs.
+
+- **E181's wage-militancy sequence needs revision.** The source supports distinguishing cyclical bargaining pressure from the longer-run relative-price/distribution mechanism. It does not support treating real wages outrunning productivity as the explanation of the whole postwar trend.
+- **Rising utilization has a bounded role.** The comparison of cycle averages III to IV includes a utilization contribution to the profitability recovery (p.352). This is not a general claim that utilization indefinitely sustained profitability or a causal explanation of every year.
+- **Chronology matters.** This 1979 analysis uses revised data for an earlier period. It is a retrospective interpretation, not evidence of what Brookings participants knew in 1973 or of their influence on the Board.
+
+## Proposed use in the article
+
+The defensible structural relationship is a conflict over the distribution of real income under adverse relative-price movements, with consequences for profitability and investment incentives. Calling this part of the Fordist crisis is the article's synthesis with Vidal's institutional setting. It should remain attributed and bounded: the decomposition is not a complete explanation of the collapse of Fordism, and it does not identify a cause of statistical revision or an adopted policy.
+
+This finding also creates a useful comparison within critical political economy. Weisskopf's treatment of realization differs from Baran and Sweezy's surplus-absorption argument. Their measurement practices can illuminate the paper together without making their explanations identical.
+
+His use and transformation of an official series gives Section 5 a short comparison with McElhattan. Preserve their different analytical objects and data vintages. The 90% assumption belongs in the conclusion's distinction between a constructed series and a theoretical or planning benchmark; it does not supply a new estimate of normal utilization.
+
+Q2's source-level mechanism check is complete within this scope. Causal identification of the origins of sectoral relative-price change and any CU-mediated policy effect remain separate questions.
+
+[[literature/arguments/FORDIST_CRISIS_PROFITABILITY_AND_ROUTINES|Crisis and routines argument]]; [[literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification|Baran–Sweezy verification]]; [[literature/notes/SRC_moos2021_social_reproduction_targeted_reading|Moos comparison]]; [[literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF|Reconstruction brief]].

@@ -1,0 +1,58 @@
+[
+  {
+    "skill": "advisor-reviewer",
+    "repository_exists": true,
+    "installed_exists": true,
+    "repository_sha256": "a0a9a2f55c3bbc081333ccac720743f6b1dc3029934e5a5a5eda79b6cf5f28a5",
+    "installed_sha256": "bb9af25c366a23403de4ef8117745b1c563aa3b2c8a15283ea46d54c725c1049",
+    "byte_identical": false
+  },
+  {
+    "skill": "academic-paper-reviewer",
+    "repository_exists": true,
+    "installed_exists": true,
+    "repository_sha256": "31a33a578d73d17cc803f1d1a855a14561a982bb1e316141df153eb0c652a4f8",
+    "installed_sha256": "ec04681094c551e421abbeec9fcc18dea8544a1db8afb2a2704bffc743da5fe4",
+    "byte_identical": false
+  },
+  {
+    "skill": "umass-applied-econometrics",
+    "repository_exists": true,
+    "installed_exists": true,
+    "repository_sha256": "9ba81ec3f4d374038741d324f27f161c12b462838d97b8a490488b16720261bf",
+    "installed_sha256": "1c84e81e21f50e1e54271f31b6c1b37ec904016536f08771379cad16da8a6df5",
+    "byte_identical": false
+  },
+  {
+    "skill": "prose-register-critic",
+    "repository_exists": true,
+    "installed_exists": true,
+    "repository_sha256": "f6301a80be454233acc7fd8625da2cab09f8e1a1c3d18b5d8749b84edca6e1cb",
+    "installed_sha256": "0ba86941d39afe1a4a527548a964eb025be3d7acb601565780f3c6f005eb6f3a",
+    "byte_identical": false
+  },
+  {
+    "skill": "PE-phd-committee",
+    "repository_exists": true,
+    "installed_exists": true,
+    "repository_sha256": "ca8421123e9d798c13397ba2fc20a16d697351fb6947f40309f0f5301c270b22",
+    "installed_sha256": "f96e27f905f8d454678985619a90c4f270713b5b32e25b613e9d3a91d4956db7",
+    "byte_identical": false
+  },
+  {
+    "skill": "academic-paper",
+    "repository_exists": true,
+    "installed_exists": true,
+    "repository_sha256": "584c8365360569cc0c81d1b82b06ad9a06f871125f2725be38d09faaa3b0e87b",
+    "installed_sha256": "a1ceb405fd3b32f7b8e1a4a46bfdc680c29cdf20a8279d9477fa683ab63769c0",
+    "byte_identical": false
+  },
+  {
+    "skill": "deep-research",
+    "repository_exists": true,
+    "installed_exists": true,
+    "repository_sha256": "8eb9004346cf7f5a9ed390245773045477016764495ed134bbb5a0321a658fb2",
+    "installed_sha256": "8eb9004346cf7f5a9ed390245773045477016764495ed134bbb5a0321a658fb2",
+    "byte_identical": true
+  }
+]

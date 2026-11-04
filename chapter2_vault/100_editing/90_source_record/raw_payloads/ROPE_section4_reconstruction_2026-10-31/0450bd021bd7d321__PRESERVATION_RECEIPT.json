@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-31",
+  "scope": "Source and argument notes, recovered1976 original, author-supplied1968 source, brief revision4; no manuscript edits",
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "baseline": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_McElhattan_predecessor_verification_2026-10-31\\BASELINE.json",
+  "beforeFiles": 491,
+  "afterFiles": 496,
+  "unchangedPreexistingFiles": 484,
+  "changed": [
+    "literature/SOURCE_REGISTRY.md",
+    "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+    "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+    "literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+    "literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading.md",
+    "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+    "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md"
+  ],
+  "new": [
+    "literature/Eckstein-PriceEquation-1968.pdf",
+    "literature/RaddockForest1976_NewEstimates_CU.pdf",
+    "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+    "literature/notes/SRC_eckstein_fromm1968_price_equation.md",
+    "literature/notes/SRC_raddock_forest1976_revision_vintage.md"
+  ],
+  "missing": [],
+  "agentCreatedNewFiles": [
+    "literature/RaddockForest1976_NewEstimates_CU.pdf",
+    "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+    "literature/notes/SRC_eckstein_fromm1968_price_equation.md",
+    "literature/notes/SRC_raddock_forest1976_revision_vintage.md"
+  ],
+  "userAddedSource": {
+    "path": "literature/Eckstein-PriceEquation-1968.pdf",
+    "sha256": "1705D3263CD92BFD12DF01772FFF5DBDB2612A8CACB647E487029AEB7CA1F312",
+    "origin": "User supplied during current verification pass; not created or changed by agent",
+    "preserve": true,
+    "hashUnchangedSinceDiscovery": true
+  },
+  "interimReceiptCorrection": "An initial check flagged the newly arrived user PDF as unexpected. It was retained, read and classified separately; no user file was reset or overwritten.",
+  "hashChecks": [
+    {
+      "path": "literature/RaddockForest1976_NewEstimates_CU.pdf",
+      "sha256": "8CAFC6BCC3E03CC8E489BC7B18D96BC1AC188459F71DC645F7E69A23015504CD",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "sha256": "8CF13FD2BAA1787C12CBAB7957D21B6152910C382FF547BDE7A989C8AFEF2114",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+      "sha256": "D1C43BFB96C33B607FFDC9DD9C8D61BF1541B3BC85AABFA42B57343AF64D98BC",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+      "sha256": "C6906F50EEADCDAD868F1D2262652711BCE94531934727AE368CC16CAA9DD15C",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/notes/SRC_eckstein_fromm1968_price_equation.md",
+      "sha256": "30A27C396DA41D6BF71D3119C4A58B62D9F3F5844C52AD8BB4DA3912A4F45CCE",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading.md",
+      "sha256": "2354D47BB3E29A4F7C8D22B9535C6388EA37B75970F1A8AF9B26CEF7E367AD8E",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/notes/SRC_raddock_forest1976_revision_vintage.md",
+      "sha256": "651CC31E40C16FE0676E37974465D0FCFABBBDF4869D1EB772134D8BB45F8AC9",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "sha256": "16725A54D38D7D69F5ED0A9B65D29D94E7700E23FF2D0674C968ACD24663792F",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "sha256": "2AAFA10BB8F519C867F2997E177014F696D96141F04E8AD8D348E676C5CED472",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "sha256": "C92612423C244A12BFC5774F5C7EB2E9DD57C6690C8C293C425FD596C190AE78",
+      "matchesPayload": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+      "sha256": "3A1A593B77ABC9866E409A3F563AB6EDECBC08EE9FB67A2D12D5951B32F81BA9",
+      "matchesPayload": true
+    }
+  ],
+  "historicalBodies": [
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "originalBodyUnchanged": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "originalBodyUnchanged": true
+    }
+  ],
+  "git": {
+    "headUnchanged": true,
+    "branchUnchanged": true,
+    "indexUnchanged": true,
+    "stagedUnchanged": true,
+    "noPreexistingStatusRemoved": true,
+    "onlyExpectedUntrackedAdded": true,
+    "beforeStatusCount": 482,
+    "afterStatusCount": 487,
+    "readOnlyChecks": "GIT_OPTIONAL_LOCKS=0 and --no-optional-locks; no Git mutations"
+  },
+  "wikiLinksChecked": 131,
+  "brokenLinks": [],
+  "briefSha256": "3A1A593B77ABC9866E409A3F563AB6EDECBC08EE9FB67A2D12D5951B32F81BA9",
+  "briefCopiesMatch": true,
+  "oldBriefChecks": [
+    {
+      "execution": "execution_01",
+      "unchanged": true
+    },
+    {
+      "execution": "execution_02",
+      "unchanged": true
+    },
+    {
+      "execution": "execution_03",
+      "unchanged": true
+    }
+  ],
+  "briefWordsInclusiveApproximate": 3118,
+  "openingWordsExcludingAdjacentStatusNote": 296,
+  "transitionWords": 160,
+  "sourceVerification": {
+    "McElhattan": "Printed20-30 reread; visual22,24-25,28-30. Annual Fed total manufacturing; main sample1954-1973 and1954-1977; general1953-1977 specification distinguished.",
+    "exactMcElhattanReleaseVintageVerified": false,
+    "inputSnapshot": "No unique dated release, full observation file or annual aggregation rule recovered from article; no modern series substitution or numerical replication.",
+    "EcksteinFrommOriginalRead": true,
+    "EcksteinFrommScope": "Text1159,1163-1165,1167-1168,1170-1171,1181-1182; visual1168,1170,1172,1181. Targeted reading, not full-article review.",
+    "EcksteinFrommFindings": "Wharton Klein-Summers with Klein-Preston correction; quarterly fit1954Q1-1965Q4, tests1966-1967; conditional stable-price82% solution explicitly implies Fed below80; model uncertainty and oligopolistic/competitive combination retained.",
+    "RaddockForest": "Recovered official1976 original; selected892-897, visuals892,894-895,897. Revision context, not proof of McElhattan exact input release.",
+    "Q3": "Primary predecessor comparison and reported sample/series checks completed; exact McElhattan input vintage remains unresolved if matched numerical comparison is retained.",
+    "Q4Q5": "Not executed; institutional use and1990 continuity remain distinct next checks."
+  },
+  "preservation": {
+    "protectedChanges": [],
+    "manuscript": "Unchanged; edits on hold",
+    "acceptedSection32": "Unchanged",
+    "PerryM01": "Preserved in brief",
+    "bibliography": "Unchanged",
+    "editorialControls": "Unchanged",
+    "priorOutputs": "Unchanged",
+    "obsidianSettings": "Unchanged",
+    "GateA": "Unchanged, unpassed"
+  },
+  "preservationPassed": true
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "verifier_version": "1.0.0",
+  "governance_id": "ALTERNATIVE_SCOPE",
+  "assurance_scope": "CHANGE_CONTROL",
+  "release_certified": false,
+  "release_policy": "optional",
+  "overall": "PASS",
+  "verdict": "PASS",
+  "passport_summary": {
+    "governance_id": "ALTERNATIVE_SCOPE",
+    "verification_verdict": "PASS",
+    "active_decision_count": 1,
+    "unresolved_decision_count": 0,
+    "source_hash": "e1cb6de022f68caab94382a0d02b6fade5cbb2ed75baedc022b73fe9aae3371a"
+  },
+  "summary": {
+    "governance_id": "ALTERNATIVE_SCOPE",
+    "verification_verdict": "PASS",
+    "active_decision_count": 1,
+    "unresolved_decision_count": 0,
+    "source_hash": "e1cb6de022f68caab94382a0d02b6fade5cbb2ed75baedc022b73fe9aae3371a"
+  },
+  "freshness": "NOT_EVALUATED",
+  "bindings": {
+    "governance": "9c87afa476180b5265dafa1e3f5ceaf72ad2b4168c9769f0eb13e08fbf55d704",
+    "baseline_source_hash": "e1cb6de022f68caab94382a0d02b6fade5cbb2ed75baedc022b73fe9aae3371a",
+    "current_source_hash": "3a2cf9e67c315ef69b9e24dc846d2a6f385b6d310a07c0e85cae76bafd735afb"
+  },
+  "active_invariant_ids": [],
+  "unresolved_decisions": [],
+  "checks": [
+    {
+      "check_id": "change_control",
+      "status": "PASS",
+      "detail": "All change-control conditions satisfied."
+    }
+  ],
+  "evidence": []
+}

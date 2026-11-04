@@ -1,0 +1,72 @@
+# Editorial audit
+
+Status: three proposals checked locally and read in their respective connected contexts; awaiting author review. This is an editorial judgment, not independent verification of voice or sources. The samples are dispersed, so this pilot cannot certify a complete section or whole-paper revision.
+
+## S03P-P009 — Hansen
+
+**Function:** specify the relationship between private production and the public responsibilities introduced in P008, before P010 turns to resource calculation. No new conceptual label is needed.
+
+**Voice decisions:** names Hansen at the opening and makes the public/private division the object of the opening colon. The longer first and final sentences carry dependencies; the contraction/boom comparison retains parallel structure because it explains the conditional character of fiscal responsibility. There is no imposed rhythm quota or added hedge. Citation display and placement at the paragraph's end remain unchanged.
+
+| Content lock | Retained expression/function |
+|---|---|
+| Private business supplies goods; government sustains purchasing power | Explicit in sentence 1, including the government's responsibility to help |
+| Public improvements, housing, health, social services, private investment | Complete list retained in sentence 2 |
+| Responsibility depends on economic circumstances | Sentence 3 introduces the conditions developed in sentence 4 |
+| Retrenchment and debt retirement in contraction can deepen unemployment | Conditional "could" retained |
+| Expansionary finance in an inflationary boom can be irresponsible | Conditional "could also" retained; no universal ban added |
+| Fiscal judgment concerns effects of expenditure and taxation, not invariant budget balance | Final sentence preserves both instruments and the qualified budget criterion |
+| These are Hansen's proposals, not implemented government policy | "Hansen gave", "his program", "Hansen thus judged" retain attribution |
+
+**Connected reading:** "this public commitment" has an explicit antecedent in P008's full-employment commitment. The program remains available to P010's "This program"; no reduction to a generic demand-management label occurs. Samuelson's separate methodological and pedagogical paragraphs remain intact.
+
+**Remaining judgment:** "making the balance of the budget answerable to those conditions" is more interpretive in cadence than 2.0's formulation. It restates the same conditional criterion; the author should decide whether that phrase belongs in their voice. There is also deliberate repetition of "responsibility". It preserves the paragraph's political object, but the pilot does not establish that this is the best final rhythm.
+
+## AR-031-04 — Baran and Sweezy
+
+**Function:** move from their defense of a chosen measure to their criticism of the inference from obsolete facilities to investment expenditure, then prepare the innovation qualifications in AR-031-05.
+
+**Voice decisions:** replaces the generic opening "The dispute" with the authors and the investment problem. Keeps the source-bearing conditional sentence intact. The ending names the economic decision and both objects it connects: an improvable facility and an investment outlet. No theoretical endorsement or extra hedge is inserted.
+
+| Content lock | Retained expression/function |
+|---|---|
+| Acceptance of the observation that newer techniques could improve retained facilities | Explicit sentence 2 |
+| Challenge to inference from replacement requirement to effective investment demand | Same sentence, with question confined to the inference |
+| Unchanged demand; monopolist; existing equipment; normally at necessary replacement; competing opportunities | Complete original conditional sentence retained verbatim |
+| Firm spending timing and aggregate expenditure amount remain unexplained by technical superiority | Sentence 4 preserves both levels |
+| McGraw–Hill's argument is known here through Baran and Sweezy | Sentence 5 preserves mediated attribution |
+| Critical inquiry does not endorse monopoly-capital theory | "they argued" governs the monopolist example; §3.1's explicit non-endorsement paragraph remains unchanged |
+
+**Connected reading:** AR-031-03 closes with the disputable conclusions drawn from observations; the proposal supplies the concrete investment disagreement. AR-031-05 then adds different investment implications of innovation. The proposal does not turn every improvement into an identical replacement case.
+
+**Remaining judgment:** "its realization as an investment outlet" preserves the current argument but is slightly more abstract than "an investment outlet" in 2.0. The explicit preceding decision and facility prevent an unanchored abstraction. Author review should decide whether the cadence improves the account. The original McGraw–Hill argument remains indirectly accessed; no verification claim has changed.
+
+## AR-044-01 — Fed revision
+
+**Function:** follow the preceding requirement to investigate Board operations, describe actual revisions, and prepare the partly different materials construction in AR-044-02.
+
+**Voice decisions:** connects the dated sequence in one sustained sentence, then gives the retained manufacturing inputs a separate sentence. Narrative attribution to Raddock and Forest remains, and the backward extrapolation receives its precise temporal condition. Staff operations and responsibilities carry the explanation; Jessop, strategic selectivity and re-codification are not added as theoretical labels.
+
+| Content lock | Retained expression/function |
+|---|---|
+| Major-materials reconstruction 1973; expanded coverage 1974; materials/manufacturing detail 1976; monthly publication January 1977 | All dates, sequence and distinct operations retained in opening sentence |
+| Manufacturing primarily combines industrial production and McGraw–Hill utilization rates | Sentence 2, with "primarily" retained |
+| Broad post-1955 approach retained as inputs and detail changed | Narrative Raddock–Forest sentence |
+| Earlier years need different extrapolation because surveys begin at year-end 1954 | Exact temporal qualification and source locator retained |
+| Revision concerns inputs and earlier historical representation | Both objects explicit |
+| McGraw–Hill supplies inputs; Board transforms relation to production and publishes | Explicit division and responsibilities retained |
+| Continuity entails ongoing revision, not unchanged numbers | Repaired final sentence locates continuity in statistical undertaking and publication |
+
+**One repair:** initial final-sentence subject was "The continuity of the series". Changed it to the Board's statistical undertaking and staff work, avoiding a suggestion of numerical or uniform methodological continuity. Both versions are retained under iterations/.
+
+**Connected reading:** AR-043-04 distinguishes debate from the Board's operations. The proposal supplies those operations without saying the debate caused them. AR-044-02 then explicitly distinguishes materials from manufacturing, so the expanded first sentence does not claim one uniform construction. AR-044-03 retains changed historical rates and the limit on causal inference. The adjoining §4.5 remains separate analytical reuse, not evidence of a standing policy rule.
+
+**Remaining judgment:** the opening chronology is denser than 2.0. This is a plausible AK rhythm, but some readers may prefer the original separate publication sentence. The pilot preserves that alternative rather than claiming a definitive stylistic improvement. Repetition of statistical work at the end deliberately protects the historical process.
+
+## Cross-sample assessment
+
+The proposals favor named actors, sustained connections and precise attribution. They retain substantive comparisons rather than replacing them with synonyms or theoretical vocabulary. All parenthetical citations and numeric tokens are unchanged in order. No evidence, citation, explicit source locator or paragraph identity is removed. No compression was attempted; word counts are reported only for visibility.
+
+This pilot is strongest as a test of actors and connective objects. It does not establish successful voice recovery across the whole paper. The Hansen wording, the final phrase of the Baran–Sweezy paragraph, and the density of the Fed chronology remain the three useful author-review questions. No need to reopen substantive scope follows from those stylistic choices.
+
+The full sections in 03_CONNECTED_CONTEXTS.md were read with only these three local substitutions. No claim is made that the dispersed paragraphs form a continuous new section. §3.2, the conclusion, abstract, opening alternatives and source admissions are outside this pass. Displayed referencing is deliberately unchanged; any later referencing pass requires its own scope and citation-binding review.

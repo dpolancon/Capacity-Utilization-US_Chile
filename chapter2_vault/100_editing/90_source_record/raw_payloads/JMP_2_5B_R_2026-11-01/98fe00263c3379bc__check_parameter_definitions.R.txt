@@ -1,0 +1,25 @@
+# Deterministic definition checks only: no fitted parameters or econometrics.
+args <- commandArgs(trailingOnly=TRUE)
+stopifnot(length(args)==2L)
+ledger <- read.csv(args[1], stringsAsFactors=FALSE)
+dest <- normalizePath(args[2],winslash="/",mustWork=TRUE)
+out <- lapply(seq_len(nrow(ledger)), function(j) {
+ z <- ledger[j,]; L<-z$service_life_L; alpha<-z$survival_shape_alpha
+ d<-z$depreciation_value_parameter_d; lambda<-L/gamma(1+1/alpha)
+ S<-function(a) exp(-(a/lambda)^alpha)
+ V<-function(a) S(a)*(1-d)^a
+ ages<-0:200
+ data.frame(asset=z$asset_family,L=L,alpha=alpha,d=d,lambda=lambda,
+  continuous_mean=integrate(S,0,Inf,rel.tol=1e-10)$value,
+  S_at_mean=S(L),S_after_mean=S(L+1),S200=S(200),
+  survival_monotone=all(diff(S(ages))<=0),
+  product_value_monotone=all(diff(V(ages))<=0),
+  cohort_geometric_over_survival_age100=(1-d)^100/S(100),
+  conditional_value_interpretation="Ratio is a diagnostic if geometric value is cohort-unconditional, not an adopted price schedule")
+})
+checks <- do.call(rbind,out)
+stopifnot(all(abs(checks$continuous_mean-checks$L)<1e-7),
+ all(checks$survival_monotone),all(checks$product_value_monotone),
+ all(checks$S_after_mean>0),all(is.finite(checks$lambda)))
+write.csv(checks,file.path(dest,"output/parameter_definition_checks.csv"),row.names=FALSE)
+writeLines(c(R.version.string,"Saved-code deterministic checks; no empirical parameter validation"),file.path(dest,"reports/parameter_runtime.txt"))

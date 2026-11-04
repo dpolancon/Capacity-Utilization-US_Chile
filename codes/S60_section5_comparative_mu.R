@@ -14,14 +14,14 @@ repo_root <- "C:/ReposGitHub/Capacity-Utilization-US_Chile"
 setwd(repo_root)
 
 # Load data
-us_path <- file.path(repo_root, "output", "US", "S60_CAPACITY_RECOVERY", "csv", "us_mu_m244b.csv")
+us_path <- file.path(repo_root, "output", "US", "PHYSICAL_CAPITAL_IN_OPERATION", "s60_physical_reconstructed_capacity.csv")
 cl_path <- file.path(repo_root, "output", "chile_capacity_utilization_series.csv")
 
 if (!file.exists(us_path)) stop("US series not found")
 if (!file.exists(cl_path)) stop("Chile series not found")
 
 us_df <- read_csv(us_path, show_col_types = FALSE) %>%
-  select(year, mu_us = mu_t) %>%
+  select(year, mu_us = mu_t_specB) %>%
   mutate(mu_us = mu_us / 100) # Convert from percentage to ratio to match Chile
 
 cl_df <- read_csv(cl_path, show_col_types = FALSE) %>%
@@ -95,10 +95,11 @@ p <- ggplot(df, aes(x = year)) +
   theme_paper_custom()
 
 # Export
-fig_dir   <- file.path(repo_root, "chapter2_paper", "Chapter2_3.0", "figures")
+fig_dir   <- file.path(repo_root, "chapter2_paper", "Chapter2_5.0", "figures")
 fig_vault <- file.path(repo_root, "chapter2_vault", "06_paper_facing", "figures")
+fig_legacy <- file.path(repo_root, "chapter2_paper", "Chapter2_3.0", "figures")
 
-for (d in c(fig_dir, fig_vault)) {
+for (d in c(fig_dir, fig_vault, fig_legacy)) {
   dir.create(d, recursive = TRUE, showWarnings = FALSE)
   ggsave(file.path(d, "fig_sec5_combined_mu.pdf"), p, width = 9.5, height = 5.2, device = cairo_pdf)
   ggsave(file.path(d, "fig_sec5_combined_mu.png"), p, width = 9.5, height = 5.2, dpi = 300)

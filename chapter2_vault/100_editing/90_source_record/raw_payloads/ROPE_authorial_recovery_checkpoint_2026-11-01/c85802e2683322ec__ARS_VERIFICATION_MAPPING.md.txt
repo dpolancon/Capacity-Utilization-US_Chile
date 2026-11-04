@@ -1,0 +1,47 @@
+# Actual mapping to the local ARS revision verifier
+
+## What is operational
+
+The unchanged local `scripts/revision_guard.py` is callable through the external `ars_revision_check.py` adapter. It runs with the existing `C:\Python314\python.exe`, which has `jsonschema` installed. The bundled workspace Python lacked that dependency; no installation or repository change was made. Bytecode writing is disabled to avoid creating files in ARS.
+
+The adapter accepts one JSON object containing `governance`, `baseline_text` and `candidate_text`. It calls the native `verify` function with exactly one snapshot pair and validates the returned report against ARS's `revision_verification` schema. It requires unique, complete and correctly ordered scope anchors before calling the native engine. This input contract is separate from the semantic assessment record.
+
+## Field mapping
+
+| ROPE information | ARS field/use | Constraint |
+|---|---|---|
+| Exact pinned input bytes | `source_hash`, verified against `baseline_snapshots` | Use the actual bytes represented by the supplied text. A stale baseline is indeterminate, not passed. |
+| External artifact identity | `source_artifact_id` | An identifier, not a proof of author acceptance. |
+| Human-authorized edit region | `decisions[].scope.locations[].start/end` | Both anchors must be unique in both snapshots. The adapter checks uniqueness and order. Supply locations in document order. |
+| Whether a particular change is allowed | `authorization` | Populate only from actual human scope. Fixture permissions are explicitly fictional and never transferable. |
+| Resolution of the editing concern | `resolution` | A technical disposition, not author acceptance of the resulting prose. |
+| Actual change action | `action` | Do not say implemented merely because an action was proposed. |
+| Outside-scope preservation | Native comparison after masking allowed regions | Retain the existing paragraph/exhibit/file checks as an independent, more granular check. |
+| Claims, exact locator scope, voice and connective reasoning | ROPE assessment records | Requires editorial reading; the verifier does not establish it. |
+| Acceptance and historical uncertainties | ROPE explicit status/evidence fields | Not inferred from `PASS`, artifact creation or an instruction to continue. |
+
+No production governance contract authorizing the next six-paragraph edit is created in setup. The fixture contract uses `ACCEPT`/`ALLOWED`/`IMPLEMENTED` solely to exercise its fictional region. It is not a human approval event. Future invocation must establish the actual editing scope before populating such decisions.
+
+## Limitations found in the inspected implementation
+
+- The native verifier reads the first entry of each snapshot collection. The adapter therefore exposes exactly one baseline/candidate pair per call. A multi-artifact task needs separate calls or the existing explicit file inventory, not a false claim that one call checked all documents.
+- The native engine uses first-match text anchors. The adapter rejects ambiguous or reversed anchors instead of silently accepting a broader region.
+- Scope masks protect what is outside the declared region; they cannot assess the quality of an edit inside it. Paragraph markers can enclose headings or other non-prose text, so keep the existing non-paragraph/exhibit checks. Do not give whole-document authorization to avoid a missing-anchor problem.
+- The native `freshness` value remains `NOT_EVALUATED` in this implementation. The explicit source-hash check and our checkpoint comparisons provide baseline identity; do not advertise a broader freshness certification.
+- The schema can express invariants and evidence, but this implementation does not establish their semantic fulfillment. The returned invariant/evidence lists are not a substitute for the source, meaning and protected-content checks.
+- An `ACCEPT` decision with `NOT_IMPLEMENTED` triggers the verifier's unimplemented-decision failure. Do not mechanically translate a valid `reviewed-retained` editorial outcome into that combination. Retained content can be protected outside edit spans and documented in the ROPE log. Where the available schema cannot express the desired distinction faithfully, keep the distinction in the ROPE record and state the verifier's narrower scope.
+
+The official report is change-control evidence only. No release certification, historical validity, authorial voice score or author acceptance follows from it.
+
+## Isolated verification demonstration
+
+`verification_fixtures/FIXTURE_SUMMARY.json` records actual expected/observed outcomes and the native verifier's hash. Individual input/result files make the checks reviewable. The examples use invented text, not manuscript edits:
+
+- unchanged fixture: native `PASS`;
+- change inside the declared fictional span: native `PASS`;
+- change outside that span: native `FAIL` with `unauthorized_change_outside_scope`;
+- wrong expected baseline hash: native `INDETERMINATE` with `source_identity`.
+
+These outcomes demonstrate the adapter's bounded mechanical function. They do not validate the production claim map or grant future permissions. Rerun only after relevant adapter/verifier changes or an unresolved concern, not to accumulate repeated pass reports.
+
+For later use, invoke the adapter with the existing Python runtime, `-B`, and explicit `--input` and `--output` paths inside the new external pass packet. Inputs must be generated from that pass's actual baseline, candidate and human-authorized scope. The adapter itself never edits the manuscript. If a tool becomes unavailable, report that fact and retain the independent preservation checks rather than claiming a pass.

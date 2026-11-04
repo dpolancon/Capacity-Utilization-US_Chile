@@ -1,0 +1,20 @@
+{
+  "protected_source_count": 936,
+  "protected_source_changes": [],
+  "head_unchanged": true,
+  "head": "6e382857f8cb7725dec0b6cdcdf6a06cebb5aca2",
+  "git_status_same_as_preflight": true,
+  "git_status_after": " M scripts/export_working_paper.py\n M scripts/toggle_paragraph_numbers.py\n?? editing_vault/\n?? jobmkt_paper/main.aux\n?? jobmkt_paper/main.bbl\n?? jobmkt_paper/main.blg\n?? jobmkt_paper/main.fdb_latexmk\n?? jobmkt_paper/main.fls\n?? jobmkt_paper/main.log\n?? jobmkt_paper/main.out\n?? jobmkt_paper/main.synctex.gz\n?? jobmkt_paper/main.toc\n?? presentations/\n",
+  "advisor_record_count": 39,
+  "advisor_ids_complete": true,
+  "advisor_duplicate_ids": false,
+  "missing_required_fields": [],
+  "annotation_verbatim_mismatches": [],
+  "local_links_checked": 240,
+  "missing_local_links": [],
+  "out_of_bounds_source_lines": [],
+  "ars_checked_executable_changes": [],
+  "methodology_inputs_unchanged": true,
+  "figure_hashes_verified": true,
+  "contract_validation_exit": 0
+}

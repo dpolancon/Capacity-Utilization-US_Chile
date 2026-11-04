@@ -1,0 +1,35 @@
+# Pass register
+
+| ID | Scope | State | Record |
+|---|---|---|---|
+| RL-2026-11-02 | Comparative authorial, connective, syntax, evidence and integrative loop | Editorially checked; author acceptance pending | [[vault/passes/RL-2026-11-02]] |
+| SYS-2026-11-03 | 2.0 LaTeX conversion and vault organization | Executed; format/navigation only | [[vault/passes/SYS-2026-11-03]] |
+
+Create each future pass from [[vault/templates/PASS_TEMPLATE]]. Give it a unique ID and add one row here. Record exact input version/hash before editing, keep changes outside frozen versions, and distinguish editorial checking, author acceptance and promotion. Completed historical reports do not establish approval.
+
+## Earlier repository output groups
+
+The following directories contain historical pass records. This is a location register, not a reconstructed assertion that every task was completed or accepted:
+
+- `outputs`
+- `outputs/architecture_reconciliation_2026-10-30_01`
+- `outputs/cu_reinterpretation_architecture_2026-10-30_01`
+- `outputs/phase1b_assessment_2026-10-29_1`
+- `outputs/phase1c_cu_2026-10-30_01`
+- `outputs/phase1c_cu_2026-10-30_01/guard/backups/editorial`
+- `outputs/phase2a_cu_2026-10-30_01`
+- `outputs/phase2a_cu_2026-10-30_01/guard/backups/editorial`
+- `outputs/phase2a_independent_review_2026-10-30_01`
+- `outputs/phase2a_r1_2026-10-30_01`
+- `outputs/phase2a_r1_2026-10-30_01/closure_2026-10-30_01`
+- `outputs/phase2a_r1_independent_review_2026-10-30_01`
+- `outputs/phase2b_cu_2026-10-30_01`
+- `outputs/phase2b_independent_review_2026-10-30_01`
+- `outputs/phase2b_r1_m01_2026-10-30_01`
+- `outputs/phase2b_r1_m01_2026-10-30_01/closure_integration_prep_2026-10-30_01`
+- `outputs/phase2b_r1_m01_2026-10-30_01/integration_scope_clarification_2026-10-30_01`
+- `outputs/phase2b_r1_m01_focused_review_2026-10-30_01`
+- `outputs/whole_manuscript_independent_ars_review_2026-10-30_01`
+- `outputs/whole_manuscript_independent_ars_review_2026-10-30_01/contracts`
+- `outputs/whole_manuscript_independent_ars_review_2026-10-30_01/reviewers`
+- `outputs/whole_manuscript_integration_2026-10-30_01`

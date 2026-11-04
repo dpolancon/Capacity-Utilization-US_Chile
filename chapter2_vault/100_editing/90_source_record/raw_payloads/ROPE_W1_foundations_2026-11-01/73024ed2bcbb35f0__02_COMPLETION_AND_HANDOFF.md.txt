@@ -1,0 +1,45 @@
+# W1 completion and handoff
+
+1 November 2026 · W1 completed in the actual local working tree; author review pending.
+
+## Delivered
+
+- [Section 2 — Capacity as an Empirical Problem](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/02_ANTECEDENTS.md): 489 words of tagged prose; unsupported methodological detail narrowed or omitted; Figure 1 retained.
+- [Section 3 opening — connected Hansen–Samuelson account](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/03_SECTION_OPENING.md): 1,131 words; Hansen's public program and numerical reasoning, the institutional setting, Samuelson's distinct methodological and introductory roles, and the information/critical-inquiry connection.
+- [Assembled review](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md): regenerated reading copy. Other sections retain their pre-W1 wording and outstanding later-pass work.
+- [Change and source report](01_CHANGE_AND_SOURCE_REPORT.md): claim dispositions, paragraph lineage, exact source versions and access limits.
+
+Within the Section 3 opening, paragraphs P008–P011 allocate 428 words to Hansen's program and setting; P013–P015 allocate 313 to Samuelson's methodological/pedagogical roles and informational implications; P012/P016–P018 allocate 390 to their connection, political setting and handoff. These functional counts do not imply strict intellectual separations: the sequence deliberately connects them.
+
+## Exact repository changes
+
+Only six existing files changed:
+
+1. manuscript_staging/sections/02_ANTECEDENTS.md
+2. manuscript_staging/sections/03_SECTION_OPENING.md
+3. manuscript_staging/CITATION_REGISTER.md — bounded W1 addendum, with older records retained.
+4. manuscript_staging/tools/assemble_review.py — exactly three current-status documentation-string replacements; no logic/protection change.
+5. manuscript_staging/00_PAPER_MAP.md — regenerated.
+6. manuscript_staging/ASSEMBLED_REVIEW.md — regenerated.
+
+The [preservation receipt](checks/PRESERVATION_RECEIPT.json) records all six final hashes. The repository's file set remains 523 files outside Git internals; the other **517 files are byte-for-byte unchanged**. Before-copies of all six changed files are preserved externally under `before_repository/`, with the two prose notes also directly linked in the change report.
+
+## Verification
+
+- The live working tree matched the recorded baseline before installation, including uncommitted outputs; no concurrent differences were overwritten.
+- The assembler passed on the prepared copy and again on the installed working tree: 8 active modules, 56 unique paragraph identifiers, 194 local links checked. The research reserve remains excluded.
+- The assembled review and paper map match their section-note inputs. Working-note material and paragraph IDs remain excluded from the reading prose.
+- The Figure 1 block is text-identical, and the figure asset is byte-identical. The internal figure link remains valid.
+- The complete §3.1 and §3.2 notes, accepted §3.2 payload, all other substantive modules, bibliography, LaTeX, literature library and editorial controls are unchanged.
+- Git HEAD, branch, index and staged difference are unchanged. The porcelain status also matches the baseline, although the six authorized files now contain revised working-tree content; unchanged status is not a claim that their contents were untouched.
+- Source pinpoints were checked against the accessed versions. The Senate date discrepancy was identified by inspecting the image rather than relying on faulty OCR. Source extracts do not substitute for a claim of reading inaccessible originals.
+
+The [preflight record](checks/PREFLIGHT.json), [word counts](checks/W1_PROSE_COUNTS.json), [source manifest](checks/SOURCE_MANIFEST.json) and external before/diff records support this verification.
+
+## Handoff
+
+W1 is complete as a bounded, review-pending writing pass. The author has not yet accepted this wording. The Hansen 1942/1943 version discrepancy, AAM locators, working-paper/chapter distinction and defective live reference identities remain explicitly recorded for W5. They have not been silently normalized or admitted into references.bib.
+
+The next planned writing pass is W2: develop §3.1's critical inquiry and coordinate it with the corporate-information/Fed account in §3.2. That pass must preserve the accepted substantive distinctions, keep Baran and Sweezy's critical inquiry separate from theoretical endorsement, and handle the historical §3.2 protection/provenance mechanism explicitly before editing its prose. The identified theoretical application in S032-P006 remains a separate substantive decision, not a stylistic correction.
+
+No W2 prose was drafted or installed. No later case was reintroduced. No Gate A decision, bibliography admission, commit, staging operation or LaTeX integration occurred.

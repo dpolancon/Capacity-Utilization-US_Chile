@@ -1,0 +1,72 @@
+# W3 — Crisis, investment and reconstruction
+
+1 November 2026. Status: provisional Markdown writing pass, pending author review.
+
+## Result and scope
+
+W3 develops Section 4 under the consolidated five-section outline. The argument moves from the Fordist setting and a specified profitability mechanism, through investment judgments, to the operations through which the Board reconstructed CU estimates and analysts put them to different uses. The crisis is connected to the stakes of representing expansion; the evidence does not establish that the Brookings discussion caused a Fed revision.
+
+The only substantive prose module changed is [Section 4](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/sections/04_CRISIS.md). The citation-location register and three descriptive strings in the assembler are synchronized; the paper map and assembled review are regenerated. No assembly or protection logic changes. The entire W2 §3.2 note and its historical preservation materials remain outside the write scope, as do W1, §3.1, the conclusion, introduction and abstract. No source admission, bibliography edit, LaTeX integration or Gate A action is performed.
+
+The live working tree, including uncommitted outputs, supplied the baseline. Historical files and earlier source notes retain their original wording. The before-copy of every installed file is retained in this folder's `before_repository` directory.
+
+## What the section now argues
+
+1. The public responsibility for employment developed through the Hansen–Samuelson account confronted strained conditions of accumulation. Vidal supplies the institutional setting; Weisskopf specifies a distributional transmission through adverse relative prices and defensive labour strength. This is a retrospective explanation, with unresolved ultimate causes, rather than a complete theory of Fordism's demise.
+2. Reporting classifications and materials constraints affected what a capacity observation could represent. Greenwald's diversified-firm example and Edmonson's materials rationale replace a repeated account of the full Fed construction recipe. Edmonson's product-mix conjecture remains explicitly a conjecture.
+3. The investment question concerns both location and response. Spare automobile facilities can coexist with a need for upstream investment in steel. Identifying that need does not explain whether expenditure will occur. Baran and Sweezy's replacement-demand inquiry, Perry's locational example and Weisskopf's profitability explanation address different relations. The article brings those relations together without adopting monopoly-capital theory or assigning the synthesis to the Brookings participants.
+4. Strategic selectivity concerns the institutional support for recurrent representations and their authority. The section does not prescribe an empirical ranking of rival measures. The investment debate supplies standards of adequacy; the revision record supplies evidence of operational incorporation. They are not interchangeable evidence of an adoption decision.
+5. The 1973–1977 reconstruction altered coverage, historical estimation and publication while retaining survey inputs. The 1976 revision combined different manufacturing and materials constructions; it did not uniformly replace one method. Sedimentation concerns accumulated procedures and responsibilities that enabled continuing reconstruction, not invariant numerical observations.
+6. Inflation-oriented analysis was one use of this infrastructure. Eckstein–Fromm's conditional stable-price benchmark, McElhattan's unchanged-inflation estimate and Weisskopf's critical reconstruction retain their distinct indices, samples, assumptions and vintage evidence. The direct November 1976 revision-to-Weisskopf connection grounds the relationship between informational infrastructure and critical explanation.
+
+## Reading scope
+
+This was a targeted original-source check and bounded writing pass, not a full literature review or replication. Local PDFs and existing verified source notes were used. No new web verification was performed. Extracted text and selected page images are retained under `sources` for the passages inspected.
+
+| Source | Fresh W3 reading | Inherited verification and limits |
+|---|---|---|
+| Weisskopf 1979 | Visually read printed pp.357, 368, 373, 376–377. The local PDF has effectively no usable text layer. | Other cited pp.354–356, 360–361 and 372 remain grounded in the existing targeted-reading note. Do not describe these as freshly reread. The relative-price origins remain unresolved; 90% is an assumption. |
+| Vidal 2015 | Text at pp.285, 299–301. | The p.284 setting remains inherited. Different national forms and uneven institutional persistence are retained. The existing bibliography pagination issue belongs to W5. |
+| Klein 1973 and discussion | Text at pp.744–748, 757–763, including Greenwald, Edmonson and Perry. | The broader pp.744–749 citation retains inherited p.749 verification. An upstream-investment implication is the article's reading of the constraint example, not an adopted program attributed to Perry. |
+| Raddock–Forest 1976 | Text at pp.892, 894–897; visual inspection of p.897. | The nine materials series/all 96 detailed IP materials series and distinct annual-capacity adjustment are bounded developments from the existing source. The future Census proposal is not treated as already implemented. |
+| Board history, 2017 | No fresh original-page check this pass. | The existing verified chronology supports the 1973 reconstruction, 1974 expansion and January 1977 monthly release. A retrospective publication date does not extend the article into the 1990s. |
+| Eckstein–Fromm 1968 | Text at p.1181. | Specification, sample and index details at pp.1164–1172 remain inherited from the earlier verification. Stable prices are conditional on cost and orders assumptions; their index is not the Fed rate. |
+| McElhattan 1978 | Text at pp.27, 29–30. | Model, principal samples and benchmark conditions at pp.22–25, 28 remain inherited. Exact CU release snapshot remains unrecovered. Her analytical recommendation is not evidence of an adopted standing policy rule. |
+| Baran and Sweezy | No new original-page reading this pass. | W2 supplies the critical-inquiry and replacement-demand basis. Their role is central without endorsement of their theory. |
+
+Moos's supporting citation was removed from Section 4 because it added no distinct explanatory step within this bounded account. The research note, bibliography and institutional-continuity qualification remain preserved. The omission does not reinstate a claim that social spending caused the crisis. Klein 1958's behavioral warrant remains developed in §§3.1–3.2 rather than repeated in Section 4.
+
+## Paragraph lineage
+
+| Before W3 | Current paragraphs | Change |
+|---|---|---|
+| S04-P001–P003 | P018–P020 | Specified institutional setting, distributional transmission, overhead-labour adjustment and investment/utilization sequence. |
+| P004–P006 | P021–P022 | Classification and materials representation; compressed construction callback. |
+| P007–P009 | P023–P026 | Constraints, upstream investment, distinct accumulation questions and adequacy; M01 retained. |
+| P010/P013 | P027–P029 | Operations of reconstruction, materials/manufacturing distinctions, historical revision and continuity. |
+| P014–P017 | P030–P033 | Three analytical functions and a bounded closing synthesis. |
+
+P011/P012 had already been retired during scope correction. They are not reactivated. The 15 pre-W3 active paragraphs are replaced by 16 new IDs, P018–P033. The citation addendum supersedes current S04 locations only; older tables remain historical records.
+
+## Word allocation
+
+Counts cover paragraph prose, excluding headings, ID markers and working notes, using whitespace-delimited words. Minor differences from older counting conventions are possible.
+
+| Subsection | Proposed envelope | W3 prose |
+|---|---:|---:|
+| 4.1 | 500 | 460 |
+| 4.2 | 350 | 293 |
+| 4.3 | 650 | 591 |
+| 4.4 | 450 | 415 |
+| 4.5 | 530 | 509 |
+| Total | 2,480 | 2,268 |
+
+The pre-W3 Section 4 had 2,026 words by the same paragraph-count method. W3 adds 242 words while remaining 212 below the consolidated envelope. These are allocations rather than fill quotas; this pass does not redistribute the unused allowance or diminish Hansen–Samuelson's W1 text.
+
+## Remaining boundaries and handoff
+
+The section establishes reconstruction with continuity. It does not establish completed survey displacement, a causal chain from profitability crisis to a particular Fed decision, a binding 82% rule, or a direct McElhattan policy lineage. These limits are recorded at the relevant inferences and do not prevent this bounded historical account.
+
+The optional 1978 ERP/hearings/Act bridge remains unselected. Coloniality and the 1988/1990s reserve remain outside the article. W4 should align the conclusion, introduction and abstract with W1–W3, keeping these boundaries and the no-endorsement position. W5 remains responsible for separately authorized citation normalization. Neither is executed in W3.
+
+See the [completion and preservation record](02_COMPLETION_AND_HANDOFF.md) for installation and verification results.

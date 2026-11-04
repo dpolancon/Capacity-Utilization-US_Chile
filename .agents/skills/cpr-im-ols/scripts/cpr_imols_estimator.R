@@ -58,7 +58,9 @@ cointRegIM_CMPR <- function(x, y, deter, x_base, selector = c(1, 2), kernel = "b
   X_lvl <- if (d.k == 0) as.matrix(x) else cbind(deter, x)
   fit_lvl <- lm.fit(X_lvl, as.numeric(y))
   u_hat <- fit_lvl$residuals
-  dx_base <- rbind(rep(0, xb.k), apply(x_base, 2, diff))
+  dx_raw <- rbind(rep(0, xb.k), apply(x_base, 2, diff))
+  det_dx <- if (d.k == 0) matrix(1, nrow = y.T, ncol = 1) else as.matrix(deter)
+  dx_base <- lm.fit(det_dx, dx_raw)$residuals
   eta_t <- cbind(u_hat, dx_base)
   
   lrv_res <- cointReg::getLongRunVar(eta_t, kernel = kernel, bandwidth = bandwidth)
@@ -67,6 +69,7 @@ cointRegIM_CMPR <- function(x, y, deter, x_base, selector = c(1, 2), kernel = "b
   if (is.null(omega2_eta)) {
     omega.u.v <- NA
     sd.theta <- rep(NA, d.k + x.k)
+    vtheta <- matrix(NA, nrow = d.k + x.k, ncol = d.k + x.k)
   } else {
     Omega11 <- omega2_eta[1, 1]
     Omega22 <- omega2_eta[2:(xb.k+1), 2:(xb.k+1), drop = FALSE]
@@ -76,13 +79,16 @@ cointRegIM_CMPR <- function(x, y, deter, x_base, selector = c(1, 2), kernel = "b
     O22inv <- cointReg:::trySolve(Omega22)
     omega.u.v <- if (is.null(O22inv)) as.numeric(Omega11) else as.numeric(Omega11 - Omega12 %*% O22inv %*% Omega21)
     
+    vtheta <- omega.u.v * V[1:(d.k + x.k), 1:(d.k + x.k), drop = FALSE]
+    colnames(vtheta) <- names(theta)
+    rownames(vtheta) <- names(theta)
     sd.theta1 <- sqrt(omega.u.v * diag(V))
     sd.theta <- sd.theta1[1:(d.k + x.k)]
   }
   
   bw_val <- cointReg::getBandwidth(eta_t, kernel = "ba")
   return(list(
-    theta = theta, sd.theta = sd.theta, u.plus = u1, u.plus2 = u2,
+    theta = theta, sd.theta = sd.theta, vtheta = vtheta, u.plus = u1, u.plus2 = u2,
     residuals = fit_lvl$residuals, omega.u.v = omega.u.v, lambda2 = lambda2, bandwidth = list(number = bw_val)
   ))
 }

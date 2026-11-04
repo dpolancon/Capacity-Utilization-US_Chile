@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "record_type": "blank_template_not_a_completed_audit",
+  "paragraph_id": null,
+  "input": {
+    "path": null,
+    "file_sha256": null,
+    "paragraph_sha256": null
+  },
+  "output": {
+    "path": null,
+    "file_sha256": null,
+    "paragraph_sha256": null
+  },
+  "diagnosed_problem": null,
+  "operation": null,
+  "allowed_operations": [
+    "syntax",
+    "rhythm",
+    "citation_placement",
+    "paragraph_flow"
+  ],
+  "before": null,
+  "after": null,
+  "claim_checks": {
+    "causal_direction": {
+      "verdict": "not_evaluated",
+      "reason": null,
+      "evidence_span": null
+    },
+    "scope": {
+      "verdict": "not_evaluated",
+      "reason": null,
+      "evidence_span": null
+    },
+    "quantity": {
+      "verdict": "not_evaluated",
+      "reason": null,
+      "evidence_span": null
+    },
+    "qualification": {
+      "verdict": "not_evaluated",
+      "reason": null,
+      "evidence_span": null
+    },
+    "agency": {
+      "verdict": "not_evaluated",
+      "reason": null,
+      "evidence_span": null
+    },
+    "attribution": {
+      "verdict": "not_evaluated",
+      "reason": null,
+      "evidence_span": null
+    },
+    "concept_ownership": {
+      "verdict": "not_evaluated",
+      "reason": null,
+      "evidence_span": null
+    }
+  },
+  "locators": {
+    "before": [],
+    "after": [],
+    "placement_reason": null
+  },
+  "connective_check": {
+    "incoming_object": null,
+    "outgoing_object": null,
+    "neighbors": [],
+    "result": "not_evaluated"
+  },
+  "voice_traits_used": [],
+  "remaining_preference": null,
+  "editorial_outcome": "not_evaluated",
+  "action_taken": "none",
+  "authorization": {
+    "scope": null,
+    "human_instruction_reference": null,
+    "status": "not_established"
+  },
+  "author_acceptance": {
+    "status": "not_inferred",
+    "evidence": null
+  },
+  "repair_count": 0,
+  "retained_or_restored": null,
+  "preexisting_issue": null,
+  "source_verification": "not_newly_performed"
+}

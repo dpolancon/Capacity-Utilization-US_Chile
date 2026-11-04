@@ -1,0 +1,63 @@
+---
+module_id: "S03P"
+text_status: "baseline_imported"
+protection: "editable"
+seed_path: "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex"
+seed_sha256: "0B3D9DB8362CF0AEF1AC7D2CEDDB9F483CE1897C6BB4AB8948BD37193F852CAF"
+reconciliation_status: "recorded_pending"
+---
+<!-- manuscript:start -->
+# 3. The Rise of Keynesianism with American Characteristics
+
+<!-- pid:S03P-P001 -->
+Alvin Hansen stepped in to fill this gap in American economic reasoning. By the time of the Great Depression, Hansen had already established himself as a leading business-cycle economist, publishing his dissertation, *Cycles of Prosperity and Depression in the United States, Great Britain, and Germany* (1921) (Hansen 1921). He framed business cycles as endogenous to capitalist economies, assigning a central role to expectations, investment, and technological change. Depressions were not merely external shocks but the result of endogenous dynamics, including mismatches between the production and consumption of capital and consumer goods and the over-investment and lagged self-adjustments they triggered. Observing that the United States' dynamism, once driven by technological progress and territorial expansion, was dying down, he anticipated his later thesis on secular stagnation (Hansen 1938). As Barber (1987) emphasizes, Hansen's interwar work treated cyclical movements as endogenous adjustments within a capital accumulation process rather than as exogenous weather-like disturbances, a reading that helps explain his receptivity to policy design once a coherent stabilization framework became available after Keynes' *General Theory* was published and widely debated across the world.
+
+<!-- pid:S03P-P002 -->
+In his 1936 essay, “Mr. Keynes on Underemployment Equilibrium,” Hansen engaged Keynes's *General Theory* with cautious skepticism while acknowledging the novelty of equilibrium with labor underemployment (Hansen 1936); Keynes, [1936] 2018. Between 1936 and 1938, he selectively adopted Keynesian tools to confront what he took to be the central empirical fact of the era: the persistence of idle resources, visible as mass unemployment and unused capacity (Barber 1987). Hicks's IS–LM formalization consolidated his conversion, providing a teachable toolkit that Hansen used to mobilize ideas in the classroom and in print, culminating in his formulation of secular stagnation as a diagnosis of the 1930s downturn (Hicks 1937). Persistent slack was an economic problem in this account; establishing how a particular capacity series entered policy requires a separate institutional history.
+
+<!-- pid:S03P-P003 -->
+This intellectual shift coincided with a move into policy and institution-building. In 1937, Hansen became the first Lucius N. Littauer Professor of Political Economy at Harvard's Graduate School of Public Administration. He combined Keynesian analysis with the data-minded habits of his early work and pursued an institution-building agenda (Musgrave 1976). That orientation shaped his pedagogy and federal advising, pushing Keynesian stabilization into mainstream policy. The pathway from Cambridge to Washington is clear: his 1939 testimony before the Temporary National Economic Committee (TNEC) legitimated deficit spending and set up his *Fiscal Policy and Business Cycles* (1941), which (i) systematized countercyclical budgeting, (ii) linked bond finance and interest-rate pegs to real-side stabilization, and (iii) argued for automatic stabilizers and public investment as designed institutions rather than ad hoc fixes (TNEC 1939; Hansen 1941). These proposals placed employment and investment within a program of public economic management.
+
+<!-- pid:S03P-P004 -->
+Wartime and reconstruction widened this corridor. Advising Marriner Eccles at the Federal Reserve, Hansen supported rate pegs and bond finance (Board of Governors of the Federal Reserve System 1945). Through the National Resources Planning Board (NRPB) and the Council on Foreign Relations' War and Peace Studies, he helped craft full-employment planning and an external monetary architecture compatible with high domestic employment (Hansen 1942; Nerozzi 2009). Domestically, this arc culminated in the Employment Act of 1946 and the creation of the Council of Economic Advisers (CEA), which made that commitment a continuing federal responsibility (Bailey 1950). In this way, American Keynesianism crystallized as a macroeconomic policy regime oriented toward demand management and a continuing public concern with employment. Samuelson later recalled Hansen as the leader of the “Keynesian revolt” that made Cambridge, Massachusetts, a hub of American Keynesianism (Samuelson 1988).
+
+<!-- pid:S03P-P005 -->
+Hansen's most prominent student, Paul Samuelson, developed a discrete-time model that synthesized Keynes's multiplier with Clark's accelerator, in which investment shocks, amplified by the multiplier, feed back through the accelerator to generate cyclical fluctuations (Samuelson 1939; Clark 1917); Keynes [1936] 2018. Guided by E. B. Wilson's methodological tutelage, Samuelson moved to MIT and completed the dissertation that became *Foundations of Economic Analysis* (1947) (Samuelson 1947). *Foundations* supplied the optimization–stability toolkit (including the correspondence principle) and quickly became a touchstone for graduate training (Backhouse 2014; Backhouse 2015). By contrast, his *Economics: An Introductory Analysis* (1948) carried the undergraduate classroom, standardizing national-income accounting, the 45-degree Keynesian cross, and the Hicks–Hansen IS–LM reading (Samuelson 1948; Dimand 2010; Pearce and Hoover 1995). Together, *Foundations* and *Economics* provided the architecture and the pedagogical vehicle of what became the neoclassical–Keynesian synthesis, with Samuelson as its principal architect and diffuser (Davidson 2006). This pedagogy supplied a language for discussing aggregate demand and equilibrium. Constructing estimates of industrial capacity involved further choices about concepts, observations and aggregation.
+
+<!-- pid:S03P-P006 -->
+Read within U.S. higher education, *Economics* had a broad cultural reach but was no neutral mirror of the discipline (Pearce and Hoover 1995; Colander and Landreth 1996; Colander 2003). Treating the textbook as an active agent clarifies how the “neoclassical synthesis” label was normalized for mass pedagogy (De Vroey 2004; Backhouse and Boianovsky 2016). Work on textbook-market dynamics also qualifies a simple diffusion account: standardization involved competing texts, successive revisions and publisher incentives (Colander 2003; Giraud 2018). The circulation of economic ideas and the organization of observations for capacity estimates were related questions about economic knowledge, but evidence for the former does not establish how the latter was constructed or used.
+
+<!-- pid:S03P-P007 -->
+The distinction matters for the institutions of Fordist accumulation and Keynesian management. Firms assessed their production and investment conditions, while public estimation required comparisons across industries. The survey and statistical practices examined below connect these different scales of economic knowledge. Their incorporation into recurring estimates is a specific institutional relation; it cannot be inferred from the circulation of Keynesian teaching alone.
+<!-- manuscript:end -->
+
+# Working notes
+
+This material is excluded from the assembled paper. The manuscript region above is the section editing source; accepted S032 is a protected reading mirror. Staging records decisions and does not certify author acceptance, source admission or Gate A.
+
+## Reconciliation decisions
+
+| Item | Affected text | Action or remaining work | Authority / evidence | Disposition | Neighboring dependency |
+|---|---|---|---|---|---|
+| D07 / Hansen influence and context | S03P-P001/P002/P003/P004 | Retain the current text as baseline. Later check or narrow the claims about conversion through Hicks, TNEC legitimation, advising, pegs and influence; chronology and affinity alone do not establish transmission. | [D01–D12 documentary plan](../../outputs/cu_reinterpretation_architecture_2026-10-30_01/02_MINIMUM_DOCUMENTARY_EVIDENCE.md); [claim audit and exact source defects](../../outputs/whole_manuscript_independent_ars_review_2026-10-30_01/03_HISTORICAL_CLAIM_EVIDENCE_AUDIT.md) | recorded_pending | Coordinate the S02-P006 ending and S031-P001 opening. |
+| D05a/D05b literal references | S03P-P002/P003/P005 | Keynes [1936] 2018 and TNEC 1939 remain literal strings without resolved bibliography identities. The live keynes2014 entry identifies a different edition. Record separate unresolved identities; do not guess or silently add entries. | [claim audit and exact source defects](../../outputs/whole_manuscript_independent_ars_review_2026-10-30_01/03_HISTORICAL_CLAIM_EVIDENCE_AUDIT.md) | recorded_pending | Omit dispensable source-dependent claims or identify the retained edition/testimony in a later authorized pass. |
+| D01 / Pearce–Hoover identity | S03P-P005/P006 | The live pearcehoover1995 entry is wrong. The review identifies Kerry A. Pearce and Kevin D. Hoover, “After the Revolution: Paul Samuelson and the Textbook Keynesian Model,” HOPE 27 Supplement, 183–216. Record correction and recheck surviving claims; leave the bibliography unchanged. | [claim audit and exact source defects](../../outputs/whole_manuscript_independent_ars_review_2026-10-30_01/03_HISTORICAL_CLAIM_EVIDENCE_AUDIT.md) | recorded_pending | Also affects S031-P002; a metadata repair alone cannot verify the prose. |
+| D02 / edition chronology | S03P-P005 | Separate the 1948 first publication of Economics from the IS–LM diagram in its third edition, 1955, as identified by the review’s Pearce–Hoover p.210 check. | [claim audit and exact source defects](../../outputs/whole_manuscript_independent_ars_review_2026-10-30_01/03_HISTORICAL_CLAIM_EVIDENCE_AUDIT.md) | recorded_pending | Resolve the chronological compression before any shortened Samuelson account is accepted. |
+| D03 / Colander version | S03P-P006 | The live Colander entry combines 2003 with HOPE volume 36 metadata. Identify the actual version used; the review identifies the journal version as 2004. Correct only if retained. | [claim audit and exact source defects](../../outputs/whole_manuscript_independent_ars_review_2026-10-30_01/03_HISTORICAL_CLAIM_EVIDENCE_AUDIT.md) | recorded_pending | The publisher/standardization passage may instead be narrowed or omitted with the prose redesign. |
+| D04 / De Vroey pagination | S03P-P006 | The review identifies pp.57–91 rather than the current pp.293–319 for the cited essay. Record the pending locator repair without changing live references.bib. | [claim audit and exact source defects](../../outputs/whole_manuscript_independent_ars_review_2026-10-30_01/03_HISTORICAL_CLAIM_EVIDENCE_AUDIT.md) | recorded_pending | Applies only while this citation remains in the eventual manuscript. |
+| IR06; duplication and contribution | S03P-P005/P006/P007 | The current text already separates pedagogical circulation from construction of CU estimates. Preserve that improvement; later decide which context remains here or moves to Section 2 when S031 is redesigned. | [IR06 response](../../outputs/whole_manuscript_integration_2026-10-30_01/IR_RESPONSE_MATRIX.md); [revision 6](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/execution_06/RECONSTRUCTION_BRIEF.md) | applied_in_seed | Avoid keeping two full Hansen/Samuelson corridors around the new critical-appropriation module. |
+
+## Claim and source links
+
+- [source registry and access history](../../literature/SOURCE_REGISTRY.md)
+- [Cu argument integration](../../literature/synthesis/CU_ARGUMENT_INTEGRATION.md)
+- [Citation register](../CITATION_REGISTER.md) — exact live keys, edition boundaries, proposed references and locator crosswalk.
+- [Paper map](../00_PAPER_MAP.md) — current module status and reading sequence.
+
+## Open work and neighboring sections
+
+Choose the amount and location of Hansen/Samuelson context with S031, then repair or omit the listed retained-source claims and identities.
+
+## Import record
+
+Imported from [the actual working manuscript](../../manuscript/AK_workingpaper.tex), lines 104–120. Seed hash covers this exact byte region, not the whole file. LaTeX presentation became Markdown: readable citations, Unicode dashes/quotes, numbered lists, stable anchors and relocated footnote definitions. Figure/table captions and attribution remain intact. No substantive sentence was revised.

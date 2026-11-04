@@ -1,0 +1,43 @@
+# Conclusion and referencing checkpoint
+
+1 November 2026 · AR-CONCLUSION-REF-01 · External only
+
+## Completed work
+
+The three local precision repairs are applied in the new [connected §§3.1–5 review](02_CONNECTED_SECTIONS3_5_REVIEW.md). The [five-paragraph conclusion](01_CONCLUSION_DRAFT.md) is also supplied separately. A [referencing and syntax assessment](03_REFERENCING_AND_SYNTAX_ASSESSMENT.md) selects relevant skills, distinguishes referencing modes, proposes a limited editing pass and records source-preservation rules. Its [readable decision log](REFERENCING_DECISION_LOG.md) links to the structured record of fourteen decisions.
+
+The coordinating assistant performed this bounded work. It is not a newly delegated Astra pass. The earlier Astra candidate, subsequent fuller reconstructions and all prior assessments remain preserved.
+
+## Three precision repairs
+
+| Paragraph | Repair | Substance retained |
+|---|---|---|
+| AR-042-02 | Replaces “the same public construction” with the earlier and later uses of public materials estimation, explicitly leaving identical construction/vintage unestablished. | Baran–Sweezy's earlier use, Edmonson's later rationale, and the distinction between rationale and product-mix conjecture. |
+| AR-044-03 | Names the seven-percentage-point difference as a revision of the estimated utilization rate, not a measure of added physical capacity. | 1976Q3 comparison, early-postwar downward revisions, retained inputs and the institutional significance of revising historical observations. |
+| AR-045-04 | Makes the relation to Baran–Sweezy an analytical reading alongside the later studies rather than a documented intellectual return. | The common problem of productive possibilities and accumulation; distinct theories and uses; continued corporate/public work. |
+
+Exact before/after sentences are in `PRECISION_REPAIR_LOG.json`. The other twenty-nine inherited paragraphs are unchanged. No inherited citation mode, page locator or section heading was altered.
+
+## Conclusion argument and voice
+
+The conclusion begins with the public/private relationship through which capacity measurement acquired significance within American Keynesianism. Hansen's expenditure and services remain alongside private investment, and Samuelson's methodological/pedagogical role remains part of the formation of economic management. Corporate ownership and the Board's operations perform different explanatory jobs. Critical appropriation then gives the investment problem substantive content without endorsing monopoly-capital theory.
+
+The crisis paragraph follows accumulated statistical responsibilities through reconstruction and their distinct analytical uses. It retains survey inputs, differentiated manufacturing/materials procedures, and the absence of an established common vintage or standing policy rule. The ending derives the bounded implication for normal-utilization debates and returns to the historical relationship between official authority and disputed economic interpretation.
+
+The primary register reference is AK's movement from concrete institutional operations to their political-economic significance. No Jessop exposition is inserted. The conclusion synthesizes the body instead of repeating every technical result or imposing a new research program. The body retains its fuller details; synthesis here is not a compression pass on that material.
+
+The first two conclusion paragraphs recapitulate established body findings. The third retains Baran–Sweezy pinpoints for the specific critical use; the fourth separately attributes Weisskopf's transformation and McElhattan's criterion with page references; the fifth develops the article's implication. The decision log maps every conclusion paragraph back to body passages and accessed source versions. No new source is admitted and no fresh original reading is claimed.
+
+## Referencing and syntax: assessed, not installed
+
+The recommended next pass is an external three-paragraph pilot on AR-031-04, AR-044-03 and AR-05-04. It tests source-led argument, institution-led quantitative history and a synthesis with distinct analytical uses. Its task is variation with intact attribution, not global page deletion or uniform citation patterns.
+
+The ARS `econ-write` skill supplies bounded writing guidance. The repository's deprecated `prose-register-critic` surface routes to the canonical shared prose protocol and checker, which were used here. The user-specified UMass skill supplies only relevant prose, institutional interpretation and transparency guidance. Econometric tests, forced new theory, sentence-length quotas and compression are outside scope.
+
+Two diagnostic flags were inspected and recorded without automatic edits. The citation log is a selective overlay, not a claim that the entire external draft has been reconciled to the active W5 occurrence register. Exact locators are retained independently of any proposed display change. A proposal becomes stale if its paragraph hash changes.
+
+## Preservation and stop point
+
+The new checkpoint preserves before-copies of the connected draft and active conclusion, a copy of the W5 citation ledger, and hashes of the repository, Git files, earlier checkpoint files and selected skills. `VALIDATION_AND_PRESERVATION.json` records the final scope check. The local draft remains external; the active Markdown, bibliography, source notes, accepted §3.2 snapshot, Git state and LaTeX are unchanged.
+
+The user's authorized conclusion work is complete. The reference-mode pilot is proposed and logged; it has not been enacted as a general style pass. The next decision is whether to run that bounded external pilot against this checkpoint. Compression, whole-paper assembly into the active manuscript and LaTeX integration remain on hold.

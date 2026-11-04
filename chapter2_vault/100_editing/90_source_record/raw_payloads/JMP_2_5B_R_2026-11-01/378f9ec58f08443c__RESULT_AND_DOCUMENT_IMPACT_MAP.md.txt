@@ -1,0 +1,87 @@
+# P7 — Results, source families and document impact
+
+**The repair affects distinct empirical families through different mechanisms.** All 34 gross-stock D12 objects are mapped individually. The older S50/S61 estimates and five named S60 capacity/utilization exports are mapped separately. All 21 checkpoint artifacts have a proposed review entry with an existing source-line anchor and hash. Every original remains unchanged.
+
+## 1. Three capital routes that must remain separate
+
+| Family | Verified evidence | Present use and repair consequence |
+|---|---|---|
+| D05 → D06 → D09 → D10 → D12 | Prior source audit traces FIN equipment/structures selectors into gross-survival inventories and estimator inputs. P6 inventories the retained D12 objects. | Conditional historical coefficient patterns and source/inference diagnostics. NFC capacity interpretation remains held. |
+| Older S50/S61 staged inputs | This run compares current `gpim_specB_components_long.csv` component stocks with NFC current-cost **net-stock** observations: 100 matching years for each asset, all exact. | Separate net-wealth/valuation mismatch with the binding operating-capital rule. These data must not be described as D12 gross-survival inputs. |
+| Isolated NFC repair candidates | P3/P4 verify unchanged saved R producers, corrected NFC selectors, 11 paired definitions and mathematical/accounting checks. | Technical measurement comparison set; no model fitted on them and no new capacity/utilization path produced. Independent prices and empirical survival validation remain open. |
+
+The S20 source dictionary independently names NFC net current-cost stock identifiers. The S30 staging code reads `gpim_baseline_components_long.csv` and adds price/composition variables. S50 and S61 then read the staged specification-B panel; S50 also declares a fallback to the S41 extended panel. This is declared code lineage plus current artifact identity. It does not prove that every historical execution used today's files or the fallback branch.
+
+The word “capacity” in a D06/D09 filename often refers to the selected capital-stock aggregate, not latent productive output Y^p. A stock inventory must not become a validated capacity series through its filename. `output/gross_stock_export_impact.csv` inventories the relevant retained stock/accounting/figure-data exports with that distinction.
+
+## 2. All 34 gross-stock objects
+
+`output/gross_model_impact.csv` records every model ID, RDS path, stage, declared input route, retained-design/covariance status and disposition. The counts are two D12C objects, 15 D12F objects and 17 D12F-R objects. No model is omitted because its sign, stars, window or warm-up is inconvenient.
+
+These objects retain coefficients and uncertainty summaries but lack the named complete covariance and historical fitting matrices inspected in P6. Their assigned gate strings are preliminary status records. Their existing source boundary and inference do not permit promotion as corrected NFC capacity estimates. They remain preserved diagnostic observations. A later authorized re-estimation needs newly versioned corrected inputs, an explicit estimand and the P6 inferential contract.
+
+D12 producer code explicitly records that productive-capacity and utilization reconstruction were not run. Do not attribute the separate S60 exports below to the 34 D12 estimates merely because they coexist in the same repository.
+
+## 3. Retained legacy models and capacity exports
+
+The read-only legacy inspector opens M2.11b in the S50 store and M2.44b in the S61 store. **Both retain y, years, X_mat and the deterministic matrix.** This differs from D12 retention and supports the more detailed historical basis reconciliation already recorded in 2.5C. Their fit fields contain coefficient standard errors, residual variants and variance-scaling ingredients; the schema alone does not supply a certified full structural covariance or prove the capacity interpretation. These two selected objects are not a census of every legacy fit.
+
+| Existing export | Declared producer | Review consequence |
+|---|---|---|
+| `s60_capacity_utilization_series.csv` | `US_S60_capacity_utilization_recovery.R` | Aggregate S50-based paths; inspect exact specification, wage states, stock source and pinch-year recovery law |
+| `s60_section32_series.csv` | `US_S60_section32_reconstruction.R` | S61-based heterogeneous paths, including a smoothed composition derivative; preserve as historical illustrations with those assumptions |
+| `s60_section423_series.csv` | `US_S60_section423_reconstruction.R` | Aggregate retained model with effective-pressure construction; avoid transferring its coefficient to the new investment-weighted C |
+| `s60_specB_aggregate_elasticity.csv` | `US_S60_section432_aggregate_elasticity.R` | Candidate aggregation laws and state paths require the B-R counterexamples and R1 bridge; no universal asset-weight theorem is established |
+| `us_mu_m244b.csv` | `US_S60_section432_dual_plot_specB.R` | M2.44b illustration; also consumed by comparative plotting code. Correct source/model/state mapping before comparative capacity claims |
+
+Exact paths and stored column names are in `output/capacity_export_impact.csv`. No series or graph was regenerated. The earlier 2.5C audit already distinguishes the US A prose's mixed coefficient vectors and the US B plotted-state mismatch; those corrections remain valid within their traced model family.
+
+An additional recovery check remains essential. A level formula of the form \(y_t^p=y_0+\theta_t(k_t-k_0)\) has derivative \(\dot y_t^p=\theta_t\dot k_t+\dot\theta_t(k_t-k_0)\). It does not in general integrate the law \(g_{Y^p}=\theta_t g_K\). Pinch-year anchoring fixes a level, not this differential-law discrepancy. This is a proposed recovery-law review, not a new reconstructed path.
+
+## 4. Distribution and accounting propagation
+
+The legacy Set-2 constructions in S50/S61 multiply wage share by one minus an **IPP stock share**, with their specified lags and centering. P5 constructs the author's selected **productive investment share** and current C=omega*s_P, plus explicit timing variants. The two constructions differ in economic object, timing and often the wage-share series itself. Historical coefficients and illustrative elasticities cannot be relabeled as estimates on the repaired measure.
+
+P5 also establishes two separate accounting corrections:
+
+- NFC corporate-income taxes at T11400 row 28 were used as production/import taxes in D10. The correct direct production-tax series is row 23; direct GOS=NOS+CFC independently reconciles it.
+- Staged NFC_PBT, NFC_PAT and NFC_RETAINED use whole-corporate addendum rows 32–34. Correct NFC PBT/PAT are rows 37–38. Unadjusted NFC undistributed profits are derived from row 38 minus NFC dividends at row 30, while adjusted undistributed profits remain direct row 31.
+
+These corrections apply to the affected accounting/proxy layers. They do not mechanically prove that every model's wage share or output is wrong: direct NFC compensation/GVA continues to match the retained clean-panel wage measure. Any claim about a clean-corporate proxy must trace its own dependence on the affected profit/tax ingredients before correction. Original columns remain untouched.
+
+The 1959–1960 nominal investment/surplus example and the P5 allocation decomposition remain available for intuitive economic exposition. Neither the 0.34/0.36 pedagogical elasticity nor a historical coefficient is promoted as a validated NFC capacity magnitude. C shares an investment-allocation ingredient with a contemporaneous reinvestment outcome; a stronger same-year association can be mechanical.
+
+## 5. Estimator governance and actual source calls
+
+The common S40 baseline file is a standalone producer of `output/baseline_imols_cpr_results.csv` and associated reports. Its current Type-2 routine retains the stale hardcoded critical triple identified in P6. The static scan finds references to it in the S33 common file's comments describing copied wrappers; those comments alone do not prove a live source call. No direct invocation was found in the inspected shell/Python launchers. Actual historical execution remains distinct from a filename reference.
+
+S50 and S61 explicitly source the newer fixed-b table module **and** the local `.agents/skills/cpr-im-ols/scripts/cpr_imols_estimator.R`. Their source bodies also call level-FWL helpers. E10V forbids this pre-filtering, while the local skill's written guidance asserts invariance under stated conditions. This is a real governance/implementation conflict requiring explicit methodological reconciliation before renewed empirical promotion. Merely importing the newer critical-value table does not resolve it or establish exact polynomial-design calibration.
+
+The P6 algebra also distinguishes the D12 aggregate interaction sum from E10V's composition interaction; an unrestricted change to composition/envelope coordinates contains both composition*omega and envelope*omega. Timing and common-trend assumptions determine the admissible design. Keep the full calibration and coefficient-mapping gates open. This pass neither changes doctrine nor declares every existing IM-OLS implementation invalid.
+
+`output/code_reference_evidence.csv` records exact inspected file/line references. Comments, function definitions, explicit calls and imported modules must be read as different kinds of evidence. Scripts and local skill are inspected as source material only; no estimator or simulation routine is executed.
+
+## 6. Proposed review overlay for all 21 checkpoint artifacts
+
+`output/document_impact_map.csv` contains each absolute path, existing anchor line, original SHA256, retained commitment, proposed update and evidence dependency. `reports/document_impact_definitions.json` records the editorial proposals. This is a review map, not a rewrite or new authorial lock.
+
+| Artifact group | Exact files covered | Proposed scope |
+|---|---|---|
+| 2.5B-R | AUTHORIAL_DECISION_AND_2_5C_HANDOFF; PROOF_OBLIGATION_LEDGER; REPAIR_CANDIDATES; THETA_CAPACITY_AND_EMPIRICAL_BRIDGE | Preserve R1, proofs, counterfactual construction and notation; expose normal-reinvestment measurement, physical withdrawals, estimator and estimand obligations |
+| 2.5C | AUTHORIAL_DECISION_BRIEF; ECONOMETRIC_RECONCILIATION; R1_COEFFICIENT_AND_RECOVERY_MAP; SAVED_EVIDENCE_AND_PROVENANCE | Preserve specification-specific numerical/basis findings; scope net-stock versus FIN gross-stock routes; add accounting and inference dependencies |
+| 2.5D decisions and structure | AUTHORIAL_DECISION_RECORD; SIX_SECTION_STRUCTURE_REVIEW; APPENDIX_ALLOCATION_REVIEW; SECTION_MICRO_OUTLINE | Preserve title/contribution/abstract/six-section progression. Keep essential assumptions in main text; attach evidence and current claim ceilings to empirical payload |
+| Authorial voice and adopted firm pair | AUTHORIAL_VOICE_AND_EDITING_PROTOCOL; FIRM_TO_R1_BEFORE_AFTER.md and .html; FIRM_TO_R1_INDEPENDENT_REVIEW | Preserve bounded adopted example and exact historical independent verdict; do not extend that verdict to new empirical claims |
+| Measurement pair and review | CAPITAL_MEASUREMENT_BEFORE_AFTER.md and .html; CAPITAL_MEASUREMENT_INDEPENDENT_REVIEW | Prepare a scoped proposal for P9: traced older US estimates use net current-cost stocks; gross candidates exist but require their own source/price/survival validation. Preserve the submitted pair and its old verdict |
+| Implementation rules | PHYSICAL_CAPITAL_INPUT_AUDIT; R_PRODUCER_PYTHON_INSPECTION_PROTOCOL | Keep physical capital in operation binding and R-only scientific producers; link the isolated lineage, candidates and held gates |
+
+Prefixes `2_5B_R_`, `2_5C_` or `2_5D_` and `.md` apply as specified in the machine-readable map; HTML companions are listed explicitly. All 21 anchors exist. The original files and their historical reviews are preserved. Their empirical payload must be scoped through this overlay rather than broadening “the US estimates” into a claim about every repository model.
+
+The locked contribution to US and Chile utilization measurement remains the author's project commitment. Current empirical series and any revised capacity claim still require their own measurement and inference evidence. P9 should flag unsupported empirical payload for author review while retaining the exact locked abstract/title/structure; it must not silently revise those locks. Chile stays exploratory and the missing corrected 2.5A package stays pinned.
+
+## 7. Next editing and candidate steps
+
+P8 can compare the 11 NFC measurement definitions by provenance, physical concept, price/valuation support, numerical integrity and disclosed sensitivity. The 34 D12 fits and older S50/S61 paths do not become corrected candidates simply by changing their labels. No final preferred estimate is selected by signs or stars.
+
+P9 can prepare a restrained measurement-passage proposal, an intuitive productive-investment/distribution example, and a section-by-section evidence map. It must hold the argumentative backbone fixed and keep the manuscript untouched. A new prose proposal is self-checked here; it is not independently certified by the same writer. The loop forbids new subagents or messages to other reviewers.
+
+P10 must verify preservation and enumerate the new artifacts, open price/parameter/valuation/inference gates, the exact empirical estimand choice and next authorial editing decisions. No inference, re-estimation, capacity recovery, plotting, commit or publication has been performed in this map.

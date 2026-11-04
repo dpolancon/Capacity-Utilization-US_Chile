@@ -1,0 +1,112 @@
+# NFC productive reinvestment and investment-weighted wage pressure
+
+P5 review, 2026-11-01. **The direct NFC data support the proposed descriptive measure and separate reinvestment comparisons. They also expose three additional sector-label errors in the unadjusted profit series.** Corrections are confined to this isolated R review. Existing sources, estimates, plots, manuscript and earlier audits are preserved.
+
+## The economic measures
+
+Let nominal productive investment be \(I_P=I_{ME}+I_{NRC}\). Within the source's nonresidential NFC investment boundary, define
+
+\[
+s_P=\frac{I_{ME}+I_{NRC}}{I_{total}},\qquad
+\omega=\frac{W}{GVA},\qquad C=\omega s_P.
+\]
+
+The denominator includes equipment, structures and intellectual-property products. The observed component sum differs from the reported total by at most $1 million. “Productive” follows the paper's classification of capital in operation. Excluding IP from that capital aggregate does not assert that IP makes no contribution to production. The investment share uses current-dollar expenditures and therefore reflects asset prices as well as quantities.
+
+W is employee compensation, including employer supplements. Both compensation and value added refer to the NFC sector as a whole. C scales that distributional measure by the allocation of nonresidential investment to equipment and structures. It is **investment-weighted wage pressure**, not a directly observed wage share for a separately identified productive subsector. The surplus denominators below also cover NFC business, rather than income attributed exclusively to the selected assets. Keep these boundaries explicit.
+
+For a stated surplus concept \(\Pi\), distinguish
+
+\[
+\chi_P=\frac{I_P}{\Pi},\qquad
+\chi_{total}=\frac{I_{total}}{\Pi},\qquad
+\chi_P=s_P\chi_{total}.
+\]
+
+This exact identity separates total investment relative to surplus from productive allocation. These nominal ratios need not lie below one. They do not trace which dollars of investment were financed by retained earnings, credit, equity or other sources.
+
+## Accounting corrections established from direct sources
+
+The [BEA NIPA handbook, chapter 2](https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-02.pdf), distinguishes production/import taxes from income taxes and defines GOS as NOS plus consumption of fixed capital. Direct Table 1.14 row 23 supplies the production-tax measure. Row 28 supplies corporate-income taxes. The existing D10 formula subtracts row 28 where row 23 belongs. The isolated review uses \(GOS=NOS+CFC\) and independently reconciles the value-added identity with row 23.
+
+In 2024 the correct GOS is $5,232.117 billion; the existing wrong-tax formula gives $5,857.891 billion, a $625.774 billion difference. This equals the production-tax versus income-tax wedge in that year. The original output remains unchanged; the proposed correction and annual differences are in `output/tax_classification_impact.csv`.
+
+The first accounting pass also failed the unadjusted profit identities. Checking the [Table 1.14 hierarchy](https://fred.stlouisfed.org/release/tables?eid=42321&rid=53) explains why:
+
+| Staged label | Actual source | Correct treatment in this review |
+|---|---|---|
+| NFC_PBT | Row 32, A446RC, corporate-business addendum | Preserve as a misclassified comparison; use NFC row 37, A464RC |
+| NFC_PAT | Row 33, A448RC, corporate-business addendum | Preserve as a misclassified comparison; use NFC row 38, A466RC |
+| NFC_RETAINED | Row 34, A450RC, corporate-business addendum | Preserve as a misclassified comparison; derive NFC unadjusted undistributed profits from row 38 minus NFC net dividends, row 30 |
+
+The required NFC rows already exist in the preserved June 9 raw source. No new download or estimation was needed. In 2024 the mislabeled retained-profit series is $1,161.225 billion; the correctly scoped **derived NFC unadjusted undistributed flow** is $840.400 billion. The directly observed NFC adjusted undistributed series, row 31, is $567.202 billion. Their difference reflects valuation/depreciation adjustments and must not be hidden by calling all three “retained earnings.”
+
+The [BEA corporate-profits handbook](https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-13.pdf) distinguishes profits with IVA/CCAdj from unadjusted profits and defines undistributed profits through taxes and dividends. The corrected R pass verifies both NFC ladders and the direct adjustment bridge. Every nontrivial component balance is within $1 million, consistent with the source's integer-million rounding. The derived unadjusted retention balance is exact by construction. None of this validates a causal reinvestment response.
+
+The failed first pass is preserved in run 003, with its original code and failures. Run 004 records the source correction before rerunning. No tolerance was relaxed to conceal the sector mismatch.
+
+## What changes when investment allocation enters wage pressure
+
+Over the 94 annual levels from 1931–2024, the productive investment share ranges from 57.0% to 91.7%, with a median of 83.0%. It cannot be treated as a constant rescaling of wage share.
+
+Of 93 annual transitions, raw wage share rises in 46 and C rises in 37. In **15 years wage share rises while C falls**. The current measure differs in direction from raw wage share in 21 transitions. These differences are an intended consequence of incorporating investment allocation; they require an economic interpretation rather than treating C as a cleaned version of the same variable.
+
+An exact decomposition makes that interpretation transparent:
+
+\[
+\Delta C=\bar s_P\Delta\omega+\bar\omega\Delta s_P,
+\]
+
+where bars denote adjacent-year averages. The first term holds allocation at its midpoint and describes distribution's arithmetic contribution; the second does the same for allocation. The decomposition allocates a product change; it does not identify independent causal effects.
+
+| Observation | Wage share | Productive share of investment | Weighted pressure C |
+|---|---:|---:|---:|
+| 1959 | 62.87% | 84.64% | 53.21% |
+| 1960 | 63.87% | 84.61% | 54.03% |
+| 2019 | 58.74% | 61.94% | 36.39% |
+| 2020 | 60.48% | 57.77% | 34.94% |
+| 2024 | 56.91% | 58.48% | 33.28% |
+
+For the reader: **of every $100 of NFC nonresidential investment in 1960, about $84.61 went to equipment and structures. Multiplying this share by the 63.87% compensation share gives weighted pressure of 54.03%.** That last number is an index of the paper's two ingredients, not the fraction of investment paid in wages.
+
+The contrast in 2020 is useful. Wage share rises by 1.74 percentage points, but the productive investment share falls by 4.17 points. C falls by 1.45 points: the distribution contribution is +1.04 points and allocation contributes −2.49 points. This is a concrete example of why wage pressure and the direction of investment cannot be collapsed into a single distributive observation.
+
+## Productive reinvestment: what the historical example supports
+
+From 1959 to 1960, productive investment rises from $30.805 to $33.516 billion. NOS falls from $49.776 to $47.915 billion; GOS falls from $76.464 to $75.475 billion. Investment relative to NOS rises from 61.89% to 69.95%, and investment relative to GOS rises from 40.29% to 44.41%. Both a larger numerator and a smaller denominator contribute.
+
+For positive denominators,
+
+\[
+\Delta\ln\chi_P=\Delta\ln I_P-\Delta\ln\Pi.
+\]
+
+For the 1960 NOS comparison, the log change is 0.12245: investment contributes 0.08435 and the smaller surplus contributes 0.03810. This decomposition prevents a rising ratio from being read as an investment increase when only its denominator fell. In the full record, five wage-share-increase years have a rising NOS-based ratio despite falling nominal productive investment.
+
+The earlier audit's counts are reproduced: among 46 wage-share increases over 1932–2024, nominal productive investment rises while surplus falls in 18 NOS comparisons and five GOS comparisons. The GOS cases are 1945, 1946, 1952, 1960 and 1970. For 1974–2024 the corresponding counts are eight and zero. The choice between net and gross surplus therefore matters to the economic story.
+
+With C rather than raw omega defining an increase, the contemporaneous counts become 17 NOS cases and five GOS cases, out of 37 C increases. In 36 of those 37 years productive investment also rises. This is not stronger evidence for a wage-induced response: C contains the productive investment share and therefore shares an ingredient with the investment outcome. Its construction can contribute to contemporaneous association.
+
+The adjusted-undistributed denominator has 88 positive observations and the derived unadjusted denominator 87 over 1931–2024; the underlying nonpositive observations are retained and flagged. Their positive-denominator median investment ratios exceed one. This reinforces the need to discuss financing sources separately from a surplus-allocation identity.
+
+## Timing and the R1 interpretation
+
+Four C variants and lagged-surplus investment ratios are saved. The principal descriptive C uses current omega and current allocation. Replacing current allocation by its one-year lag produces 38 increases and 14 wage-up/C-down cases, compared with 37 and 15 for current allocation. Lagging the entire measure or wage component changes the timing question; those comparisons are not competing estimates of the same contemporaneous effect. No timing choice was selected by favorable counts.
+
+R1's structural proposition remains that distribution affects technique choice and productive reinvestment, shaping the capacity–capital growth relationship. The fixed-accumulation partial response and the total response allowing accumulation to change remain distinct. These historical nominal observations illustrate possible reinvestment configurations; they do not supply the derivative of normal real accumulation with respect to distribution. The normal path remains a constructed counterfactual with mu=1.
+
+Actual real capital growth also depends on asset-specific investment prices and physical withdrawals. Economic CFC, retained profits, net investment in wealth terms and withdrawals from capital in operation are distinct objects. The price and survival gates remain open. This accounting pass supplies no validated replacement capacity elasticity or new utilization series.
+
+For a subsequent authorized model comparison, retain omega and C side by side and inspect investment allocation explicitly. A coefficient estimated on omega cannot be transferred to C when s_P varies. At fixed allocation, dC/domega=s_P; with endogenous allocation, the total derivative also contains omega*ds_P/domega. The same current investment entering both C and a reinvestment outcome raises identification questions that lagging alone does not settle.
+
+## Recommendation and remaining decisions
+
+Retain current C as the author's proposed investment-weighted measure, with raw omega as the required comparison and lagged allocation as a timing sensitivity. Discuss NOS-based investment ratios for the surplus interpretation and show GOS alongside them. Use adjusted undistributed profits and the separately labeled derived unadjusted flow for financing discussion. No final empirical specification or surplus convention is adopted here.
+
+The next authorial choices are the surplus concept attached to normal chi, how allocation enters the structural interpretation alongside omega, and which timing convention a later estimation design can defend. P6 must specify inference and generated-variable requirements. P7 must carry forward the three newly exposed addendum errors and the older tax error. P8 must preserve the price, survival and capacity-mapping holds. Chile remains exploratory; the missing corrected 2.5A package remains pinned.
+
+## Reproduction and validation
+
+Saved R producers: `codes/accounting_review.R` and `codes/validate_scope_correction.R`. They read existing data and write only this run's tables. Run the first with empirical root, provider root and this run's destination; run the second with provider root and destination. For any future rerun use a fresh versioned destination with `output/` and `reports/`, preserving this delivered run.
+
+The main producer checks source identities, accounting balances, admissibility, product decompositions, the legacy tax formula and raw wage-share continuity. The separate validator checks NFC series codes, retained-profit construction, the corporate scope of the mislabeled addenda, the adjustment bridge and the log identity. Results and exact source/code hashes accompany this report. The first pass's failures remain available for inspection. No regressions, inferential tests, plots, manuscript edits, commits or pushes were performed.

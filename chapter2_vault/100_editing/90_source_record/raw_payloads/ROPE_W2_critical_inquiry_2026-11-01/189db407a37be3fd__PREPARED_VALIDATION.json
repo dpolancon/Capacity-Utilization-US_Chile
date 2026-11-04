@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "accepted_paragraphs_verbatim": [
+    "S032-P001",
+    "S032-P002",
+    "S032-P003",
+    "S032-P004",
+    "S032-P005",
+    "S032-P007"
+  ],
+  "table_1": "text_identical",
+  "historical_note": "matches_pre_W2_actual_note_bytes",
+  "original_manifest_and_tex_payload": "unchanged",
+  "valid_current_revision": "passed",
+  "invalid_cases": [
+    {
+      "case": "accepted_note_changed",
+      "result": "rejected",
+      "reason": "Historical accepted Markdown note changed."
+    },
+    {
+      "case": "tex_payload_changed",
+      "result": "rejected",
+      "reason": "Protected TeX payload changed."
+    },
+    {
+      "case": "historical_manifest_changed",
+      "result": "rejected",
+      "reason": "Historical accepted manifest changed."
+    },
+    {
+      "case": "draft_changed",
+      "result": "rejected",
+      "reason": "Section 3.2 draft changed without a matching revision record."
+    },
+    {
+      "case": "old_protection_flag",
+      "result": "rejected",
+      "reason": "Working draft must retain substance-preservation status."
+    },
+    {
+      "case": "false_accepted_status",
+      "result": "rejected",
+      "reason": "Working draft and revision provenance differ."
+    },
+    {
+      "case": "missing_revision_record",
+      "result": "rejected",
+      "reason": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\User\\\\OneDrive\\\\Documents\\\\ChatGPT\\\\Editing_Center\\\\ROPE_W2_critical_inquiry_2026-11-01\\\\checks\\\\w2_guard_0ysh5xkn\\\\S03_2_REVISION_"
+    },
+    {
+      "case": "invalid_record_path",
+      "result": "rejected",
+      "reason": "Invalid section 3.2 revision provenance."
+    }
+  ],
+  "style_scan": {
+    "new_prose_em_dashes": 0,
+    "new_prose_semicolons": 4,
+    "formal_register": "historical political economy; necessary evidentiary qualifications retained",
+    "banned_vocabulary_hits": []
+  }
+}

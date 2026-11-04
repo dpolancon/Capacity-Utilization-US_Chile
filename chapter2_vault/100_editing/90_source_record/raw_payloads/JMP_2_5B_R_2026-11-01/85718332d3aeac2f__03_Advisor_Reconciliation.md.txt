@@ -1,0 +1,1260 @@
+# Advisor reconciliation for the independent JMP
+
+All 32 Chapter 2 annotations (A076–A107) and seven general comments (E03–E09) are retained below. The source text is separate from meeting-package interpretation, subsequent agreements and this audit's recommendations. Dispositions are proposed editorial treatments, not declarations that manuscript repairs have been completed.
+
+**Source verification:** all 32 annotation texts and page locations match the original annotated PDF at `C:/Users/User/Downloads/Polanco_Dissertation_AdvisorReview_2026-09-30.pdf`, SHA-256 `1bdfb8572447a4dc441c644ddd66cd4cd3480772a78223ed1367135fefbdeb17`. E wording is reproduced from the email register; the original email transport/date is unavailable. The register preserves the complete supplied email. The repository's same-named PDF is unannotated and has a different hash.
+
+**Authority:** the meeting handoff v1.5, lines 14–20 and Appendix E, explicitly supersedes the country-split interpretation. The launcher settles Chapter 2's JMP selection. M01–M08 below refer to that handoff's register, not new agreements. Original advisor words do not become binding merely by being quoted. R01–R03/R07 remain analyst checks, assessed in the technical report.
+
+**Reading:** current locations are relative to `C:/ReposGitHub/phd-dissertation/jobmkt_paper/`, except explicitly identified meeting records. Original printed pages are dissertation pages, not standalone JMP pages. Machine-readable companions preserve the same fields in JSON and CSV.
+
+| ID | Proposed disposition | Concern type | Current anchor |
+|---|---|---|---|
+| A076 | TRANSFER | A substantive criticism | section1.tex:18; section6.tex:59 |
+| A077 | TRANSFER | B citation clarification | section1.tex:8 |
+| A078 | TRANSFER | A substantive criticism | section2.tex:58; section3.tex:166; section5.tex:4 |
+| A079 | ADAPT | D dissertation scope with substantive implications | section2.tex:144 |
+| A080 | ADAPT | E optional theoretical lead | section2.tex:131 |
+| A081 | TRANSFER | C positive appraisal and exposition | section2.tex:174 |
+| A082 | TRANSFER | C terminology | section2.tex:253,387 |
+| A083 | ADAPT | A substantive scope criticism | section2.tex:249; section3.tex:66 |
+| A084 | TRANSFER | B conceptual and spelling clarification | section2.tex:370; section3.tex:27 |
+| A085 | TRANSFER | B conceptual clarification | section2.tex:318,403 |
+| A086 | TRANSFER | B numerical provenance clarification | section2.tex:307,331 |
+| A087 | ADAPT | D dissertation scope | section2.tex:403; section4.tex:1143; appendixF.tex |
+| A088 | TRANSFER | A logical clarification | section2.tex:379 |
+| A089 | TRANSFER | B optimization clarification | section3.tex:66-119 |
+| A090 | AUTHORIAL DECISION | B functional-form clarification | section3.tex:78-104,263-321 |
+| A091 | TRANSFER | B measurement clarification | section4.tex:88-217,397-481; appendixA.tex |
+| A092 | ADAPT | B originality and C exposition | section4.tex:88-217; appendixA.tex |
+| A093 | TRANSFER | B measurement definition | section4.tex:223-228 |
+| A094 | ADAPT | C exposition | section4.tex:3-684 |
+| A095 | TRANSFER | B income concept clarification | section4.tex:590-638 |
+| A096 | TRANSFER | B construct clarification | section4.tex:706,756,1133-1144; appendixF.tex |
+| A097 | TRANSFER | C heading clarification | section4.tex:1214-1240 and reconstruction subsection |
+| A098 | TRANSFER | B estimation and reconstruction clarification | section4.tex:1190-1284 |
+| A099 | TRANSFER | B hypothesis-testing clarification | section4.tex:1063-1087,1287-1302; appendixE.tex |
+| A100 | TRANSFER | C table readability | tables/table_specB_set2_nva_main.tex; main.pdf p55 |
+| A101 | TRANSFER | C table labeling | tables/table_specB_set2_nva_main.tex; main.pdf p55 |
+| A102 | ADAPT | B attribution plus D scope plus C labeling | section4.tex:1331; figures/fig_us_specB_aggregate_elasticity.pdf |
+| A103 | TRANSFER | B reconstruction and estimand clarification | section3.tex:397-433; section4.tex:1306-1382 |
+| A104 | TRANSFER | C spelling | section4.tex:1364 |
+| A105 | TRANSFER | C terminology | section4.tex:1390 onward |
+| A106 | TRANSFER | B specification-selection clarification | section4.tex:1413-1490 |
+| A107 | TRANSFER | A empirical interpretation | section5.tex:9; figures/fig_sec5_combined_mu_data.csv; main.pdf p73 |
+| E03 | TRANSFER | B question clarification | section1.tex:38-108; main.tex:81 |
+| E04 | ADAPT | D dissertation architecture plus A contribution test | section1.tex:38; section4.tex:1120-1385 |
+| E05 | DISSERTATION-ONLY | D organization | meeting handoff M01 and AppendixE |
+| E06 | DISSERTATION-ONLY | D conditional country deletion | meeting handoff M01 and AppendixE |
+| E07 | TRANSFER | C preservation of comparison | section5.tex; fig_sec5_combined_mu_data.csv |
+| E08 | TRANSFER | B originality attribution | section3.tex; section4.tex:888; appendixA.tex |
+| E09 | ADAPT | C method exposition | section4.tex:888-1087; appendicesB-F |
+
+## A076 — TRANSFER
+
+**Original location:** Printed p. 67 / PDF p. 78; annotation xref 1307.
+
+**Advisor wording, verbatim:**
+
+> See Tolstoy re unhappy families.  I am not convinced that these fail identically.
+
+**Original selected text/context:** identically.
+
+**Meeting-package interpretation, not advisor wording:** Distinguish different measurement assumptions and criticisms; do not claim identical failures across methods or imply centralized investment guarantees proportionality. Clarify whether each citation exemplifies or criticizes the premise.
+
+**Analyst diagnosis:** Shared dependence on a constructed denominator does not establish identical failures; fitting output on capital need not impose a unit coefficient.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** E03/M02 support clarity; no agreement certifies the universal claim.
+
+**Consequence of accepting:** A narrower taxonomy strengthens the measurement contribution.
+
+**Consequence of declining:** An easily refuted universal claim can discredit the opening.
+
+**Recommended treatment and required evidence:** Distinguish survey conventions, engineering bounds, filters and estimated production relations; source-specific support for each claimed restriction.
+
+**Current evidence:** [section1.tex:18](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section1.tex:18); [section6.tex:59](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section6.tex:59)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A077 — TRANSFER
+
+**Original location:** Printed p. 67 / PDF p. 78; annotation xref 1308.
+
+**Advisor wording, verbatim:**
+
+> Are the citations examples of the assumption or critiques of the assumption?
+
+**Original selected text/context:** (Blecker and Setterfield, 2019; Kurz, 1986).
+
+**Meeting-package interpretation, not advisor wording:** Distinguish different measurement assumptions and criticisms; do not claim identical failures across methods or imply centralized investment guarantees proportionality. Clarify whether each citation exemplifies or criticizes the premise.
+
+**Analyst diagnosis:** The reader cannot tell whether Kurz and Blecker–Setterfield exemplify a premise or criticize it.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** No individual post-meeting disposition recorded.
+
+**Consequence of accepting:** Scholar positions become assessable.
+
+**Consequence of declining:** Ambiguous attribution weakens the claimed gap.
+
+**Recommended treatment and required evidence:** Check original passages and record each citation's function; retain citations only for supported propositions.
+
+**Current evidence:** [section1.tex:8](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section1.tex:8)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A078 — TRANSFER
+
+**Original location:** Printed p. 69 / PDF p. 80; annotation xref 1349.
+
+**Advisor wording, verbatim:**
+
+> It seems that supply and demand are being bundled here in a way that might be satisfying to neither  neoclassical or heterodox economists.  If aggregate (or product) demand were slack for a long period, capitalists might adjust investment decisions (maybe with a capacity utilization rule of thumb, or capacity might be an outcome of other decision criteria).  Or capacity construction might have other goals, e.g., market domination (Crotty is good on this question).  Long run overbuilding of capacity could be a surprising outcome or, if it isn't, require a novel explanation.
+
+**Original selected text/context:** year. After a decade, utilization falls to roughly 75% of capacity—not because of a temporary shock, but because uncoordinated investment persistently builds capacity faster than demand can absorb it.
+
+**Meeting-package interpretation, not advisor wording:** Separate less-than-proportional capacity formation from excess capacity relative to demand. Specify the investment/realization mechanism before claiming persistent overaccumulation; retain the empirical elasticity result without claiming a complete crisis theory.
+
+**Analyst diagnosis:** Less capacity growth per unit of accumulation does not alone imply capacity outruns demand; investment adjustment is missing.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M04's location in Chapter1 is dissertation-specific; the underlying problem transfers.
+
+**Consequence of accepting:** A conditional mechanism protects the theory from a counterexample.
+
+**Consequence of declining:** Persistent excess capacity remains asserted rather than demonstrated.
+
+**Recommended treatment and required evidence:** Use g_mu=g_Y-g_Yp and explicit investment/realization assumptions; explain adjustment, sunk commitments, strategic investment and rival expectations. Crotty is a source lead, not an adopted model.
+
+**Current evidence:** [section2.tex:58](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:58); [section3.tex:166](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:166); [section5.tex:4](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section5.tex:4)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A079 — ADAPT
+
+**Original location:** Printed p. 70 / PDF p. 81; annotation xref 1367.
+
+**Advisor wording, verbatim:**
+
+> Pursuing this might require expansion into other areas that are not a fruitful  direction for this dissertation.
+
+**Original selected text/context:** Idle capacity is
+
+**Meeting-package interpretation, not advisor wording:** Remove the digression from the dissertation core or compress it to the minimum required by an estimated mechanism. Preserve the fuller material for a future project.
+
+**Analyst diagnosis:** Dissertation completion limits cannot settle whether persistence is indispensable to this JMP.
+
+**Dissertation constraint and JMP relevance:** Partly or principally; see treatment. Underlying concern applies; exact old remedy does not govern.
+
+**Post-meeting agreement or boundary:** M01 retains integrated comparison; M04 does not authorize removing standalone theory.
+
+**Consequence of accepting:** A bounded persistence claim can fit the central question.
+
+**Consequence of declining:** Either unchecked expansion or an unexplained central claim persists.
+
+**Recommended treatment and required evidence:** Retain the minimum mechanism needed for the claim; a full crisis model is DEFERRED. Author chooses whether persistence is a principal proposition or a qualified implication.
+
+**Current evidence:** [section2.tex:144](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:144)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A080 — ADAPT
+
+**Original location:** Printed p. 70 / PDF p. 81; annotation xref 1368.
+
+**Advisor wording, verbatim:**
+
+> Maybe.  Animal spirits?
+
+**Original selected text/context:** Because private investment does not enforce this proportionality, firms extrapolate past prices, profit rates, and sales.
+
+**Meeting-package interpretation, not advisor wording:** Treat as an optional suggestion, not a requirement to expand the model or bibliography. Retain a short clarification only if it solves a central misunderstanding.
+
+**Analyst diagnosis:** Extrapolative expectations are asserted without a behavioral specification or evidence.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** No post-meeting adoption of animal spirits recorded.
+
+**Consequence of accepting:** Expectations assumptions and rival explanations become visible.
+
+**Consequence of declining:** Decentralization may be mistaken for a unique investment rule.
+
+**Recommended treatment and required evidence:** Specify the maintained expectation assumption; discuss animal spirits as a rival only if consequential. No mandatory additional behavioral model.
+
+**Current evidence:** [section2.tex:131](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:131)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A081 — TRANSFER
+
+**Original location:** Printed p. 71 / PDF p. 82; annotation xref 1387.
+
+**Advisor wording, verbatim:**
+
+> Excellent paragraph.   Maybe replace or reduce the previous paragraph.
+
+**Original selected text/context:** Vidal builds
+
+**Meeting-package interpretation, not advisor wording:** Keep the praised explanation, argument, or illustration. Use its plain-language structure as the model for nearby exposition; A081 specifically favors reducing the preceding paragraph.
+
+**Analyst diagnosis:** The praised Vidal paragraph supplies an intelligible mechanism; preceding repetition may obscure it.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M01 parsimony supports local consolidation; praise is not permission for global revoicing.
+
+**Consequence of accepting:** Preserves effective prose and sharpens progression.
+
+**Consequence of declining:** Needless repetition can continue; praise alone does not validate macro identification.
+
+**Recommended treatment and required evidence:** KEEP the substantive paragraph; compare the adjacent transition before any bounded compression. Semantic comparison required.
+
+**Current evidence:** [section2.tex:174](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:174)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A082 — TRANSFER
+
+**Original location:** Printed p. 72 / PDF p. 83; annotation xref 1420.
+
+**Advisor wording, verbatim:**
+
+> Write out "capital using labor saving" here.
+
+**Original selected text/context:** CU-LS
+
+**Meeting-package interpretation, not advisor wording:** Make a local wording or definition repair in context; preserve the intended economic distinction. Answer the specific question rather than adding another literature review.
+
+**Analyst diagnosis:** The acronym should be expanded on first use.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** Current wording satisfies the local request; no new edit required.
+
+**Consequence of accepting:** Accessibility improves without theoretical loss.
+
+**Consequence of declining:** Unexpanded shorthand obstructs readers.
+
+**Recommended treatment and required evidence:** Current source already spells out capital-using, labor-saving before CU-LS. Verify first-use order in any later relocation.
+
+**Current evidence:** [section2.tex:253](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:253),387
+
+**Authorial decision and action status:** Local wording appears satisfied in current source before audit; verify relocated first-use/caption context at later closeout.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A083 — ADAPT
+
+**Original location:** Printed p. 72 / PDF p. 83; annotation xref 1421.
+
+**Advisor wording, verbatim:**
+
+> I'm worried that this sentence misses a lot of investment decisions (it's either expanded to a tautology or it misses dynamics).
+
+**Original selected text/context:** Capitalists adopt a new technique only when it reduces the cost of production at prevailing prices and wages; such a technique is capitalistically viable
+
+**Meeting-package interpretation, not advisor wording:** State the restricted investment decision being modeled, unpack the labor-market closure, and distinguish illustrative parameter choices from previously estimated coefficients. Do not present the stylized model as an exhaustive account of investment.
+
+**Analyst diagnosis:** Okishio viability is a conditional technical-choice criterion, not an exhaustive theory of all investment.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M02 original-method attribution does not resolve this scope issue.
+
+**Consequence of accepting:** A clear domain preserves the useful model.
+
+**Consequence of declining:** Universal wording excludes replacement, strategic, demand-led and uncertain investment or becomes tautological.
+
+**Recommended treatment and required evidence:** Bound the model to the specified cost-reducing choice margin; identify what other investment behavior is held outside. Verify original Okishio conditions.
+
+**Current evidence:** [section2.tex:249](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:249); [section3.tex:66](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:66)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A084 — TRANSFER
+
+**Original location:** Printed p. 73 / PDF p. 84; annotation xref 1431.
+
+**Advisor wording, verbatim:**
+
+> Spelling, but more importantly, this needs more explanation.
+
+**Original selected text/context:** inter-departamental
+
+**Meeting-package interpretation, not advisor wording:** Make a local wording or definition repair in context; preserve the intended economic distinction. Answer the specific question rather than adding another literature review.
+
+**Analyst diagnosis:** Interdepartmental reproduction is invoked but represented by a single aggregate; sectoral proportionality is not observed.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M01 parsimony does not justify deleting this limitation.
+
+**Consequence of accepting:** Readers see what aggregation preserves and loses.
+
+**Consequence of declining:** Single-sector theta can be misread as evidence about all sectoral proportions.
+
+**Recommended treatment and required evidence:** Explain departments and the aggregation boundary; correct the spelling only in a later authorized edit. A sector-to-aggregate derivation is needed for stronger claims.
+
+**Current evidence:** [section2.tex:370](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:370); [section3.tex:27](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:27)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A085 — TRANSFER
+
+**Original location:** Printed p. 73 / PDF p. 84; annotation xref 1432.
+
+**Advisor wording, verbatim:**
+
+> This sentence needs unpacking.  What is going on here?
+
+**Original selected text/context:** closure—where the unemployment rate remains constant such that workers lack the institutional power to enforce a target wage share—the
+
+**Meeting-package interpretation, not advisor wording:** State the restricted investment decision being modeled, unpack the labor-market closure, and distinguish illustrative parameter choices from previously estimated coefficients. Do not present the stylized model as an exhaustive account of investment.
+
+**Analyst diagnosis:** Constant unemployment is a model closure, not direct evidence that workers lack bargaining power.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M04 shared-theory consolidation is adapted to a self-contained JMP.
+
+**Consequence of accepting:** Separates formal restrictions from institutional interpretation.
+
+**Consequence of declining:** Historical regimes become labels assigned to mathematical assumptions.
+
+**Recommended treatment and required evidence:** Define what is fixed and what adjusts, trace Basu's theorem and supply independent evidence for historical mapping.
+
+**Current evidence:** [section2.tex:318](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:318),403
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A086 — TRANSFER
+
+**Original location:** Printed p. 73 / PDF p. 84; annotation xref 1433.
+
+**Advisor wording, verbatim:**
+
+> Have we seen the coefficient on the interaction between exploitation and the capacity-transformation relation previously?
+
+**Original selected text/context:** A stylized illustration makes the mechanism concrete. If a 10% real wage increase raises mechanization intensity by 8% under strong-labor conditions, the transformation elasticity θ rises from 0.70 to 0.85:
+
+**Meeting-package interpretation, not advisor wording:** State the restricted investment decision being modeled, unpack the labor-market closure, and distinguish illustrative parameter choices from previously estimated coefficients. Do not present the stylized model as an exhaustive account of investment.
+
+**Analyst diagnosis:** The 10%, 8%, .70 and .85 example is described as stylized but no calibrated equation links those changes.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** No post-meeting ratification of these numerical examples recorded.
+
+**Consequence of accepting:** An explicit hypothetical or fully derived illustration clarifies the mechanism.
+
+**Consequence of declining:** Readers may mistake arbitrary magnitudes for estimates or infer a false coefficient bridge.
+
+**Recommended treatment and required evidence:** Mark assumptions and derive the arithmetic from an explicit example; otherwise retain only a defensible qualitative illustration. Do not silently substitute new numbers.
+
+**Current evidence:** [section2.tex:307](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:307),331
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A087 — ADAPT
+
+**Original location:** Printed p. 74 / PDF p. 85; annotation xref 1466.
+
+**Advisor wording, verbatim:**
+
+> This seems out of scope for this dissertation.
+
+**Original selected text/context:** financially reversible, short-horizon assets, patents, and intangible intellectual property
+
+**Meeting-package interpretation, not advisor wording:** Remove the digression from the dissertation core or compress it to the minimum required by an estimated mechanism. Preserve the fuller material for a future project.
+
+**Analyst diagnosis:** IPP is an actual empirical conditioning variable, but the broad intellectual-monopoly account exceeds what that proxy identifies.
+
+**Dissertation constraint and JMP relevance:** Partly or principally; see treatment. Underlying concern applies; exact old remedy does not govern.
+
+**Post-meeting agreement or boundary:** M01/M05 favor concise explanation, not deletion of an indispensable regressor.
+
+**Consequence of accepting:** Retains a necessary measured channel with bounded historical interpretation.
+
+**Consequence of declining:** Deleting IPP would break the chosen specification; retaining broad unsupported claims inflates inference.
+
+**Recommended treatment and required evidence:** Keep exact IPP definition and role; adjudicate stock versus investment flow and productive versus nonproductive claims. Defer broader theory unless it changes the tested question.
+
+**Current evidence:** [section2.tex:403](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:403); [section4.tex:1143](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1143); [appendixF.tex](C:/ReposGitHub/phd-dissertation/jobmkt_paper/appendixF.tex)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A088 — TRANSFER
+
+**Original location:** Printed p. 74 / PDF p. 85; annotation xref 1467.
+
+**Advisor wording, verbatim:**
+
+> It's not clear that centralized accumulation would either (see the E. European state socialist cases).
+
+**Original selected text/context:** Decentralized accumulation does not automatically guarantee proportional reproduction (θ = 1).
+
+**Meeting-package interpretation, not advisor wording:** Distinguish different measurement assumptions and criticisms; do not claim identical failures across methods or imply centralized investment guarantees proportionality. Clarify whether each citation exemplifies or criticizes the premise.
+
+**Analyst diagnosis:** Failure of decentralized proportionality does not establish success of centralized accumulation; theta=1 is not equivalent to proportional reproduction.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** No agreement endorses a centralized counterfactual.
+
+**Consequence of accepting:** Avoids an invalid converse and clarifies the benchmark.
+
+**Consequence of declining:** Political comparison appears proved without evidence.
+
+**Recommended treatment and required evidence:** State only the demonstrated implication and distinguish proportional reproduction, normal utilization and unit elasticity. No state-socialist case study is required.
+
+**Current evidence:** [section2.tex:379](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section2.tex:379)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A089 — TRANSFER
+
+**Original location:** Printed p. 76 / PDF p. 87; annotation xref 1481.
+
+**Advisor wording, verbatim:**
+
+> I don't understand what is going on here.  Wouldn't q=0 minimize the expression?
+
+**Original selected text/context:** function. Let a denote the growth rate of labor productivity. The effective distributive cost of deploying mechanization growth is q(1 −ω). Hence, the choice of technique of capitalist mechanization can be represented by: min q c(q) = q(1 −ω) −a
+
+**Meeting-package interpretation, not advisor wording:** Read a as Phi(q) before optimizing; reconcile cost minimization in (2.4) with the sign-reversed surplus and maximum in (2.6)-(2.7). State feasible q and corner conditions. Justify the quadratic as a tractable specification or show which result needs only curvature. See independent check R01.
+
+**Analyst diagnosis:** q=0 is possible under a constrained domain, but not necessarily optimal once a=Phi(q); stated min objective is replaced by its negative.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** Meeting records carry R01 forward unresolved.
+
+**Consequence of accepting:** Formal credibility improves if objective, feasible set and corners are reconciled.
+
+**Consequence of declining:** The model's core behavioral problem remains ambiguous.
+
+**Recommended treatment and required evidence:** Evaluate c''=-2 lambda2>0 for the stated objective; if q>=0, q*=0 when lambda1<=1-omega. Identify actual domain and frontier admissibility before any equation repair. R01 applies.
+
+**Current evidence:** [section3.tex:66](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:66)-119
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A090 — AUTHORIAL DECISION
+
+**Original location:** Printed p. 76 / PDF p. 87; annotation xref 1482.
+
+**Advisor wording, verbatim:**
+
+> Is it really important to specify as a  quadratic.  Why isn't "concave function"
+
+**Original selected text/context:** The cost-minimizing objective function of capitalist becomes constrained by a mechanization function that can be represented as:
+
+**Meeting-package interpretation, not advisor wording:** Read a as Phi(q) before optimizing; reconcile cost minimization in (2.4) with the sign-reversed surplus and maximum in (2.6)-(2.7). State feasible q and corner conditions. Justify the quadratic as a tractable specification or show which result needs only curvature. See independent check R01.
+
+**Analyst diagnosis:** Concavity suffices for qualitative interior signs; quadratic curvature enables the closed-form q*, but the empirical bridge does not preserve it consistently.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** No agreement settles functional form; Diego must choose after technical verification.
+
+**Consequence of accepting:** A justified quadratic or general-concave presentation makes restrictions explicit.
+
+**Consequence of declining:** Unjustified functional-form dependence or opaque algebra remains.
+
+**Recommended treatment and required evidence:** Keep quadratic if its exact analytical role is defensible; consider general-concave main-text conditions plus quadratic appendix only after checking model dependencies. Do not edit equations now.
+
+**Current evidence:** [section3.tex:78](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:78)-104,263-321
+
+**Authorial decision and action status:** AUTHORIAL DECISION pending technical verification; neither alternative implemented.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A091 — TRANSFER
+
+**Original location:** Printed p. 87 / PDF p. 98; annotation xref 1590.
+
+**Advisor wording, verbatim:**
+
+> But how is the service assessment done?
+
+**Original selected text/context:** A machine whose book value has fallen to zero, but remains in service until it is physically retired, still should be counted as physical capital in operation.
+
+**Meeting-package interpretation, not advisor wording:** Explain how service lives and retirement/survival schedules are assigned and validated; distinguish modeled survival from direct observation of each asset.
+
+**Analyst diagnosis:** Survival schedules infer continued service; gross stock is not an observation of each machine's serviceability.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M05 relocates detail while keeping consequential assumptions visible.
+
+**Consequence of accepting:** Clarifies what the constructed stock measures.
+
+**Consequence of declining:** Gross stock may be overclaimed as physically observed capacity.
+
+**Recommended treatment and required evidence:** Document service-life evidence, retirement distributions, vintage coverage and sensitivity; distinguish survival from efficiency and operating condition.
+
+**Current evidence:** [section4.tex:88](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:88)-217,397-481; [appendixA.tex](C:/ReposGitHub/phd-dissertation/jobmkt_paper/appendixA.tex)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** VERIFIED saved-input mismatch: US preferred model designs use current-cost net stocks; Chile staged inputs use net stocks. Survival-based gross construction is not the verified estimation object. See Data and Econometric Audit and methodology evidence.
+
+
+## A092 — ADAPT
+
+**Original location:** Printed p. 88 / PDF p. 99; annotation xref 1605.
+
+**Advisor wording, verbatim:**
+
+> Is this a contribution of the dissertation or a review of methods applied in conventional measurement of the capital stock? If the latter, could it be replaced with a citation or could it be moved to an appendix?
+
+**Original selected text/context:** Gross Capital Stock Reconstruction and Measurement in the United States
+
+**Meeting-package interpretation, not advisor wording:** Move standard derivations, criterion definitions, and full grids to citations or appendices. Keep assumptions, the reason for the method, key diagnostics, and economically consequential sensitivity visible. Distinguish original contribution from established method; A039 suggests consulting Deepankar.
+
+**Analyst diagnosis:** GPIM is inherited; source integration, calibration and reconstruction choices may be original.
+
+**Dissertation constraint and JMP relevance:** Partly or principally; see treatment. Underlying concern applies; exact old remedy does not govern.
+
+**Post-meeting agreement or boundary:** M02 original contribution preserved; M05/M08 support concise main-text data presentation.
+
+**Consequence of accepting:** Credit and appendices can make the data contribution visible.
+
+**Consequence of declining:** Either standard methods are called novel or original reconstruction disappears.
+
+**Recommended treatment and required evidence:** Provide borrowed/adapted/developed provenance and a reproducible asset-country crosswalk; move routine derivation, retain the measurement choice and its stakes.
+
+**Current evidence:** [section4.tex:88](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:88)-217; [appendixA.tex](C:/ReposGitHub/phd-dissertation/jobmkt_paper/appendixA.tex)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** Separate the documented GPIM procedure and original construction choices from the inputs actually traced to the saved preferred designs. The latter are not the gross-real inputs described.
+
+
+## A093 — TRANSFER
+
+**Original location:** Printed p. 90 / PDF p. 101; annotation xref 1624.
+
+**Advisor wording, verbatim:**
+
+> meaning?
+
+**Original selected text/context:** The standard GVA-basis wage share is might become contaminated by Consumption of Fixed Capital.
+
+**Meeting-package interpretation, not advisor wording:** Make a local wording or definition repair in context; preserve the intended economic distinction. Answer the specific question rather than adding another literature review.
+
+**Analyst diagnosis:** GVA includes consumption of fixed capital; calling the wage share contaminated blurs a denominator choice with statistical bias.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M02/M05 require intelligible methods and measurement.
+
+**Consequence of accepting:** Clarifies gross versus net distributive concepts and possible mechanical association.
+
+**Consequence of declining:** A legitimate gross-share measure is dismissed without proof.
+
+**Recommended treatment and required evidence:** Define GVA/NVA numerators and denominators, identify the hypothesized correlation channel, report sensitivity rather than declaring one universally clean.
+
+**Current evidence:** [section4.tex:223](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:223)-228
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** US A estimates NFC output but uses economy-wide GDP in utilization; US B retains NFC output. The boundary is application-specific and must be explicit.
+
+
+## A094 — ADAPT
+
+**Original location:** Printed p. 90 / PDF p. 101; annotation xref 1625.
+
+**Advisor wording, verbatim:**
+
+> Please reduce or simplify a lot of this material.
+
+**Original selected text/context:** 90
+
+**Meeting-package interpretation, not advisor wording:** Move standard derivations, criterion definitions, and full grids to citations or appendices. Keep assumptions, the reason for the method, key diagnostics, and economically consequential sensitivity visible. Distinguish original contribution from established method; A039 suggests consulting Deepankar.
+
+**Analyst diagnosis:** Data exposition is extensive, but some construction choices determine the findings.
+
+**Dissertation constraint and JMP relevance:** Partly or principally; see treatment. Underlying concern applies; exact old remedy does not govern.
+
+**Post-meeting agreement or boundary:** M05/M08 directly support this; 2–3 pages was flexible data guidance, not a whole-JMP cap.
+
+**Consequence of accepting:** A concise main-text dictionary plus appendices improves access.
+
+**Consequence of declining:** Keeping all detail obscures the question; overcutting hides measurement assumptions.
+
+**Recommended treatment and required evidence:** Move schedules, bridges and full source ledgers to appendices; retain units, valuation, sector, core assets, gross/net distinction and uncertainty in main text.
+
+**Current evidence:** [section4.tex:3](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:3)-684
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** Do not compress away the now-verified US stock/price-concept mismatch or Chile NR/NRC mapping defect. Source detail may move only after the main-text definitions match actual data.
+
+
+## A095 — TRANSFER
+
+**Original location:** Printed p. 95 / PDF p. 106; annotation xref 1687.
+
+**Advisor wording, verbatim:**
+
+> Is capital income included in household income?  I'm confused by this expression.
+
+**Original selected text/context:** household income (compensation of employees plus mixed income),
+
+**Meeting-package interpretation, not advisor wording:** Make a local wording or definition repair in context; preserve the intended economic distinction. Answer the specific question rather than adding another literature review.
+
+**Analyst diagnosis:** Household income is glossed as compensation plus mixed income; its relation to capital/property income and labor allocation is unclear.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M05 compression must retain this definition.
+
+**Consequence of accepting:** Makes Chile wage-share meaning and cross-country limits auditable.
+
+**Consequence of declining:** Distribution coefficients may be interpreted against the wrong income object.
+
+**Recommended treatment and required evidence:** Trace the exact source series and mixed-income labor allocation; distinguish household total income from the chosen labor-income proxy; preserve alternative gross/net definitions.
+
+**Current evidence:** [section4.tex:590](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:590)-638
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** Source construction includes multiple distribution concepts and some proxy alternatives. The selected measure and denominator need a source-level identity, not only an intuitive name.
+
+
+## A096 — TRANSFER
+
+**Original location:** Printed p. 99 / PDF p. 110; annotation xref 1724.
+
+**Advisor wording, verbatim:**
+
+> ??
+
+**Original selected text/context:** Effective Wage Pressure
+
+**Meeting-package interpretation, not advisor wording:** Make a local wording or definition repair in context; preserve the intended economic distinction. Answer the specific question rather than adding another literature review.
+
+**Analyst diagnosis:** Effective wage pressure multiplies wage share by 1-iota; stock and investment-flow definitions conflict.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M02 explicit construction and M05 main-text essentials apply.
+
+**Consequence of accepting:** Readers can follow the state-dependent coefficient and assess proxy validity.
+
+**Consequence of declining:** A mislabeled regressor can change the theoretical interpretation without changing a table.
+
+**Recommended treatment and required evidence:** Resolve implemented iota, lag, sector and denominator; distinguish proxy, assumption and mechanism; explain why this multiplicative form is used.
+
+**Current evidence:** [section4.tex:706](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:706),756,1133-1144; [appendixF.tex](C:/ReposGitHub/phd-dissertation/jobmkt_paper/appendixF.tex)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** The saved US state uses an IPP stock share. US B reconstruction selects ST Tier1 instead of the preferred Clean Corporate Tier1. Preserve both measurement definition and model-state identity.
+
+
+## A097 — TRANSFER
+
+**Original location:** Printed p. 113 / PDF p. 124; annotation xref 1830.
+
+**Advisor wording, verbatim:**
+
+> ??
+
+**Original selected text/context:** Pedagogical
+
+**Meeting-package interpretation, not advisor wording:** Make a local wording or definition repair in context; preserve the intended economic distinction. Answer the specific question rather than adding another literature review.
+
+**Analyst diagnosis:** The isolated label Pedagogical obscured whether the passage was an empirical result or illustration.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** No individual closure recorded; no new pedagogical section required.
+
+**Consequence of accepting:** Heading accurately identifies the passage's evidentiary role.
+
+**Consequence of declining:** A reader may confuse illustration with a result.
+
+**Recommended treatment and required evidence:** The exact word is absent from current section4; preserve a clear empirical-reconstruction heading and classify all numerical illustrations. Confirm contextual replacement before marking historical comment closed.
+
+**Current evidence:** [section4.tex:1214](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1214)-1240 and reconstruction subsection
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A098 — TRANSFER
+
+**Original location:** Printed p. 115 / PDF p. 126; annotation xref 1840.
+
+**Advisor wording, verbatim:**
+
+> I don't follow how the transformation elasticity is estimated over time.  Is this a Kalman filter type estimation (like a time varying NAIRU)?
+
+**Original selected text/context:** Empirical Reconstruction of Transformation Elasticity,
+
+**Meeting-package interpretation, not advisor wording:** Show the chain from estimated coefficients and observed shifters to the time-varying elasticity, then to capacity and utilization. Distinguish an algebraically reconstructed path from a separately estimated time-varying coefficient process; verify the exact formula and coefficients against code.
+
+**Analyst diagnosis:** Changing observed states evaluated at fixed estimated coefficients produce theta_t; this is not a fitted latent-state transition equation.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M02 explicitly supports original construction; R02 and the U.S. coefficient conflict remain unresolved.
+
+**Consequence of accepting:** The construction becomes inspectable and distinguishable from a Kalman filter.
+
+**Consequence of declining:** An inferred series appears independently observed or separately estimated.
+
+**Recommended treatment and required evidence:** Show coefficient source, FWL back-transformation, conditioning data, theta function, capacity recursion and anchor, then mu. Propagate uncertainty in later authorized verification.
+
+**Current evidence:** [section4.tex:1190](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1190)-1284
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** Saved A uses pointwise anchored capacity; B uses an anchored fitted level relation with breaks; Chile uses a growth recursion. These are distinct procedures, none a separately estimated latent-state path.
+
+
+## A099 — TRANSFER
+
+**Original location:** Printed p. 118 / PDF p. 129; annotation xref 1854.
+
+**Advisor wording, verbatim:**
+
+> never rejects the null? or never fails to reject the null?  Am confused here.
+
+**Original selected text/context:** Shin LM test never rejects the null of cointegration
+
+**Meeting-package interpretation, not advisor wording:** The draft defines the Shin-type test with cointegration as its null (printed p.109). Keep the null explicit and explain non-rejection; verify test implementation and critical values before claiming confirmation.
+
+**Analyst diagnosis:** Shin-type null is cointegration; non-rejection is not proof, and other tests have the opposite null.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** Method simplification in E09 must preserve these essentials.
+
+**Consequence of accepting:** Prevents reversal of evidence and preserves mixed diagnostic outcomes.
+
+**Consequence of declining:** Cointegration may be asserted from an ambiguous sentence or wrong critical values.
+
+**Recommended treatment and required evidence:** State null, statistic, critical value, deterministic design and conclusion per test/specification; reconcile table versus AppendixE thresholds and provenance.
+
+**Current evidence:** [section4.tex:1063](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1063)-1087,1287-1302; [appendixE.tex](C:/ReposGitHub/phd-dissertation/jobmkt_paper/appendixE.tex)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** The inspected CMPR implementation and inference exports have specific driver/design/statistic mismatches; nonrejection alone cannot close this comment. No replacement p-value is certified.
+
+
+## A100 — TRANSFER
+
+**Original location:** Printed p. 119 / PDF p. 130; annotation xref 1862.
+
+**Advisor wording, verbatim:**
+
+> Can you change the line spacing?
+
+**Original selected text/context:** 0.39 0.32∗ 0.39 0.31∗∗∗ 0.31∗∗∗ 0.33∗∗∗ 0.06 (0.13) (0.29) (0.13) (0.29) (0.06) (0.06) (0.06) (0.09) (Wage Interac- tion) -12.77∗∗ -10.13∗∗ -11.08∗∗ -7.93∗∗ -14.97∗∗∗ -14.97∗∗∗ -17.05∗∗∗ -16.76∗∗∗ (3.81) (3.43) (3.48) (2.96) (2.01) (2.01) (2.34) (2.55)
+
+**Meeting-package interpretation, not advisor wording:** Apply the requested axis, coefficient, spacing, or country labels. For A102, use an existing verified citation for periodization and avoid expanding the historical narrative.
+
+**Analyst diagnosis:** Point estimates and standard errors are crowded; star interpretation also depends on inference provenance.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M07 supports display simplification; no numerical deletion authorized.
+
+**Consequence of accepting:** A readable selected-results table aids scholarly evaluation.
+
+**Consequence of declining:** Readers can misassociate uncertainty with coefficients.
+
+**Recommended treatment and required evidence:** Retain verified selected columns in main text, full table in appendix; revise spacing only later. Current p55 is readable but densely packed, especially wrapped labels.
+
+**Current evidence:** [tables/table_specB_set2_nva_main.tex](C:/ReposGitHub/phd-dissertation/jobmkt_paper/tables/table_specB_set2_nva_main.tex); main.pdf p55
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A101 — TRANSFER
+
+**Original location:** Printed p. 119 / PDF p. 130; annotation xref 1863.
+
+**Advisor wording, verbatim:**
+
+> These are U.S., right?
+
+**Original selected text/context:** Specification B, Set 2: Effective Wage Interaction (NVA Basis)
+
+**Meeting-package interpretation, not advisor wording:** Make a local wording or definition repair in context; preserve the intended economic distinction. Answer the specific question rather than adding another literature review.
+
+**Analyst diagnosis:** Caption omits U.S., although the local discussion implies it.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M07 supports intelligible retained displays.
+
+**Consequence of accepting:** Table stands alone with country, sector, sample and measure.
+
+**Consequence of declining:** Extracted slides or tables become ambiguous.
+
+**Recommended treatment and required evidence:** Add country/sector/sample labels after provenance reconciliation; current table has differing 94/76 sample sizes that require explicit dates.
+
+**Current evidence:** [tables/table_specB_set2_nva_main.tex](C:/ReposGitHub/phd-dissertation/jobmkt_paper/tables/table_specB_set2_nva_main.tex); main.pdf p55
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A102 — ADAPT
+
+**Original location:** Printed p. 120 / PDF p. 131; annotation xref 1873.
+
+**Advisor wording, verbatim:**
+
+> Needs citation.  These are reasonable but this is not a periodization dissertation.  BTW title should indicate U.S.
+
+**Original selected text/context:** Background shading indicates structural accumulation regimes.
+
+**Meeting-package interpretation, not advisor wording:** Apply the requested axis, coefficient, spacing, or country labels. For A102, use an existing verified citation for periodization and avoid expanding the historical narrative.
+
+**Analyst diagnosis:** Historical shaded regimes need sources and distinction from endogenous break estimates; country label is missing in some displays.
+
+**Dissertation constraint and JMP relevance:** Partly or principally; see treatment. Underlying concern applies; exact old remedy does not govern.
+
+**Post-meeting agreement or boundary:** M01/M07 support parsimony; dissertation warning does not ban relevant JMP history.
+
+**Consequence of accepting:** Keeps useful history while limiting claims to supported timing.
+
+**Consequence of declining:** Visual shading can appear statistically estimated or causal.
+
+**Recommended treatment and required evidence:** Separate independently motivated historical periods from selected econometric breaks; cite their basis, label U.S., retain only periodization that changes interpretation.
+
+**Current evidence:** [section4.tex:1331](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1331); figures/fig_us_specB_aggregate_elasticity.pdf
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A103 — TRANSFER
+
+**Original location:** Printed p. 122 / PDF p. 133; annotation xref 1887.
+
+**Advisor wording, verbatim:**
+
+> Again, how is the time-varying structural transformation elasticity estimated?
+
+**Original selected text/context:** Structural Transformation Elasticity qt (Asset-Weighted)
+
+**Meeting-package interpretation, not advisor wording:** Show the chain from estimated coefficients and observed shifters to the time-varying elasticity, then to capacity and utilization. Distinguish an algebraically reconstructed path from a separately estimated time-varying coefficient process; verify the exact formula and coefficients against code.
+
+**Analyst diagnosis:** The asset-weighted theta is not generally the derivative previously defined; fixed coefficients and moving weights/states are conflated.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M02 explanatory agreement does not certify the formula.
+
+**Consequence of accepting:** Resolves the central estimand and its provenance.
+
+**Consequence of declining:** Smoothness of a constructed path may be mistaken for validation of structural elasticity.
+
+**Recommended treatment and required evidence:** Verify derivative/index identity, centering, FWL coefficient transformation, asset weights and propagation; define a new object explicitly if author chooses an index interpretation.
+
+**Current evidence:** [section3.tex:397](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex:397)-433; [section4.tex:1306](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1306)-1382
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** R02 remains unresolved in both A and Chile. Chile additionally uses NR=ME+NRC as structures, and B theta reconstruction uses a different wage series. A coherent coefficient-state-capacity ledger is required.
+
+
+## A104 — TRANSFER
+
+**Original location:** Printed p. 123 / PDF p. 134; annotation xref 1895.
+
+**Advisor wording, verbatim:**
+
+> spelling
+
+**Original selected text/context:** Caiptalism
+
+**Meeting-package interpretation, not advisor wording:** Make a local wording or definition repair in context; preserve the intended economic distinction. Answer the specific question rather than adding another literature review.
+
+**Analyst diagnosis:** A local spelling error needs correction without changing period labels or claims.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** Local issue appears textually corrected before this audit.
+
+**Consequence of accepting:** Low-cost readability gain.
+
+**Consequence of declining:** A visible typo distracts.
+
+**Recommended treatment and required evidence:** Current matching discussion spells Capitalism correctly; preserve it and check affected captions in the later proof pass. No automatic global replacement.
+
+**Current evidence:** [section4.tex:1364](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1364)
+
+**Authorial decision and action status:** Local wording appears satisfied in current source before audit; verify relocated first-use/caption context at later closeout.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A105 — TRANSFER
+
+**Original location:** Printed p. 123 / PDF p. 134; annotation xref 1896.
+
+**Advisor wording, verbatim:**
+
+> Firms in the periphery?
+
+**Original selected text/context:** peripheral firms
+
+**Meeting-package interpretation, not advisor wording:** Make a local wording or definition repair in context; preserve the intended economic distinction. Answer the specific question rather than adding another literature review.
+
+**Analyst diagnosis:** Peripheral firms can ambiguously refer to peripheral units within firms rather than firms situated in the periphery.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** No individual post-meeting closure recorded.
+
+**Consequence of accepting:** Clarifies the geographical/structural relation.
+
+**Consequence of declining:** Terminology obscures whose constraint is being modeled.
+
+**Recommended treatment and required evidence:** Use an unambiguous phrase at first occurrence while retaining center–periphery as a relational category; do not convert all firms into homogeneous national types.
+
+**Current evidence:** [section4.tex:1390](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1390) onward
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## A106 — TRANSFER
+
+**Original location:** Printed p. 125 / PDF p. 136; annotation xref 1905.
+
+**Advisor wording, verbatim:**
+
+> Over what universe?
+
+**Original selected text/context:** two historical break points:
+
+**Meeting-package interpretation, not advisor wording:** Report the actual universe of candidate dates, trimming, number/type of breaks, and specification differences; reconcile the prose with the search code.
+
+**Analyst diagnosis:** The universe of candidate breakpoints, thresholds and weights is unclear; selected alternatives differ.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M17 prioritizes Chile verification; no new unrestricted search is mandated.
+
+**Consequence of accepting:** Makes selection reproducible and inference assessable.
+
+**Consequence of declining:** Post-selection evidence can be presented as a unique ex ante test.
+
+**Recommended treatment and required evidence:** List candidate dates, trimming, weights, deterministic terms, objective and selected run; distinguish fixed breaks from searched thresholds; R07 remains relevant.
+
+**Current evidence:** [section4.tex:1413](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1413)-1490
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** The .425 recovery, .379 parsimonious discussion, .383 profile, and saved p=.4/gamma=.472 alternative are different exercises. Composite direction and selection-aware inference also require adjudication.
+
+
+## A107 — TRANSFER
+
+**Original location:** Printed p. 137 / PDF p. 148; annotation xref 1993.
+
+**Advisor wording, verbatim:**
+
+> Why doesn't 2007 look worse for the U.S.?
+
+**Original selected text/context:** Implicit capacity utilization (µt) for the U.S. (solid navy)
+
+**Meeting-package interpretation, not advisor wording:** Check the 2007-2009 path against normalization, smoothing, sector coverage, and the reconstruction formula. Explain the weak movement or correct it; do not smooth away the question.
+
+**Analyst diagnosis:** The 2007–09 response depends on which U.S. reconstruction is plotted, denominator behavior and normalization.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M06 retains comparative figure, conditional on correct provenance and normalization.
+
+**Consequence of accepting:** A benchmark comparison can reveal model behavior or a source mismatch.
+
+**Consequence of declining:** A visually mild crisis could be rationalized without checking the data chain.
+
+**Recommended treatment and required evidence:** Trace years 2006–10 from output/capital/theta to mu; compare independently measured activity and survey utilization with scope caveats. Do not force a crisis-shaped correction. Combined CSV ends at .7233 in 2024 versus .938 headline from another path.
+
+**Current evidence:** [section5.tex:9](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section5.tex:9); figures/fig_sec5_combined_mu_data.csv; main.pdf p73
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** The comparative figure uses the B utilization series, not A. Verify the 2007 path against that exact construction and benchmark rather than changing a curve to fit an expected recession story.
+
+
+## E03 — TRANSFER
+
+**Original location:** Supplied email, Regarding Chapter Two / methodology paragraphs; E identifier is analyst decomposition.
+
+**Advisor wording, verbatim:**
+
+> it needs an explanation in simpler terms
+
+**Original selected text/context:** Explain Chapter 2 purpose
+
+**Meeting-package interpretation, not advisor wording:** Concede: One question, one contribution statement, one results map before methods.
+
+**Analyst diagnosis:** The standalone question and contribution are buried in cross-chapter claims and assertive identification language.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M02 directly supports clarification; Chapter2 JMP selection is now settled by launcher.
+
+**Consequence of accepting:** Readers can state what is estimated, constructed and interpreted.
+
+**Consequence of declining:** The JMP remains dependent on a dissertation the audience has not read.
+
+**Recommended treatment and required evidence:** State one question and hierarchical contribution map; distinguish Chapter1 critical replication from this construction; validate headline claims before drafting.
+
+**Current evidence:** [section1.tex:38](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section1.tex:38)-108; [main.tex:81](C:/ReposGitHub/phd-dissertation/jobmkt_paper/main.tex:81)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## E04 — ADAPT
+
+**Original location:** Supplied email, Regarding Chapter Two / methodology paragraphs; E identifier is analyst decomposition.
+
+**Advisor wording, verbatim:**
+
+> assess if the U.S. portion of the chapter is needed
+
+**Original selected text/context:** Assess U.S. necessity
+
+**Meeting-package interpretation, not advisor wording:** Decision required: Compare Chapter 1 and U.S. Chapter 2 contributions, then choose scope.
+
+**Analyst diagnosis:** The question of U.S. redundancy is legitimate, but deletion is superseded.
+
+**Dissertation constraint and JMP relevance:** Partly or principally; see treatment. Underlying concern applies; exact old remedy does not govern.
+
+**Post-meeting agreement or boundary:** M01 directly supersedes deletion; M02/M03 preserve methodological distinction.
+
+**Consequence of accepting:** Shows U.S. incremental contribution in homogeneous/heterogeneous applications and longer coverage.
+
+**Consequence of declining:** Country retention can look additive if its distinct analytical role is unexplained.
+
+**Recommended treatment and required evidence:** Retain U.S.; explain differences from Chapter1 in empirical object, sample, state dependence, capital decomposition and reconstruction. No renewed country vote.
+
+**Current evidence:** [section1.tex:38](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section1.tex:38); [section4.tex:1120](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:1120)-1385
+
+**Authorial decision and action status:** Two-country retention is RATIFIED; obsolete removal/split remedy SUPERSEDED. Proposed clarity treatment remains unimplemented.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## E05 — DISSERTATION-ONLY
+
+**Original location:** Supplied email, Regarding Chapter Two / methodology paragraphs; E identifier is analyst decomposition.
+
+**Advisor wording, verbatim:**
+
+> If so, give the U.S. its own chapter
+
+**Original selected text/context:** Conditional country split
+
+**Meeting-package interpretation, not advisor wording:** Conditional concession: Split only if an independent U.S. contribution is retained.
+
+**Analyst diagnosis:** The proposed country split concerned dissertation chapters and was explicitly rejected as the final agreement.
+
+**Dissertation constraint and JMP relevance:** Partly or principally; see treatment. Underlying concern applies; exact old remedy does not govern.
+
+**Post-meeting agreement or boundary:** Direct author correction v1.5: integrated chapter retained in exchange for parsimony.
+
+**Consequence of accepting:** Accepting the old remedy would violate current authority and fragment this JMP.
+
+**Consequence of declining:** Declining split preserves ratified comparison; still address clarity.
+
+**Recommended treatment and required evidence:** Do not split by countries or renumber dissertation; use shared methods and paired applications inside one JMP.
+
+**Current evidence:** meeting handoff M01 and AppendixE
+
+**Authorial decision and action status:** Two-country retention is RATIFIED; obsolete removal/split remedy SUPERSEDED. Proposed clarity treatment remains unimplemented.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## E06 — DISSERTATION-ONLY
+
+**Original location:** Supplied email, Regarding Chapter Two / methodology paragraphs; E identifier is analyst decomposition.
+
+**Advisor wording, verbatim:**
+
+> If not, then simply reduce the entire Chapter to Chile with a comparison to the U.S.
+
+**Original selected text/context:** Chile-focused alternative
+
+**Meeting-package interpretation, not advisor wording:** Viable alternative: Choose this route if separate U.S. contribution is unnecessary for completion.
+
+**Analyst diagnosis:** The Chile-only completion alternative is superseded and conflicts with this audit's two-country constraint.
+
+**Dissertation constraint and JMP relevance:** Partly or principally; see treatment. Underlying concern applies; exact old remedy does not govern.
+
+**Post-meeting agreement or boundary:** M01 and launcher explicitly settle retention.
+
+**Consequence of accepting:** Accepting the old remedy would remove an authorized contribution.
+
+**Consequence of declining:** Declining it retains comparison and raises the need for clear hierarchy.
+
+**Recommended treatment and required evidence:** Retain both country analyses and their distinct dependencies; do not revive this option as pending.
+
+**Current evidence:** meeting handoff M01 and AppendixE
+
+**Authorial decision and action status:** Two-country retention is RATIFIED; obsolete removal/split remedy SUPERSEDED. Proposed clarity treatment remains unimplemented.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+
+
+## E07 — TRANSFER
+
+**Original location:** Supplied email, Regarding Chapter Two / methodology paragraphs; E identifier is analyst decomposition.
+
+**Advisor wording, verbatim:**
+
+> the very useful comparisons included towards the end of the Chile chapter
+
+**Original selected text/context:** Keep comparison
+
+**Meeting-package interpretation, not advisor wording:** Preserve: Retain a bounded comparison with different samples/specifications explicit.
+
+**Analyst diagnosis:** The comparison is valuable but currently overclaims absolute comparability and causal national differences.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M06 ratifies retention priority.
+
+**Consequence of accepting:** An asymmetric comparison can become the integrative payoff.
+
+**Consequence of declining:** Without synthesis the paper risks juxtaposition; unqualified synthesis overstates evidence.
+
+**Recommended treatment and required evidence:** Keep comparison, distinguish sector/sample/price/anchor/specification differences, and compare warranted patterns rather than claiming an identified center–periphery effect.
+
+**Current evidence:** [section5.tex](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section5.tex); fig_sec5_combined_mu_data.csv
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** Preserve the integrated comparison while disclosing different sector boundaries, data concepts, capacity rules and independent normalization anchors. These preclude automatic causal or absolute-level comparability.
+
+
+## E08 — TRANSFER
+
+**Original location:** Supplied email, Regarding Chapter Two / methodology paragraphs; E identifier is analyst decomposition.
+
+**Advisor wording, verbatim:**
+
+> If the methodology is your discovery, then it's excellent to include it
+
+**Original selected text/context:** Original methodology
+
+**Meeting-package interpretation, not advisor wording:** Clarify originality: Map model, estimator, data reconstruction, and implementation separately; no unsupported novelty claim.
+
+**Analyst diagnosis:** Model, data construction, empirical workflow and estimator invention are different originality claims.
+
+**Dissertation constraint and JMP relevance:** No substantive dependence on dissertation-completion constraints. Directly relevant to independent JMP.
+
+**Post-meeting agreement or boundary:** M02 records Diego's original measurement construction, explicitly excluding invention of IM-OLS/DOLS/cointegration.
+
+**Consequence of accepting:** Diego's contribution becomes visible without appropriating established estimators.
+
+**Consequence of declining:** Unqualified novelty invites an avoidable seminar challenge.
+
+**Recommended treatment and required evidence:** Separate inherited, adapted and developed objects; establish exact provenance and literature scope. Recognize author attribution without treating it as priority proof.
+
+**Current evidence:** [section3.tex](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section3.tex); [section4.tex:888](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:888); [appendixA.tex](C:/ReposGitHub/phd-dissertation/jobmkt_paper/appendixA.tex)
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** Current defensible contribution label is bounded reconstruction/assembly (option C), pending actual-use lineage and correction of verified measurement mappings. IM-OLS remains an adopted estimator.
+
+
+## E09 — ADAPT
+
+**Original location:** Supplied email, Regarding Chapter Two / methodology paragraphs; E identifier is analyst decomposition.
+
+**Advisor wording, verbatim:**
+
+> reduce this material a lot and replace it with main points and citations
+
+**Original selected text/context:** Established methodology
+
+**Meeting-package interpretation, not advisor wording:** Concede: Compress method exposition; preserve identifying assumptions and sensitivity.
+
+**Analyst diagnosis:** Textbook exposition can move, but specialized implementation and inference assumptions remain necessary.
+
+**Dissertation constraint and JMP relevance:** Partly or principally; see treatment. Underlying concern applies; exact old remedy does not govern.
+
+**Post-meeting agreement or boundary:** M05/M08 support relocation; no binding JMP length target exists.
+
+**Consequence of accepting:** More space for original mechanism, data choices and results.
+
+**Consequence of declining:** Either repetition obscures contribution or overcompression hides assumptions.
+
+**Recommended treatment and required evidence:** Consolidate common estimation logic; retain model-specific departures, fixed-b design, selection and reconstruction in main text; put reproducible details in appendices.
+
+**Current evidence:** [section4.tex:888](C:/ReposGitHub/phd-dissertation/jobmkt_paper/section4.tex:888)-1087; appendicesB-F
+
+**Authorial decision and action status:** New recommended disposition; manuscript action NOT IMPLEMENTED; author ratification pending where substantive choices remain.
+
+**New forensic follow-up, separate from advisor/package wording:** No additional comment-specific forensic update; the proposed treatment above remains subject to the bundle technical findings.
+

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "repository_files": 528,
+  "existing_files_changed": 10,
+  "other_existing_files_byte_unchanged": 518,
+  "new_or_deleted_repository_files": 0,
+  "git_head_branch_index_staged_diff": "unchanged",
+  "git_status_text_unchanged": true,
+  "changed_paths": [
+    "manuscript_staging/00_PAPER_MAP.md",
+    "manuscript_staging/ASSEMBLED_REVIEW.md",
+    "manuscript_staging/ASSEMBLY_READINESS.md",
+    "manuscript_staging/S03_2_REVISION_RECORD.json",
+    "manuscript_staging/sections/00_FRONT_MATTER.md",
+    "manuscript_staging/sections/01_INTRODUCTION.md",
+    "manuscript_staging/sections/03_2_ACCEPTED_INFRASTRUCTURE.md",
+    "manuscript_staging/sections/04_CRISIS.md",
+    "manuscript_staging/sections/06_CONCLUSION.md",
+    "manuscript_staging/tools/assemble_review.py"
+  ],
+  "section32_substance": "preserved; P009/P010 clarified; six accepted paragraphs and exhibit verbatim",
+  "accepted_markdown_snapshot_tex_payload_and_original_manifest": "byte_unchanged",
+  "hansen_samuelson_opening_and_section31": "byte_unchanged",
+  "citation_ledger_register_references_and_live_bibliography": "byte_unchanged",
+  "LaTeX_figures_literature_and_original_editorial_controls": "byte_unchanged",
+  "author_acceptance_and_gate_A": "not_performed"
+}

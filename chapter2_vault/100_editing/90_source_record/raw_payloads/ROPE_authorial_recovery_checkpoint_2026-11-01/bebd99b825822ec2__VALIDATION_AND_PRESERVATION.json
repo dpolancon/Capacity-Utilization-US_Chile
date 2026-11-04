@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "assessment_date": "2026-11-02",
+  "reading_copy": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\opening_alignment_01\\01_WHOLE_PAPER_REVIEW.md",
+  "reading_copy_sha256": "e1cb6de022f68caab94382a0d02b6fade5cbb2ed75baedc022b73fe9aae3371a",
+  "prose_changed": false,
+  "tagged_blocks_unchanged": 64,
+  "section32_paragraphs_unchanged": 9,
+  "complete_reading_copy_including_exhibits_unchanged": true,
+  "inventories": {
+    "C:\\ReposGitHub\\ROPE_capacity_utilization": {
+      "files": 1102,
+      "changed": [],
+      "added": [],
+      "removed": [],
+      "all_unchanged": true
+    },
+    "C:\\ReposGitHub\\academic-research-skills": {
+      "files": 3454,
+      "changed": [],
+      "added": [],
+      "removed": [],
+      "all_unchanged": true
+    },
+    "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01": {
+      "files": 275,
+      "changed": [],
+      "added": [],
+      "removed": [],
+      "all_unchanged": true
+    }
+  },
+  "voice_reference_unchanged": true,
+  "findings_exact_quotes_verified": 10,
+  "primary_source_reverification": false,
+  "new_prose_scan": false,
+  "no_edit_guard_run": "Assessment-only; exact input/file preservation is checked instead of inventing an editing authorization.",
+  "git_scope": "On-disk Git files included in byte inventories. No Git status command or branch operation performed.",
+  "limits": "No mechanical certification of voice, historical truth or author acceptance. Qualitative judgments are recorded in the assessment.",
+  "author_acceptance": "not_inferred",
+  "promotion_performed": false,
+  "compression_performed": false,
+  "latex_integration_performed": false
+}

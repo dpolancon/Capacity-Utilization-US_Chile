@@ -1,0 +1,155 @@
+# NFC descriptive accounting and investment-weighted wage pressure.
+# Saved R produces all quantitative results. No estimation or plotting.
+args<-commandArgs(trailingOnly=TRUE)
+if(length(args)!=3L)stop("Usage: Rscript accounting_review.R EMPIRICAL PROVIDER RUN")
+repo<-normalizePath(args[1],winslash="/",mustWork=TRUE)
+provider<-normalizePath(args[2],winslash="/",mustWork=TRUE)
+dest<-normalizePath(args[3],winslash="/",mustWork=TRUE)
+for(root in c(repo,provider))if(dest==root||startsWith(paste0(dest,"/"),paste0(root,"/")))stop("Isolated run folder required")
+options(stringsAsFactors=FALSE)
+emit<-function(x,name)write.csv(x,file.path(dest,"output",name),row.names=FALSE,na="")
+s21<-read.csv(file.path(repo,"output/US/S21_PROVIDER_V1_SOURCE_OF_TRUTH_INTAKE/csv/S21_source_panel_long_v1.csv"),check.names=FALSE)
+s24<-read.csv(file.path(repo,"output/US/S24A_INCOME_DISTRIBUTION_SOURCE_INPUTS_CONSTRUCTION/csv/S24A_income_distribution_source_inputs_long.csv"),check.names=FALSE)
+raw<-read.csv(file.path(provider,"data/raw/provider/2026-06-09/NIPA_T11400.csv"),check.names=FALSE)
+rawfa<-read.csv(file.path(provider,"data/raw/provider/2026-06-09/FixedAssets_FAAt407.csv"),check.names=FALSE)
+old<-read.csv(file.path(repo,"output/US/D10_US_ECONOMETRIC_AND_ACCOUNTING_SOURCE_OF_TRUTH_DATASET/csv/D10_us_source_of_truth_panel_wide.csv"),check.names=FALSE)
+clean<-read.csv(file.path(repo,"output/US/D10_CLEAN_US_ECONOMETRIC_AND_ACCOUNTING_SOURCE_OF_TRUTH_DATASET/csv/D10_clean_us_source_of_truth_panel_wide.csv"),check.names=FALSE)
+income<-c(GVA="NFC_GVA",NVA="NFC_NVA",W="NFC_COMP",NOS="NFC_NOS",CFC="NFC_CFC",INT="NFC_NET_INT",TRANSFERS="NFC_TRANSFERS_NET",PROF_ADJ="NFC_PROFITS_IVA_CC",TAX_INCOME="NFC_TAX",PAT_ADJ="NFC_AFTER_TAX",DIV="NFC_DIVIDENDS_NET",U_ADJ="NFC_UNDISTRIBUTED",PBT_CORP_MISLABELED="NFC_PBT",PAT_CORP_MISLABELED="NFC_PAT",RETAINED_CORP_MISLABELED="NFC_RETAINED")
+investment<-c(I_ME="NFC__ME__gross_investment_current_cost",I_NRC="NFC__NRC__gross_investment_current_cost",I_IPP="NFC__IPP__gross_investment_current_cost",I_total="NFC__TOTAL__gross_investment_current_cost")
+contracts<-list();joins<-list()
+getseries<-function(src,id,nm){
+ z<-src[src$variable_id==id,]
+ if(!nrow(z)||anyDuplicated(z$year)||any(!is.finite(z$value))||any(z$unit!="Millions of current dollars"))stop("Bad input: ",id)
+ z<-z[order(z$year),]
+ contracts[[nm]]<<-data.frame(variable=nm,variable_id=id,source_table=paste(unique(z$source_table),collapse=";"),source_line=paste(unique(z$source_line),collapse=";"),description=paste(unique(z$source_line_description),collapse=";"),unit="Millions of current dollars",start=min(z$year),end=max(z$year),n=nrow(z),retrieval=paste(unique(z$source_vintage_or_retrieval_date),collapse=";"))
+ out<-z[,c("year","value")];names(out)[2]<-nm;out
+}
+parts<-c(lapply(names(investment),function(nm)getseries(s21,investment[[nm]],nm)),lapply(names(income),function(nm)getseries(s24,income[[nm]],nm)))
+p<-Reduce(function(x,y)merge(x,y,by="year",all=FALSE),parts)
+tax<-raw[raw$line_number==23,c("year","value")]
+stopifnot(!anyDuplicated(tax$year),all(raw$unit[raw$line_number==23]==6),all(grepl("Taxes on production",raw$line_desc[raw$line_number==23])))
+names(tax)[2]<-"TAX_PRODUCTION_NET";p<-merge(p,tax,by="year",all=FALSE)
+p<-p[order(p$year),];stopifnot(all(diff(p$year)==1L))
+contracts$TAX_PRODUCTION_NET<-data.frame(variable="TAX_PRODUCTION_NET",variable_id="DIRECT_RAW_T11400_LINE23",source_table="T11400",source_line="23",description=unique(raw$line_desc[raw$line_number==23])[1],unit="Millions of current dollars (raw UNIT_MULT=6)",start=min(tax$year),end=max(tax$year),n=nrow(tax),retrieval="2026-06-09 local preserved BEA snapshot; release vintage not independently resolved")
+# The NFC addenda are rows 37-40. Rows 32-36 refer to corporate business.
+for(nm in c("PBT","PAT","IVA_NFC","CCADJ_NFC")){
+ line<-c(PBT=37L,PAT=38L,IVA_NFC=39L,CCADJ_NFC=40L)[[nm]]
+ rr<-raw[raw$line_number==line,];stopifnot(nrow(rr)>0,!anyDuplicated(rr$year),all(rr$unit==6))
+ p[[nm]]<-rr$value[match(p$year,rr$year)]
+ stopifnot(all(is.finite(p[[nm]])))
+ contracts[[nm]]<-data.frame(variable=nm,variable_id=paste0("DIRECT_RAW_NFC_T11400_LINE",line),source_table="T11400",source_line=as.character(line),description=unique(rr$line_desc)[1],unit="Millions of current dollars (raw UNIT_MULT=6)",start=min(rr$year),end=max(rr$year),n=nrow(rr),retrieval="2026-06-09 local preserved BEA snapshot; release vintage not independently resolved")
+}
+p$RETAINED<-p$PAT-p$DIV
+contract<-do.call(rbind,contracts)
+contract$verified_scope<-ifelse(grepl("CORP_MISLABELED",contract$variable),"CORPORATE_BUSINESS_NOT_NFC","NFC")
+contract$admissible_NFC_ingredient<-contract$verified_scope=="NFC"
+emit(contract,"source_contract.csv")
+emit(data.frame(variable="RETAINED",definition="NFC row 38 profits after tax minus NFC row 30 net dividends",concept="Derived unadjusted NFC undistributed profits; not an independently observed line",source_table="T11400",source_rows="38 minus 30",sector="NFC"),"derived_variable_contract.csv")
+for(nm in c(names(income),names(investment))){
+ id<-if(nm%in%names(income))income[[nm]] else investment[[nm]]
+ staged<-s21[s21$variable_id==id,]
+ line<-as.integer(contract$source_line[contract$variable==nm])
+ rr<-if(nm%in%names(income))raw[raw$line_number==line,] else rawfa[rawfa$line_number==line,]
+ vstage<-staged$value[match(p$year,staged$year)];vraw<-rr$value[match(p$year,rr$year)]
+ joins[[nm]]<-data.frame(variable=nm,n=nrow(p),max_staged_difference=max(abs(p[[nm]]-vstage)),max_raw_difference=max(abs(p[[nm]]-vraw)),all_values_match=all(p[[nm]]==vstage)&all(p[[nm]]==vraw))
+}
+joins<-do.call(rbind,joins);emit(joins,"staged_raw_identity_checks.csv")
+lag1<-function(x)c(NA_real_,head(x,-1))
+change<-function(x)c(NA_real_,diff(x))
+positive_ratio<-function(x,y){out<-rep(NA_real_,length(x));ok<-is.finite(x)&is.finite(y)&y>0;out[ok]<-x[ok]/y[ok];out}
+p$I_P<-p$I_ME+p$I_NRC;p$s_P<-p$I_P/p$I_total;p$omega<-p$W/p$GVA
+p$GOS<-p$NOS+p$CFC
+p$C_current<-p$omega*p$s_P
+p$C_lag_allocation<-p$omega*lag1(p$s_P)
+p$C_lag_both<-lag1(p$omega)*lag1(p$s_P)
+p$C_lag_wage<-lag1(p$omega)*p$s_P
+p$GOS_legacy_wrong_tax<-p$GVA-p$W-p$TAX_INCOME
+p$GOS_legacy_minus_correct<-p$GOS_legacy_wrong_tax-p$GOS
+p$GOS_legacy_gap_identity<-p$GOS_legacy_minus_correct-(p$TAX_PRODUCTION_NET-p$TAX_INCOME)
+p$gap_investment_components<-p$I_total-p$I_P-p$I_IPP
+p$gap_NVA<-p$GVA-p$NVA-p$CFC
+p$gap_value_added<-p$GVA-p$W-p$TAX_PRODUCTION_NET-p$NOS-p$CFC
+p$gap_NOS_ladder<-p$NOS-p$INT-p$TRANSFERS-p$PROF_ADJ
+p$gap_adjusted_aftertax<-p$PROF_ADJ-p$TAX_INCOME-p$PAT_ADJ
+p$gap_adjusted_undistributed<-p$PAT_ADJ-p$DIV-p$U_ADJ
+p$gap_unadjusted_aftertax<-p$PBT-p$TAX_INCOME-p$PAT
+p$gap_unadjusted_retained<-p$PAT-p$DIV-p$RETAINED
+p$IVA_CC_total<-p$PROF_ADJ-p$PBT
+p$adjustment_gap<-p$U_ADJ-p$RETAINED-p$IVA_CC_total
+p$gap_direct_IVA_CC<-p$PROF_ADJ-p$PBT-p$IVA_NFC-p$CCADJ_NFC
+p$domega<-change(p$omega);p$ds_P<-change(p$s_P);p$dC<-change(p$C_current)
+p$C_distribution_component<-(p$s_P+lag1(p$s_P))/2*p$domega
+p$C_allocation_component<-(p$omega+lag1(p$omega))/2*p$ds_P
+p$C_decomposition_residual<-p$dC-p$C_distribution_component-p$C_allocation_component
+p$dI_P<-change(p$I_P)
+denoms<-c("NOS","GOS","U_ADJ","RETAINED")
+for(s in denoms){
+ p[[paste0("chi_P_",s)]]<-positive_ratio(p$I_P,p[[s]])
+ p[[paste0("chi_total_",s)]]<-positive_ratio(p$I_total,p[[s]])
+ p[[paste0("chi_P_lag_denominator_",s)]]<-positive_ratio(p$I_P,lag1(p[[s]]))
+ p[[paste0("d_",s)]]<-change(p[[s]])
+ p[[paste0("d_chi_P_",s)]]<-change(p[[paste0("chi_P_",s)]])
+}
+emit(p,"NFC_accounting_distribution_panel.csv")
+flags<-do.call(rbind,lapply(denoms,function(s)data.frame(year=p$year,denominator=s,value=p[[s]],positive_surplus_ratio_available=p[[s]]>0,chi_P=p[[paste0("chi_P_",s)]],ratio_exceeds_one=p[[paste0("chi_P_",s)]]>1)))
+emit(flags,"surplus_denominator_flags.csv")
+decomp<-p[,c("year","omega","s_P","C_current","domega","ds_P","dC","C_distribution_component","C_allocation_component","C_decomposition_residual")]
+emit(decomp,"weighted_pressure_decomposition.csv")
+gaps<-grep("^gap_|^adjustment_gap$",names(p),value=TRUE)
+balance<-do.call(rbind,lapply(gaps,function(nm)data.frame(identity=nm,max_abs_million_dollars=max(abs(p[[nm]])),permitted_rounding_million_dollars=5,passes_rounding=max(abs(p[[nm]]))<=5)))
+emit(balance,"accounting_identity_checks.csv")
+scopefail<-data.frame(year=p$year,legacy_NFC_PBT=p$PBT_CORP_MISLABELED,correct_NFC_PBT=p$PBT,legacy_NFC_PAT=p$PAT_CORP_MISLABELED,correct_NFC_PAT=p$PAT,legacy_NFC_RETAINED=p$RETAINED_CORP_MISLABELED,derived_NFC_unadjusted_undistributed=p$RETAINED,legacy_NFC_aftertax_identity_gap=p$PBT_CORP_MISLABELED-p$TAX_INCOME-p$PAT_CORP_MISLABELED,legacy_NFC_retained_identity_gap=p$PAT_CORP_MISLABELED-p$DIV-p$RETAINED_CORP_MISLABELED,disposition="Corporate addenda values preserved for comparison; prohibited as NFC ingredients")
+emit(scopefail,"legacy_scope_failures.csv")
+checks<-list()
+add<-function(id,pass,detail){checks[[length(checks)+1L]]<<-data.frame(check_id=id,passed=isTRUE(pass),detail=detail)}
+add("staged_and_raw_source_identity",all(joins$all_values_match),"NFC primitives checked against staged and raw same-date sources")
+add("accounting_balances",all(balance$passes_rounding),"Actual residuals disclosed; tolerance only for source rounding")
+add("positive_investment_and_wage_share_bounds",all(p$I_P>0&p$I_total>0&p$s_P>=0&p$s_P<=1&p$omega>=0&p$omega<=1),"Annual source bounds")
+add("weighted_measure_bounds",all(p$C_current>=0&p$C_current<=p$omega),"C=omega*s_P")
+add("weighted_change_decomposition",max(abs(p$C_decomposition_residual),na.rm=TRUE)<1e-12,"Exact midpoint identity; floating-point resolution only")
+add("productive_reinvestment_allocation_identity",all(vapply(denoms,function(s){a<-p[[paste0("chi_P_",s)]];b<-p$s_P*p[[paste0("chi_total_",s)]];max(abs(a-b),na.rm=TRUE)<1e-12},logical(1))),"chi_P=s_P*chi_total for same positive denominator")
+add("corporate_income_tax_description",all(grepl("Taxes on corporate income",s24$source_line_description[s24$variable_id=="NFC_TAX"])) ,"T11400 row 28; row 23 is production/import taxes less subsidies")
+add("legacy_wrong_tax_formula_traced",max(abs(p$GOS_legacy_wrong_tax-old$NFC_GOS[match(p$year,old$year)]),na.rm=TRUE)<1e-6,"Compared with existing D10 accounting output, left unchanged")
+add("raw_wage_share_matches_clean_D10",max(abs(p$omega-clean$omega_NFC_productive_origin_GVA[match(p$year,clean$year)]),na.rm=TRUE)<1e-12,"Raw NFC compensation/GVA retained")
+emit(do.call(rbind,checks),"validation_checks.csv")
+if(!all(vapply(checks,function(x)x$passed,logical(1))))stop("Accounting checks failed; inspect outputs")
+windows<-list(`1931-2024`=p$year>=1931,`1931-1973`=p$year>=1931&p$year<=1973,`1974-2024`=p$year>=1974)
+variables<-c("omega","s_P","C_current","C_lag_allocation","C_lag_both","C_lag_wage",paste0("chi_P_",denoms))
+summary<-list();timing<-list();counts<-list()
+for(w in names(windows)){
+ z<-p[windows[[w]],]
+ for(v in variables){x<-z[[v]];x<-x[is.finite(x)];summary[[length(summary)+1L]]<-data.frame(window=w,variable=v,n=length(x),minimum=min(x),median=median(x),maximum=max(x))}
+ for(v in c("C_current","C_lag_allocation","C_lag_both","C_lag_wage")){
+  d<-change(p[[v]]);d<-d[windows[[w]]];dw<-z$domega;ok<-is.finite(d)&is.finite(dw)&z$year>=1932
+  timing[[length(timing)+1L]]<-data.frame(window=w,measure=v,transitions=sum(ok),wage_rises=sum(dw[ok]>0),measure_rises=sum(d[ok]>0),wage_rises_measure_falls=sum(dw[ok]>0&d[ok]<0),direction_disagreements=sum(sign(dw[ok])!=sign(d[ok])),median_level_gap_from_omega=median(z[[v]]-z$omega,na.rm=TRUE))
+ }
+ z<-z[z$year>=1932,]
+ for(v in c("omega","C_current","C_lag_allocation","C_lag_both"))for(s in c("NOS","GOS")){
+  dw<-change(p[[v]])[match(z$year,p$year)];ds<-z[[paste0("d_",s)]];dc<-z[[paste0("d_chi_P_",s)]];ok<-is.finite(dw)&is.finite(ds)&is.finite(dc)&is.finite(z$dI_P)
+  up<-dw[ok]>0;iz<-z$dI_P[ok];ss<-ds[ok];cc<-dc[ok]
+  counts[[length(counts)+1L]]<-data.frame(window=w,measure=v,surplus=s,transitions=sum(ok),measure_rises=sum(up),measure_up_I_up=sum(up&iz>0),measure_up_chi_up=sum(up&cc>0),measure_up_surplus_down=sum(up&ss<0),joint_pattern=sum(up&ss<0&iz>0),joint_years=paste(z$year[ok][up&ss<0&iz>0],collapse=";"),ratio_up_while_investment_down=sum(up&cc>0&iz<0))
+ }
+}
+emit(do.call(rbind,summary),"descriptive_summary.csv")
+emit(do.call(rbind,timing),"allocation_timing_comparison.csv")
+emit(do.call(rbind,counts),"reinvestment_pattern_counts.csv")
+examples<-p[p$year%in%c(1959,1960,1973,1974,2019,2020,2024),]
+readable<-data.frame(year=examples$year,wage_share_pct=100*examples$omega,productive_investment_share_pct=100*examples$s_P,weighted_wage_pressure_pct=100*examples$C_current,I_P_billions=examples$I_P/1000,NOS_billions=examples$NOS/1000,GOS_billions=examples$GOS/1000,U_ADJ_billions=examples$U_ADJ/1000,unadjusted_retained_billions=examples$RETAINED/1000,chi_NOS_pct=100*examples$chi_P_NOS,chi_GOS_pct=100*examples$chi_P_GOS)
+emit(readable,"selected_examples.csv")
+explog<-list()
+for(s in denoms){
+ cur<-p[[s]];prev<-lag1(cur);ok<-cur>0&prev>0;dls<-rep(NA_real_,nrow(p));dls[which(ok)]<-log(cur[which(ok)]/prev[which(ok)])
+ chi<-p[[paste0("chi_P_",s)]];lchi<-lag1(chi);dlchi<-rep(NA_real_,nrow(p));good<-which(is.finite(chi)&is.finite(lchi)&chi>0&lchi>0);dlchi[good]<-log(chi[good]/lchi[good])
+ dli<-log(p$I_P/lag1(p$I_P))
+ explog[[s]]<-data.frame(year=p$year,surplus=s,dln_chi=dlchi,dln_investment=dli,minus_dln_surplus=-dls,identity_residual=dlchi-dli+dls)
+}
+explog<-do.call(rbind,explog);emit(explog,"reinvestment_log_decomposition.csv")
+stopifnot(max(abs(explog$identity_residual),na.rm=TRUE)<1e-12)
+prior<-read.csv(file.path(dirname(dirname(dirname(dest))),"inspection/us_repair_audit_consolidation_2026-11-01/reinvestment_counts.csv"),check.names=FALSE)
+newcounts<-do.call(rbind,counts)
+newfull<-newcounts[newcounts$window=="1931-2024"&newcounts$measure=="omega",]
+priorfull<-prior[prior$window=="1932-2024",]
+stopifnot(all(newfull$joint_pattern==priorfull$joint_pattern[match(newfull$surplus,priorfull$surplus)]),all(newfull$measure_rises==priorfull$wage_up[match(newfull$surplus,priorfull$surplus)]))
+emit(p[,c("year","TAX_PRODUCTION_NET","TAX_INCOME","GOS","GOS_legacy_wrong_tax","GOS_legacy_minus_correct","GOS_legacy_gap_identity")],"tax_classification_impact.csv")
+writeLines(c(R.version.string,"Source identity, accounting and descriptive comparisons only; no model fits, p-values or plots",paste("Common annual support:",min(p$year),max(p$year)),paste("Checks passed:",length(checks))),file.path(dest,"reports/R_runtime.txt"))
+cat("P5 complete:",nrow(p),"annual levels;",length(checks),"source/accounting checks; no econometric estimation.\n")

@@ -1,0 +1,110 @@
+# P6 — Protocol for later authorized estimation and inference
+
+**Protocol complete; estimator implementation and inferential promotion remain gated.** R1 remains principal. The present exercise inspects retained results and specifies later work. It fits no model, calculates no replacement probability and changes no empirical or manuscript file. The normal capacity path remains a constructed counterfactual.
+
+## What is retained, and what is missing
+
+The saved R inspector reads all 34 D12C/D12F/D12F-R objects. All retain coefficient standard errors and probabilities; none contains a named full covariance or design-matrix payload in the inspected list hierarchy. The matrix/data-frame inventory and an example object structure are saved. These objects retain sample and gate metadata, but those are not the historical numerical fitting matrices. A matrix reconstructed from today's source files would require a separate reproducibility check before being called the exact historical design.
+
+The D12F-R producer computes residual variance times the inverse cross-product matrix, takes its diagonal for standard errors, and uses residual-degrees-of-freedom Student probabilities. Its integration gate is assigned a preliminary-status string. Correct arithmetic and that status do not establish valid distributional calibration for the interacted nonstationary design. The original four full-sample interaction records and their probabilities remain unmodified; no new significance judgment is computed here.
+
+Evidence: `output/retained_model_inference_inventory.csv`, `output/retained_matrix_payload_inventory.csv`, `output/retained_coefficients_unmodified.csv`; source `codes/US_D12F_R_no_trend_rdols_robustness_reconciliation.R`, especially the design and manual fitting routines. Exact local source hashes accompany this protocol.
+
+## First fix the estimand
+
+For the retained two-capital output relation, write its relevant terms as
+
+\[
+y=\alpha+\beta_E k_E+\beta_S k_S+\beta_\omega\omega
+ +\eta_E k_E\omega+\eta_S k_S\omega+\cdots.
+\]
+
+Here y and k are log levels; these diagnostic coefficient letters do not change the manuscript's notation lock. If both capital components grow proportionally, holding their shares and other controls fixed, the conditional output elasticity is
+
+\[
+e^{cond}_{Y,K}=\beta_E+\beta_S+(\eta_E+\eta_S)\omega,
+\qquad \partial e^{cond}_{Y,K}/\partial\omega=\eta_E+\eta_S.
+\]
+
+This is different from the conditional output-level wage response \(\beta_\omega+\eta_E k_E+\eta_S k_S\). Neither becomes the latent capacity transformation elasticity merely by changing its label. The R1 bridge must establish the mapping and what is held fixed. Changes in composition, productive reinvestment and realization introduce additional channels.
+
+A useful exact reparameterization is \(\kappa=k_E-k_S\):
+
+\[
+\eta_E k_E\omega+\eta_S k_S\omega
+=\eta_E\kappa\omega+(\eta_E+\eta_S)k_S\omega.
+\]
+
+The E10V written baseline contains a composition interaction but no envelope-capital interaction. It therefore is not an unrestricted reparameterization of the retained D12 two-interaction model. With contemporaneous timing, omitting \(k_S\omega\) imposes the zero-sum restriction \(\eta_E+\eta_S=0\) on this particular mapping. The E10V example uses lagged omega in its composition interaction, making timing reconciliation necessary as well. Its composition coefficient must not be presented as the D12 interaction sum. An endogenous composition response can still mediate distribution's total effect; this algebra does not reject R1.
+
+Before later fitting, state whether the target is proportional aggregate expansion at fixed composition, composition-mediated capacity change, or their total response with reinvestment. The authorial choice is open. Do not silently change the specification to obtain a desired sign.
+
+## Required contrast and covariance
+
+For the declared two-interaction target, test the two-sided restriction \(H_0:\eta_E+\eta_S=0\) using a selector row R in the **complete coefficient ordering**, and retain
+
+\[
+\widehat{\operatorname{Var}}(R\hat\beta)=R\hat V R',\qquad
+\operatorname{Var}(\hat\eta_E+\hat\eta_S)
+=V_{EE}+V_{SS}+2V_{ES}.
+\]
+
+Marginal standard errors do not determine this variance: keeping both diagonal variances equal to one and varying an admissible covariance rho gives sum variance \(2+2\rho\). Individual stars cannot settle the sum's significance. The missing off-diagonal element must not be assumed zero. Report an interval for the declared contrast and conditional elasticities at observed distribution values, subject to the chosen valid inferential procedure. A positive point sum alone does not settle R1's total distributional response.
+
+## Current governance and primary theoretical boundary
+
+E10V and its status ledger designate CPR-adapted IM-OLS as the preferred **design direction**, raw interactions, and RDOLS as a comparator. D12V is archived. Preserve those roles; do not turn the old RDOLS doctrine into the active baseline. The generic skill's optional level-FWL suggestion does not override this project's explicit prohibition. This protocol makes no repository governance edits.
+
+[Vogelsang and Wagner (2024)](https://irihs.ihs.ac.at/id/eprint/6953/), sections 2.1–2.3, cover multivariate polynomial terms built from integrated primitives. Their setup requires nondegenerate primitive innovations and distinguishes point estimation from inference. Fixed-b inference requires full design, appropriately modified residuals, and calibration for the actual polynomial/deterministic specification. A regressor count alone does not establish that design. The work extends beyond the earlier power-only CPR setting; citing a univariate-polynomial argument does not automatically justify cross-products. These conditions remain implementation gates for this project, not findings that its current design satisfies them.
+
+The [2014 critical-value supplement](https://www.aau.at/wp-content/uploads/2020/04/2014-Vogelsang-Wagner-IM-OLS.pdf) separates deterministic cases, kernels, regressor counts and bandwidth ratios. Its intercept-only linear tables are not a blanket certificate for polynomial cross-products or arbitrary step-shift designs. The project's table module describes that linear source; preserve it for its justified scope pending exact-design validation.
+
+There is also a concrete code/document mismatch: E17 says the common S40 routine mirrors the revised calibration, but the inspected `COMMON_S40_baseline_imols_cpr_estimation.R` still sets fixed critical values 11.45/13.78/18.90 in its Type-2 routine. `US_S50_section31_imols_estimation.R` does import the newer table module. This is a finding about those files, not proof that every downstream result used the stale routine. P7 must map actual callers. E17 itself leaves deterministic-coefficient calibration unresolved. No stars are changed here.
+
+## Design gate for a later pass
+
+| Question | Evidence required before fitting/promotion | Present disposition |
+|---|---|---|
+| Source boundary and operating capital | Correct NFC inputs, independent prices or explicit conditional status, survival/valuation/timing ledger | Price and empirical parameter gates open |
+| Exact estimand | Derivation connecting empirical terms to the R1 capacity construction, with composition and reinvestment held fixed or allowed to respond | Authorial/model mapping open |
+| Primitive stochastic structure | Evidence on persistence, breaks and common trends for the actual corrected variables and sample | Reassess later; no auxiliary regressions now |
+| Interactions | Declared primitive vector and monomial index set; actual wage timing; treatment of generated allocation C | Not certified by an assigned PASS string |
+| Common trends | Check whether capital components/composition share stochastic trends; use a justified representation rather than redundant independent trends | Unresolved |
+| Complete design and augmentation | Explicit polynomial and deterministic columns, necessary primitive nuisance levels, initial conditions and normalization | Audit E10V's displayed nuisance list against the actual primitive vector |
+| Fixed-b route | Full-design proof or justified adaptation, modified residual recipe, actual kernel/bandwidth and exact null calibration | Held pending theory-to-code validation |
+| Standard-asymptotic route | Its own conditions, covariance construction, deterministic treatment and justified finite-sample interpretation | Alternative to specify, not automatically validated |
+| Numeric conditioning | QR/SVD, rank and condition diagnostics; exact coefficient/covariance back-transformation | Required later; no rigid statistical-equivalence claim from a decimal tolerance |
+| Historical stability | Declared windows and breaks with sample counts and uncertainty; maximal feasible sample plus warm-up disclosure | Warm-up is a limitation, not a candidate exclusion |
+
+Do not require a bounded wage share to be I(1) merely because the preferred estimator assumes integrated primitives. If the evidence supports stationarity, breaks, near integration or another process, reconcile the estimator's applicability. Nor is a product of integrated variables automatically a conventional I(2) process: polynomial scaling and classical difference-stationarity are separate classifications. The new C=omega*s_P includes a current investment ratio; its stochastic class and contemporaneous feedback require an explicit argument, not inheritance of omega's label.
+
+Centering is an exact change of basis only when the full lower-order span and timing are retained. With a lagged wage interaction, centering can generate a lagged wage term; replacing it silently by current wage share does not preserve the exact finite-sample design. Retain transformation matrices, test the same economic contrast after back-transformation, and diagnose discrepancies. Keep pre-estimation level residualization separate from post-estimation residual modifications required by an inferential method.
+
+## Reinvestment and generated-measure uncertainty
+
+P5 supplies current C, lagged-allocation C, whole-measure lag and lagged-wage variants, alongside raw omega. A current investment share in both a regressor and the investment outcome can generate mechanical association. Lagging alone is not an identification argument. The corrected unadjusted NFC profit ingredients are raw rows 37/38; derived undistributed profits use row 38 minus NFC dividends at row 30. Original rows 32–34 must not return as NFC inputs in an estimation wrapper.
+
+Later uncertainty has at least three distinct sources: conditional coefficient uncertainty, measurement scenarios for prices/survival/initialization, and uncertainty in the capacity/normal-path mapping. A covariance matrix conditional on one stock reconstruction covers only the first. Report scenario differences as measurement sensitivity unless a probabilistic measurement model is supplied. A bootstrap, if later authorized, must preserve the declared dependence, null and generated-data construction; an ordinary iid residual resample is not a default repair. No bootstrap or replacement inference is run now.
+
+## Minimum retained payload for every later fit
+
+1. Exact dated source observations, sector/unit/vintage definitions, input/code/definition hashes, sample-year vector and complete missing/lead/lag losses.
+2. Original and transformed y/design matrices with column order, centering and scale maps, primitive and polynomial dictionaries, deterministic and break definitions.
+3. Entire coefficient vector, full covariance with names and scope, rank/conditioning diagnostics, residual construction, variance ingredients and finite-sample normalization.
+4. Exact restriction matrix R, null, two-sided convention, calibration source/case, kernel/bandwidth, simulated/table critical values if justified, software/package versions and random seed if simulation is later authorized.
+5. Estimates and intervals in the original economic parameterization, including interaction sum or composition response as actually declared; no transfer of old omega coefficients to C.
+6. Separate decisions for stationarity/cointegration diagnostics and coefficient tests. An untested blank star field must say “not calibrated,” not look like non-rejection. Keep the null and scope visible.
+
+The diagnostic paper discussion can retain conditional patterns and researcher preference for a reference specification, with the user's soft treatment of disputed significance. Preferred-estimate adoption and stronger capacity claims remain separate decisions. No significance-based candidate selection is authorized.
+
+## Disposition
+
+| Candidate or evidence | Motivation | Present stochastic/inference evidence | Research disposition |
+|---|---|---|---|
+| Corrected NFC operating-capital candidates | Physical capital input to R1 | Arithmetic checked; price/parameter interpretation open | Held for final estimation promotion; technical comparison set retained |
+| Raw NFC omega | Distributional comparison | Source identity checked; future sample-specific stochastic classification needed | Retained descriptive ingredient |
+| Investment-weighted C and timing variants | Distribution with productive allocation | Accounting checked; feedback and generated-variable theory unresolved | Retained candidate for later validation |
+| D12 two-interaction sums | Conditional proportional-expansion comparison | Full covariance and exact historical designs not retained | Retained point-pattern diagnostics; replacement inference held |
+| E10V composition-interaction design | Governed estimator direction | Exact mapping, full design, common trends, timing and calibration need verification | Preferred design direction; implementation gate open |
+
+Next: P7 maps these findings to actual outputs and document claims; P8 compares measurement readiness without selecting by signs or stars. R1, Chile's exploratory role, the missing 2.5A pin, title/abstract/structure and authorial voice locks remain intact.

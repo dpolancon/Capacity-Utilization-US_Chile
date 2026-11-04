@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "mode": "regenerate",
+  "modules": 8,
+  "paragraph_ids": 65,
+  "local_links_checked": 194,
+  "reference_identities": 19,
+  "recorded_citation_occurrences": 57,
+  "accepted_payload_and_snapshot": "unchanged",
+  "current_S032_draft": "matches_review_pending_revision_record",
+  "writes": [
+    "00_PAPER_MAP.md",
+    "ASSEMBLED_REVIEW.md",
+    "REFERENCES.md"
+  ]
+}

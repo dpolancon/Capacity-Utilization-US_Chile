@@ -1,0 +1,360 @@
+{
+  "assessed_path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\opening_alignment_01\\01_WHOLE_PAPER_REVIEW.md",
+  "sha256": "e1cb6de022f68caab94382a0d02b6fade5cbb2ed75baedc022b73fe9aae3371a",
+  "essential_defects_found": 0,
+  "essential_defect_standard": "Contradiction, missing inference needed for the stated claim, misattribution or unsupported claim not already bounded; not every possible stronger argument or stylistic preference.",
+  "records": [
+    {
+      "id": "P01",
+      "category": "authorial_preference",
+      "title": "The historical voice is partly recovered, but the opening is more thematic than AK.",
+      "paragraph_id": "S03P-P008",
+      "exact_passage": "Alvin Hansen's contribution to American Keynesianism was to give the problem of unused resources a sustained public purpose.",
+      "draft_line": 76,
+      "consequence": "The current wartime-program entry preserves substantive Hansen but reduces the career/intellectual sequence that gave AK its sense of historical movement. This is a narrative emphasis choice, not a missing Hansen contribution or an argument-breaking gap.",
+      "smallest_justified_next_task": "Author should decide whether the present thematic entry feels sufficiently like their historical voice. Only if it does not, scope a future connective recovery using already supported history; do not automatically restore older unverified claims.",
+      "disposition": "No repair required to understand the stated argument; no editing task launched.",
+      "support_record": [
+        {
+          "source_id": "hansen1965reprint",
+          "expected_display": "Hansen, in U.S. Senate 1965, pp.2081–2082",
+          "container_identity": "Hansen, Alvin H. 1965. \"After the War—Full Employment.\" Reprinted in U.S. Senate, Subcommittee on Employment and Manpower of the Committee on Labor and Public Welfare, *History of Employment and Manpower Policy in the United States, Parts III and IV*, vol. 6 of *Selected Readings in Employment and Manpower*, 2081–2092. Washington, DC: U.S. Government Printing Office. Reprint heading identifies a National Resources Planning Board pamphlet, 1943. [Accessed scan](https://files.eric.ed.gov/fulltext/ED020385.pdf).",
+          "accessed_version": "1965 Senate committee-print reprint, pp.2081–2092; title leaf inspected. Pamphlet heading reads 1943.",
+          "exact_locator_record": "Retained pp.2081–2082, 2082–2085, 2085–2087. PDF page = printed page −2045.",
+          "limits": "The 1942 catalog record is evidence of an earlier pamphlet, not an interchangeable edition. W5 confirmed the reprint ends at 2092 (next item begins 2093). Original-pamphlet PDF access returned 403; no textual identity or revision content is assumed."
+        }
+      ],
+      "source_verification": "inherited_project_records_not_new_original_reading",
+      "rewriting_authorized": false
+    },
+    {
+      "id": "P02",
+      "category": "authorial_preference",
+      "title": "The abstract coordinates two substantial roles in a dense subject.",
+      "paragraph_id": "F00-P007",
+      "exact_passage": "Hansen's program for public expenditure, employment and purchasing power and Samuelson's methodological and pedagogical reformulations made productive possibilities a problem of economic knowledge within a commitment to stabilization and privately organized activity.",
+      "draft_line": 13,
+      "consequence": "Both contributions survive, but the reader must parse the list within Hansen’s program and the coordination with Samuelson before reaching the verb. This is a local cadence issue rather than lost meaning.",
+      "smallest_justified_next_task": "During author review, decide whether the sentence reads comfortably. A later syntax-only adjustment could make the coordination clearer without removing either contribution; no shortening target.",
+      "disposition": "Optional; do not treat sentence length alone as a defect.",
+      "support_record": [
+        {
+          "source_id": "hansen1965reprint",
+          "container_identity": "Hansen, Alvin H. 1965. \"After the War—Full Employment.\" Reprinted in U.S. Senate, Subcommittee on Employment and Manpower of the Committee on Labor and Public Welfare, *History of Employment and Manpower Policy in the United States, Parts III and IV*, vol. 6 of *Selected Readings in Employment and Manpower*, 2081–2092. Washington, DC: U.S. Government Printing Office. Reprint heading identifies a National Resources Planning Board pamphlet, 1943. [Accessed scan](https://files.eric.ed.gov/fulltext/ED020385.pdf).",
+          "accessed_version": "1965 Senate committee-print reprint, pp.2081–2092; title leaf inspected. Pamphlet heading reads 1943.",
+          "exact_locator": "Printed pp.2081–2087",
+          "retained_source_locators": "Retained pp.2081–2082, 2082–2085, 2085–2087. PDF page = printed page −2045.",
+          "limits": "The 1942 catalog record is evidence of an earlier pamphlet, not an interchangeable edition. W5 confirmed the reprint ends at 2092 (next item begins 2093). Original-pamphlet PDF access returned 403; no textual identity or revision content is assumed.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        },
+        {
+          "source_id": "backhouse2015a",
+          "container_identity": "Backhouse, Roger E. 2015a. \"Revisiting Samuelson's *Foundations of Economic Analysis*.\" *Journal of Economic Literature* 53 (2): 326–350. [Published record](https://doi.org/10.1257/jel.53.2.326). Cited locators refer to the [accepted manuscript](https://pure-oai.bham.ac.uk/ws/files/20456636/Backhouse_Foundations_version_3_.pdf), version 3, rather than journal pagination.",
+          "accessed_version": "Birmingham peer-reviewed accepted manuscript, version 3; source cover separately identifies final journal article.",
+          "exact_locator": "AAM pp.3, 21, 36–37",
+          "retained_source_locators": "AAM pp.3, 21, 36–37; PDF pp.4, 22, 37–38.",
+          "limits": "Do not substitute journal pp.326–350 for AAM pinpoints without passage collation. The suffix a follows title order.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        },
+        {
+          "source_id": "backhouse2015b",
+          "container_identity": "Backhouse, Roger E. 2015b. \"Samuelson, Keynes and the Search for a General Theory of Economics.\" *Italian Economic Journal* 1 (1): 139–153. [Published record](https://doi.org/10.1007/s40797-015-0009-4). Cited locators refer to the [accepted manuscript](https://pure-oai.bham.ac.uk/ws/files/22175659/Backhouse_Keynes_Samuelson_and_generality_version_2_.pdf), version 2.",
+          "accessed_version": "Birmingham peer-reviewed accepted manuscript, version 2.",
+          "exact_locator": "AAM pp.14–17",
+          "retained_source_locators": "AAM pp.14–15 and 15–17; PDF pp.15–18.",
+          "limits": "Final-article metadata and AAM locators are explicitly distinguished.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        },
+        {
+          "source_id": "pearcehoover1995",
+          "container_identity": "Pearce, Kerry A., and Kevin D. Hoover. 1995. \"After the Revolution: Paul Samuelson and the Textbook Keynesian Model.\" *History of Political Economy* 27 (Supplement): 183–216. [Published record](https://doi.org/10.1215/00182702-27-Supplement-183).",
+          "accessed_version": "Published article scan from Kevin Hoover’s Duke faculty site; publisher-deposited Crossref metadata checked.",
+          "exact_locator": "Printed pp.184–185, 193, 210",
+          "retained_source_locators": "Printed pp.184–185, 193, 210; PDF page = printed page −182.",
+          "limits": "The existing Principles of Economics entry is not a variant of this source.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        },
+        {
+          "source_id": "baransweezy1968",
+          "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+          "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+          "exact_locator": "Printed pp.95–99, 246–247 n.25/Table 14",
+          "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+          "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        },
+        {
+          "source_id": "board2017",
+          "container_identity": "Board of Governors of the Federal Reserve System. 2017. \"History of the Capacity and Capacity Utilization Index.\" *Industrial Production and Capacity Utilization (G.17)*. Last updated June 30, 2017. Accessed November 1, 2026. [Source](https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm).",
+          "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+          "exact_locator": "Unpaginated construction and 1973–1977 history",
+          "retained_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+          "limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        },
+        {
+          "source_id": "raddockforest1976",
+          "container_identity": "Raddock, Richard D., and Lawrence R. Forest. 1976. \"New Estimates of Capacity Utilization: Manufacturing and Materials.\" *Federal Reserve Bulletin* 62 (November): 892–905. [Local original](../literature/RaddockForest1976_NewEstimates_CU.pdf).",
+          "accessed_version": "Original Bulletin article, 14-page extract; signed authors in note on p.892.",
+          "exact_locator": "Printed pp.892, 894–897",
+          "retained_source_locators": "Printed pp.892, 894–897; PDF page = printed page −891.",
+          "limits": "A source for reconstruction and history, not evidence of McElhattan’s exact input vintage.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        },
+        {
+          "source_id": "munroe2007",
+          "container_identity": "Munroe, Mary H. 2007. \"The McGraw-Hill Companies Timeline.\" In *The Academic Publishing Industry: A Story of Merger and Acquisition*. Northern Illinois University Libraries. Project last updated March 13, 2007. Accessed November 1, 2026. [Timeline](https://ulib.niu.edu/publishers/McGraw-Hill.htm); [project attribution](https://ulib.niu.edu/publishers/).",
+          "accessed_version": "NIU timeline plus project home page crediting Mary H. Munroe and update date.",
+          "exact_locator": "Unpaginated selected acquisitions; ownership only",
+          "retained_source_locators": "Timeline heading “1930–1980”; retained event rows 1953, 1954, 1961, 1965, 1966 (two), 1972. No invented page number.",
+          "limits": "W5 checked cited compilation rows; this does not independently authenticate transactions or causal effects. The original table wording remains unchanged.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        },
+        {
+          "source_id": "mcelhattan1978",
+          "container_identity": "McElhattan, Rose. 1978. \"Estimating a Stable-Inflation Capacity-Utilization Rate.\" *Federal Reserve Bank of San Francisco Economic Review*, Fall, 20–30. [Local original](../literature/McElhattan1978_Stable_Inflation_CU.pdf).",
+          "accessed_version": "Fall 1978 article extract with cover sheet.",
+          "exact_locator": "Printed pp.22–25, 27–30; distinct inflation-oriented use",
+          "retained_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+          "limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        },
+        {
+          "source_id": "weisskopf1979",
+          "container_identity": "Weisskopf, Thomas E. 1979. \"Marxian Crisis Theory and the Rate of Profit in the Postwar U.S. Economy.\" *Cambridge Journal of Economics* 3 (4): 341–378. [Published record](https://doi.org/10.1093/oxfordjournals.cje.a035429).",
+          "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+          "exact_locator": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; mechanism and reconstruction",
+          "retained_source_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+          "limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+          "verification": "inherited_project_findings_not_new_primary_reading"
+        }
+      ],
+      "source_verification": "inherited_project_records_not_new_original_reading",
+      "rewriting_authorized": false
+    },
+    {
+      "id": "P03",
+      "category": "authorial_preference",
+      "title": "The recurring qualification pattern can make the narrative sound more like an evidentiary audit.",
+      "paragraph_id": "AR-032-03",
+      "exact_passage": "The acquisition record locates ownership; the survey and Fed accounts establish the work connecting corporate observations to public calculation.",
+      "draft_line": 144,
+      "consequence": "This sentence and adjacent limits perform necessary distinctions, but similar record/claim/limit endings recur in AR-032-04/08 and AR-044-03. Relative to AK’s more chronological passages, they sometimes slow the narrative return to actors and economic consequences. AK itself contains qualifications, so their mere presence is not a loss of voice.",
+      "smallest_justified_next_task": "Author may mark where the cadence feels intrusive. Any later adjustment must protect ownership versus survey/public construction and keep qualifications at the inferences they limit. §3.2 is unchanged in this assessment; no compression or automatic caveat removal.",
+      "disposition": "Preference only. Point-of-inference limits are substantive protections, not disposable scaffolding.",
+      "support_record": [
+        {
+          "source_id": "munroe2007",
+          "speaker": "Mary H. Munroe compilation",
+          "exact_locator": "Unpaginated selected acquisition timeline entries, 1953–1972; including Table 1 source note",
+          "verification": "inherited_project_findings_not_new_primary_reading",
+          "accessed_version": "NIU timeline plus project home page crediting Mary H. Munroe and update date.",
+          "container_identity": "Munroe, Mary H. 2007. \"The McGraw-Hill Companies Timeline.\" In *The Academic Publishing Industry: A Story of Merger and Acquisition*. Northern Illinois University Libraries. Project last updated March 13, 2007. Accessed November 1, 2026. [Timeline](https://ulib.niu.edu/publishers/McGraw-Hill.htm); [project attribution](https://ulib.niu.edu/publishers/).",
+          "retained_source_locators": "Timeline heading “1930–1980”; retained event rows 1953, 1954, 1961, 1965, 1966 (two), 1972. No invented page number.",
+          "source_limits": "W5 checked cited compilation rows; this does not independently authenticate transactions or causal effects. The original table wording remains unchanged."
+        }
+      ],
+      "source_verification": "inherited_project_records_not_new_original_reading",
+      "rewriting_authorized": false
+    },
+    {
+      "id": "E01",
+      "category": "acknowledged_evidence_limit",
+      "title": "The explanation establishes maintained official standing more securely than the original choice of inputs.",
+      "paragraph_id": "AR-032-08",
+      "exact_passage": "The Board's original selection motive remains unrecovered; the different standing of alternatives does not by itself demonstrate deliberate suppression or the exclusion of a particular strategy.",
+      "draft_line": 175,
+      "consequence": "Strategic selectivity operates beneath the account of differentiated responsibilities and recurrent capability. It is not a demonstrated history of why officials originally selected each input or excluded each alternative. The introduction and conclusion remain compatible with that narrower result.",
+      "smallest_justified_next_task": "Retain the stated boundary. Research a particular selection decision only if the author wants to claim its motive or selective effect; no statistical ranking or mandatory matched-series comparison is required.",
+      "disposition": "Safely retained for the stated argument; stronger claim would require additional evidence.",
+      "support_record": [
+        {
+          "source_id": "klein1958",
+          "speaker": "Lawrence R. Klein",
+          "exact_locator": "Printed pp.33–34",
+          "verification": "inherited_project_findings_not_new_primary_reading",
+          "accessed_version": "Cowles DP49 original scan, 53 PDF pages; printed narrative through p.34 with inserted exhibits.",
+          "container_identity": "Klein, Lawrence R. 1958. *The Measurement of Capacity*. With the assistance of M. David. Cowles Foundation Discussion Paper 49, January 17. [Local original](../literature/Klein-TheMeasurementofCapacity-1958.pdf).",
+          "retained_source_locators": "Printed pp.3–6, 8–15, 15–22, 22–25 (especially 23), 26–29, 33–34. Verified mappings: p.3/PDF4, p.5/PDF6, pp.33–34/PDF52–53; there is no single global PDF offset.",
+          "source_limits": "Title leaf verified in W5. Pinpoint support inherits accepted §3.2 and W1/W2 checks; no new full reading is claimed."
+        },
+        {
+          "source_id": "board2017",
+          "speaker": "Board of Governors",
+          "exact_locator": "Unpaginated initial manufacturing construction/publication; backward reference to AR-032-04",
+          "verification": "inherited_project_findings_not_new_primary_reading",
+          "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+          "container_identity": "Board of Governors of the Federal Reserve System. 2017. \"History of the Capacity and Capacity Utilization Index.\" *Industrial Production and Capacity Utilization (G.17)*. Last updated June 30, 2017. Accessed November 1, 2026. [Source](https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm).",
+          "retained_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+          "source_limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification."
+        }
+      ],
+      "source_verification": "inherited_project_records_not_new_original_reading",
+      "rewriting_authorized": false
+    },
+    {
+      "id": "E02",
+      "category": "acknowledged_evidence_limit",
+      "title": "Corporate expansion is contextualized ownership history, not a verified adoption mechanism.",
+      "paragraph_id": "AR-032-03",
+      "exact_passage": "Later purchases cannot explain earlier survey creation, nor does the record establish acquisition-caused adoption.",
+      "draft_line": 144,
+      "consequence": "The expansion theme is present through a paragraph, exhibit and opening/conclusion callbacks. Its defensible contribution is the private organization of informational ownership alongside the corporate–public relationship. It cannot explain survey integration or Fed uptake on the present evidence.",
+      "smallest_justified_next_task": "Retain this relationship and its limits. Investigate a named acquisition’s operational effect only if a stronger causal role is wanted; do not add a generic corporate-strategy claim during stylistic editing.",
+      "disposition": "Safely retained; no missing causal step is silently supplied.",
+      "support_record": [
+        {
+          "source_id": "munroe2007",
+          "speaker": "Mary H. Munroe compilation",
+          "exact_locator": "Unpaginated selected acquisition timeline entries, 1953–1972; including Table 1 source note",
+          "verification": "inherited_project_findings_not_new_primary_reading",
+          "accessed_version": "NIU timeline plus project home page crediting Mary H. Munroe and update date.",
+          "container_identity": "Munroe, Mary H. 2007. \"The McGraw-Hill Companies Timeline.\" In *The Academic Publishing Industry: A Story of Merger and Acquisition*. Northern Illinois University Libraries. Project last updated March 13, 2007. Accessed November 1, 2026. [Timeline](https://ulib.niu.edu/publishers/McGraw-Hill.htm); [project attribution](https://ulib.niu.edu/publishers/).",
+          "retained_source_locators": "Timeline heading “1930–1980”; retained event rows 1953, 1954, 1961, 1965, 1966 (two), 1972. No invented page number.",
+          "source_limits": "W5 checked cited compilation rows; this does not independently authenticate transactions or causal effects. The original table wording remains unchanged."
+        }
+      ],
+      "source_verification": "inherited_project_records_not_new_original_reading",
+      "rewriting_authorized": false
+    },
+    {
+      "id": "E03",
+      "category": "acknowledged_evidence_limit",
+      "title": "The inflation sentinel remains an analytical use with unresolved vintage and adoption.",
+      "paragraph_id": "AR-045-02",
+      "exact_passage": "This was an analytical recommendation; adoption of the equation as a standing policy rule is not established.",
+      "draft_line": 232,
+      "consequence": "McElhattan’s expansion judgment is documented within the inherited record, while the paper does not demonstrate a standing rule or recover her exact release. Weisskopf’s dated input cannot fill the gap. The introduction and conclusion do not promise those stronger findings.",
+      "smallest_justified_next_task": "Keep the distinction among analytical recommendation, routine adoption and policy effects. Additional evidence is needed only before claiming adoption or a common release vintage.",
+      "disposition": "Safely retained; not an automatic new research task.",
+      "support_record": [
+        {
+          "source_id": "mcelhattan1978",
+          "claim": "Annual manufacturing observations and samples; unchanged inflation, approximately 82 percent and maintained constant equilibrium.",
+          "exact_claim_locator": "Printed pp.22–25, 28",
+          "accessed_version": "Fall 1978 article extract with cover sheet.",
+          "retained_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+          "source_limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here",
+          "container_identity": "McElhattan, Rose. 1978. \"Estimating a Stable-Inflation Capacity-Utilization Rate.\" *Federal Reserve Bank of San Francisco Economic Review*, Fall, 20–30. [Local original](../literature/McElhattan1978_Stable_Inflation_CU.pdf)."
+        },
+        {
+          "source_id": "mcelhattan1978",
+          "claim": "1978 expansion judgment compared with the 1973 production peak.",
+          "exact_claim_locator": "Printed p.27",
+          "accessed_version": "Fall 1978 article extract with cover sheet.",
+          "retained_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+          "source_limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here",
+          "container_identity": "McElhattan, Rose. 1978. \"Estimating a Stable-Inflation Capacity-Utilization Rate.\" *Federal Reserve Bank of San Francisco Economic Review*, Fall, 20–30. [Local original](../literature/McElhattan1978_Stable_Inflation_CU.pdf)."
+        },
+        {
+          "source_id": "mcelhattan1978",
+          "claim": "Price measures and revised series complicate the comparison with Eckstein and Fromm.",
+          "exact_claim_locator": "Printed pp.29–30 n.18",
+          "accessed_version": "Fall 1978 article extract with cover sheet.",
+          "retained_source_locators": "Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18.",
+          "source_limits": "Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.",
+          "verification_status": "inherited_W5_and_project_findings_not_reverified_here",
+          "container_identity": "McElhattan, Rose. 1978. \"Estimating a Stable-Inflation Capacity-Utilization Rate.\" *Federal Reserve Bank of San Francisco Economic Review*, Fall, 20–30. [Local original](../literature/McElhattan1978_Stable_Inflation_CU.pdf)."
+        }
+      ],
+      "source_verification": "inherited_project_records_not_new_original_reading",
+      "rewriting_authorized": false
+    },
+    {
+      "id": "E04",
+      "category": "acknowledged_evidence_limit",
+      "title": "The specified crisis mechanism is not a complete cause of the demise or of statistical revisions.",
+      "paragraph_id": "AR-041-02",
+      "exact_passage": "Weisskopf left the sources of the adverse price movements unresolved, making this a specified transmission mechanism within the Fordist crisis rather than a complete explanation of its origins or demise.",
+      "draft_line": 188,
+      "consequence": "The mechanism gives the measurement questions historical stakes and distinguishes retrospective explanation from contemporaneous debate. The dated Fed reconstruction does not establish that the crisis or Brookings debate caused each revision.",
+      "smallest_justified_next_task": "Retain the bounded crisis claim and the chronology-to-causation limit in AR-043-04. A broader demise or revision-cause explanation would be a different evidentiary task.",
+      "disposition": "Safely retained; no architectural repair required for the stated scope.",
+      "support_record": [
+        {
+          "source_id": "weisskopf1979",
+          "speaker": "Thomas E. Weisskopf",
+          "exact_locator": "Printed pp.357, 360–361, 368, 372–373",
+          "role": "US nonfinancial corporate sector 1949–1975; cyclical offensive versus longer-run defensive labour; sectoral terms of trade",
+          "container_identity": "Weisskopf, Thomas E. 1979. \"Marxian Crisis Theory and the Rate of Profit in the Postwar U.S. Economy.\" *Cambridge Journal of Economics* 3 (4): 341–378. [Published record](https://doi.org/10.1093/oxfordjournals.cje.a035429).",
+          "accessed_version": "Original 38-page article scan; publisher December 1979 issue record.",
+          "retained_source_locators": "Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340.",
+          "limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope.",
+          "verification": "inherited_project_findings_not_new_primary_reading",
+          "source_limits": "W5 confirms identity and locator systems; detailed claim checks retain their W3 scope."
+        }
+      ],
+      "source_verification": "inherited_project_records_not_new_original_reading",
+      "rewriting_authorized": false
+    },
+    {
+      "id": "E05",
+      "category": "acknowledged_evidence_limit",
+      "title": "The original survey interpretation is mediated through Baran and Sweezy.",
+      "paragraph_id": "AR-031-04",
+      "exact_passage": "Their criticism addressed an interpretation they attributed to the survey's authors; that original argument remains mediated here through Baran and Sweezy.",
+      "draft_line": 122,
+      "consequence": "This supports an account of their critical inquiry, not an independently authenticated statement of the original survey authors’ full argument. The current attribution is appropriately explicit.",
+      "smallest_justified_next_task": "Retain mediation and English-edition locators. Consult the original source only before making a stronger direct attribution.",
+      "disposition": "Safely retained.",
+      "support_record": [
+        {
+          "source_id": "baransweezy1968",
+          "speaker": "Paul Baran and Paul Sweezy, reporting the survey authors indirectly",
+          "exact_locator": "Printed pp.95–97, especially pp.96–97 n.19",
+          "role": "Unchanged demand, timing of replacement and competing opportunities",
+          "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+          "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+          "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+          "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+          "verification": "inherited_project_findings_not_new_primary_reading",
+          "source_limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book."
+        }
+      ],
+      "source_verification": "inherited_project_records_not_new_original_reading",
+      "rewriting_authorized": false
+    },
+    {
+      "id": "S01",
+      "category": "pre_submission_check",
+      "title": "Figure 1 original-page provenance remains to be collated.",
+      "paragraph_id": "S02-P008",
+      "exact_passage": "Source: Nourse et al. (1934, p.229)",
+      "draft_line": 62,
+      "consequence": "The exhibit is preserved and used as a bounded automobile example. The inherited record still identifies original-page provenance as pending; this assessment does not newly authenticate it.",
+      "smallest_justified_next_task": "Before submission, collate the existing graphic against its originating copy and record any caption/page correction separately.",
+      "disposition": "Separate source/figure check; not a reason to rewrite the antecedent now.",
+      "support_record": [
+        {
+          "object": "Figure 1 caption",
+          "source_id": "nourse1934",
+          "display": "Nourse et al. (1934, p.229)",
+          "accessed_version": "1934 work identity; catalog consulted describes fifth impression, August 1938, and explicitly records first publication June 1934.",
+          "retained_locators": "Figure 1 retains inherited printed p.229 attribution. No fresh original-page collation was achieved.",
+          "limits": "Do not imply the cataloged 1938 impression is the specific copy from which the existing figure was made. Figure attribution remains inherited; identity reconciliation does not authenticate the full volume or image provenance.",
+          "status": "inherited_caption_pending_original_page_collation"
+        }
+      ],
+      "source_verification": "inherited_project_records_not_new_original_reading",
+      "rewriting_authorized": false
+    },
+    {
+      "id": "S02",
+      "category": "pre_submission_check",
+      "title": "The inherited assistance disclosure needs author review against the work history.",
+      "paragraph_id": "F00-fn1",
+      "exact_passage": "This paper benefited from AI-assisted editing using Qwen3.6 Plus for syntax refinement, structural suggestions, and stylistic consistency checks.",
+      "draft_line": 21,
+      "consequence": "This inherited description does not by itself establish an accurate account of the subsequent recorded work. It remains flagged rather than silently certified.",
+      "smallest_justified_next_task": "Before submission, the author should settle accurate disclosure wording against the actual work history and applicable submission requirements.",
+      "disposition": "Separate author decision; no disclosure edit performed.",
+      "support_record": [],
+      "source_verification": "inherited_project_records_not_new_original_reading",
+      "rewriting_authorized": false
+    }
+  ],
+  "recommendation": "author_review_as_is_with_recorded_preferences_and_limits",
+  "author_acceptance": "not_inferred"
+}

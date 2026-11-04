@@ -1,0 +1,12 @@
+# P8 — Candidate nomination rules
+
+No candidate is currently eligible for final capacity estimation: independent investment-price evidence, empirical survival/composition support, valuation/timing interpretation, the R1 estimand and inferential implementation remain open. The task is to nominate a technical comparison set for a later separately authorized estimation design, not to fit it or adopt a preferred estimate.
+
+Use only provenance, economic measurement concept, input/code/definition reproducibility, history/timing coverage and disclosed sensitivity to classify the existing 11 NFC definitions. Do not read coefficient signs, stars, fit statistics or CFC closeness into the ranking. Warm-up is a limitation, never an exclusion rule.
+
+- C4 and C2 form the conditional core comparison: both use the full observed gross-stock history and full manual product value kernel; they differ in recovery-anchor timing. C4 is an implementation reference because it uses the earliest available anchors, not a statistically preferred model.
+- The six C2 seed, mean-life and shape variants form the conditional sensitivity set, explicitly relative to C2. Their joint price/kernel changes are not the separately saved fixed-price survival exercise.
+- C3 is a held valuation-interpretation diagnostic. It changes the cohort-value rule and must not silently replace the manual product choice. Retain it for review rather than reject it by its outcomes.
+- C0 and C1 are held implementation controls that reveal the effect of the extra value cutoff and incomplete emitted gross history. Retain them as controls rather than promote their known limitations to a final capacity-estimation baseline.
+
+“Conditionally eligible” below means eligible for technical design discussion after named gates are resolved. `eligible_to_fit_now` and `final_preferred_estimate_adopted` remain false for all rows. No candidate is removed from the preserved grid or has its 1931–2024 coverage excluded.

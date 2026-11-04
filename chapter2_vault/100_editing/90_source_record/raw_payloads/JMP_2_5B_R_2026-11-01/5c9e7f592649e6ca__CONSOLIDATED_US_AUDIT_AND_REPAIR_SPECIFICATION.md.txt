@@ -1,0 +1,235 @@
+# Consolidated US audit and source-to-estimate repair specification
+
+Date: 2026-11-01, America/Santiago. Status: AUDIT CONSOLIDATED; IMPLEMENTATION NOT EXECUTED.
+
+The audit retains R1 as the principal theoretical route and the descriptive NFC reinvestment evidence. It suspends the interpretation of the 34 gross-stock model candidates as matched NFC capacity estimates because the capital pipeline selects financial-sector primitives. A valid gross-survival method does not repair a wrong sector selection.
+
+This document is the current review overlay for the earlier audit recommendations. It supersedes the recommendation to promote full-sample gross-stock LL11/LL22 as an NFC capacity reference. Their coefficient arithmetic remains inspectable; their economic interpretation requires source repair and inference validation. All existing model objects and checkpoint documents are preserved. Warm-up remains a limitation, not an exclusion criterion.
+
+## 1. Authority, scope and preservation
+
+- Dissertation checkout: C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/JMP_2_5B_R_2026-11-01/phd-dissertation; HEAD 6e382857f8cb7725dec0b6cdcdf6a06cebb5aca2; branch feat/jmp-2-5b-r-structural-capacity-bridge-2026-11-01. HEAD and branch were read in this pass.
+- Estimation authority: C:/ReposGitHub/Capacity-Utilization-US_Chile, accessed as a read-only source. Its current Git state is not newly verified; content fingerprints provide the preservation evidence. An earlier referenced commit must not be represented as a newly verified checkout.
+- Authorized here: consolidate the source audit, reproduce descriptive accounting and existing-result arithmetic in R, and write this review bundle outside both repositories.
+- No producer script was executed or sourced. No regression, inferential test, bootstrap, capital reconstruction, utilization reconstruction, plot, manuscript edit, staging, commit, push, merge or PR occurred.
+- Python manages files, source excerpts and fingerprints only. R produces every numerical evidence table.
+- The corrected 2.5A package remains pinned as missing. Chile remains exploratory; this US finding is not a finding that Chile shares the same defect.
+
+The manuscript's six-section structure, title, contribution direction and authorial voice remain the writing framework. This audit changes empirical claim status, not that argumentative structure. The promised US series require measurement reconciliation before renewed quantitative presentation.
+
+## 2. Verified source mismatch
+
+The source panel identifies financial investment under FAAt407 parent line 33 and nonfinancial investment under parent line 37. Financial ME/NRC are lines 34/35; NFC ME/NRC are lines 38/39. These are different legal-sector series, not synonyms or alternative labels for the same stock.
+
+D05 explicitly selects:
+- FIN__ME__gross_investment_current_cost, FIN__ME__net_stock_current_cost and FIN__ME__net_stock_quantity_index.
+- The corresponding FIN__NRC objects.
+
+D06 consumes the D05 asset panel and constructs gross surviving capital from those flows and guardian prices. D07 copies the investment flows. D09 carries the refrozen capital into its relation export; clean D10 maps that export to K_ME and K_NRC. The D12C/D12F/D12F-R producers take logs of those columns while using NFC output and wage share.
+
+Numerical evidence, 1931-2024:
+
+| Identity comparison | Matched years | Largest absolute difference | Conclusion |
+|---|---:|---:|---|
+| D07 ME investment versus financial ME | 94/94 | 0 | Financial input confirmed |
+| D07 NRC investment versus financial NRC | 94/94 | 0 | Financial input confirmed |
+| D07 ME investment versus NFC ME | 0/94 exact matches | 901,226 current-dollar millions | NFC identity fails |
+| D07 NRC investment versus NFC NRC | 0/94 exact matches | 597,567 current-dollar millions | NFC identity fails |
+| D10 ME stock versus D06 ME stock | 94/94 | 0 | Downstream propagation confirmed |
+| D10 NRC stock versus D06 NRC stock | 94/94 | 0 | Downstream propagation confirmed |
+
+For example, 2024 ME investment in D07 is 127,749 million dollars, matching financial ME investment, compared with 1,028,975 million for NFC ME.
+
+This establishes a defect in the present source-to-estimator pipeline. The inspected model objects do not preserve a full design matrix or complete historical input-hash proof. The 34-object impact inventory therefore records their declared/code-linked lineage, not an independent reconstruction of each historical fitting matrix. No model was refitted to establish lineage.
+
+Earlier audits correctly checked survival logic, downstream copying and coefficient identities but did not establish the correct upstream sector. That omission is explicitly corrected here. D04's NFC-named aliases do not establish source identity; this pass identifies D05 as an explicit, verified FIN selection and does not invent an earlier first cause.
+
+Evidence: [source identities](source_identity_checks.csv), [34 affected model objects](affected_models.csv), and E01-E07 in the [source evidence ledger](source_evidence_ledger.csv).
+
+## 3. NFC replacement primitives: available inputs and unresolved construction
+
+Six corresponding NFC primitives are already present in S21 and staged in S24B:
+
+| NFC primitive | Coverage | Unit | Source |
+|---|---|---|---|
+| ME gross investment, current cost | 1901-2024 | Current-dollar millions | FAAt407, line 38 |
+| NRC gross investment, current cost | 1901-2024 | Current-dollar millions | FAAt407, line 39 |
+| ME net stock, current cost | 1925-2024 | Current-dollar millions | FAAt401, line 38 |
+| NRC net stock, current cost | 1925-2024 | Current-dollar millions | FAAt401, line 39 |
+| ME net-stock quantity index | 1925-2024 | Chain-type quantity index | FAAt402, line 38 |
+| NRC net-stock quantity index | 1925-2024 | Chain-type quantity index | FAAt402, line 39 |
+
+All six have no missing observations within their stated support. Their presence permits a concrete repair specification, not automatic adoption of a completed physical-capital series.
+
+The binding capital concept remains machinery/equipment and productive structures still in operation, at a consistent fixed valuation. NFC net stocks cannot simply replace gross surviving stocks in the estimators. Net-stock quantities are not investment deflators, and chain-type indexes must not be added as monetary stock levels.
+
+The guardian-price construction, reference-year units, net-anchor role and survival parameters require a documented justification for the NFC boundary. Sector replacement alone does not validate the price protocol. Existing ME/NRC survival specifications remain reproducible comparison candidates, not freshly ratified NFC parameters. Available investment prehistory should be used and its limits recorded; no date is automatically excluded for warm-up.
+
+See [source inventory](source_inventory.csv). No corrected stock or price path was produced.
+
+## 4. Accounting and reinvestment evidence
+
+Use the direct NFC compensation/GVA wage share, the direct NFC ME+NRC investment flows and the direct NFC net operating surplus. Their current-dollar units match. The direct wage share agrees with the clean D10 estimator input up to text precision: largest absolute difference 4.44e-16 over 94 years.
+
+For descriptive comparisons only, define:
+$$
+I^P=I_{\mathrm{ME}}+I_{\mathrm{NRC}},\qquad
+\omega=W/\mathrm{GVA},\qquad
+\Pi^{gross}=\mathrm{NOS}+\mathrm{CFC},
+$$
+$$
+\chi^{P,net}=I^P/\mathrm{NOS},\qquad
+\chi^{P,gross}=I^P/(\mathrm{NOS}+\mathrm{CFC}).
+$$
+
+Both surplus denominators are positive throughout 1931-2024. These ratios compare investment with surplus; they do not trace financing exclusively to retained earnings or identify normal reinvestment.
+
+A separate accounting defect must be repaired: NFC_TAX is labeled taxes on corporate income (T11400, line 28), but the D10 producer assigns it to production/import taxes and calculates gross operating surplus as GVA minus compensation minus NFC_TAX. That formula is not validated by the source concept. This audit uses NOS+CFC instead and does not alter any accounting file. Direct NOS and compensation/GVA do not inherit that particular subtraction error.
+
+There are 93 annual changes from 1932 through 2024 and 46 increases in wage share:
+
+| Pattern during those 46 increases | Net surplus denominator | Gross surplus denominator |
+|---|---:|---:|
+| Productive investment/surplus ratio increases | 37 | 31 |
+| Surplus declines | 25 | 11 |
+| Surplus declines while nominal productive investment increases | 18 | 5 |
+
+The gross-surplus joint cases are 1945, 1946, 1952, 1960 and 1970. For 1974-2024 there are eight joint cases using net surplus and none using gross surplus. In the one-year timing comparison, a prior-year wage-share increase coincides with current-year smaller surplus and greater investment in 13 net-surplus cases and four gross-surplus cases. This does not establish a response function or causal ordering.
+
+For 1959-1960, the wage share rises from 62.87% to 63.87%; nominal ME+NRC investment rises from $30.805 billion to $33.516 billion. Net surplus falls from $49.776 billion to $47.915 billion; gross surplus falls from $76.464 billion to $75.475 billion. Investment per 100 dollars of gross surplus rises from 40.3 to 44.4. ME+NRC remain approximately 84.6% of investment in both years.
+
+The historical example supports the possibility that investment expands while the wage share rises and operating surplus contracts. It does not establish that this mechanism explains the full-sample coefficient pattern. Median nominal productive-investment growth is 7.4% during wage-share increases and 8.9% during declines. Five wage-rise years have a rising net-surplus investment ratio despite falling investment, showing why the ratio alone is insufficient.
+
+No inference about real operating-capital growth is drawn from nominal flow increases. Matched real investment, withdrawals and stock levels remain to be reconciled.
+
+Evidence: [counts and full year lists](reinvestment_counts.csv), [historical levels and ratios](historical_examples.csv), and [full R output](R_audit_stdout.txt).
+
+## 5. R1 and the coefficient-to-capacity correspondence
+
+The normal path remains a constructed counterfactual:
+$$
+g_{Y^p}^N=\theta^N(\omega)g_K^N,\qquad \mu^N=1.
+$$
+Minimal normal reinvestment is a maintained condition of that construction. Historical realization and reinvestment remain endogenous.
+
+At an interior implemented/desired choice, fixed frontier and positive normal accumulation G:
+$$
+b^N=\Phi(q^*)-q^*,\qquad b^N_\omega=-\omega q^*_\omega,\qquad
+\theta^N=1+b^N/G.
+$$
+Allowing accumulation to respond, while retaining those other conditions:
+$$
+\frac{d\theta^N}{d\omega}
+=-\frac{\omega q^*_\omega}{G}
++\frac{1-\theta^N}{G}G_\omega.
+$$
+For 0<theta^N<1, a positive total response requires
+$$
+G_\omega>\frac{\omega q^*_\omega}{1-\theta^N}.
+$$
+Endogenous reinvestment makes a sign reversal possible; it does not establish the required response. At theta^N=1, the accumulation term vanishes locally; for theta^N>1 its sign reverses.
+
+The current normal closure uses chi*r minus depreciation. For gross capital in operation, the empirical stock-flow bridge must instead account explicitly for physical withdrawals:
+$$
+g_K^{op}=\frac{I_{\mathrm{ME}}^{real}+I_{\mathrm{NRC}}^{real}-R_K^{real}}{K^{op}},
+$$
+with units and instantaneous/annual growth conventions stated. The existing depreciation notation cannot silently substitute accounting capital consumption for physical retirement.
+
+The D12 interaction sum remains a valid conditional output-equation calculation:
+$$
+e_{\mathrm{ray}}^Y=\beta_M+\beta_N+(\delta_M+\delta_N)\omega.
+$$
+It is not automatically the normal-path theta. At fixed composition it describes proportional expansion in the fitted equation. Establishing a capacity interpretation additionally requires compatible normal labor/productivity paths, accumulation conditioning and realization restrictions. With y=y^p+v and v=ln(mu), normal mu=1 does not remove historical utilization from the fitted relation.
+
+The 0.34/0.36 illustrations are closed as hypothetical normal-path arithmetic. They must not be presented as matched NFC capacity magnitudes from the current gross-stock estimates. The 1959-1960 example is retained as observed nominal accounting.
+
+Notation remains A/a, B/b and Q/q as level/growth pairs; y,k are log levels, g_Y,g_K are growth rates; kappa=ln(M/N) is composition, not mechanization growth q.
+
+## 6. Productive investment and effective wage pressure
+
+The author selected productive investment share:
+$$
+s_I^P=\frac{I_{\mathrm{ME}}^{NFC}+I_{\mathrm{NRC}}^{NFC}}{I_{\mathrm{TOTAL}}^{NFC}},
+\qquad C=\omega^{NFC}s_I^P.
+$$
+
+This is an index of wage pressure weighted by investment allocation. It is not a direct measurement of wages attributable to machinery and structures. Asset categories are not a separately measured producing sector.
+
+Within the matched NFC investment partition, the direct productive share is essentially one minus the IP investment share, subject to source rounding. It differs from the older IP stock-share adjustment and from a corporate-sector investment weight. The current gross-stock models use raw NFC wage share, not C.
+
+In matched monetary accounts, chi^P=s_I^P*(I_total/Pi). Connecting that relation to real operating-capital growth requires price conversion. If C replaces omega in managerial choice, the economic mapping and timing must be specified before treating it as an R1 empirical primitive. Holding the investment share fixed merely rescales the distribution variable; allowing it to move adds a joint investment-allocation channel. No coefficient or capacity series for C is estimated here.
+
+Retain raw NFC wage share as a comparison and C as the author-selected candidate for subsequent validation. Do not insert C values into coefficients estimated on raw omega.
+
+## 7. Inference: what is verified and what remains open
+
+| Full-sample no-trend object | Machinery interaction p | Structures interaction p | Effective n / residual df |
+|---|---:|---:|---:|
+| LL11 | 0.01072444 | 0.03718134 | 91 / 76 |
+| LL22 | 0.05157803 | 0.07059010 | 89 / 68 |
+
+The producer calculates residual variance times inverse X'X and Student-t probabilities. Stored t and p arithmetic reproduces exactly. That identity is not evidence of proper inferential calibration.
+
+The model objects omit the full coefficient covariance, so significance of d=delta_M+delta_N is not established:
+$$
+\operatorname{Var}(\hat d)=V_{MM}+V_{NN}+2V_{MN}.
+$$
+
+The producer assigns integration/interaction pass strings as execution-contract statuses; it does not calculate integration tests there. Earlier D11 readiness screens do not settle the exact log/interacted specification. The full-sample trend-included interaction sums (-0.595/-1.477) and no-trend sums (+2.062/+2.462) remain a consequential specification sensitivity.
+
+Current E10V governance identifies adapted IM-OLS as baseline direction and RDOLS as comparator; D12V RDOLS doctrine is archived as superseded. This does not prove that every existing IM-OLS implementation satisfies the required theory. Retain raw interactions and inspect the exact estimator, deterministic terms, common stochastic trends, generated-state construction and covariance implementation.
+
+Vogelsang and Wagner's [2024 multivariate-polynomial paper](https://irihs.ihs.ac.at/id/eprint/6953/) explicitly treats cross-products, distinguishes standard asymptotic from fixed-bandwidth inference, and requires full design for pivotal fixed-bandwidth inference. Its conditions and modified-residual construction must be checked. Counting generated columns and reusing the 2014 linear tables does not establish validity. A HAC substitution alone cannot establish the appropriateness of an estimator for this design.
+
+Future inference must retain the full covariance and test the interaction sum directly, use a two-sided test unless a directional hypothesis is justified independently, report confidence intervals for meaningful fitted derivatives, and assess stability. Any bootstrap requires a validated dependence structure and null-specific design. Nothing is estimated or tested here.
+
+Evidence: [stored inference arithmetic](existing_inference_audit.csv), E10-E13, and the current source protocol files in the evidence ledger.
+
+## 8. Impact and explicit supersession
+
+| Material | Current audit disposition |
+|---|---|
+| R1 conditional proofs, canonical closure and fixed argumentative chain | Retain |
+| Gross-survival versus net-depreciation distinction | Retain; apply correct sector and withdrawal concepts |
+| All 34 D12C/F/F-R model objects | Preserve as diagnostic artifacts; matched NFC capacity interpretation suspended |
+| Earlier recommendation to lead with gross-stock LL11/LL22 as capacity magnitudes | Superseded by this audit |
+| Earlier coefficient sums, source-copy identities and basis-restoration arithmetic | Retain as arithmetic; no automatic capacity identification |
+| Earlier warm-up exclusion language | Superseded by author's clarification: limitations accompany candidates, not automatic exclusions |
+| D10-derived GOS using NFC_TAX as production taxes | Hold for accounting correction; direct NOS/compensation remain separately usable |
+| Older S50/S61 net-stock estimates | Separate source route; not automatically affected by this D05 selection, and not a physical-capital substitute |
+| Capacity or utilization exports consuming affected D10 stocks | Require explicit dependency inventory before any renewed use |
+| Chile | Exploratory status retained; no blanket finding of contamination |
+| Authorial examples | First adopted pair stays bounded; measurement prose and quantitative payload require reconciliation |
+| Missing corrected 2.5A package | Pinned, unresolved; no inferred measurement ratification |
+
+The [checkpoint review scope](checkpoint_review_scope.csv) lists all 21 preserved documents. They were not rewritten in this pass. This overlay records the current ceiling for future use; it does not pretend historical checkpoint wording is already reconciled.
+
+## 9. Bounded implementation specification — future authorization required
+
+| Step | Required work | Completion evidence |
+|---|---|---|
+| P1 Sector mapping | Replace FIN selectors with verified NFC primitive definitions; check parent sector, table, asset, unit and vintage | Explicit six-object mapping, lineage manifest, input hashes and failure on sector mismatch |
+| P2 Prices and operating stocks | Justify investment-price/guardian protocol, fixed valuation, initial history, physical survival/withdrawals and parameter provenance | Reproducible R construction and stock-flow identities; net-anchor and warm-up limitations recorded; no automatic date exclusions |
+| P3 Surplus and reinvestment | Correct tax taxonomy; reconcile direct NOS, gross surplus, retained earnings and investment ratios | Accounting bridge without conflating corporate taxes, production taxes or financing sources |
+| P4 Distribution state | Document raw omega and author-selected investment-weighted C, including timing and joint allocation interpretation | Defined numerator/denominator, sample support, stochastic classification and comparison specification |
+| P5 Estimation and inference | Implement the current governed estimator after theoretical/design validation; preserve complete design/covariance and proper tests | Exact sample/design metadata, two-sided sum test and intervals, specification/stability evidence, validated critical values or bootstrap |
+| P6 Capacity and manuscript use | Establish R1 normal-path correspondence and realization assumptions before capacity construction; select preferred estimate for substantive reasons | Matched capacity/utilization construction, uncertainty/limits and updated claim ledger; authorial prose checked against fixed backbone |
+
+All scientific construction, estimation and plotting in any later pass must be performed by R code that produces its results. Python remains orchestration and audit support. Existing results must be preserved beside corrected outputs so the sector effect is not confused with estimator, distribution-variable or specification changes. No such implementation is authorized or executed by this audit.
+
+Remaining authorial adjudications: normal surplus concept and its empirical bridge; timing and decision-rule role of C; acceptable price/initialization assumptions; and eventual preferred estimate and magnitude interpretation. The source sector is a factual correction, not a preference to be settled by selecting favorable coefficients.
+
+## 10. Audit completion and evidence
+
+This audit is complete when its claims resolve to exact source paths, its numerical evidence is reproducible without producer scripts or fits, all 34 linked objects are inventoried, its repair dependencies are explicit, and source/manuscript fingerprints are unchanged. It does not certify a completed measurement repair or advance the manuscript to a new stage.
+
+- [R reproducer](audit_existing_us_inputs.R): two arguments, empirical repository and this external audit-output directory. It reads existing files and writes only audit tables outside the repository.
+- [Source evidence ledger](source_evidence_ledger.csv): exact paths, verified lines, excerpts and file hashes.
+- [Source inventory](source_inventory.csv), [identity checks](source_identity_checks.csv), [model scope](affected_models.csv).
+- [Reinvestment counts](reinvestment_counts.csv), [historical examples](historical_examples.csv), [inference arithmetic](existing_inference_audit.csv).
+- [Input fingerprints](input_fingerprints_before.json), [validation and preservation](validation.json).
+- [R stdout](R_audit_stdout.txt), [R stderr](R_audit_stderr.txt). R exited successfully; stderr contains only startup locale warnings.
+
+The preservation check covers 742 fingerprinted files, including empirical sources/artifacts, existing checkpoint documents and manuscript TeX/bibliography files. A separate comparison also checks the prior 444-file empirical and 21-document checkpoint snapshots. The final validation record governs the confirmed counts.
+
+Final disposition: R1 retained; descriptive reinvestment evidence retained with limits; examples closed; NFC measurement and inference repair specified; implementation pending.

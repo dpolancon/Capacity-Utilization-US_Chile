@@ -1,0 +1,31 @@
+{
+  "checkpoint": "ROPE-R2-AXIS-EXPLORATION-01",
+  "date": "2026-11-01",
+  "update": "strategic-selectivity-critical-inquiry-lock",
+  "artifact_path": "C:\\Users\\User\\.codex\\visualizations\\2026\\10\\31\\01a1903a-e9c2-7713-b355-8521e260a8bf\\rope-government-by-numbers-outline.html",
+  "artifact_sha256": "AEEFE332433C3B4CD58FBEF939C3DB06A83E220C09A2FD4229811E93227B811E",
+  "previous_update_snapshot": "BEFORE.html",
+  "previous_update_sha256": "C7E6B7D67298AD3E7B0DCE4CD74D533887009123218878BE82C841E1B3EFD4E2",
+  "original_checkpoints": [
+    {
+      "path": "C:\\Users\\User\\.codex\\visualizations\\2026\\10\\31\\01a1903a-e9c2-7713-b355-8521e260a8bf\\rope-rise-and-fall-outline.html",
+      "sha256": "F115E57D5EDF02E399583358D656DBDB8290F35DE689B4C0CA0B21D1D79AD11D",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_axis_feasibility_2026-11-01\\REVISION_2_CHECKPOINT.html",
+      "sha256": "F115E57D5EDF02E399583358D656DBDB8290F35DE689B4C0CA0B21D1D79AD11D",
+      "unchanged": true
+    }
+  ],
+  "status": "updated_for_calibration_no_rewriting",
+  "locked_role": "Baran and Sweezy critical inquiry into American capitalism and Keynesian governance in the Fordist era is central; theory not endorsed; presentation and explanations remain open.",
+  "method": "Historical strategic-selectivity inquiry into institutions, relationships, authority and strategies; no statistical ranking or matched-series reconstruction prescribed. Historical grounding retained.",
+  "controls": "Old notes and treatments preserved; choices cannot unset central role. Critical-step controls apply to presentation. §3.2 treatment remains disabled.",
+  "state_schema": 4,
+  "default_route": "crisis",
+  "default_breadth": "full",
+  "validation": "INTERACTION_CHECK.json",
+  "repository_verification": "PRESERVATION_RECEIPT.json",
+  "scope": "§3.2 protected; five sections; coloniality exploratory; 1988–1996 reserved; no manuscript, bibliography, notes, controls or Git edits; no Gate A or LaTeX integration"
+}

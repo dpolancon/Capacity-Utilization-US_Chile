@@ -1,0 +1,87 @@
+{
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "operations": [
+    {
+      "path": "literature/RaddockForest1976_NewEstimates_CU.pdf",
+      "operation": "create-new",
+      "sha256": "8CAFC6BCC3E03CC8E489BC7B18D96BC1AC188459F71DC645F7E69A23015504CD",
+      "bytes": 11593795
+    },
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "operation": "update",
+      "sha256": "CEB330A72C8D2E0AF261574264BDDC22B0BA6422A7EE1C63551B7AA0DFF3A535",
+      "bytes": 9987,
+      "expectedOriginalSha256": "5E6B1E38419E6EEE04827AE73E2FB4298DA2A576825700DA6063C248F73A984D",
+      "annotationMode": "prepend",
+      "annotationBytes": 1422,
+      "originalBodyPreserved": true
+    },
+    {
+      "path": "literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+      "operation": "update",
+      "sha256": "480D088D73761584A3DDB802CACF7C14A1B823CD11625FF1004A0DD17FA547B3",
+      "bytes": 7405,
+      "expectedOriginalSha256": "8EB7215E05899A72C66564FD9F3129B3B92816DA527549E92DE84B5722E01334"
+    },
+    {
+      "path": "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+      "operation": "create-new",
+      "sha256": "1A2C80D8339B442B61B34BE38D778249CBF0B3C6B27EAFCE76A3190D7CA635C7",
+      "bytes": 4796
+    },
+    {
+      "path": "literature/notes/SRC_eckstein_fromm1968_price_equation.md",
+      "operation": "create-new",
+      "sha256": "B47568272AF0CCFD9FDB4621F307B935592A437514CA1703109F750AC504874D",
+      "bytes": 3103
+    },
+    {
+      "path": "literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading.md",
+      "operation": "update",
+      "sha256": "3068CDAC5EB377A070C646206F6B1BBE4AD1642535D1396380EEE028B7A428C0",
+      "bytes": 5880,
+      "expectedOriginalSha256": "886A6C23D9BB6FE7F2812FEBB7AB8C87E9E6C83D95F99F4CC8D1DD229D5AF457"
+    },
+    {
+      "path": "literature/notes/SRC_raddock_forest1976_revision_vintage.md",
+      "operation": "create-new",
+      "sha256": "6FA5FEF3DFE3694B977E149DE751F5247FDF72A4C5835223598D7A88B8F3C533",
+      "bytes": 3107
+    },
+    {
+      "path": "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "operation": "update",
+      "sha256": "0BF1500A0B7813E574259D1222D510B24252651F6D77F95A95C1F07E13C9C8F7",
+      "bytes": 21491,
+      "expectedOriginalSha256": "4C2BEDCBD244689B581F44B09BD59CE3A7DA76E4CA67F489AD092A7ACCD2517B"
+    },
+    {
+      "path": "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "operation": "update",
+      "sha256": "6A71D454ED8EBA3CA37D86FE16BD99F5021D5F09C864B29D80C14055564B2065",
+      "bytes": 8645,
+      "expectedOriginalSha256": "F8290FE52825AF72590C9D78F0B1FC7A3B93E43822B6597068684322DF8710AB"
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "operation": "update",
+      "sha256": "D9385A8AB9AA27096F9B7B0A3B0D24B79E0EEFC6860261074DD7DDC50DA3025A",
+      "bytes": 6075,
+      "expectedOriginalSha256": "E9A795E39458532896EAC0AE99C4FD3FA448AFB578E7B8784E78D80436AF70CF",
+      "annotationMode": "append",
+      "annotationBytes": 835,
+      "originalBodyPreserved": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+      "operation": "update",
+      "sha256": "D80E8952D2AF381FF4FF4683EBF7917505BCDEFCC6CDB2EEFD0ABE1B7D01EB52",
+      "bytes": 29301,
+      "expectedOriginalSha256": "062049490AD58F3CF9275161BFB0015A9CACF05EE5356ADF20F569ACD90CF652"
+    }
+  ],
+  "wikiLinksChecked": 129,
+  "brokenLinks": [],
+  "scope": "Source and argument notes, a 1976 original article, brief revision4; no manuscript edits"
+}

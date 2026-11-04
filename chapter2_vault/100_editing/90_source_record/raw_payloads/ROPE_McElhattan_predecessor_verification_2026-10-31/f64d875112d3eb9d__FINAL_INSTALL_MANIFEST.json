@@ -1,0 +1,93 @@
+{
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "operations": [
+    {
+      "path": "literature/RaddockForest1976_NewEstimates_CU.pdf",
+      "operation": "create-new",
+      "sha256": "8CAFC6BCC3E03CC8E489BC7B18D96BC1AC188459F71DC645F7E69A23015504CD",
+      "bytes": 11593795
+    },
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "operation": "update",
+      "sha256": "8CF13FD2BAA1787C12CBAB7957D21B6152910C382FF547BDE7A989C8AFEF2114",
+      "bytes": 10068,
+      "expectedOriginalSha256": "5E6B1E38419E6EEE04827AE73E2FB4298DA2A576825700DA6063C248F73A984D",
+      "annotationMode": "prepend",
+      "annotationBytes": 1503,
+      "originalBodyPreserved": true
+    },
+    {
+      "path": "literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md",
+      "operation": "update",
+      "sha256": "D1C43BFB96C33B607FFDC9DD9C8D61BF1541B3BC85AABFA42B57343AF64D98BC",
+      "bytes": 7564,
+      "expectedOriginalSha256": "8EB7215E05899A72C66564FD9F3129B3B92816DA527549E92DE84B5722E01334"
+    },
+    {
+      "path": "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+      "operation": "create-new",
+      "sha256": "C6906F50EEADCDAD868F1D2262652711BCE94531934727AE368CC16CAA9DD15C",
+      "bytes": 5414
+    },
+    {
+      "path": "literature/notes/SRC_eckstein_fromm1968_price_equation.md",
+      "operation": "create-new",
+      "sha256": "30A27C396DA41D6BF71D3119C4A58B62D9F3F5844C52AD8BB4DA3912A4F45CCE",
+      "bytes": 6268
+    },
+    {
+      "path": "literature/notes/SRC_mcelhattan1978_cu_inflation_targeted_reading.md",
+      "operation": "update",
+      "sha256": "2354D47BB3E29A4F7C8D22B9535C6388EA37B75970F1A8AF9B26CEF7E367AD8E",
+      "bytes": 6561,
+      "expectedOriginalSha256": "886A6C23D9BB6FE7F2812FEBB7AB8C87E9E6C83D95F99F4CC8D1DD229D5AF457"
+    },
+    {
+      "path": "literature/notes/SRC_raddock_forest1976_revision_vintage.md",
+      "operation": "create-new",
+      "sha256": "651CC31E40C16FE0676E37974465D0FCFABBBDF4869D1EB772134D8BB45F8AC9",
+      "bytes": 3109
+    },
+    {
+      "path": "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "operation": "update",
+      "sha256": "16725A54D38D7D69F5ED0A9B65D29D94E7700E23FF2D0674C968ACD24663792F",
+      "bytes": 22373,
+      "expectedOriginalSha256": "4C2BEDCBD244689B581F44B09BD59CE3A7DA76E4CA67F489AD092A7ACCD2517B"
+    },
+    {
+      "path": "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "operation": "update",
+      "sha256": "2AAFA10BB8F519C867F2997E177014F696D96141F04E8AD8D348E676C5CED472",
+      "bytes": 8801,
+      "expectedOriginalSha256": "F8290FE52825AF72590C9D78F0B1FC7A3B93E43822B6597068684322DF8710AB"
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "operation": "update",
+      "sha256": "C92612423C244A12BFC5774F5C7EB2E9DD57C6690C8C293C425FD596C190AE78",
+      "bytes": 6174,
+      "expectedOriginalSha256": "E9A795E39458532896EAC0AE99C4FD3FA448AFB578E7B8784E78D80436AF70CF",
+      "annotationMode": "append",
+      "annotationBytes": 934,
+      "originalBodyPreserved": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+      "operation": "update",
+      "sha256": "3A1A593B77ABC9866E409A3F563AB6EDECBC08EE9FB67A2D12D5951B32F81BA9",
+      "bytes": 25180,
+      "expectedOriginalSha256": "062049490AD58F3CF9275161BFB0015A9CACF05EE5356ADF20F569ACD90CF652"
+    }
+  ],
+  "wikiLinksChecked": 129,
+  "brokenLinks": [],
+  "scope": "Source and argument notes, recovered1976 original, author-supplied1968 source, brief revision4; no manuscript edits",
+  "userAddedOriginal": {
+    "path": "literature/Eckstein-PriceEquation-1968.pdf",
+    "sha256": "1705D3263CD92BFD12DF01772FFF5DBDB2612A8CACB647E487029AEB7CA1F312",
+    "origin": "User supplied during current verification pass; not created or changed by agent",
+    "preserve": true
+  }
+}

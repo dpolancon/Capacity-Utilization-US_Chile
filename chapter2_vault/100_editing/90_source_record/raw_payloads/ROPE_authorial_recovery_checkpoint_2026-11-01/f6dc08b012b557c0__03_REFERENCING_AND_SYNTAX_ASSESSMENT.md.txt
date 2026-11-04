@@ -1,0 +1,78 @@
+# Referencing modes and syntactic variety: bounded editing assessment
+
+1 November 2026 · Assessment and proposed controls, not a completed citation-style rewrite
+
+## Recommendation
+
+Use citation placement to serve the argumentative role of a sentence. Name an author when their reasoning, intervention or disagreement matters. Foreground an institution, operation or historical change when that is the subject, placing its source near the supported claim. A paragraph may use both forms. Variation should follow changes in the work of the prose, not a quota for narrative citations, parenthetical citations or sentence lengths.
+
+The connected draft already needs narrative attribution for Baran–Sweezy, Klein, Perry, McElhattan and Weisskopf because their different questions are part of the history. Replacing their names throughout with anonymous propositions would weaken the argument. Conversely, repeatedly opening every paragraph with an author and year would turn institutional reconstruction into an annotated bibliography. The Fed's calculations, revisions and publication are suitable subjects in their own right.
+
+Separate three meanings of “block referencing”:
+
+- **Attribution across a bounded run of sentences:** one source may support several consecutive claims when its scope is clear. Introduce the source and distinguish where the author's interpretation begins. A terminal parenthesis must not appear to support every claim in a mixed-source paragraph.
+- **Grouped references:** several works can share a parenthesis when they support the same stated proposition. Contrasting findings, different methods and separate historical actors should normally receive separate attribution. The presence of two sources does not imply independent corroboration if one depends on the other.
+- **Block quotation:** reserve an indented verbatim passage for wording that is itself the object of interpretation. It requires exact transcription, the accessed edition and a locator, with the reason for quoting explained in the surrounding prose. No block quotation is needed simply to create visual or syntactic variety. None is proposed here.
+
+These are proposed project rules. No target-journal citation or quotation threshold has been newly checked or imposed.
+
+## Skill selection and precedence
+
+| Source inspected | Use in this task | Boundary |
+|---|---|---|
+| [ARS econ-write](C:/ReposGitHub/academic-research-skills/econ-write/SKILL.md) | Bounded economics writing; clear subjects and operations; citation identity and version integrity; claims calibrated to evidence; conclusion as synthesis rather than repeated inventory. | Apply its instruction to adapt by paper type. Its compression commands, rigid short-sentence examples, universal present tense, generic introduction formula and one-page prescription do not override the author's historical cadence, explicit no-compression instruction or existing architecture. No econometric identification apparatus is added. |
+| [ARS prose-register-critic redirect](C:/ReposGitHub/academic-research-skills/prose-register-critic/SKILL.md) → [shared prose discipline](C:/ReposGitHub/academic-research-skills/shared/protocols/prose_discipline_protocol.md) | Protected technical vocabulary; contextual review of abstraction; repeated openings, contrast templates and editorial commentary; diagnostic signals rather than automatic rewriting. | The repository version is a deprecated compatibility surface pointing to the canonical protocol and checker. This supersedes use of the older installed standalone skill for this assessment. Pattern flags do not determine authorship, voice fidelity, source validity or historical correctness. |
+| [User-specified UMass skill](C:/Users/User/.codex/skills/umass-applied-econometrics/SKILL.md) | Clear agents, substantive links between distribution and accumulation, institutionally grounded interpretation of indicators, measured critical tone, transparency about transformations. | The supplied/local version governs this invocation. No VECM, integration-order tests, new plots, coefficient interpretation or bootstrap work applies to this historical paper. Do not turn its illustrative political-economy mechanisms into new claims. Its mandated introduction wording is outside scope and does not govern this conclusion. |
+
+The ARS repository also contains a differently developed UMass methodological skill. It was not silently substituted for the user-specified version. The skill hashes are recorded in the checkpoint baseline. No skills or ARS repository files are edited.
+
+The selected skills do not provide a complete policy for removing historical page locators. The locator rules below are a project-specific editorial proposal derived from the existing evidence and preservation commitments, not a rule falsely attributed to a skill. The author's instructions and the locked protection of historical processes and explicit connective references govern throughout.
+
+## Which mode serves which purpose?
+
+| Mode | Appropriate use here | Protection |
+|---|---|---|
+| Named author with year/locator integrated | A particular interpretation or intervention: Baran–Sweezy's replacement argument, Perry's bottleneck example, Weisskopf's transformation. | Preserve the actual speaker. Greenwald, Edmonson and Perry must not become claims authored by Klein merely because their comments occur in the same published item. |
+| Historical subject with parenthetical support | A reconstruction operation, numerical revision, survey design or documented publication event. | Put support next to the relevant operation or quantity. Avoid placing a compound parenthesis after several claims whose sources differ. |
+| Bounded paragraph attribution | Several consecutive claims from one identified source or passage, followed by a visibly distinct interpretation. | Reintroduce the source or locator when the evidence changes, a new paragraph begins, or another voice intervenes. Do not assume attribution automatically extends across an entire subsection. |
+| Grouped parenthesis | A genuinely shared proposition, with each work contributing to that proposition. | Do not group McElhattan and Weisskopf in a way that implies a shared vintage, benchmark or conclusion. Preserve separate locators where distinct claims require them. |
+| Authorial synthesis with supporting body passages | A conclusion drawing together relations already demonstrated in the article. | Keep source credit where it matters; map the synthesis to the body and exact source support in the log. An internal log cannot replace a visible citation that the reader needs to know who made a claim. |
+| Short quotation or block quotation | The exact historical wording, not merely the information it conveys, is necessary to the argument. | Verify quotation text and edition before proposing it. Page omission is not eligible. No new quotation has been introduced. |
+
+## Page-locator decisions
+
+**Keep visible locators** for exact quotations, figures or tables, numerical results, a distinctive construction or transformation, a contested interpretation, and a claim whose meaning depends on a particular passage. This includes the Baran–Sweezy index and replacement argument, the rate revision, the benchmark conditions, and Weisskopf's appendix. Keep named-commenter page ranges in the Brookings discussion. Citation shortening must not erase uncertainty or attribution mediated through another author.
+
+**Page omission may be eligible** for a whole-work reference, a broad orientation already developed with precise attribution, or a concluding synthesis that makes no new passage-specific assertion. Eligibility is contextual, not a rule that conclusions need no pages. A sentence assigning a specific mechanism to an author can still need a pinpoint even in the conclusion. Retain the exact locator in the evidence log whether or not it remains visible.
+
+**Do not invent pages** for unpaginated records. The Board history and Munroe timeline use section/paragraph or event-row descriptions in the log. For an accepted manuscript, retain its version and pagination rather than substituting the journal's page span. English 1968 Baran–Sweezy locators cannot migrate to the Spanish edition. Hansen's accessed reprint is distinct from its original pamphlet. Klein's PDF has no single global page offset. Those distinctions already reside in the W5 ledger and are copied into this checkpoint.
+
+No page locator has been removed from the pre-existing connected draft in this pass. The new conclusion retains pinpoints for the specific Baran–Sweezy appropriation, Weisskopf transformation and McElhattan criterion. Its broader recapitulations are mapped to existing body passages and source locators in the new decision log. This distinguishes new conclusion citation choices from changes to previously established citations.
+
+## Proposed next editing pass
+
+1. Freeze this external connected draft by hash. Retain the W5 source identities as the source register; maintain a separate style-decision overlay, not a competing bibliography.
+2. Choose a three-paragraph pilot: **AR-031-04** for an author's argument and a bounded attribution run; **AR-044-03** for institution-led quantitative history and a parenthetical source; **AR-05-04** for a synthesis containing distinct analytical uses. These passages test different functions without recasting §3.2.
+3. Mark claim spans before moving citations. For each source, distinguish direct evidence, mediated attribution, the source author's interpretation, and this article's synthesis. Preserve all qualifications and the object of each connective claim.
+4. Produce full before/after alternatives externally. Change sentence openings, clause structure and citation placement together where needed. Do not remove historical steps or impose a net word reduction. An acceptable outcome may retain the existing mode.
+5. Check the pilot against the claim/source map, the author's AK register and neighboring paragraphs. Inspect diagnostic flags manually. Reject any candidate that obscures the actor, broadens a citation's scope, loses a needed locator or turns interpretation into a documented historical influence.
+6. Record outcomes before extending the method. The state sequence is `proposed → externally applied → semantically checked → author-reviewed`; active manuscript installation remains a separate user-directed action. These states record the current external scope, not a new approval requirement imposed by a skill.
+
+The pilot has been designed and logged, not executed as a whole-draft syntax pass. The only revisions to the inherited body remain the three authorized precision repairs.
+
+## Decision log and checkpoint controls
+
+`REFERENCING_DECISION_LOG.json` contains populated decisions, not an empty template. Each record stores the paragraph and claim span, source identities, accessed-version information inherited from W5, exact locators, current and proposed display modes, rationale, whether the record is a proposal or an applied new-conclusion decision, and the draft/paragraph hash to which it applies. `REFERENCING_DECISION_LOG.md` supplies a readable index.
+
+A future edit is stale if its paragraph hash no longer matches. Reconcile it with the intervening change before applying it. Record retained decisions as well as alterations, particularly where a request for variation would weaken source accountability. Track visible-locator treatment separately from retained evidence locators. Never overwrite the latter when shortening display. Retain full before/after prose and link each changed citation to its claim span. Numerical equality between citation counts is not proof that coverage is preserved.
+
+The live W5 ledger has 19 identities and 57 recorded occurrences for its own staging revision. The external candidate has different paragraph identifiers and a new conclusion; it must not be declared automatically reconciled by that occurrence count. This checkpoint uses an overlay and copied source metadata. Updating the active occurrence ledger belongs to a later authorized integration task.
+
+## Diagnostic results and manual disposition
+
+The canonical ARS checker ran offline on the external connected prose, excluding its status banner and HTML identifiers. It flagged two patterns:
+
+- **AR-032-05, repeated contrast formulas:** retain for this pass. The contrasts distinguish exploratory applications from a completed system and peak interpolation from cost-minimum estimation. These are protected substantive distinctions, not sufficient grounds for deletion. Any future syntax change must preserve both.
+- **AR-044-03, three consecutive sentence openings with “The”:** the checker supplies only an approximate line; the supplemental context record identifies the sentences beginning “The new manufacturing rate…,” “The seven-percentage-point difference…” and “The revision altered….” Treat this as a candidate for the proposed syntax pilot, not an error or an instruction to mechanically replace articles or name an author. The precision repair remains intact.
+
+The diagnostic is not a citation validator or a voice assessment. It does not establish that no other repetitive structures exist. No automatic substitutions were applied and no AI-authorship inference is made.

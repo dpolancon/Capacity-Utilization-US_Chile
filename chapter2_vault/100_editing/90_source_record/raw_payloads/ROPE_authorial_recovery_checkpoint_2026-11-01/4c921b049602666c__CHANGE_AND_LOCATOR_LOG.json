@@ -1,0 +1,1203 @@
+{
+  "task": 4,
+  "records": [
+    {
+      "schema_version": 1,
+      "record_type": "completed_agent_editorial_assessment",
+      "paragraph_id": "AR-031-01",
+      "input": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_03\\CONNECTED_REVIEW.md",
+        "file_sha256": "204947a0140188a5095e354d19771aaae674d0a4a9c82fe271728af38d8f4ddc",
+        "paragraph_sha256": "0872db6bf6d0705cfb9f51888b67599f5fdecf1667edb7b47e09e4bd84d0c972"
+      },
+      "output": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_04\\CONNECTED_REVIEW.md",
+        "file_sha256": "ab97fcbeeb517060501129fb38c44e4da338f6dbb60da1d8c36ae87f8618c61c",
+        "paragraph_sha256": "0872db6bf6d0705cfb9f51888b67599f5fdecf1667edb7b47e09e4bd84d0c972"
+      },
+      "diagnosed_problem": "The paragraph deliberately moves from public responsibility to a different explanation of productive possibilities. Its sustained sequence is useful; no local syntax or referencing defect requires change.",
+      "operation": "retain",
+      "allowed_operations": [
+        "syntax",
+        "rhythm",
+        "citation_placement",
+        "paragraph_flow"
+      ],
+      "before": "Hansen's program for employment joined support for purchasing power to public improvements, housing, health and other social services, alongside opportunities for private investment (Hansen, in U.S. Senate 1965, pp.2082–2085). Public expenditure and privately organized investment thus belonged within the same problem of putting productive resources to use. Samuelson's synthesis articulated stabilization with confidence in private economic activity. Baran and Sweezy approached the growing productive powers of American capitalism through a different question: what investment and expenditure would provide sufficient outlets for surplus absorption? Their inquiry in *Monopoly Capital* returned to the distance between available resources and their employment, while giving that distance a different explanation. The scale and timing of expenditure mattered to the realization of productive possibilities. Corporate and official measurements became materials for examining that relationship from within the economy whose organization they criticized.",
+      "after": "Hansen's program for employment joined support for purchasing power to public improvements, housing, health and other social services, alongside opportunities for private investment (Hansen, in U.S. Senate 1965, pp.2082–2085). Public expenditure and privately organized investment thus belonged within the same problem of putting productive resources to use. Samuelson's synthesis articulated stabilization with confidence in private economic activity. Baran and Sweezy approached the growing productive powers of American capitalism through a different question: what investment and expenditure would provide sufficient outlets for surplus absorption? Their inquiry in *Monopoly Capital* returned to the distance between available resources and their employment, while giving that distance a different explanation. The scale and timing of expenditure mattered to the realization of productive possibilities. Corporate and official measurements became materials for examining that relationship from within the economy whose organization they criticized.",
+      "claim_checks": {
+        "causal_direction": {
+          "verdict": "preserved",
+          "reason": "No public program reduced to private investment; no influence claim between Hansen/Samuelson and Baran–Sweezy.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0872db6bf6d0705cfb9f51888b67599f5fdecf1667edb7b47e09e4bd84d0c972"
+          }
+        },
+        "scope": {
+          "verdict": "preserved",
+          "reason": "Public employment, expenditure and private investment frame the surplus-absorption question.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0872db6bf6d0705cfb9f51888b67599f5fdecf1667edb7b47e09e4bd84d0c972"
+          }
+        },
+        "quantity": {
+          "verdict": "preserved",
+          "reason": "All numbers, dates, conditions and existing visible locators are unchanged.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0872db6bf6d0705cfb9f51888b67599f5fdecf1667edb7b47e09e4bd84d0c972"
+          }
+        },
+        "qualification": {
+          "verdict": "preserved",
+          "reason": "Public expenditure remains alongside private investment. Samuelson and Baran–Sweezy are not interchangeable explanations.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0872db6bf6d0705cfb9f51888b67599f5fdecf1667edb7b47e09e4bd84d0c972"
+          }
+        },
+        "agency": {
+          "verdict": "preserved",
+          "reason": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0872db6bf6d0705cfb9f51888b67599f5fdecf1667edb7b47e09e4bd84d0c972"
+          }
+        },
+        "attribution": {
+          "verdict": "preserved",
+          "reason": "Hansen’s locator stays beside his program. Samuelson and the surplus-absorption framing are established-body callbacks, not new propositions warranted by the Hansen citation.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0872db6bf6d0705cfb9f51888b67599f5fdecf1667edb7b47e09e4bd84d0c972"
+          }
+        },
+        "concept_ownership": {
+          "verdict": "preserved",
+          "reason": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0872db6bf6d0705cfb9f51888b67599f5fdecf1667edb7b47e09e4bd84d0c972"
+          }
+        }
+      },
+      "locators": {
+        "before": [
+          {
+            "source_id": "hansen1965reprint",
+            "speaker": "Alvin Hansen in the Senate reprint",
+            "exact_locator": "Printed pp.2082–2085",
+            "role": "Public improvements, housing, health/services and purchasing power",
+            "container_identity": "Hansen, Alvin H. 1965. \"After the War—Full Employment.\" Reprinted in U.S. Senate, Subcommittee on Employment and Manpower of the Committee on Labor and Public Welfare, *History of Employment and Manpower Policy in the United States, Parts III and IV*, vol. 6 of *Selected Readings in Employment and Manpower*, 2081–2092. Washington, DC: U.S. Government Printing Office. Reprint heading identifies a National Resources Planning Board pamphlet, 1943. [Accessed scan](https://files.eric.ed.gov/fulltext/ED020385.pdf).",
+            "accessed_version": "1965 Senate committee-print reprint, pp.2081–2092; title leaf inspected. Pamphlet heading reads 1943.",
+            "retained_source_locators": "Retained pp.2081–2082, 2082–2085, 2085–2087. PDF page = printed page −2045.",
+            "limits": "The 1942 catalog record is evidence of an earlier pamphlet, not an interchangeable edition. W5 confirmed the reprint ends at 2092 (next item begins 2093). Original-pamphlet PDF access returned 403; no textual identity or revision content is assumed.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "after": [
+          {
+            "source_id": "hansen1965reprint",
+            "speaker": "Alvin Hansen in the Senate reprint",
+            "exact_locator": "Printed pp.2082–2085",
+            "role": "Public improvements, housing, health/services and purchasing power",
+            "container_identity": "Hansen, Alvin H. 1965. \"After the War—Full Employment.\" Reprinted in U.S. Senate, Subcommittee on Employment and Manpower of the Committee on Labor and Public Welfare, *History of Employment and Manpower Policy in the United States, Parts III and IV*, vol. 6 of *Selected Readings in Employment and Manpower*, 2081–2092. Washington, DC: U.S. Government Printing Office. Reprint heading identifies a National Resources Planning Board pamphlet, 1943. [Accessed scan](https://files.eric.ed.gov/fulltext/ED020385.pdf).",
+            "accessed_version": "1965 Senate committee-print reprint, pp.2081–2092; title leaf inspected. Pamphlet heading reads 1943.",
+            "retained_source_locators": "Retained pp.2081–2082, 2082–2085, 2085–2087. PDF page = printed page −2045.",
+            "limits": "The 1942 catalog record is evidence of an earlier pamphlet, not an interchangeable edition. W5 confirmed the reprint ends at 2092 (next item begins 2093). Original-pamphlet PDF access returned 403; no textual identity or revision content is assumed.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "placement_reason": "Hansen’s locator stays beside his program. Samuelson and the surplus-absorption framing are established-body callbacks, not new propositions warranted by the Hansen citation.",
+        "visible_parentheses_before": [
+          "(Hansen, in U.S. Senate 1965, pp.2082–2085)"
+        ],
+        "visible_parentheses_after": [
+          "(Hansen, in U.S. Senate 1965, pp.2082–2085)"
+        ]
+      },
+      "connective_check": {
+        "incoming_object": {
+          "from": [
+            "Section 3 opening outside current reading copy"
+          ],
+          "object": "Hansen’s public program and Samuelson’s stabilization synthesis in the Section 3 opening"
+        },
+        "outgoing_object": {
+          "to": "AR-031-02",
+          "object": "Corporate and public observations used in a distinct critical inquiry"
+        },
+        "neighbors": [
+          "Section 3 opening outside current reading copy",
+          "AR-031-02"
+        ],
+        "result": "Incoming object: Hansen’s public program and Samuelson’s stabilization synthesis in the Section 3 opening. Outgoing object: Corporate and public observations used in a distinct critical inquiry. The connection remains explicit in the unchanged sequence or the named-object repair."
+      },
+      "voice_traits_used": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "remaining_preference": "Author may prefer the baseline cadence; no acceptance inferred.",
+      "editorial_outcome": "preserved",
+      "action_taken": "retained",
+      "authorization": {
+        "scope": [
+          "AR-031-01",
+          "AR-031-02",
+          "AR-031-03",
+          "AR-031-04",
+          "AR-031-05",
+          "AR-031-06",
+          "AR-031-07"
+        ],
+        "human_instruction_reference": "Execute the ten-task batch sequentially, preserving my voice and §3.2’s substance. Keep everything external and return the consolidated review package before any promotion to the main manuscript. Compression and LaTeX remain on hold.",
+        "status": "explicitly_authorized_external_batch"
+      },
+      "author_acceptance": {
+        "status": "not_inferred",
+        "evidence": null
+      },
+      "repair_count": 0,
+      "retained_or_restored": "reviewed-retained",
+      "preexisting_issue": null,
+      "source_verification": "inherited_project_findings_not_new_primary_reading"
+    },
+    {
+      "schema_version": 1,
+      "record_type": "completed_agent_editorial_assessment",
+      "paragraph_id": "AR-031-02",
+      "input": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_03\\CONNECTED_REVIEW.md",
+        "file_sha256": "204947a0140188a5095e354d19771aaae674d0a4a9c82fe271728af38d8f4ddc",
+        "paragraph_sha256": "765d0594ec2d8c44ca10ada1e36fc59862c6236d1e6c9cec5fe5c10b3fefb45f"
+      },
+      "output": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_04\\CONNECTED_REVIEW.md",
+        "file_sha256": "ab97fcbeeb517060501129fb38c44e4da338f6dbb60da1d8c36ae87f8618c61c",
+        "paragraph_sha256": "765d0594ec2d8c44ca10ada1e36fc59862c6236d1e6c9cec5fe5c10b3fefb45f"
+      },
+      "diagnosed_problem": "The base-year explanation and division of analytical work are clear. Retain the contrast with the Board’s implied-capacity construction.",
+      "operation": "retain",
+      "allowed_operations": [
+        "syntax",
+        "rhythm",
+        "citation_placement",
+        "paragraph_flow"
+      ],
+      "before": "Baran and Sweezy constructed their utilization series by combining the Federal Reserve's industrial production index with McGraw–Hill's industrial capacity index. Table 14 expressed the result relative to 1950 = 100; its value of 83 in 1963 thus registered a decline relative to the base year, not an operating rate of 83 percent (Baran and Sweezy 1968, pp.246–247 n.25 and Table 14). They brought two separately produced series into a comparison intended to show the persistence of unused resources alongside growing productive power. This was their own historical construction, distinct from the Board's derivation of implied capacity from production and reported operating rates. The corporate and public components supplied observations; the combination and the question asked of it belonged to the authors.",
+      "after": "Baran and Sweezy constructed their utilization series by combining the Federal Reserve's industrial production index with McGraw–Hill's industrial capacity index. Table 14 expressed the result relative to 1950 = 100; its value of 83 in 1963 thus registered a decline relative to the base year, not an operating rate of 83 percent (Baran and Sweezy 1968, pp.246–247 n.25 and Table 14). They brought two separately produced series into a comparison intended to show the persistence of unused resources alongside growing productive power. This was their own historical construction, distinct from the Board's derivation of implied capacity from production and reported operating rates. The corporate and public components supplied observations; the combination and the question asked of it belonged to the authors.",
+      "claim_checks": {
+        "causal_direction": {
+          "verdict": "preserved",
+          "reason": "No numerical equivalence between a relative index and an operating rate.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "765d0594ec2d8c44ca10ada1e36fc59862c6236d1e6c9cec5fe5c10b3fefb45f"
+          }
+        },
+        "scope": {
+          "verdict": "preserved",
+          "reason": "Explain Baran–Sweezy’s own combination and base-year convention.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "765d0594ec2d8c44ca10ada1e36fc59862c6236d1e6c9cec5fe5c10b3fefb45f"
+          }
+        },
+        "quantity": {
+          "verdict": "preserved",
+          "reason": "All numbers, dates, conditions and existing visible locators are unchanged.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "765d0594ec2d8c44ca10ada1e36fc59862c6236d1e6c9cec5fe5c10b3fefb45f"
+          }
+        },
+        "qualification": {
+          "verdict": "preserved",
+          "reason": "1950 = 100. 83 in 1963 is not an 83 percent operating rate. Their construction differs from the Board’s implied capacity.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "765d0594ec2d8c44ca10ada1e36fc59862c6236d1e6c9cec5fe5c10b3fefb45f"
+          }
+        },
+        "agency": {
+          "verdict": "preserved",
+          "reason": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "765d0594ec2d8c44ca10ada1e36fc59862c6236d1e6c9cec5fe5c10b3fefb45f"
+          }
+        },
+        "attribution": {
+          "verdict": "preserved",
+          "reason": "Keep the full Table 14/n.25 locator at the relative-index statement. The English 1968 edition remains distinct from Spanish 1988.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "765d0594ec2d8c44ca10ada1e36fc59862c6236d1e6c9cec5fe5c10b3fefb45f"
+          }
+        },
+        "concept_ownership": {
+          "verdict": "preserved",
+          "reason": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "765d0594ec2d8c44ca10ada1e36fc59862c6236d1e6c9cec5fe5c10b3fefb45f"
+          }
+        }
+      },
+      "locators": {
+        "before": [
+          {
+            "source_id": "baransweezy1968",
+            "speaker": "Paul Baran and Paul Sweezy",
+            "exact_locator": "Printed pp.246–247 n.25 and Table 14",
+            "role": "Combination of Fed production and McGraw–Hill capacity indexes",
+            "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+            "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+            "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+            "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "after": [
+          {
+            "source_id": "baransweezy1968",
+            "speaker": "Paul Baran and Paul Sweezy",
+            "exact_locator": "Printed pp.246–247 n.25 and Table 14",
+            "role": "Combination of Fed production and McGraw–Hill capacity indexes",
+            "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+            "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+            "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+            "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "placement_reason": "Keep the full Table 14/n.25 locator at the relative-index statement. The English 1968 edition remains distinct from Spanish 1988.",
+        "visible_parentheses_before": [
+          "(Baran and Sweezy 1968, pp.246–247 n.25 and Table 14)"
+        ],
+        "visible_parentheses_after": [
+          "(Baran and Sweezy 1968, pp.246–247 n.25 and Table 14)"
+        ]
+      },
+      "connective_check": {
+        "incoming_object": {
+          "from": [
+            "AR-031-01"
+          ],
+          "object": "Corporate/official measurements as materials of inquiry"
+        },
+        "outgoing_object": {
+          "to": "AR-031-03",
+          "object": "Why the McGraw–Hill denominator was preferred"
+        },
+        "neighbors": [
+          "AR-031-01",
+          "AR-031-03"
+        ],
+        "result": "Incoming object: Corporate/official measurements as materials of inquiry. Outgoing object: Why the McGraw–Hill denominator was preferred. The connection remains explicit in the unchanged sequence or the named-object repair."
+      },
+      "voice_traits_used": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "remaining_preference": "Author may prefer the baseline cadence; no acceptance inferred.",
+      "editorial_outcome": "preserved",
+      "action_taken": "retained",
+      "authorization": {
+        "scope": [
+          "AR-031-01",
+          "AR-031-02",
+          "AR-031-03",
+          "AR-031-04",
+          "AR-031-05",
+          "AR-031-06",
+          "AR-031-07"
+        ],
+        "human_instruction_reference": "Execute the ten-task batch sequentially, preserving my voice and §3.2’s substance. Keep everything external and return the consolidated review package before any promotion to the main manuscript. Compression and LaTeX remain on hold.",
+        "status": "explicitly_authorized_external_batch"
+      },
+      "author_acceptance": {
+        "status": "not_inferred",
+        "evidence": null
+      },
+      "repair_count": 0,
+      "retained_or_restored": "reviewed-retained",
+      "preexisting_issue": null,
+      "source_verification": "inherited_project_findings_not_new_primary_reading"
+    },
+    {
+      "schema_version": 1,
+      "record_type": "completed_agent_editorial_assessment",
+      "paragraph_id": "AR-031-03",
+      "input": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_03\\CONNECTED_REVIEW.md",
+        "file_sha256": "204947a0140188a5095e354d19771aaae674d0a4a9c82fe271728af38d8f4ddc",
+        "paragraph_sha256": "e595e244314651484828e6aa819571802e6fbca6aed472ef9fad26bf5a838638"
+      },
+      "output": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_04\\CONNECTED_REVIEW.md",
+        "file_sha256": "ab97fcbeeb517060501129fb38c44e4da338f6dbb60da1d8c36ae87f8618c61c",
+        "paragraph_sha256": "e595e244314651484828e6aa819571802e6fbca6aed472ef9fad26bf5a838638"
+      },
+      "diagnosed_problem": "The longer explanation keeps technological/organizational change, questionnaire weaknesses and the materials comparison together. Retain the explicit limit on independent validation.",
+      "operation": "retain",
+      "allowed_operations": [
+        "syntax",
+        "rhythm",
+        "citation_placement",
+        "paragraph_flow"
+      ],
+      "before": "Their preference for McGraw–Hill's denominator followed from the productive changes they wanted to capture. Technological and organizational improvements could increase the effectiveness of plant and equipment without a corresponding increase in the value of the capital stock. They argued that questionnaires could register such changes more adequately than estimates tied to that value. Acknowledging weaknesses in questionnaire evidence, they also pointed to the similar movement of the Fed's largely engineering-based utilization estimates for seventeen materials (1968, pp.246–247 n.25). The comparison was part of their defense of the chosen measure, not an independent validation of its inputs. Their critical practice nevertheless depended on engaging the concrete content of the observations: a corporate survey could illuminate productive possibilities that another construction understated, even while the economic conclusions drawn from it remained disputable.",
+      "after": "Their preference for McGraw–Hill's denominator followed from the productive changes they wanted to capture. Technological and organizational improvements could increase the effectiveness of plant and equipment without a corresponding increase in the value of the capital stock. They argued that questionnaires could register such changes more adequately than estimates tied to that value. Acknowledging weaknesses in questionnaire evidence, they also pointed to the similar movement of the Fed's largely engineering-based utilization estimates for seventeen materials (1968, pp.246–247 n.25). The comparison was part of their defense of the chosen measure, not an independent validation of its inputs. Their critical practice nevertheless depended on engaging the concrete content of the observations: a corporate survey could illuminate productive possibilities that another construction understated, even while the economic conclusions drawn from it remained disputable.",
+      "claim_checks": {
+        "causal_direction": {
+          "verdict": "preserved",
+          "reason": "No survey superiority established and no common-release inference.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "e595e244314651484828e6aa819571802e6fbca6aed472ef9fad26bf5a838638"
+          }
+        },
+        "scope": {
+          "verdict": "preserved",
+          "reason": "Explain denominator choice without mistaking a critical defense for validation.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "e595e244314651484828e6aa819571802e6fbca6aed472ef9fad26bf5a838638"
+          }
+        },
+        "quantity": {
+          "verdict": "preserved",
+          "reason": "All numbers, dates, conditions and existing visible locators are unchanged.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "e595e244314651484828e6aa819571802e6fbca6aed472ef9fad26bf5a838638"
+          }
+        },
+        "qualification": {
+          "verdict": "preserved",
+          "reason": "Questionnaires have weaknesses. Seventeen materials; largely engineering-based. Similar movement is not independent validation.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "e595e244314651484828e6aa819571802e6fbca6aed472ef9fad26bf5a838638"
+          }
+        },
+        "agency": {
+          "verdict": "preserved",
+          "reason": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "e595e244314651484828e6aa819571802e6fbca6aed472ef9fad26bf5a838638"
+          }
+        },
+        "attribution": {
+          "verdict": "preserved",
+          "reason": "Keep pp.246–247 n.25 with the bounded account of their defense. No engineering-series vintage is inferred.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "e595e244314651484828e6aa819571802e6fbca6aed472ef9fad26bf5a838638"
+          }
+        },
+        "concept_ownership": {
+          "verdict": "preserved",
+          "reason": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "e595e244314651484828e6aa819571802e6fbca6aed472ef9fad26bf5a838638"
+          }
+        }
+      },
+      "locators": {
+        "before": [
+          {
+            "source_id": "baransweezy1968",
+            "speaker": "Paul Baran and Paul Sweezy",
+            "exact_locator": "Printed pp.246–247 n.25",
+            "role": "Questionnaires, effectiveness beyond capital value, and seventeen materials",
+            "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+            "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+            "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+            "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "after": [
+          {
+            "source_id": "baransweezy1968",
+            "speaker": "Paul Baran and Paul Sweezy",
+            "exact_locator": "Printed pp.246–247 n.25",
+            "role": "Questionnaires, effectiveness beyond capital value, and seventeen materials",
+            "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+            "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+            "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+            "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "placement_reason": "Keep pp.246–247 n.25 with the bounded account of their defense. No engineering-series vintage is inferred.",
+        "visible_parentheses_before": [
+          "(1968, pp.246–247 n.25)"
+        ],
+        "visible_parentheses_after": [
+          "(1968, pp.246–247 n.25)"
+        ]
+      },
+      "connective_check": {
+        "incoming_object": {
+          "from": [
+            "AR-031-02"
+          ],
+          "object": "Baran–Sweezy’s constructed index"
+        },
+        "outgoing_object": {
+          "to": "AR-031-04",
+          "object": "Obsolescence and the inference to expenditure"
+        },
+        "neighbors": [
+          "AR-031-02",
+          "AR-031-04"
+        ],
+        "result": "Incoming object: Baran–Sweezy’s constructed index. Outgoing object: Obsolescence and the inference to expenditure. The connection remains explicit in the unchanged sequence or the named-object repair."
+      },
+      "voice_traits_used": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "remaining_preference": "Author may prefer the baseline cadence; no acceptance inferred.",
+      "editorial_outcome": "preserved",
+      "action_taken": "retained",
+      "authorization": {
+        "scope": [
+          "AR-031-01",
+          "AR-031-02",
+          "AR-031-03",
+          "AR-031-04",
+          "AR-031-05",
+          "AR-031-06",
+          "AR-031-07"
+        ],
+        "human_instruction_reference": "Execute the ten-task batch sequentially, preserving my voice and §3.2’s substance. Keep everything external and return the consolidated review package before any promotion to the main manuscript. Compression and LaTeX remain on hold.",
+        "status": "explicitly_authorized_external_batch"
+      },
+      "author_acceptance": {
+        "status": "not_inferred",
+        "evidence": null
+      },
+      "repair_count": 0,
+      "retained_or_restored": "reviewed-retained",
+      "preexisting_issue": null,
+      "source_verification": "inherited_project_findings_not_new_primary_reading"
+    },
+    {
+      "schema_version": 1,
+      "record_type": "completed_agent_editorial_assessment",
+      "paragraph_id": "AR-031-04",
+      "input": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_03\\CONNECTED_REVIEW.md",
+        "file_sha256": "204947a0140188a5095e354d19771aaae674d0a4a9c82fe271728af38d8f4ddc",
+        "paragraph_sha256": "9c072b33d7f3d45bedbffb0b8fc7802f313a41644bd5fc999e25e891493fd16a"
+      },
+      "output": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_04\\CONNECTED_REVIEW.md",
+        "file_sha256": "ab97fcbeeb517060501129fb38c44e4da338f6dbb60da1d8c36ae87f8618c61c",
+        "paragraph_sha256": "9c072b33d7f3d45bedbffb0b8fc7802f313a41644bd5fc999e25e891493fd16a"
+      },
+      "diagnosed_problem": "Carry the repaired passage forward exactly. Its concession, unchanged-demand condition and mediated-source qualification already perform necessary work.",
+      "operation": "retain",
+      "allowed_operations": [
+        "syntax",
+        "rhythm",
+        "citation_placement",
+        "paragraph_flow"
+      ],
+      "before": "The dispute became explicit in their treatment of obsolete equipment. Although Baran and Sweezy accepted McGraw–Hill's observation that firms retained facilities which newer techniques could improve upon, they challenged the passage from this replacement requirement to effective demand for investment. With demand unchanged, they argued, a monopolist could continue using existing equipment, normally introducing the new technique when replacement became necessary and weighing the prospective gain against other investment opportunities (1968, pp.95–97, especially pp.96–97 n.19). Technical obsolescence therefore did not establish when a firm would spend, or how much expenditure the economy would receive. Their criticism addressed an interpretation they attributed to the survey's authors; that original argument remains mediated here through Baran and Sweezy. What the example makes explicit is the economic decision separating an improvable facility from an investment outlet.",
+      "after": "The dispute became explicit in their treatment of obsolete equipment. Although Baran and Sweezy accepted McGraw–Hill's observation that firms retained facilities which newer techniques could improve upon, they challenged the passage from this replacement requirement to effective demand for investment. With demand unchanged, they argued, a monopolist could continue using existing equipment, normally introducing the new technique when replacement became necessary and weighing the prospective gain against other investment opportunities (1968, pp.95–97, especially pp.96–97 n.19). Technical obsolescence therefore did not establish when a firm would spend, or how much expenditure the economy would receive. Their criticism addressed an interpretation they attributed to the survey's authors; that original argument remains mediated here through Baran and Sweezy. What the example makes explicit is the economic decision separating an improvable facility from an investment outlet.",
+      "claim_checks": {
+        "causal_direction": {
+          "verdict": "preserved",
+          "reason": "No fresh verification of Keezer/the original survey argument; no inevitable noninvestment.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "9c072b33d7f3d45bedbffb0b8fc7802f313a41644bd5fc999e25e891493fd16a"
+          }
+        },
+        "scope": {
+          "verdict": "preserved",
+          "reason": "Separate replacement opportunity from effective investment demand.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "9c072b33d7f3d45bedbffb0b8fc7802f313a41644bd5fc999e25e891493fd16a"
+          }
+        },
+        "quantity": {
+          "verdict": "preserved",
+          "reason": "All numbers, dates, conditions and existing visible locators are unchanged.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "9c072b33d7f3d45bedbffb0b8fc7802f313a41644bd5fc999e25e891493fd16a"
+          }
+        },
+        "qualification": {
+          "verdict": "preserved",
+          "reason": "Demand unchanged. Normally replace when necessary. Other investment opportunities considered. Survey authors’ argument remains mediated through Baran–Sweezy.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "9c072b33d7f3d45bedbffb0b8fc7802f313a41644bd5fc999e25e891493fd16a"
+          }
+        },
+        "agency": {
+          "verdict": "preserved",
+          "reason": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "9c072b33d7f3d45bedbffb0b8fc7802f313a41644bd5fc999e25e891493fd16a"
+          }
+        },
+        "attribution": {
+          "verdict": "preserved",
+          "reason": "Retain the exact pinpoint at the monopolist replacement example; do not move it to a broader paragraph-level citation.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "9c072b33d7f3d45bedbffb0b8fc7802f313a41644bd5fc999e25e891493fd16a"
+          }
+        },
+        "concept_ownership": {
+          "verdict": "preserved",
+          "reason": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "9c072b33d7f3d45bedbffb0b8fc7802f313a41644bd5fc999e25e891493fd16a"
+          }
+        }
+      },
+      "locators": {
+        "before": [
+          {
+            "source_id": "baransweezy1968",
+            "speaker": "Paul Baran and Paul Sweezy, reporting the survey authors indirectly",
+            "exact_locator": "Printed pp.95–97, especially pp.96–97 n.19",
+            "role": "Unchanged demand, timing of replacement and competing opportunities",
+            "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+            "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+            "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+            "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "after": [
+          {
+            "source_id": "baransweezy1968",
+            "speaker": "Paul Baran and Paul Sweezy, reporting the survey authors indirectly",
+            "exact_locator": "Printed pp.95–97, especially pp.96–97 n.19",
+            "role": "Unchanged demand, timing of replacement and competing opportunities",
+            "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+            "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+            "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+            "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "placement_reason": "Retain the exact pinpoint at the monopolist replacement example; do not move it to a broader paragraph-level citation.",
+        "visible_parentheses_before": [
+          "(1968, pp.95–97, especially pp.96–97 n.19)"
+        ],
+        "visible_parentheses_after": [
+          "(1968, pp.95–97, especially pp.96–97 n.19)"
+        ]
+      },
+      "connective_check": {
+        "incoming_object": {
+          "from": [
+            "AR-031-03"
+          ],
+          "object": "Choice of denominator and technological change"
+        },
+        "outgoing_object": {
+          "to": "AR-031-05",
+          "object": "Innovation qualifications and investment outlets"
+        },
+        "neighbors": [
+          "AR-031-03",
+          "AR-031-05"
+        ],
+        "result": "Incoming object: Choice of denominator and technological change. Outgoing object: Innovation qualifications and investment outlets. The connection remains explicit in the unchanged sequence or the named-object repair."
+      },
+      "voice_traits_used": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "remaining_preference": "Author may prefer the baseline cadence; no acceptance inferred.",
+      "editorial_outcome": "preserved",
+      "action_taken": "retained",
+      "authorization": {
+        "scope": [
+          "AR-031-01",
+          "AR-031-02",
+          "AR-031-03",
+          "AR-031-04",
+          "AR-031-05",
+          "AR-031-06",
+          "AR-031-07"
+        ],
+        "human_instruction_reference": "Execute the ten-task batch sequentially, preserving my voice and §3.2’s substance. Keep everything external and return the consolidated review package before any promotion to the main manuscript. Compression and LaTeX remain on hold.",
+        "status": "explicitly_authorized_external_batch"
+      },
+      "author_acceptance": {
+        "status": "not_inferred",
+        "evidence": null
+      },
+      "repair_count": 0,
+      "retained_or_restored": "reviewed-retained",
+      "preexisting_issue": null,
+      "source_verification": "inherited_project_findings_not_new_primary_reading"
+    },
+    {
+      "schema_version": 1,
+      "record_type": "completed_agent_editorial_assessment",
+      "paragraph_id": "AR-031-05",
+      "input": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_03\\CONNECTED_REVIEW.md",
+        "file_sha256": "204947a0140188a5095e354d19771aaae674d0a4a9c82fe271728af38d8f4ddc",
+        "paragraph_sha256": "0f197f68437522557c6184bf6ee6ccd4d046cc896d9a9cb02aa5745109097c24"
+      },
+      "output": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_04\\CONNECTED_REVIEW.md",
+        "file_sha256": "ab97fcbeeb517060501129fb38c44e4da338f6dbb60da1d8c36ae87f8618c61c",
+        "paragraph_sha256": "b8fcaaf80972482f0378b3991e7281d77c4ccea6007061c123c7a44153a480dd"
+      },
+      "diagnosed_problem": "The opening refers to “those two objects” after the replacement example. Naming productive improvements and investment outlets carries the exact relation into the innovation qualifications.",
+      "operation": "syntax",
+      "allowed_operations": [
+        "syntax",
+        "rhythm",
+        "citation_placement",
+        "paragraph_flow"
+      ],
+      "before": "Innovation could also change the relation between those two objects. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case.",
+      "after": "Innovation could also change the relation between productive improvements and investment outlets. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case.",
+      "claim_checks": {
+        "causal_direction": {
+          "verdict": "preserved",
+          "reason": "No uniform innovation case and no automatic surplus-absorption outcome.",
+          "evidence_span": {
+            "before": "Innovation could also change the relation between those two objects. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case.",
+            "after": "Innovation could also change the relation between productive improvements and investment outlets. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case."
+          }
+        },
+        "scope": {
+          "verdict": "preserved",
+          "reason": "Preserve different innovation cases and their implications for expenditure.",
+          "evidence_span": {
+            "before": "Innovation could also change the relation between those two objects. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case.",
+            "after": "Innovation could also change the relation between productive improvements and investment outlets. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case."
+          }
+        },
+        "quantity": {
+          "verdict": "preserved",
+          "reason": "All numbers, dates, conditions and existing visible locators are unchanged.",
+          "evidence_span": {
+            "before": "Innovation could also change the relation between those two objects. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case.",
+            "after": "Innovation could also change the relation between productive improvements and investment outlets. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case."
+          }
+        },
+        "qualification": {
+          "verdict": "preserved",
+          "reason": "Some improvements require little new-equipment investment. New products can induce quick entry. Expenditure could lag, not must lag. Timing, demand and scale remain distinct.",
+          "evidence_span": {
+            "before": "Innovation could also change the relation between those two objects. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case.",
+            "after": "Innovation could also change the relation between productive improvements and investment outlets. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case."
+          }
+        },
+        "agency": {
+          "verdict": "preserved",
+          "reason": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+          "evidence_span": {
+            "before": "Innovation could also change the relation between those two objects. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case.",
+            "after": "Innovation could also change the relation between productive improvements and investment outlets. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case."
+          }
+        },
+        "attribution": {
+          "verdict": "preserved",
+          "reason": "Retain pp.97–99 beside the two qualifications; no citation is removed or its reach changed.",
+          "evidence_span": {
+            "before": "Innovation could also change the relation between those two objects. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case.",
+            "after": "Innovation could also change the relation between productive improvements and investment outlets. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case."
+          }
+        },
+        "concept_ownership": {
+          "verdict": "preserved",
+          "reason": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement.",
+          "evidence_span": {
+            "before": "Innovation could also change the relation between those two objects. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case.",
+            "after": "Innovation could also change the relation between productive improvements and investment outlets. Some improvements enlarged capacity with little investment in new equipment, whereas new products could induce firms to enter a market quickly. Baran and Sweezy retained these qualifications while arguing that expenditure could lag behind technical possibilities (1968, pp.97–99). Their question was whether the resulting outlets would be sufficient for surplus absorption. It was not enough to identify a more productive technique: its significance for accumulation depended on the expenditure needed to introduce it, the timing of that expenditure and the demand confronting firms. The distinction gives their use of capacity information its critical force without turning every innovation into the same investment case."
+          }
+        }
+      },
+      "locators": {
+        "before": [
+          {
+            "source_id": "baransweezy1968",
+            "speaker": "Paul Baran and Paul Sweezy",
+            "exact_locator": "Printed pp.97–99",
+            "role": "Low-investment capacity improvements and new-product entry qualifications",
+            "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+            "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+            "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+            "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "after": [
+          {
+            "source_id": "baransweezy1968",
+            "speaker": "Paul Baran and Paul Sweezy",
+            "exact_locator": "Printed pp.97–99",
+            "role": "Low-investment capacity improvements and new-product entry qualifications",
+            "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+            "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+            "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+            "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "placement_reason": "Retain pp.97–99 beside the two qualifications; no citation is removed or its reach changed.",
+        "visible_parentheses_before": [
+          "(1968, pp.97–99)"
+        ],
+        "visible_parentheses_after": [
+          "(1968, pp.97–99)"
+        ]
+      },
+      "connective_check": {
+        "incoming_object": {
+          "from": [
+            "AR-031-04"
+          ],
+          "object": "An improvable facility versus an investment outlet"
+        },
+        "outgoing_object": {
+          "to": "AR-031-06",
+          "object": "Klein’s behavioral use compared with the effective-demand inference"
+        },
+        "neighbors": [
+          "AR-031-04",
+          "AR-031-06"
+        ],
+        "result": "Incoming object: An improvable facility versus an investment outlet. Outgoing object: Klein’s behavioral use compared with the effective-demand inference. The connection remains explicit in the unchanged sequence or the named-object repair."
+      },
+      "voice_traits_used": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "remaining_preference": "Author may prefer the baseline cadence; no acceptance inferred.",
+      "editorial_outcome": "preserved",
+      "action_taken": "revised externally",
+      "authorization": {
+        "scope": [
+          "AR-031-01",
+          "AR-031-02",
+          "AR-031-03",
+          "AR-031-04",
+          "AR-031-05",
+          "AR-031-06",
+          "AR-031-07"
+        ],
+        "human_instruction_reference": "Execute the ten-task batch sequentially, preserving my voice and §3.2’s substance. Keep everything external and return the consolidated review package before any promotion to the main manuscript. Compression and LaTeX remain on hold.",
+        "status": "explicitly_authorized_external_batch"
+      },
+      "author_acceptance": {
+        "status": "not_inferred",
+        "evidence": null
+      },
+      "repair_count": 0,
+      "retained_or_restored": null,
+      "preexisting_issue": null,
+      "source_verification": "inherited_project_findings_not_new_primary_reading"
+    },
+    {
+      "schema_version": 1,
+      "record_type": "completed_agent_editorial_assessment",
+      "paragraph_id": "AR-031-06",
+      "input": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_03\\CONNECTED_REVIEW.md",
+        "file_sha256": "204947a0140188a5095e354d19771aaae674d0a4a9c82fe271728af38d8f4ddc",
+        "paragraph_sha256": "f02476d7242f4fa67245cbdc05551402acc0c58c63b1c615ce6c20b04ed73142"
+      },
+      "output": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_04\\CONNECTED_REVIEW.md",
+        "file_sha256": "ab97fcbeeb517060501129fb38c44e4da338f6dbb60da1d8c36ae87f8618c61c",
+        "paragraph_sha256": "f02476d7242f4fa67245cbdc05551402acc0c58c63b1c615ce6c20b04ed73142"
+      },
+      "diagnosed_problem": "Retain the parallel comparison. Klein’s subjective-investment warrant and Baran–Sweezy’s effective-demand question remain distinct without creating pro/anti-survey camps.",
+      "operation": "retain",
+      "allowed_operations": [
+        "syntax",
+        "rhythm",
+        "citation_placement",
+        "paragraph_flow"
+      ],
+      "before": "Klein approached managerial assessments from another side of the investment relationship. An entrepreneur's belief about available capacity could help explain investment behavior even when the assessment's technical accuracy or comparability with other responses was uncertain (1958, p.34). The response mattered because it entered the entrepreneur's judgment. Baran and Sweezy, by contrast, questioned whether an observed opportunity for replacement warranted an inference about effective investment demand. Both arguments made corporate information useful, but the explanation attached to it differed. Reported capacity could inform an entrepreneur's investment decision, while a productive improvement identified in a survey still left the timing and scale of the resulting expenditure to be explained.",
+      "after": "Klein approached managerial assessments from another side of the investment relationship. An entrepreneur's belief about available capacity could help explain investment behavior even when the assessment's technical accuracy or comparability with other responses was uncertain (1958, p.34). The response mattered because it entered the entrepreneur's judgment. Baran and Sweezy, by contrast, questioned whether an observed opportunity for replacement warranted an inference about effective investment demand. Both arguments made corporate information useful, but the explanation attached to it differed. Reported capacity could inform an entrepreneur's investment decision, while a productive improvement identified in a survey still left the timing and scale of the resulting expenditure to be explained.",
+      "claim_checks": {
+        "causal_direction": {
+          "verdict": "preserved",
+          "reason": "No theory equivalence or empirical validation inferred from usefulness.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "f02476d7242f4fa67245cbdc05551402acc0c58c63b1c615ce6c20b04ed73142"
+          }
+        },
+        "scope": {
+          "verdict": "preserved",
+          "reason": "Contrast a behavioral warrant with the inference from replacement to investment demand.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "f02476d7242f4fa67245cbdc05551402acc0c58c63b1c615ce6c20b04ed73142"
+          }
+        },
+        "quantity": {
+          "verdict": "preserved",
+          "reason": "All numbers, dates, conditions and existing visible locators are unchanged.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "f02476d7242f4fa67245cbdc05551402acc0c58c63b1c615ce6c20b04ed73142"
+          }
+        },
+        "qualification": {
+          "verdict": "preserved",
+          "reason": "Technical accuracy/comparability remains uncertain. Behavioral usefulness does not validate technical capacity.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "f02476d7242f4fa67245cbdc05551402acc0c58c63b1c615ce6c20b04ed73142"
+          }
+        },
+        "agency": {
+          "verdict": "preserved",
+          "reason": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "f02476d7242f4fa67245cbdc05551402acc0c58c63b1c615ce6c20b04ed73142"
+          }
+        },
+        "attribution": {
+          "verdict": "preserved",
+          "reason": "Keep Klein 1958 p.34 with the uncertain-accuracy/comparability sentence. Baran–Sweezy remains a callback, with exact locators in the map.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "f02476d7242f4fa67245cbdc05551402acc0c58c63b1c615ce6c20b04ed73142"
+          }
+        },
+        "concept_ownership": {
+          "verdict": "preserved",
+          "reason": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "f02476d7242f4fa67245cbdc05551402acc0c58c63b1c615ce6c20b04ed73142"
+          }
+        }
+      },
+      "locators": {
+        "before": [
+          {
+            "source_id": "klein1958",
+            "speaker": "Lawrence R. Klein",
+            "exact_locator": "Printed p.34 (PDF53)",
+            "role": "Behavioral significance of businessmen’s subjective capacity estimates",
+            "container_identity": "Klein, Lawrence R. 1958. *The Measurement of Capacity*. With the assistance of M. David. Cowles Foundation Discussion Paper 49, January 17. [Local original](../literature/Klein-TheMeasurementofCapacity-1958.pdf).",
+            "accessed_version": "Cowles DP49 original scan, 53 PDF pages; printed narrative through p.34 with inserted exhibits.",
+            "retained_source_locators": "Printed pp.3–6, 8–15, 15–22, 22–25 (especially 23), 26–29, 33–34. Verified mappings: p.3/PDF4, p.5/PDF6, pp.33–34/PDF52–53; there is no single global PDF offset.",
+            "limits": "Title leaf verified in W5. Pinpoint support inherits accepted §3.2 and W1/W2 checks; no new full reading is claimed.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          },
+          {
+            "source_id": "baransweezy1968",
+            "speaker": "Paul Baran and Paul Sweezy",
+            "exact_locator": "Printed pp.95–99",
+            "role": "Backward reference to replacement-demand inquiry",
+            "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+            "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+            "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+            "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "after": [
+          {
+            "source_id": "klein1958",
+            "speaker": "Lawrence R. Klein",
+            "exact_locator": "Printed p.34 (PDF53)",
+            "role": "Behavioral significance of businessmen’s subjective capacity estimates",
+            "container_identity": "Klein, Lawrence R. 1958. *The Measurement of Capacity*. With the assistance of M. David. Cowles Foundation Discussion Paper 49, January 17. [Local original](../literature/Klein-TheMeasurementofCapacity-1958.pdf).",
+            "accessed_version": "Cowles DP49 original scan, 53 PDF pages; printed narrative through p.34 with inserted exhibits.",
+            "retained_source_locators": "Printed pp.3–6, 8–15, 15–22, 22–25 (especially 23), 26–29, 33–34. Verified mappings: p.3/PDF4, p.5/PDF6, pp.33–34/PDF52–53; there is no single global PDF offset.",
+            "limits": "Title leaf verified in W5. Pinpoint support inherits accepted §3.2 and W1/W2 checks; no new full reading is claimed.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          },
+          {
+            "source_id": "baransweezy1968",
+            "speaker": "Paul Baran and Paul Sweezy",
+            "exact_locator": "Printed pp.95–99",
+            "role": "Backward reference to replacement-demand inquiry",
+            "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+            "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+            "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+            "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "placement_reason": "Keep Klein 1958 p.34 with the uncertain-accuracy/comparability sentence. Baran–Sweezy remains a callback, with exact locators in the map.",
+        "visible_parentheses_before": [
+          "(1958, p.34)"
+        ],
+        "visible_parentheses_after": [
+          "(1958, p.34)"
+        ]
+      },
+      "connective_check": {
+        "incoming_object": {
+          "from": [
+            "AR-031-05"
+          ],
+          "object": "Technical possibilities and conditions generating expenditure"
+        },
+        "outgoing_object": {
+          "to": "AR-031-07",
+          "object": "Concrete organization of information and critical appropriation"
+        },
+        "neighbors": [
+          "AR-031-05",
+          "AR-031-07"
+        ],
+        "result": "Incoming object: Technical possibilities and conditions generating expenditure. Outgoing object: Concrete organization of information and critical appropriation. The connection remains explicit in the unchanged sequence or the named-object repair."
+      },
+      "voice_traits_used": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "remaining_preference": "Author may prefer the baseline cadence; no acceptance inferred.",
+      "editorial_outcome": "preserved",
+      "action_taken": "retained",
+      "authorization": {
+        "scope": [
+          "AR-031-01",
+          "AR-031-02",
+          "AR-031-03",
+          "AR-031-04",
+          "AR-031-05",
+          "AR-031-06",
+          "AR-031-07"
+        ],
+        "human_instruction_reference": "Execute the ten-task batch sequentially, preserving my voice and §3.2’s substance. Keep everything external and return the consolidated review package before any promotion to the main manuscript. Compression and LaTeX remain on hold.",
+        "status": "explicitly_authorized_external_batch"
+      },
+      "author_acceptance": {
+        "status": "not_inferred",
+        "evidence": null
+      },
+      "repair_count": 0,
+      "retained_or_restored": "reviewed-retained",
+      "preexisting_issue": null,
+      "source_verification": "inherited_project_findings_not_new_primary_reading"
+    },
+    {
+      "schema_version": 1,
+      "record_type": "completed_agent_editorial_assessment",
+      "paragraph_id": "AR-031-07",
+      "input": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_03\\CONNECTED_REVIEW.md",
+        "file_sha256": "204947a0140188a5095e354d19771aaae674d0a4a9c82fe271728af38d8f4ddc",
+        "paragraph_sha256": "0e5cda5fba571585105db1e21a01e152dc1dc1ae1dcaa3cb0d1d161ed57172cb"
+      },
+      "output": {
+        "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\sequential_batch_01\\task_04\\CONNECTED_REVIEW.md",
+        "file_sha256": "ab97fcbeeb517060501129fb38c44e4da338f6dbb60da1d8c36ae87f8618c61c",
+        "paragraph_sha256": "0e5cda5fba571585105db1e21a01e152dc1dc1ae1dcaa3cb0d1d161ed57172cb"
+      },
+      "diagnosed_problem": "Retain the first-person statement and concrete sequence of reporting, compilation, estimation and critical use. Replacing them with theory labels would undo the authorial recovery.",
+      "operation": "retain",
+      "allowed_operations": [
+        "syntax",
+        "rhythm",
+        "citation_placement",
+        "paragraph_flow"
+      ],
+      "before": "I draw on Baran and Sweezy's critical inquiry without adopting monopoly-capital theory as the explanatory premise of this history. Their replacement argument gives a concrete form to the investment problem within American Keynesianism: public efforts to sustain employment and purchasing power coexisted with firms' decisions about whether and when to replace equipment, given demand and other opportunities for investment. Information about productive improvements entered judgments about expansion without settling those decisions. The organization of that information connected private assessments of production to public knowledge of the economy. Firms reported their conditions, McGraw–Hill gathered and classified managerial assessments, and Federal Reserve staff transformed selected observations into estimates for which the Board assumed responsibility. Corporate compilation and public estimation supplied information that researchers could use to challenge prevailing explanations of accumulation; critical appropriation was a further activity within this division of work. Corporate observations thus became materials for both official estimation and critical inquiry, whose economic interpretations remained contested.",
+      "after": "I draw on Baran and Sweezy's critical inquiry without adopting monopoly-capital theory as the explanatory premise of this history. Their replacement argument gives a concrete form to the investment problem within American Keynesianism: public efforts to sustain employment and purchasing power coexisted with firms' decisions about whether and when to replace equipment, given demand and other opportunities for investment. Information about productive improvements entered judgments about expansion without settling those decisions. The organization of that information connected private assessments of production to public knowledge of the economy. Firms reported their conditions, McGraw–Hill gathered and classified managerial assessments, and Federal Reserve staff transformed selected observations into estimates for which the Board assumed responsibility. Corporate compilation and public estimation supplied information that researchers could use to challenge prevailing explanations of accumulation; critical appropriation was a further activity within this division of work. Corporate observations thus became materials for both official estimation and critical inquiry, whose economic interpretations remained contested.",
+      "claim_checks": {
+        "causal_direction": {
+          "verdict": "preserved",
+          "reason": "No unitary state strategy, no passive Fed adoption, no corporate provenance determining interpretation.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0e5cda5fba571585105db1e21a01e152dc1dc1ae1dcaa3cb0d1d161ed57172cb"
+          }
+        },
+        "scope": {
+          "verdict": "preserved",
+          "reason": "Declare critical inquiry without endorsement and hand off to institutional operations.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0e5cda5fba571585105db1e21a01e152dc1dc1ae1dcaa3cb0d1d161ed57172cb"
+          }
+        },
+        "quantity": {
+          "verdict": "preserved",
+          "reason": "All numbers, dates, conditions and existing visible locators are unchanged.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0e5cda5fba571585105db1e21a01e152dc1dc1ae1dcaa3cb0d1d161ed57172cb"
+          }
+        },
+        "qualification": {
+          "verdict": "preserved",
+          "reason": "No adoption of monopoly-capital theory. Firm decisions depend on demand and investment opportunities. Corporate compilation differs from public estimation. Interpretations remain contested.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0e5cda5fba571585105db1e21a01e152dc1dc1ae1dcaa3cb0d1d161ed57172cb"
+          }
+        },
+        "agency": {
+          "verdict": "preserved",
+          "reason": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0e5cda5fba571585105db1e21a01e152dc1dc1ae1dcaa3cb0d1d161ed57172cb"
+          }
+        },
+        "attribution": {
+          "verdict": "preserved",
+          "reason": "The paragraph synthesizes already developed claims and anticipates the detailed source account in §3.2. Do not add a terminal citation cluster implying a joint source proposition.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0e5cda5fba571585105db1e21a01e152dc1dc1ae1dcaa3cb0d1d161ed57172cb"
+          }
+        },
+        "concept_ownership": {
+          "verdict": "preserved",
+          "reason": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement.",
+          "evidence_span": {
+            "unchanged_paragraph_sha256": "0e5cda5fba571585105db1e21a01e152dc1dc1ae1dcaa3cb0d1d161ed57172cb"
+          }
+        }
+      },
+      "locators": {
+        "before": [
+          {
+            "source_id": "hansen1965reprint",
+            "speaker": "Alvin Hansen in the Senate reprint",
+            "exact_locator": "Printed pp.2082–2085",
+            "role": "Backward reference to employment/purchasing-power/public expenditure",
+            "container_identity": "Hansen, Alvin H. 1965. \"After the War—Full Employment.\" Reprinted in U.S. Senate, Subcommittee on Employment and Manpower of the Committee on Labor and Public Welfare, *History of Employment and Manpower Policy in the United States, Parts III and IV*, vol. 6 of *Selected Readings in Employment and Manpower*, 2081–2092. Washington, DC: U.S. Government Printing Office. Reprint heading identifies a National Resources Planning Board pamphlet, 1943. [Accessed scan](https://files.eric.ed.gov/fulltext/ED020385.pdf).",
+            "accessed_version": "1965 Senate committee-print reprint, pp.2081–2092; title leaf inspected. Pamphlet heading reads 1943.",
+            "retained_source_locators": "Retained pp.2081–2082, 2082–2085, 2085–2087. PDF page = printed page −2045.",
+            "limits": "The 1942 catalog record is evidence of an earlier pamphlet, not an interchangeable edition. W5 confirmed the reprint ends at 2092 (next item begins 2093). Original-pamphlet PDF access returned 403; no textual identity or revision content is assumed.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          },
+          {
+            "source_id": "baransweezy1968",
+            "speaker": "Paul Baran and Paul Sweezy",
+            "exact_locator": "Printed pp.95–99",
+            "role": "Replacement example as critical inquiry",
+            "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+            "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+            "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+            "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          },
+          {
+            "source_id": "klein1973",
+            "speaker": "Douglas Greenwald",
+            "exact_locator": "Printed pp.759–760",
+            "role": "Reporting/classification callback",
+            "container_identity": "Klein, Lawrence R. 1973. \"Capacity Utilization: Concept, Measurement, and Recent Estimates.\" Assisted by Virginia Long. *Brookings Papers on Economic Activity* 1973 (3): 743–763, including comments by Alan Greenspan, Douglas Greenwald, Nathan Edmonson and George Perry, and general discussion. [Stable record](https://www.jstor.org/stable/2534206).",
+            "accessed_version": "Published paper with comments/discussion; JSTOR cover metadata lists contributors together.",
+            "retained_source_locators": "Klein pp.743–749; Greenspan 757–759; Greenwald 759–760; Edmonson 760–761; Perry 761–762; general discussion 762–763. PDF page = printed page −741.",
+            "limits": "Comments remain attributed to their speakers, not silently reassigned to Klein. Virginia Long is assisted-by on the article title page.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          },
+          {
+            "source_id": "board2017",
+            "speaker": "Board of Governors",
+            "exact_locator": "Unpaginated, initial manufacturing construction paragraphs",
+            "role": "Active public transformation and responsibility",
+            "container_identity": "Board of Governors of the Federal Reserve System. 2017. \"History of the Capacity and Capacity Utilization Index.\" *Industrial Production and Capacity Utilization (G.17)*. Last updated June 30, 2017. Accessed November 1, 2026. [Source](https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm).",
+            "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+            "retained_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+            "limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "after": [
+          {
+            "source_id": "hansen1965reprint",
+            "speaker": "Alvin Hansen in the Senate reprint",
+            "exact_locator": "Printed pp.2082–2085",
+            "role": "Backward reference to employment/purchasing-power/public expenditure",
+            "container_identity": "Hansen, Alvin H. 1965. \"After the War—Full Employment.\" Reprinted in U.S. Senate, Subcommittee on Employment and Manpower of the Committee on Labor and Public Welfare, *History of Employment and Manpower Policy in the United States, Parts III and IV*, vol. 6 of *Selected Readings in Employment and Manpower*, 2081–2092. Washington, DC: U.S. Government Printing Office. Reprint heading identifies a National Resources Planning Board pamphlet, 1943. [Accessed scan](https://files.eric.ed.gov/fulltext/ED020385.pdf).",
+            "accessed_version": "1965 Senate committee-print reprint, pp.2081–2092; title leaf inspected. Pamphlet heading reads 1943.",
+            "retained_source_locators": "Retained pp.2081–2082, 2082–2085, 2085–2087. PDF page = printed page −2045.",
+            "limits": "The 1942 catalog record is evidence of an earlier pamphlet, not an interchangeable edition. W5 confirmed the reprint ends at 2092 (next item begins 2093). Original-pamphlet PDF access returned 403; no textual identity or revision content is assumed.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          },
+          {
+            "source_id": "baransweezy1968",
+            "speaker": "Paul Baran and Paul Sweezy",
+            "exact_locator": "Printed pp.95–99",
+            "role": "Replacement example as critical inquiry",
+            "container_identity": "Baran, Paul A., and Paul M. Sweezy. 1968 [1966]. *Monopoly Capital: An Essay on the American Economic and Social Order*. First Modern Reader Paperback Edition. New York and London: Monthly Review Press.",
+            "accessed_version": "English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3.",
+            "retained_source_locators": "Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13.",
+            "limits": "English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          },
+          {
+            "source_id": "klein1973",
+            "speaker": "Douglas Greenwald",
+            "exact_locator": "Printed pp.759–760",
+            "role": "Reporting/classification callback",
+            "container_identity": "Klein, Lawrence R. 1973. \"Capacity Utilization: Concept, Measurement, and Recent Estimates.\" Assisted by Virginia Long. *Brookings Papers on Economic Activity* 1973 (3): 743–763, including comments by Alan Greenspan, Douglas Greenwald, Nathan Edmonson and George Perry, and general discussion. [Stable record](https://www.jstor.org/stable/2534206).",
+            "accessed_version": "Published paper with comments/discussion; JSTOR cover metadata lists contributors together.",
+            "retained_source_locators": "Klein pp.743–749; Greenspan 757–759; Greenwald 759–760; Edmonson 760–761; Perry 761–762; general discussion 762–763. PDF page = printed page −741.",
+            "limits": "Comments remain attributed to their speakers, not silently reassigned to Klein. Virginia Long is assisted-by on the article title page.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          },
+          {
+            "source_id": "board2017",
+            "speaker": "Board of Governors",
+            "exact_locator": "Unpaginated, initial manufacturing construction paragraphs",
+            "role": "Active public transformation and responsibility",
+            "container_identity": "Board of Governors of the Federal Reserve System. 2017. \"History of the Capacity and Capacity Utilization Index.\" *Industrial Production and Capacity Utilization (G.17)*. Last updated June 30, 2017. Accessed November 1, 2026. [Source](https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm).",
+            "accessed_version": "Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy.",
+            "retained_source_locators": "Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number.",
+            "limits": "The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification.",
+            "verification": "inherited_project_findings_not_new_primary_reading"
+          }
+        ],
+        "placement_reason": "The paragraph synthesizes already developed claims and anticipates the detailed source account in §3.2. Do not add a terminal citation cluster implying a joint source proposition.",
+        "visible_parentheses_before": [],
+        "visible_parentheses_after": []
+      },
+      "connective_check": {
+        "incoming_object": {
+          "from": [
+            "AR-031-06"
+          ],
+          "object": "Different analytical uses of corporate information"
+        },
+        "outgoing_object": {
+          "to": "AR-032-01",
+          "object": "Firm reporting, corporate classification and Board construction developed in §3.2"
+        },
+        "neighbors": [
+          "AR-031-06",
+          "AR-032-01"
+        ],
+        "result": "Incoming object: Different analytical uses of corporate information. Outgoing object: Firm reporting, corporate classification and Board construction developed in §3.2. The connection remains explicit in the unchanged sequence or the named-object repair."
+      },
+      "voice_traits_used": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "remaining_preference": "Author may prefer the baseline cadence; no acceptance inferred.",
+      "editorial_outcome": "preserved",
+      "action_taken": "retained",
+      "authorization": {
+        "scope": [
+          "AR-031-01",
+          "AR-031-02",
+          "AR-031-03",
+          "AR-031-04",
+          "AR-031-05",
+          "AR-031-06",
+          "AR-031-07"
+        ],
+        "human_instruction_reference": "Execute the ten-task batch sequentially, preserving my voice and §3.2’s substance. Keep everything external and return the consolidated review package before any promotion to the main manuscript. Compression and LaTeX remain on hold.",
+        "status": "explicitly_authorized_external_batch"
+      },
+      "author_acceptance": {
+        "status": "not_inferred",
+        "evidence": null
+      },
+      "repair_count": 0,
+      "retained_or_restored": "reviewed-retained",
+      "preexisting_issue": null,
+      "source_verification": "inherited_project_findings_not_new_primary_reading"
+    }
+  ],
+  "editorial_status": "agent_checked_not_author_accepted"
+}

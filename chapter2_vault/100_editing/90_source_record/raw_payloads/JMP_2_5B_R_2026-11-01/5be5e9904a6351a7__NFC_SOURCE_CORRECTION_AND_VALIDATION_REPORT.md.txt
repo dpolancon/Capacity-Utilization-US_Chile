@@ -1,0 +1,163 @@
+# NFC source correction: price and survival validation
+
+2026-11-01, America/Santiago. Status: SOURCE CORRECTION IMPLEMENTED IN ISOLATION; MATHEMATICAL CHECKS PASS; PRICE AND PARAMETER IDENTIFICATION OPEN.
+
+## Result
+
+The isolated R implementation now selects nonfinancial corporate (NFC) investment, net-stock anchors, quantity diagnostics and capital-consumption observations, replacing the financial-sector selectors in the old construction. It produces 11 paired NFC measurement candidates, plus two financial-sector replications used only to verify the old algorithm. The 34 existing econometric model objects and their inputs are preserved; none was re-estimated or supplied with new stocks.
+
+This completes the first measurement-repair pass. It does not establish a preferred capacity estimate. The price paths remain conditional on valuation and initialization assumptions, and the mean lives/shapes remain maintained parameters rather than empirically validated NFC retirement estimates.
+
+All new code, quantitative outputs and reports are in this external repair directory. No canonical repository file was changed.
+
+## 1. Exact source correction
+
+The R implementation reads the frozen S21 source panel, checks NFC asset row identities and units, and cross-checks the eight corrected series against the S24B stage used by D05:
+
+| Corrected primitive, for each asset | Frozen source | Coverage | Role |
+|---|---|---|---|
+| NFC ME/NRC nominal gross investment | FAAt407, rows 38/39 | 1901-2024 | Investment vintages |
+| NFC ME/NRC current-cost net stock | FAAt401, rows 38/39 | 1925-2024 | Conditional price-recovery anchor |
+| NFC ME/NRC net-stock quantity index | FAAt402, rows 38/39 | 1925-2024 | Stock-price diagnostic only |
+| NFC ME/NRC capital consumption | FAAt404, rows 38/39 | 1925-2024 | Additional validation observation, not a fitting target |
+
+Every staged S21/S24B value agrees exactly within its corresponding source support: 848 observations across eight series. Current-dollar observations share million-dollar units. The source correction is substantive, not a relabeling of FIN data.
+
+See [source mapping](../output/source_mapping.csv), [selected NFC observations with original metadata](../output/NFC_selected_source_observations.csv), and [S21/S24B identities](../output/S21_S24B_source_identity.csv).
+
+The comparison holds the legacy algorithm fixed before changing assumptions. With only the sector inputs corrected, the reconstructed 2024 operating-stock levels are 7.82 times the financial-input result for ME and 10.93 times for NRC. These are joint consequences of replacing investment and anchors in a price-recovery construction, not a pure investment-flow multiplier. They are not capacity estimates.
+
+The old FIN price/stock construction is reproduced to about 5.2e-15 maximum relative difference, consistent with floating-point summation order. This verifies the source-only comparison. Existing files were not overwritten.
+
+## 2. The price/valuation issue uncovered
+
+The manually recorded S12D-A4 rule is
+$$
+V_i(a)=S_i(a)(1-d_i)^a,
+$$
+with a physical survival schedule S and a separate conditional age-price assumption. The recorded values are d_ME=0.110 and d_NRC=0.024.
+
+D05 implements that product only through age L and sets its net-value weight to zero at L+1. D06 instead uses an untruncated physical Weibull survival schedule. The zero-value rule is an additional valuation assumption: an asset can remain physically in operation after its accounting value reaches zero. It is not a theorem that wealth and physical stocks must have identical weights. However, an abrupt cutoff at a mean life does not follow from the recorded product formula or from the Weibull schedule. It needs separate justification.
+
+The repair therefore retains the old rule as a comparator, implements the stated product over all observed ages as the theory-lock continuation, and keeps a different cohort-geometric interpretation as a diagnostic only. No interpretation is selected solely because it yields more attractive stocks or a smaller depreciation gap.
+
+The S12D-A3 registry already classifies the broad depreciation anchors as insufficient for automatic baseline selection and records heterogeneous-asset aggregation limits. S12D-A4 supplies a manual theory choice, not empirical identification of NFC conditional depreciation. That distinction remains in force.
+
+BEA's [capital-measurement primer](https://www.bea.gov/sites/default/files/papers/WP2015-6.pdf) distinguishes wealth valuation from productive stocks and explains geometric depreciation applied to entire cohorts without an explicit retirement distribution. Consequently, a cohort depreciation rate cannot automatically be interpreted as depreciation conditional on survival and then multiplied by a separate survival factor. The project product assumption must be assessed on its own terms.
+
+## 3. Candidate construction and isolation of assumptions
+
+| Candidate | Change relative to previous comparison |
+|---|---|
+| C0_SOURCE_ONLY | NFC selectors; otherwise the legacy price kernel, emitted-history window and gross-survival algorithm |
+| C1_FULL_NET_KERNEL | Apply the recorded product V=S*(1-d)^age over all available vintages; retain the legacy gross-history window |
+| C2_FULL_HISTORY | Retain all available investment vintages from 1901, including clearly marked seed-priced history |
+| C2 sensitivity variants | Seed-price trends of +/-2% per year, mean lives +/-20%, and shapes +/-0.3; these are declared scenarios, not fitted parameters |
+| C3_COHORT_GEOMETRIC | Price recovery from V=(1-d)^age without multiplying by physical survival; a separate wealth-model diagnostic, not adoption of a new physical-capital theory |
+| C4_EARLIEST_ANCHOR | Full product kernel and investment history, using available net-stock anchors from 1925 for both assets |
+
+The first comparisons deliberately retain the old recovery start to isolate other changes: ME 1925 and NRC 1931. C4 checks the additional starting-date assumption by using NRC anchors for 1925-1930 as well. Waiting for a full mean-life window is not automatically justified once all earlier observed vintages are explicitly represented.
+
+C4 is the most complete implementation candidate under the current manual product specification: NFC sources, all observed investment history, no mean-life valuation cutoff and all available stock anchors. This is a priority for further measurement validation, not promotion to the paper's preferred estimate.
+
+All 11 paired candidates retain 1931-2024: 1,034 aggregate candidate-year rows. Earlier dates are accompanied by initialization limits; they are not excluded for warm-up.
+
+See [candidate definitions](../output/candidate_definitions.csv), [asset prices and investment](../output/asset_prices_and_investment_candidates.csv), [asset stocks and withdrawals](../output/asset_operating_stock_candidates.csv), and [paired NFC capital candidates](../output/NFC_operating_capital_candidates.csv).
+
+## 4. What the R validation establishes
+
+Physical operating stocks use cohort convolution:
+$$
+K_t^{op}=\sum_a I_{t-a}^{real}S(a),\qquad
+S(a)=\exp[-(a/\lambda)^\alpha],\qquad
+\lambda=L/\Gamma(1+1/\alpha).
+$$
+Withdrawals use the change in survival weights:
+$$
+R_t=\sum_{a\ge1}I_{t-a}^{real}[S(a-1)-S(a)],
+\qquad K_t^{op}=K_{t-1}^{op}+I_t^{real}-R_t.
+$$
+Age-zero investment enters with weight one. No within-year half-year convention is silently added. All observed cohort ages are retained; no mean-life retirement cliff is imposed. A 200-year survival check is diagnostic rather than a truncation of the observed 1901-2024 convolution.
+
+R verifies positive inputs, source units/rows, reference-year price normalization, net-anchor reconstruction, gross stock-flow identities, survival bounds and monotonicity, nonnegative retirements, positive survival after L, and the continuous mean life. It also reproduces the legacy FIN result and checks every aggregate candidate's 94-year coverage. These are source/mathematical checks, not empirical significance tests.
+
+For the maintained physical schedules:
+
+| Asset | Mean life L | Shape alpha | Survival at L | Survival at L+1 |
+|---|---:|---:|---:|---:|
+| ME | 14 | 1.7 | 43.88% | 39.60% |
+| NRC | 30 | 1.6 | 43.18% | 41.27% |
+
+Numerical integration reproduces the stated continuous mean lives. At age 200, survival is about 1.32e-33 for ME and 2.58e-8 for NRC. These checks establish valid probability schedules; they do not identify their parameters from observed NFC retirement behavior.
+
+## 5. Price validation remains open
+
+The guardian price is solved from nominal investment, nominal net-stock anchors and an assumed vintage net-value kernel. Reproducing its anchors is an identity by construction and cannot independently validate investment prices.
+
+The frozen staged source contains no matched NFC investment-price series. The provider catalog identifies FAAt408 as investment quantity indexes by industry/legal form, but those investment indexes are not present in the frozen source panel used here. No new live-vintage series is silently mixed with the frozen observations.
+
+A separate stock-price diagnostic is calculated from current-cost net stock and its net-stock quantity index, rebased to 2017. It shares an anchor with the reconstruction and is not an independent investment deflator. FAAt402 quantities are never substituted for prices or inserted as investment volumes.
+
+Illustrative diagnostics, 2017=100:
+
+| Asset / candidate | Guardian price 1931 | Guardian price 2024 | Median modeled CFC / reported BEA CFC |
+|---|---:|---:|---:|
+| ME, source-only C0 | 0.187 | 147.18 | 1.350 |
+| ME, full product and history C4 | 0.552 | 136.92 | 1.277 |
+| ME, cohort-geometric diagnostic C3 | 30.704 | 99.70 | 0.903 |
+| NRC, source-only C0 | 0.117 | 174.75 | 2.148 |
+| NRC, full product and history C4 | 0.360 | 158.36 | 1.780 |
+| NRC, cohort-geometric diagnostic C3 | 4.203 | 128.83 | 0.825 |
+
+For comparison, the net-stock implicit-price diagnostic is 9.31/118.67 for ME and 2.80/135.50 for NRC in 1931/2024. These differences reveal material dependence on valuation assumptions; they are not a formal rejection test.
+
+Reported BEA asset CFC was not used as a fitting target. Its comparison supplies additional information, but differences also reflect timing, aggregate composition and potentially different valuation conventions. The closer C3 comparison does not authorize changing the manual product assumption or choosing parameters to fit CFC. No depreciation or survival parameter was estimated.
+
+See [core candidate comparison](../output/core_candidate_comparison.csv) and [all price/survival summaries](../output/price_survival_summary.csv).
+
+## 6. Survival and initialization sensitivity
+
+Holding the C4 real-investment price path fixed isolates the mechanical survival effect. Changing mean life by +/-20% changes 2024 operating stock by approximately:
+- ME: -18.1% / +17.3%.
+- NRC: -22.5% / +23.1%.
+
+The separately exported joint sensitivity also recalculates guardian prices when survival assumptions change. It answers a different question and must not be described as a survival-only effect.
+
+Pre-recovery prices are explicitly marked as initialization assumptions. In C4, seed-priced vintages account for approximately 56.7% of ME stock and 76.9% of NRC stock in 1931; in 1947 the shares are 13.1% and 53.9%. Those are shares within the conditional construction, not empirical estimates of missing capital.
+
+Pre-1901 investment remains unobserved. The exported survival attenuation of a hypothetical age-zero 1900 cohort indicates how such history can persist; it does not estimate the amount of missing inherited capital. It must not be read as a share of observed stock.
+
+These limitations accompany early observations. They do not discard candidates or privilege a later window automatically.
+
+See [fixed-price survival sensitivity](../output/survival_fixed_price_sensitivity.csv), [initial-history diagnostics](../output/initial_history_diagnostics.csv) and [survival validation](../output/survival_validation.csv).
+
+## 7. Gate and next measurement step
+
+| Obligation | Disposition |
+|---|---|
+| NFC source identity and staged-source agreement | Corrected and verified in isolated R implementation |
+| Legacy comparison and source-effect separation | Verified |
+| Operating-stock convolution and physical withdrawals | Mathematical identities verified |
+| Current manual net-value formula applied beyond mean life | Implemented as C1/C2/C4 |
+| Empirical NFC mean-life/shape validation | Open; maintained values with explicit sensitivity |
+| Independent NFC investment-price validation | Open; no matching frozen source staged |
+| Capacity elasticity, utilization and econometric estimates | Not constructed or re-estimated |
+| Canonical dataset/model replacement | Not performed |
+
+The next measurement task is to obtain matched-vintage NFC investment quantity/price information, or another independently justified asset-specific investment-price source, and compare it with guardian prices. Align sector, asset, valuation, annual timing, reference year and data vintage. If FAAt408 is used to derive an implicit investment-price diagnostic, match it with the same-vintage FAAt407 and document the reference-level conversion; do not sum index levels.
+
+Resolve the age-price interpretation and assess the resulting fixed-price operating stocks before selecting a baseline. Do not select a price or survival scenario because it recovers a favored distributional coefficient. Re-estimation remains outside this authorization.
+
+R1, the physical-capital requirement, the author's warm-up clarification, the missing 2.5A pin and Chile's exploratory status remain unchanged. The earlier consolidated audit remains a preserved historical document; this report records the subsequent implementation of its source-correction step.
+
+## 8. Reproducibility and preservation
+
+- [R construction](../codes/repair_nfc_measurement.R).
+- [R assumption validation](../codes/validate_measurement_assumptions.R).
+- [Run instructions](REPRODUCTION.md).
+- [Source and assumption ledger](source_and_assumption_ledger.csv).
+- [Mathematical checks](../output/validation_checks.csv), [measurement gates](../output/measurement_gates.csv), [candidate failures](../output/candidate_failures.csv).
+- [Construction log](R_repair_stdout.txt), [assumption log](R_assumptions_stdout.txt), [construction stderr](R_repair_stderr.txt), [assumption stderr](R_assumptions_stderr.txt). Both R processes exited successfully; stderr contains only startup locale warnings.
+- [Preservation result](preservation.json), [input fingerprints](input_fingerprints_before.json), [final validation](validation.json).
+
+All 9,194 protected pre-existing files remained unchanged: 7,511 empirical-repository files, 332 provider files, 1,336 dissertation files and 15 consolidated-audit files. Git internals and runtime caches were excluded from content hashing. No manuscript edits, regressions, inferential tests, bootstrap, capacity/utilization reconstruction, plots, staging, commits or pushes occurred. New measurement candidates are isolated and carry explicit non-estimation status.

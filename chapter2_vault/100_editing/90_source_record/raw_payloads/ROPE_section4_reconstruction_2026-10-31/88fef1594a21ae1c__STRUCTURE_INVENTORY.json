@@ -1,0 +1,47 @@
+{
+  "activeHeadings": [
+    {
+      "line": 54,
+      "text": "\\section{Introduction}"
+    },
+    {
+      "line": 68,
+      "text": "\\section{Pre-Keynesian Endeavors on Capacity Utilization Measurements}"
+    },
+    {
+      "line": 104,
+      "text": "\\section{The Rise of Keynesianism with American Characteristics}"
+    },
+    {
+      "line": 121,
+      "text": "\\subsection{The Technocratic Corridor: Slack Measurement and the Institutionalization of American Keynesianism}"
+    },
+    {
+      "line": 134,
+      "text": "\\subsection{Survey Infrastructure and the Institutionalization of Capacity Utilization}"
+    },
+    {
+      "line": 175,
+      "text": "\\section{Capacity Utilization in the Crisis of American Keynesianism}"
+    },
+    {
+      "line": 198,
+      "text": "\\section{Conclusions}"
+    }
+  ],
+  "protectedSection32": {
+    "startLine": 134,
+    "endExclusiveLine": 175,
+    "sha256": "91891D8B532F6E1647A3FBFF24960C73355923F04CDBEA6A8FEF064E0AE8F7CD",
+    "bytes": 11539
+  },
+  "section32MatchesStandaloneExact": true,
+  "standaloneSection32Sha256": "91891D8B532F6E1647A3FBFF24960C73355923F04CDBEA6A8FEF064E0AE8F7CD",
+  "buildInputs": [
+    "figure1.png",
+    "references"
+  ],
+  "currentSection4BodyMatchesAccepted": true,
+  "currentSection4Sha256": "31295C820AEB8B3738109FB23C6F258C6C9F88F18C839080AABE87BB72C30EA3",
+  "wholeIntegrationFreezeMatchesLive": true
+}

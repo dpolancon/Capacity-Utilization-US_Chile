@@ -1,0 +1,5 @@
+"term","estimate","std_error","t_value","p_value","model_id","n","df","t_arithmetic_difference","p_arithmetic_difference","interpretation"
+"k_me_log_x_omega",-0.769777378964013,0.294248013358214,-2.61608352144385,0.0107244386395012,"RDOLS_ME_NRC_OMEGA_INT_FULL_SAMPLE_NO_TREND_LL11",91,76,0,0,"Conventional stored probabilities; proper calibration and sum covariance unresolved"
+"k_nrc_log_x_omega",2.83215478838736,1.3352799224172,2.12101952619826,0.0371813360982276,"RDOLS_ME_NRC_OMEGA_INT_FULL_SAMPLE_NO_TREND_LL11",91,76,0,0,"Conventional stored probabilities; proper calibration and sum covariance unresolved"
+"k_me_log_x_omega",-0.676093871129233,0.341200063661949,-1.98151742374552,0.0515780272459945,"RDOLS_ME_NRC_OMEGA_INT_FULL_SAMPLE_NO_TREND_LL22",89,68,0,0,"Conventional stored probabilities; proper calibration and sum covariance unresolved"
+"k_nrc_log_x_omega",3.13804151834775,1.70830464214611,1.83693320320519,0.0705900956140107,"RDOLS_ME_NRC_OMEGA_INT_FULL_SAMPLE_NO_TREND_LL22",89,68,0,0,"Conventional stored probabilities; proper calibration and sum covariance unresolved"

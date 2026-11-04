@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "checkpoint": "AR-SYNTAX-CONCLUSION-01",
+  "status": "external_candidate_editorial_check_complete_author_acceptance_not_inferred",
+  "reading_copy": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_conclusion_01\\03_CONNECTED_SECTIONS3_5_REVIEW.md",
+  "reading_copy_sha256": "e6710ccd5053959736609fc0f0d1fbeda496e4fbdbae325d245274854e497581",
+  "coverage": "Partial-paper external reading copy: §§3.1–3.2, Section 4, conclusion; 37 prose IDs. Not a full-paper assembly.",
+  "source_register": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_conclusion_01\\W5_CITATION_LEDGER_REFERENCE.json",
+  "source_logs": [
+    "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_section44_01\\REFERENCING_DECISION_LOG.json",
+    "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_section45_01\\REFERENCING_DECISION_LOG.json",
+    "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_authorial_recovery_checkpoint_2026-11-01\\syntax_referencing_conclusion_01\\REFERENCING_DECISION_LOG.json"
+  ],
+  "style_reference": "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex",
+  "style_reference_sha256": "39201d8b1116b71f6f577c10afc25a35fb9f90355b7af9822b24c96a7b7a6bae",
+  "protected_ids": [
+    "AR-032-01",
+    "AR-032-02",
+    "AR-032-03",
+    "AR-032-04",
+    "AR-032-05",
+    "AR-032-06",
+    "AR-032-07",
+    "AR-032-08",
+    "AR-032-09"
+  ],
+  "default_carry_forward_ids": [
+    "AR-031-04",
+    "AR-044-01",
+    "AR-044-02",
+    "AR-044-03",
+    "AR-045-01",
+    "AR-045-02",
+    "AR-045-03",
+    "AR-045-04",
+    "AR-05-01",
+    "AR-05-02",
+    "AR-05-03",
+    "AR-05-04",
+    "AR-05-05"
+  ],
+  "suggested_remaining_units": [
+    {
+      "unit": "§§4.2–4.3",
+      "ids": [
+        "AR-042-01",
+        "AR-042-02",
+        "AR-043-01",
+        "AR-043-02",
+        "AR-043-03",
+        "AR-043-04"
+      ]
+    },
+    {
+      "unit": "§4.1",
+      "ids": [
+        "AR-041-01",
+        "AR-041-02",
+        "AR-041-03"
+      ]
+    },
+    {
+      "unit": "§3.1",
+      "ids": [
+        "AR-031-01",
+        "AR-031-02",
+        "AR-031-03",
+        "AR-031-04",
+        "AR-031-05",
+        "AR-031-06",
+        "AR-031-07"
+      ],
+      "carry_forward_by_default": [
+        "AR-031-04"
+      ]
+    }
+  ],
+  "future_units_authorized_by_this_turn": false
+}

@@ -1,0 +1,134 @@
+# ROPE Section 4 reconstruction implementation plan
+
+Prepared 31 October 2026 for the author. This plan implements the agreed next step: one reconstruction brief covering Section 4, its connection to the proposed Section 5, and the conclusion, together with two provisional prose samples. Running it does not revise the active manuscript.
+
+## Objective and governing direction
+
+The historical question is: **How did the Fordist structural crisis unsettle the relationship between established capacity utilization measurement routines and the economic management those routines helped make possible?**
+
+The author endorsed recovering the earlier chapter's explanatory movement through the institutional organization of Keynesian management, structural crisis, and contested reorganization of economic judgment. The current Section 4 should be reconsidered as a historical explanation. Brookings is an important arena within that explanation; a sequence of speakers and their qualifications is insufficient as the section's organizing structure.
+
+CU-REINTERPRETATION-01 remains the approved direction. Preserve historical political economy, the substantive crisis and aftermath, monopoly-capital analysis of informational capabilities, strategic-relational attention to public mediation, and the contemporary normal-utilization implication. Exclude the dissertation argument about the internally divided firm and market anarchy.
+
+The latest author clarification opens Section 4's outline, sequence, presentation and interpretive synthesis for redesign in this brief. The older requirement to keep its ten paragraphs exactly does not govern this design exercise. Verified source corrections and Perry's M01 distinction remain foundations. If contrary evidence emerges, identify the precise conflict rather than silently retaining or discarding it. Section 3.2 remains protected, and no design decision authorizes edits to either accepted section.
+
+## Execution environment and permissions
+
+Read the actual working tree at `C:\ReposGitHub\ROPE_capacity_utilization`. It contains uncommitted manuscript and bibliography changes and untracked outputs. A published GitHub version or a fresh worktree does not automatically contain that material. Use the existing checkout without resetting, copying over, staging, committing, pushing, cleaning or creating a worktree.
+
+Write execution artifacts only under a new directory:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_section4_reconstruction_2026-10-31\execution_01`
+
+If that directory already contains work, choose the next unused numbered directory. If this destination is unavailable for writing in the executing session, use a permitted artifact directory outside the ROPE repository and report the actual destination. Do not change permissions to force the default location.
+
+The execution produces exactly two artifacts:
+
+1. `RECONSTRUCTION_BRIEF.md`: the author-facing outline, recovery map, evidence priorities and two prose samples in one document. Aim for approximately 2,200 to 3,000 words inclusive, allowing modest variation for useful evidence references.
+2. `PRESERVATION_RECEIPT.json`: a compact record of inputs, version identities, permitted outputs and before/after preservation checks. This supports the brief; it is not a new editorial control system.
+
+## Source hierarchy and intake
+
+Follow the latest author instructions within applicable system and developer requirements. Apply repository guidance to the authorized scope. Distinguish historical editorial records from current author decisions. Record a conflict only where it affects execution; do not rewrite old records to reconcile their history.
+
+Read the following sources in order. Paths below are relative to the repository root.
+
+| Order | Materials | Purpose |
+|---|---|---|
+| 1 | `README.md`; applicable `AGENTS.md`; `editorial/00_ROPE_TARGET.md` through `editorial/07_GATE_A_HUMAN_ADJUDICATION.md` | Establish repository rules, the original HOPE feedback, claim standards, the repair ledger and historical controls. Recognize that some status entries predate subsequent closures and author steering. |
+| 2 | `manuscript/AK_workingpaper.tex`; `manuscript/references.bib` | Read the full current argument and verify the actual sources and citation identities. |
+| 3 | `manuscript/paper_V1_legacy_5-8-2026.tex` | Read the earlier crisis section and conclusion closely, with surrounding passages needed to recover the explanatory relationship. Do not treat its assertions as verified source findings. |
+| 4 | `outputs/cu_reinterpretation_architecture_2026-10-30_01/03_AUTHOR_DIRECTION_AND_NEXT_DECISION.md`, then `01_REVISED_ARTICLE_OUTLINE.md`, then `02_MINIMUM_DOCUMENTARY_EVIDENCE.md` | Recover the six-section proposal and V1 to V7. Apply the author's later correction to the proposed freeze of Section 4's presentation. |
+| 5 | `outputs/phase2a_r1_2026-10-30_01/closure_2026-10-30_01/PHASE2A_AUTHOR_CLOSURE.md`; `outputs/phase2b_r1_m01_2026-10-30_01/closure_integration_prep_2026-10-30_01/PHASE2B_AUTHOR_CLOSURE.md` | Preserve acceptance provenance, source corrections and M01 without making past rhetorical choices permanent. |
+| 6 | Relevant files in `outputs/architecture_reconciliation_2026-10-30_01/` and `outputs/whole_manuscript_independent_ars_review_2026-10-30_01/` | Consult existing recovery maps, theory diagnosis and source repairs selectively. The prior five-referee assessment is substantive evidence, not a formally validated ARS contract verdict. |
+| 7 | `literature/SOURCE_REGISTRY.md`, relevant notes and available originals | Establish what was directly checked, inherited from earlier assessments, or remains an unverified lead. Read the specific windows needed for the proposed claims. |
+
+At preparation, the live manuscript matched the frozen integrated source at `outputs/whole_manuscript_integration_2026-10-30_01/frozen-source/AK_workingpaper.tex`, SHA-256 `39201D8B1116B71F6F577C10AFC25A35FB9F90355B7AF9822B24C96A7B7A6BAE`. This is a version reference, not a requirement to restore that version. Inspect and disclose subsequent changes if any.
+
+## Ordered work
+
+### Step 1 Verify access and preserve the baseline
+
+Confirm that the active manuscript, bibliography, earlier chapter, controls, literature and latest outputs are readable. Check local untracked outputs explicitly. Record HEAD, branch, index identity, staged changes and working-tree status with read-only Git commands that avoid optional index writes, or document any unavailable checks. Hash pre-existing repository files outside `.git` for the final comparison. Store the record outside the repository.
+
+If local access fails, state the exact limitation. Do not substitute published GitHub files as though they were the local draft. Continue independent work from available materials, but do not certify a repository-grounded reconstruction without the current manuscript and earlier chapter.
+
+### Step 2 Recover the earlier explanation and diagnose its weaknesses
+
+Write a short diagnosis of what was lost when the broad crisis narrative became the current Section 4. Separate useful explanatory relationships from unsupported transitions and unnecessary excursions.
+
+Construct a selective recovery map. For each relevant earlier passage, give a short opening and current line locator, its explanatory function, proposed destination and action: retain, reframe, compress, verify or omit. Explain the action in one sentence. Include relevant current Section 4 material so the map shows how the two versions will be combined.
+
+The recovery must address the institutional settlement of production, investment and public economic management; its structural tensions; and the routines through which productive conditions became economic judgments. Retain broader political or international context where it explains a specified relationship. Do not restore an entire account of Fordism, Bretton Woods or neoliberalism solely because it appeared in the earlier chapter.
+
+### Step 3 Build the new Section 4 outline
+
+Use the following four-part design as the starting point. Adjust a heading or boundary if the source comparison yields a stronger arrangement, and explain the adjustment once.
+
+1. **Accumulation, economic management and the limits of the postwar settlement.** Explain the historically specific relationship whose reproduction entered crisis and connect it to the institutional work already reconstructed in Section 3.
+2. **Established routines and the problem of interpreting productive limits.** Follow reporting, classification, denominator construction, aggregation, benchmarking and publication where relevant. Explain the problem of judging expansion when unused facilities coexist with other constraints.
+3. **The 1973 controversy as an expression of the institutional problem.** Organize the evidence by operative constraints, investment responses, and criteria of measurement adequacy. Place Klein, Greenspan, Perry, Greenwald and Edmonson within these problems and their institutional positions. Preserve M01: a shortage of inputs in a user industry can require investment upstream.
+4. **Statistical reconstruction and changing conditions of economic management.** Integrate the documented revisions and continuing routines into the crisis explanation. Define the subsequent historical question carried into Section 5 without presuming that Brookings caused the revisions.
+
+For each proposed paragraph, state: its main proposition; the relationship it explains; its institutional operation or historical object; its evidence and verification status; the earlier/current material it reuses; and the next argumentative move. Use concise rows, supported by connected prose explaining each subsection's progression. Avoid turning actor names into a sequence of paragraph headings.
+
+Distinguish the crisis of the broader institutional configuration from changes in particular organizations, procedures, series or purposes. Investigate which relationships broke down and which routines persisted. Neither total institutional collapse nor unchanged continuity is a predetermined finding.
+
+### Step 4 Connect Section 5 and redesign the conclusion
+
+Define the distinct work of Section 5 in approximately four to six paragraph jobs, enough to show its relation to Section 4 without drafting the whole section. It should trace a specified later practice and the continuity or reconstruction of its measurement objects. DRI has a role only if its CU connection is supported. A public institutional route is admissible.
+
+Give the conclusion four connected paragraph jobs:
+
+1. Explain the institutional accomplishment through which corporate observations and public statistical work made productive capacity available for recurring economic judgment.
+2. State what the reconstructed crisis account establishes about the relationship between those practices and the management of accumulation.
+3. State the later continuity or transformation finding at the level that Section 5 can support. Keep an unresolved result visibly conditional in the outline.
+4. Derive the contemporary utilization implication from this history, distinguishing observed ratios, inflation thresholds, desired operating rates and theoretical normal utilization.
+
+The conclusion must answer the historical question before drawing its conceptual implication. It should not become a catalogue of limitations or introduce a separate theory of democracy, dependency or neoliberalism at the end.
+
+Allocate indicative space across Sections 4, 5 and 6 and identify where compression elsewhere would supply it. Use the earlier 9,000-word inclusive plan as a planning reference, not as current journal-rule verification. Do not solve the budget by silently trimming Section 3.2.
+
+### Step 5 Match the explanation to the evidence
+
+Use three connected bodies of evidence: histories of accumulation and institutional restructuring; records of statistical operations and revisions; and economists' arguments and analytical practices. Specify which proposition each supports and where the author's structural interpretation connects them.
+
+An actor need not explicitly describe class interests or name Fordism for a structural historical interpretation to be warranted. That interpretation still needs a demonstrated relationship among the conditions and practices it explains. Claims of a specific adoption, causal mechanism, implemented policy or distributive outcome require their corresponding evidence. Do not make a demonstrated distributive effect a prerequisite for historical political economy.
+
+Reorder V1 to V7 around the redesigned explanation. V1, the substantive crisis setting, is central alongside the operational evidence in V2, V4 and V5. V3 is conditional on DRI's role; V7 is bounded enrichment; V6 activates only for a concrete consequence claim. Identify at most five decisive unresolved checks, each attached to an outline paragraph, a named document or precise source target, the passage or relationship needed, and the finding that would change the design. Preserve additional minor source repairs by reference rather than expanding the pass.
+
+Use existing local materials first. If an original is indispensable to a design decision, conduct only targeted checks of already identified documents or an immediate cited reference, with a ceiling of three external documents for this pass. The ceiling limits scope; it does not certify evidentiary adequacy. Stop when the design decision is supported or the precise dependency is clear. Do not conduct a broad literature search, archive search or new econometric analysis.
+
+Two recoverable leads from the prior intake are Rose McElhattan's 1978 paper, `https://www.frbsf.org/wp-content/uploads/78-4_20-30.pdf`, and the Board's capacity history, `https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm`. Prior checks were textual and limited. Treat any equations, numerical estimates, data vintages and further historical links as needing their own verification. A note's account of an original is inherited evidence, not fresh inspection.
+
+### Step 6 Test the design with prose
+
+Draft two samples outside the active manuscript:
+
+- A Section 4 opening of approximately 250 to 350 words, linking the historical configuration, its crisis and the institutional routines already established in Section 3.
+- A Section 4 to Section 5 transition of approximately 120 to 180 words, synthesizing the historical problem and opening the later inquiry without announcing an unverified outcome.
+
+Use the author's earlier chapter to calibrate analytical voice, together with the current draft's improved source precision. Write substantive political economy in clear connected prose. Keep research-status labels in the adjacent evidence map. Use proportionate qualification within the samples only where it changes the claim's meaning. Cite only identifiable sources with appropriate locators and do not imply that an unavailable original was freshly inspected.
+
+### Step 7 Review and deliver
+
+Read the outline, conclusion design and prose together. Correct weaknesses directly before delivery. Check the following criteria with a brief evidence-based explanation, without numerical scores or a simulated referee panel:
+
+| Criterion | Required result |
+|---|---|
+| Historical explanation | The structural crisis changes the explanatory problem throughout Section 4. |
+| Institutional substance | Reporting, construction, revision or use performs explanatory work within the proposed narrative. |
+| Brookings integration | The exchange illuminates concrete problems and institutional positions; the section's progression follows those problems. |
+| Political economy | Corporate informational capabilities and public mediation contribute to the interpretation while technical and administrative explanations remain assessable. |
+| Evidentiary judgment | The brief distinguishes source findings, inherited assessments, structural interpretation and stronger causal or consequence claims. |
+| Continuity across sections | Sections 3, 4 and 5 form a connected inquiry, and the conclusion answers it without substituting a methodological caution for the historical result. |
+| Preservation | M01 and verified corrections are carried forward; Section 3.2 and all pre-existing files remain unchanged. |
+| Usable prose | The samples demonstrate the intended explanation without a speaker catalogue, repetitive disclaimers or unsupported political outcomes. |
+
+Recheck all pre-existing file hashes, HEAD, branch, index and working-tree state. If an unexpected change appears, identify it and report it; do not reset or repair another actor's work. Record the actual checks and any limitations in the receipt. Do not claim that structural checks validate the historical argument.
+
+## Completion and later authorization
+
+Deliver the two artifact links and a concise statement of the proposed design, the most consequential source dependency and the next author decision. The completed brief should support approval or amendment of a concrete outline and prose model.
+
+Stop after delivery. Further source research, full Section 4 rewriting, Section 5 drafting, conclusion replacement, manuscript integration, editorial-control changes, ARS changes, and Gate A adjudication require their own subsequent scope. This plan does not launch those operations.

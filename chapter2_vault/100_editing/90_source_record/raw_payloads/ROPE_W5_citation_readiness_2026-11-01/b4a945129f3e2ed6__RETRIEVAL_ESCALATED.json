@@ -1,0 +1,36 @@
+[
+  {
+    "file": "Foss1963.pdf",
+    "url": "https://fraser.stlouisfed.org/files/docs/publications/SCB/pages/1960-1964/6621_1960-1964.pdf",
+    "status": "retrieved",
+    "bytes": 1735623,
+    "sha256": "9efd89c3c54e36cb260cdf92d5241b2cb0d522006a793751d19244b8ea683f0d"
+  },
+  {
+    "file": "Board2017_history.html",
+    "url": "https://www.federalreserve.gov/releases/g17/Hist/HistCap.htm",
+    "status": "retrieved",
+    "bytes": 85850,
+    "sha256": "db67f8d36996cec447c75b82f9711af2168af46fe4fa1bc577a8988beacfc714"
+  },
+  {
+    "file": "Munroe_timeline.html",
+    "url": "https://ulib.niu.edu/publishers/McGraw-Hill.htm",
+    "status": "retrieved",
+    "bytes": 12998,
+    "sha256": "68b04baba9e07fdbef5613dd5271d0a17c8d566d08f2f8a50d3355b8e40607d7"
+  },
+  {
+    "file": "Munroe_project.html",
+    "url": "https://ulib.niu.edu/publishers/",
+    "status": "retrieved",
+    "bytes": 4188,
+    "sha256": "6ba43be1186e8af9a2e4b2e89f767d780e8af711c63560e8fabad30e92cb84e5"
+  },
+  {
+    "file": "Hansen_original.pdf",
+    "url": "https://digitalcommons.fau.edu/cgi/viewcontent.cgi?article=2240&context=prism",
+    "status": "unavailable",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

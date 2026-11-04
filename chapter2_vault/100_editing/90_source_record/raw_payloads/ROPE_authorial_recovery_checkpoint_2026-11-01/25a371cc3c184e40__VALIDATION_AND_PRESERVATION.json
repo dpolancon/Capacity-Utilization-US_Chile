@@ -1,0 +1,100 @@
+{
+  "status": "complete_external_setup_no_prose_edit",
+  "preservation": {
+    "rope_repository_and_git": {
+      "files_before": 1102,
+      "files_after": 1102,
+      "unchanged": true,
+      "differences": []
+    },
+    "ars_repository_and_git": {
+      "files_before": 3454,
+      "files_after": 3454,
+      "unchanged": true,
+      "differences": []
+    },
+    "prior_external_files": {
+      "files_before": 130,
+      "files_after": 130,
+      "unchanged": true,
+      "differences": []
+    }
+  },
+  "checks": {
+    "pinned_reading_copy_hash_matches": true,
+    "paragraphs_in_unchanged_partial_draft": 37,
+    "voice_traits_with_verified_exact_line_excerpts": 7,
+    "input_files_verified": 27,
+    "detailed_argument_records": 6,
+    "exact_ordered_sentence_spans": 54,
+    "source_ids_versions_and_retained_locator_strings_match_ledger": true,
+    "speaker_to_sentence_mapping_resolves": true,
+    "claim_specific_locator_mapping": "Manually inspected against existing paragraph/source handoff; primary sources not newly verified.",
+    "historical_rehearsal_pair_exact": true,
+    "section3_2_and_acquisitions_exhibit_unchanged": "Full pinned-file and repository hashes unchanged; nine protected paragraph hashes recorded.",
+    "three_prompt_copies_reference_implemented_records": true,
+    "fixture_outcomes": [
+      {
+        "case": "unchanged",
+        "expected": "PASS",
+        "actual": "PASS",
+        "expected_check": null,
+        "matched": true
+      },
+      {
+        "case": "allowed_inside_span",
+        "expected": "PASS",
+        "actual": "PASS",
+        "expected_check": null,
+        "matched": true
+      },
+      {
+        "case": "outside_scope",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "expected_check": "unauthorized_change_outside_scope",
+        "matched": true
+      },
+      {
+        "case": "mismatched_baseline",
+        "expected": "INDETERMINATE",
+        "actual": "INDETERMINATE",
+        "expected_check": "source_identity",
+        "matched": true
+      }
+    ],
+    "next_prose_cycle_executed": false,
+    "fresh_primary_source_verification": false
+  },
+  "files": {
+    "ARGUMENT_MAP.json": "254d97dfe1e345eec9ed98994edd2e25f895a85219901bb521c19e5b715b0d35",
+    "ARGUMENT_MAP.md": "888f5ea3c38c2b8426077cc76a4d356c458533c52ca3be99ce9ddf1b4b20e9c2",
+    "ARS_ADAPTATION.md": "bed3936834242192eea5c5e155ce99a48848fbd7ccdef8851ee85ee146598164",
+    "ars_revision_check.py": "884b4ca5394701e6f70d25ec6c17736a193e09fa1337be4688ecbbeb8c5c83d1",
+    "ARS_VERIFICATION_MAPPING.md": "c85802e2683322ecb7dc21b45efc93fd0c32f4482401f4b151c6b54e3bc63445",
+    "AUTHORIAL_LOCKS.json": "92e822a608e7a026f2854da6ece9d3fe16a33257c32d7d6a83d3f53dea50ef18",
+    "BASELINE.json": "06b8c102c790caa3d3a2fd9c0335dff5558d401229dbab56f364fbea7d3fec9b",
+    "CHANGE_ASSESSMENT_GUIDE.md": "82a002ef6f0e283716b2f7184952e830ae1b614a59343a7e83eb1909a87a879f",
+    "CHANGE_ASSESSMENT_TEMPLATE.json": "45966f314131f281f3160649b3d53ea40f419465164915470047255d6440c14f",
+    "COHERENCE_CHECKPOINT_PROMPT.md": "3f7bbd7b343eec17cf1f574de41cee4262da7734b13e260a62c9ec549a434eb3",
+    "CURRENT_CHECKPOINT.json": "ed08d4eaea68d4c8a1a6bbde824480669fa2608b22a3e583279aff351aab6549",
+    "IMPLEMENTATION_REPORT.md": "6f79dccda4593d0acb43db7d1dc5a72354f2bbdb895fd246bc2dde12d6f4c21f",
+    "INPUT_INDEX.json": "7095bb5067acb9685dff2182e011cc19f6649a32dc3a70ce003188b61f86a7c9",
+    "LAUNCH_BOUNDED_LOOP.md": "9de9d7ee7b96c0a1f08963bb84725e9771751629ef86085650ef1cc518ee2afd",
+    "REHEARSAL.json": "5b1480a9a97433916f0ec2c167868468338045b1a97c26ccf6df808618ac91d3",
+    "REHEARSAL.md": "939180f0cb47adc927264f914f67a1474e9a0cd5f4efa6a97c8c40881dcd3b10",
+    "TARGETED_REPAIR_PROMPT.md": "1585097590e7837106872e85fb1bb38a0dd0d0d189d46c59943e97fb052ef3e8",
+    "validate_protections.py": "ff726861ccbb3297c5e62846cf519b70f8f0fa810a3ff299085cb24e8b0235d5",
+    "verification_fixtures/allowed_inside_span_input.json": "f7f0549c5f80921cfaad540aafc40bfc2042f6212483284927827c04f12fb76d",
+    "verification_fixtures/allowed_inside_span_result.json": "f47825cfcc60e3d233a1be7fad92ebdf05352d6cbf74ff71b3cacf8dcaf1bd2b",
+    "verification_fixtures/FIXTURE_SUMMARY.json": "11b16977741f88b4ed6b8a68e563d9c62765aea547234f763a7b63ebf0679eb9",
+    "verification_fixtures/mismatched_baseline_input.json": "d10725d1526dfadfa622445c2308d1672adb47bcef667195ccc815a384f909ef",
+    "verification_fixtures/mismatched_baseline_result.json": "559504cd16081cae29bf2376347ca812c04179b6300701db838935055a898e27",
+    "verification_fixtures/outside_scope_input.json": "bc1949cdcc31429b8c28730c42741eafa9e8701b2e041fd7b8c802bfa0b009b8",
+    "verification_fixtures/outside_scope_result.json": "d61329db4190b2a077ee30a444460b405558f71745afe2670fafecae6f1447b9",
+    "verification_fixtures/unchanged_input.json": "f751072b15483fdce6030196a19501a1989a09fc85a3b815119772da0368750e",
+    "verification_fixtures/unchanged_result.json": "1f3444168004a6a7ba72b35606d8fce93a99df9da9f74c047892e15b0def649c",
+    "VOICE_PROFILE.json": "7db885e9797dc40c3968181c38bbf44521f983d762de20972135accaf5d6a3dc",
+    "VOICE_PROFILE.md": "762609a31498232fb10ac78a2f5e98c1e224fe4cabedcd5cc7be77aca66bf6ad"
+  }
+}

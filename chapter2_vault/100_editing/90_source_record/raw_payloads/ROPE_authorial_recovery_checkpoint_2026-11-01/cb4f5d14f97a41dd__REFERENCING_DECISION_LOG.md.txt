@@ -1,0 +1,71 @@
+# Referencing decision log — three-paragraph pilot
+
+Status: externally drafted and editorially checked; awaiting author review. All visible locators retained. Exact source metadata and full before/after text are in REFERENCING_DECISION_LOG.json. No primary sources were newly reverified in this stylistic pass.
+
+## R01 · AR-031-04
+
+Move the unchanged year, page range and note locator next to Baran and Sweezy. The citation introduces their bounded acceptance/challenge account and the following example; it is not a citation for the entire paragraph.
+
+| Source | Exact claim locator | Accessed version and locator system |
+|---|---|---|
+| baransweezy1968 | Printed pp.95–97, especially pp.96–97 n.19 | English First Modern Reader Paperback Edition 1968, copyright 1966; title and edition leaves PDF2–3. Printed pp.95–99, especially pp.96–97 n.19; pp.246–247 n.25/Table 14. In these windows PDF page = printed page +13. |
+
+**Attribution limits:** English locators cannot be transferred to Spanish 1988. Keezer and underlying releases remain mediated through the book.
+
+**Semantic preservation:**
+
+- Acceptance of the reported improvability of equipment and disagreement over effective investment demand remain distinct.
+- Unchanged demand, continued use, normal replacement timing and competing investment opportunities all remain explicit.
+- Neither timing nor aggregate expenditure follows from technical obsolescence alone.
+- The underlying survey-author interpretation remains mediated through Baran and Sweezy.
+- The final connective object remains the economic decision between an improvable facility and an investment outlet.
+
+Before SHA-256: `687a25b8aa3d6cf4771c4478ae8a1fc76d9470fcaff777849c098b8af33dc128`  
+After SHA-256: `6caa85b5a66e563ca3263fa2e64c10a9f0e905d7b26e15ca99f22fd62e2543b9`
+
+## R02 · AR-044-03
+
+Retain the parenthetical Raddock and Forest citation immediately after the numerical contrast. Naming these authors as the sentence subject would shift attention away from the historical operation.
+
+| Source | Exact claim locator | Accessed version and locator system |
+|---|---|---|
+| raddockforest1976 | Printed pp.892, 897 | Original Bulletin article, 14-page extract; signed authors in note on p.892. Printed pp.892, 894–897; PDF page = printed page −891. |
+
+**Attribution limits:** A source for reconstruction and history, not evidence of McElhattan’s exact input vintage.
+
+**Semantic preservation:**
+
+- Third quarter of 1976; about seven percentage points higher; early postwar estimates revised downward.
+- The difference is in the estimated utilization rate, not additional physical capacity.
+- Revision changes the comparison between production and estimated capacity and its representation of unused capacity and cyclical peaks.
+- McGraw–Hill inputs, Board responsibilities, accumulated procedures and the distinct materials construction remain explicit.
+- Survey retention is not completed displacement; the operations alone do not identify why the Board made particular revision decisions.
+- The last sentence still connects revised history to subsequent judgments and user transformations.
+
+Before SHA-256: `1c21b65bbbdf3c84cec29039026b1aff9dd874e1b251bcee205767ee86e75488`  
+After SHA-256: `b550aa3fe6af3411fd760f8a7b245e6a49acb61b2ac35c7dae67fb201a025e32`
+
+## R03 · AR-05-04
+
+Place Weisskopf’s unchanged locator after his name and McElhattan’s unchanged locator after the reference to her analysis. Keep the sources separate, with no terminal group and no claim of common vintage.
+
+| Source | Exact claim locator | Accessed version and locator system |
+|---|---|---|
+| board2017 | Unpaginated paragraphs on 1973–1977 revisions/releases | Official HTML, visible last-update footer June 30, 2017; W5 retrieved copy. Unpaginated; paragraphs on initial manufacturing construction and the 1973–1977 revisions/releases. No invented page number. |
+| raddockforest1976 | Printed pp.894–897 | Original Bulletin article, 14-page extract; signed authors in note on p.892. Printed pp.892, 894–897; PDF page = printed page −891. |
+| weisskopf1979 | Printed pp.376–377 | Original 38-page article scan; publisher December 1979 issue record. Printed pp.354–357, 360–361, 368, 372–373, 376–377; PDF page = printed page −340. |
+| mcelhattan1978 | Printed pp.22–25, 27 | Fall 1978 article extract with cover sheet. Printed pp.22–25, 27–30; appendix p.28; n.18 pp.29–30. PDF page = printed page −18. |
+
+**Attribution limits:** The page contains later history, but the retained case uses only the bounded period and the existing release-name clarification. A source for reconstruction and history, not evidence of McElhattan’s exact input vintage. W5 confirms identity and locator systems; detailed claim checks retain their W3 scope. Article identity and locators are resolved; exact CU data release remains unrecovered. These are different questions. No adopted-rule inference.
+
+**Semantic preservation:**
+
+- 1973–1977 coverage, historical revision and publication; manufacturing survey inputs and partly distinct materials sources.
+- Accumulated procedures and responsibilities sustain reconstruction.
+- Weisskopf’s November 1976 manufacturing estimates and profitability inquiry remain explicit.
+- McElhattan’s Fed manufacturing utilization and specified inflation criterion remain explicit.
+- No common release vintage or standing policy rule is inferred.
+- The inflation sentinel remains one use alongside critical reconstruction; institutional continuity includes changed measurements and survey inputs.
+
+Before SHA-256: `dccd83c0c452c72dea9e4b6b9a23dffdfe0bcfe5db24daa98bb1a5f65613970a`  
+After SHA-256: `8a9145963d0f582539c4897abbde2fb6fa1b6f8809bbe0d0eac18baf60aa536c`

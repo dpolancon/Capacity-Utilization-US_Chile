@@ -1,0 +1,87 @@
+{
+  "repository": "C:\\ReposGitHub\\ROPE_capacity_utilization",
+  "execution": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_section4_reconstruction_2026-10-31\\execution_06",
+  "scope": "Q5 June1990 revision and survey-continuity verification; notes and reconstruction brief revision6; manuscript edits on hold",
+  "operations": [
+    {
+      "path": "literature/Raddock1990_Revision_and_ReleaseNotice.pdf",
+      "operation": "create-new",
+      "sha256": "1945A0D54D3AB069A708E183B3DD8F394BB895AF544551B647383E66F5A99C6C",
+      "bytes": 28435459
+    },
+    {
+      "path": "literature/notes/SRC_raddock1990_revision_and_continuity.md",
+      "operation": "create-new",
+      "sha256": "373A73F746A6C3E82B08A94B2F72C6996371A888FDC3DDDCF007E386A88C597F",
+      "bytes": 6868
+    },
+    {
+      "path": "literature/arguments/SURVEY_CESSATION_AND_MEASUREMENT_CONTINUITY_1990.md",
+      "operation": "create-new",
+      "sha256": "263C4795B1AA3A29B2EEE01C82A300915E4C797BBD0C6D4A6B5762FECA2D9191",
+      "bytes": 5973
+    },
+    {
+      "path": "literature/concepts/Sedimentation_and_institutionalization.md",
+      "operation": "update",
+      "sha256": "FE69D92AF90BD6FA03166738AE26993C4824ACD5F606B097D1F0C23CDB95BB3F",
+      "bytes": 5097,
+      "expectedOriginalSha256": "DE21FA09FDEB3EF854D523040DBA62D9334EDAC13446DBF766732E0905C941E2"
+    },
+    {
+      "path": "literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md",
+      "operation": "update",
+      "sha256": "B39B6C8729F73FD3BD732F0FEECD65212D2EF6007B7D118043D7F60184997B56",
+      "bytes": 10586,
+      "expectedOriginalSha256": "8C15D7BDEBE10E35604D3B6ED2CE92312A594FA74ABB7D5FBF40C60A09BFAC03"
+    },
+    {
+      "path": "literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md",
+      "operation": "update",
+      "sha256": "EA47E01821AD006B7BAAE680309EA2265344218D43835FBD39C24A26E78E67FB",
+      "bytes": 24500,
+      "expectedOriginalSha256": "2A05D7F05335A020D6C7BF69ED71B69CE25E035AA554B7B3E663275E55C867BC"
+    },
+    {
+      "path": "literature/arguments/INFLATION_BENCHMARKS_IN_FOMC_FORECAST_REVIEW.md",
+      "operation": "update",
+      "sha256": "0C32B6E9F88FAA2CCAB513C6748C31C35848BCC16AD3D8A81B477FD42AC210C0",
+      "bytes": 5319,
+      "expectedOriginalSha256": "C62D9B4A673CF08AC9AF1C87E8420B95F5871EA9F8133548DB6174C4776FF3A9"
+    },
+    {
+      "path": "literature/arguments/MCELHATTAN_PREDECESSOR_AND_DATA_VINTAGE.md",
+      "operation": "update",
+      "sha256": "6F04A1BB0128367D08109650AF94D1E2AFE034951E37CE8BAE0746DBB1C40DA2",
+      "bytes": 5778,
+      "expectedOriginalSha256": "07EF23A4FC6BBF267619B710FE2478C642BFF61A7EF694C16F82AF5C34FCE932"
+    },
+    {
+      "path": "literature/SOURCE_REGISTRY.md",
+      "operation": "update",
+      "sha256": "8FCAB83295B9BF968D7EEE6B0D77A9CB73C611F54E0F7CE5DFF5EF08B22932F9",
+      "bytes": 12075,
+      "expectedOriginalSha256": "E4485BA54400EBB04C252F017D953032668E4DDEE9F970451B6770695824691C",
+      "annotationMode": "prepend",
+      "annotationBytes": 1087,
+      "originalBodyPreserved": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/INTAKE_AND_RECOVERY_STATUS.md",
+      "operation": "update",
+      "sha256": "62367C06A5D3C7B0406EF09FA1AA77C1A7BB7EF9DB2E9EE949199D2A07013112",
+      "bytes": 7671,
+      "expectedOriginalSha256": "6E16D9833AE149ACF7ED271F5AA055F4AE8F8574CD62D28457E1F08B8D20E2BA",
+      "annotationMode": "append",
+      "annotationBytes": 763,
+      "originalBodyPreserved": true
+    },
+    {
+      "path": "literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md",
+      "operation": "update",
+      "sha256": "9E45F1561B7C012C86483CE8D8E26C517E1780C48C8BEEE62406842B3E75EE24",
+      "bytes": 26440,
+      "expectedOriginalSha256": "C79C8476B47D9224A5FCCD53C5C4C8545EF9E244FFEDAB96F4826CA0A3853EE3"
+    }
+  ]
+}

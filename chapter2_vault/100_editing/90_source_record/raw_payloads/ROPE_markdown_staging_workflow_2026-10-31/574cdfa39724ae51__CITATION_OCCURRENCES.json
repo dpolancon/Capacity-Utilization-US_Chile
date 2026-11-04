@@ -1,0 +1,500 @@
+[
+  {
+    "module": "S01",
+    "command": "\\citep[pp.~743--749, 757--763]{kleinetal1973}",
+    "keys": [
+      "kleinetal1973"
+    ],
+    "options": [
+      "pp. 743–749, 757–763"
+    ],
+    "display": "Klein 1973",
+    "rendered": "(Klein 1973, pp. 743–749, 757–763)"
+  },
+  {
+    "module": "S01",
+    "command": "\\citep{trezzinipignalosa2024,nikiforos2016}",
+    "keys": [
+      "trezzinipignalosa2024",
+      "nikiforos2016"
+    ],
+    "options": [],
+    "display": "Trezzini and Pignalosa 2024; Nikiforos 2016",
+    "rendered": "(Trezzini and Pignalosa 2024; Nikiforos 2016)"
+  },
+  {
+    "module": "S02",
+    "command": "\\citep{bogfrs2017}",
+    "keys": [
+      "bogfrs2017"
+    ],
+    "options": [],
+    "display": "Board of Governors of the Federal Reserve System 2017",
+    "rendered": "(Board of Governors of the Federal Reserve System 2017)"
+  },
+  {
+    "module": "S02",
+    "command": "\\citet{nourseetal1934}",
+    "keys": [
+      "nourseetal1934"
+    ],
+    "options": [],
+    "display": "Nourse et al. 1934",
+    "rendered": "Nourse et al. (1934)"
+  },
+  {
+    "module": "S02",
+    "command": "\\citet[p.229]{nourseetal1934}",
+    "keys": [
+      "nourseetal1934"
+    ],
+    "options": [
+      "p.229"
+    ],
+    "display": "Nourse et al. 1934",
+    "rendered": "Nourse et al. (1934, p.229)"
+  },
+  {
+    "module": "S02",
+    "command": "\\citet{davis1935}",
+    "keys": [
+      "davis1935"
+    ],
+    "options": [],
+    "display": "Davis 1935",
+    "rendered": "Davis (1935)"
+  },
+  {
+    "module": "S02",
+    "command": "\\citet{ugge1936}",
+    "keys": [
+      "ugge1936"
+    ],
+    "options": [],
+    "display": "Uggè 1936",
+    "rendered": "Uggè (1936)"
+  },
+  {
+    "module": "S02",
+    "command": "\\citet{commons1937}",
+    "keys": [
+      "commons1937"
+    ],
+    "options": [],
+    "display": "Commons 1937",
+    "rendered": "Commons (1937)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{hansen1921}",
+    "keys": [
+      "hansen1921"
+    ],
+    "options": [],
+    "display": "Hansen 1921",
+    "rendered": "(Hansen 1921)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{hansen1938}",
+    "keys": [
+      "hansen1938"
+    ],
+    "options": [],
+    "display": "Hansen 1938",
+    "rendered": "(Hansen 1938)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citet{barber1987}",
+    "keys": [
+      "barber1987"
+    ],
+    "options": [],
+    "display": "Barber 1987",
+    "rendered": "Barber (1987)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{hansen1936}",
+    "keys": [
+      "hansen1936"
+    ],
+    "options": [],
+    "display": "Hansen 1936",
+    "rendered": "(Hansen 1936)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{barber1987}",
+    "keys": [
+      "barber1987"
+    ],
+    "options": [],
+    "display": "Barber 1987",
+    "rendered": "(Barber 1987)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{hicks1937}",
+    "keys": [
+      "hicks1937"
+    ],
+    "options": [],
+    "display": "Hicks 1937",
+    "rendered": "(Hicks 1937)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{musgrave1976}",
+    "keys": [
+      "musgrave1976"
+    ],
+    "options": [],
+    "display": "Musgrave 1976",
+    "rendered": "(Musgrave 1976)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citealp{hansen1941}",
+    "keys": [
+      "hansen1941"
+    ],
+    "options": [],
+    "display": "Hansen 1941",
+    "rendered": "Hansen 1941"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{bogfrs1945}",
+    "keys": [
+      "bogfrs1945"
+    ],
+    "options": [],
+    "display": "Board of Governors of the Federal Reserve System 1945",
+    "rendered": "(Board of Governors of the Federal Reserve System 1945)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{hansen1942,nerozzi2009}",
+    "keys": [
+      "hansen1942",
+      "nerozzi2009"
+    ],
+    "options": [],
+    "display": "Hansen 1942; Nerozzi 2009",
+    "rendered": "(Hansen 1942; Nerozzi 2009)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{bailey1950}",
+    "keys": [
+      "bailey1950"
+    ],
+    "options": [],
+    "display": "Bailey 1950",
+    "rendered": "(Bailey 1950)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{samuelson1988}",
+    "keys": [
+      "samuelson1988"
+    ],
+    "options": [],
+    "display": "Samuelson 1988",
+    "rendered": "(Samuelson 1988)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{samuelson1939,clark1917}",
+    "keys": [
+      "samuelson1939",
+      "clark1917"
+    ],
+    "options": [],
+    "display": "Samuelson 1939; Clark 1917",
+    "rendered": "(Samuelson 1939; Clark 1917)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{samuelson1947}",
+    "keys": [
+      "samuelson1947"
+    ],
+    "options": [],
+    "display": "Samuelson 1947",
+    "rendered": "(Samuelson 1947)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{backhouse2014,backhouse2015}",
+    "keys": [
+      "backhouse2014",
+      "backhouse2015"
+    ],
+    "options": [],
+    "display": "Backhouse 2014; Backhouse 2015",
+    "rendered": "(Backhouse 2014; Backhouse 2015)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{samuelson1948,dimand2010,pearcehoover1995}",
+    "keys": [
+      "samuelson1948",
+      "dimand2010",
+      "pearcehoover1995"
+    ],
+    "options": [],
+    "display": "Samuelson 1948; Dimand 2010; Pearce and Hoover 1995",
+    "rendered": "(Samuelson 1948; Dimand 2010; Pearce and Hoover 1995)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{davidson2006}",
+    "keys": [
+      "davidson2006"
+    ],
+    "options": [],
+    "display": "Davidson 2006",
+    "rendered": "(Davidson 2006)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{pearcehoover1995,colanderlandreth1996,colander2003}",
+    "keys": [
+      "pearcehoover1995",
+      "colanderlandreth1996",
+      "colander2003"
+    ],
+    "options": [],
+    "display": "Pearce and Hoover 1995; Colander and Landreth 1996; Colander 2003",
+    "rendered": "(Pearce and Hoover 1995; Colander and Landreth 1996; Colander 2003)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{devroey2004,backhouseboianovsky2016}",
+    "keys": [
+      "devroey2004",
+      "backhouseboianovsky2016"
+    ],
+    "options": [],
+    "display": "De Vroey 2004; Backhouse and Boianovsky 2016",
+    "rendered": "(De Vroey 2004; Backhouse and Boianovsky 2016)"
+  },
+  {
+    "module": "S03P",
+    "command": "\\citep{colander2003,giraud2018}",
+    "keys": [
+      "colander2003",
+      "giraud2018"
+    ],
+    "options": [],
+    "display": "Colander 2003; Giraud 2018",
+    "rendered": "(Colander 2003; Giraud 2018)"
+  },
+  {
+    "module": "S031",
+    "command": "\\citep{barber1987,backhouse2015}",
+    "keys": [
+      "barber1987",
+      "backhouse2015"
+    ],
+    "options": [],
+    "display": "Barber 1987; Backhouse 2015",
+    "rendered": "(Barber 1987; Backhouse 2015)"
+  },
+  {
+    "module": "S031",
+    "command": "\\citep{samuelson1948,pearcehoover1995}",
+    "keys": [
+      "samuelson1948",
+      "pearcehoover1995"
+    ],
+    "options": [],
+    "display": "Samuelson 1948; Pearce and Hoover 1995",
+    "rendered": "(Samuelson 1948; Pearce and Hoover 1995)"
+  },
+  {
+    "module": "S031",
+    "command": "\\citep{bogfrs2017}",
+    "keys": [
+      "bogfrs2017"
+    ],
+    "options": [],
+    "display": "Board of Governors of the Federal Reserve System 2017",
+    "rendered": "(Board of Governors of the Federal Reserve System 2017)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citet[pp.~3--6]{kleindavid1958}",
+    "keys": [
+      "kleindavid1958"
+    ],
+    "options": [
+      "pp. 3–6"
+    ],
+    "display": "Klein 1958",
+    "rendered": "Klein (1958, pp. 3–6)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citep[p.~5]{kleindavid1958}",
+    "keys": [
+      "kleindavid1958"
+    ],
+    "options": [
+      "p. 5"
+    ],
+    "display": "Klein 1958",
+    "rendered": "(Klein 1958, p. 5)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citep[pp.~759--760]{kleinetal1973}",
+    "keys": [
+      "kleinetal1973"
+    ],
+    "options": [
+      "pp. 759–760"
+    ],
+    "display": "Klein 1973",
+    "rendered": "(Klein 1973, pp. 759–760)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citep[pp.~8--15]{kleindavid1958}",
+    "keys": [
+      "kleindavid1958"
+    ],
+    "options": [
+      "pp. 8–15"
+    ],
+    "display": "Klein 1958",
+    "rendered": "(Klein 1958, pp. 8–15)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citep[pp.~15--22]{kleindavid1958}",
+    "keys": [
+      "kleindavid1958"
+    ],
+    "options": [
+      "pp. 15–22"
+    ],
+    "display": "Klein 1958",
+    "rendered": "(Klein 1958, pp. 15–22)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citep[pp.~22--25, especially p.~23]{kleindavid1958}",
+    "keys": [
+      "kleindavid1958"
+    ],
+    "options": [
+      "pp. 22–25, especially p. 23"
+    ],
+    "display": "Klein 1958",
+    "rendered": "(Klein 1958, pp. 22–25, especially p. 23)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citep[pp.~744--745]{kleinetal1973}",
+    "keys": [
+      "kleinetal1973"
+    ],
+    "options": [
+      "pp. 744–745"
+    ],
+    "display": "Klein 1973",
+    "rendered": "(Klein 1973, pp. 744–745)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citet[p.~10]{foss1963}",
+    "keys": [
+      "foss1963"
+    ],
+    "options": [
+      "p. 10"
+    ],
+    "display": "Foss 1963",
+    "rendered": "Foss (1963, p. 10)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citep{bogfrs2017}",
+    "keys": [
+      "bogfrs2017"
+    ],
+    "options": [],
+    "display": "Board of Governors of the Federal Reserve System 2017",
+    "rendered": "(Board of Governors of the Federal Reserve System 2017)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citep{munroe2007}",
+    "keys": [
+      "munroe2007"
+    ],
+    "options": [],
+    "display": "Munroe 2007",
+    "rendered": "(Munroe 2007)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citep{baransweezy1988}",
+    "keys": [
+      "baransweezy1988"
+    ],
+    "options": [],
+    "display": "Baran and Sweezy 1988",
+    "rendered": "(Baran and Sweezy 1988)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citet{munroe2007}",
+    "keys": [
+      "munroe2007"
+    ],
+    "options": [],
+    "display": "Munroe 2007",
+    "rendered": "Munroe (2007)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citep[pp.~26--29]{kleindavid1958}",
+    "keys": [
+      "kleindavid1958"
+    ],
+    "options": [
+      "pp. 26–29"
+    ],
+    "display": "Klein 1958",
+    "rendered": "(Klein 1958, pp. 26–29)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citep[p.~34]{kleindavid1958}",
+    "keys": [
+      "kleindavid1958"
+    ],
+    "options": [
+      "p. 34"
+    ],
+    "display": "Klein 1958",
+    "rendered": "(Klein 1958, p. 34)"
+  },
+  {
+    "module": "S032",
+    "command": "\\citep[pp.~743--749, 757--763]{kleinetal1973}",
+    "keys": [
+      "kleinetal1973"
+    ],
+    "options": [
+      "pp. 743–749, 757–763"
+    ],
+    "display": "Klein 1973",
+    "rendered": "(Klein 1973, pp. 743–749, 757–763)"
+  }
+]

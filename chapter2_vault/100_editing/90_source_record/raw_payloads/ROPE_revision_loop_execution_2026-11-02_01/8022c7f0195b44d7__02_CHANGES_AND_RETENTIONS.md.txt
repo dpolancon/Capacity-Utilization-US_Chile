@@ -1,0 +1,73 @@
+# Changes and retained decisions
+
+The final reading copy changes one abstract sentence into two sentences and updates its external cover note. It retains all 60 main-text paragraphs. The separate alternative changes two sentences in one Hansen paragraph; its five-paragraph comparison unit remains outside the reading copy.
+
+## Integrated abstract — F00-P007
+
+### Before
+
+Capacity-utilization measurement was reconstructed during the crisis of American Keynesianism, retaining survey inputs while changing coverage, estimation and publication. This article traces the formation of that statistical capability and its uses in judgments about expansion. Hansen's program for public expenditure, employment and purchasing power and Samuelson's methodological and pedagogical reformulations made productive possibilities a problem of economic knowledge within a commitment to stabilization and privately organized activity. McGraw–Hill collected corporate observations, which Federal Reserve staff transformed into recurring official estimates. Its corporate expansion locates the accumulation of informational ownership alongside this division of work. Recurrent reporting, calculation and revision gave the resulting estimates a continuing public presence, while researchers could contest their meaning without assuming responsibility for maintaining an official series. Baran and Sweezy's critical appropriation is central: their use of corporate and public information distinguished productive improvements from the investment through which they might be realized, without requiring endorsement of monopoly-capital theory. During the Fordist crisis, investment disputes exposed the limits of utilization judgments, while the reconstruction of 1973–1977 supplied observations for inflation analysis and critical profitability research. The historical result is a maintained capability to produce authoritative, revisable measurements whose implications for accumulation remained contested. This distinction also qualifies the use of official ratios and inflation benchmarks in contemporary arguments about normal utilization.
+
+### After
+
+Capacity-utilization measurement was reconstructed during the crisis of American Keynesianism, retaining survey inputs while changing coverage, estimation and publication. This article traces the formation of that statistical capability and its uses in judgments about expansion. Hansen advanced a program for public expenditure, employment and purchasing power; Samuelson developed methodological and pedagogical reformulations. These contributions made productive possibilities a problem of economic knowledge within a commitment to stabilization and privately organized activity. McGraw–Hill collected corporate observations, which Federal Reserve staff transformed into recurring official estimates. Its corporate expansion locates the accumulation of informational ownership alongside this division of work. Recurrent reporting, calculation and revision gave the resulting estimates a continuing public presence, while researchers could contest their meaning without assuming responsibility for maintaining an official series. Baran and Sweezy's critical appropriation is central: their use of corporate and public information distinguished productive improvements from the investment through which they might be realized, without requiring endorsement of monopoly-capital theory. During the Fordist crisis, investment disputes exposed the limits of utilization judgments, while the reconstruction of 1973–1977 supplied observations for inflation analysis and critical profitability research. The historical result is a maintained capability to produce authoritative, revisable measurements whose implications for accumulation remained contested. This distinction also qualifies the use of official ratios and inflation benchmarks in contemporary arguments about normal utilization.
+
+### Meaning and voice decision
+
+The old subject joined a three-part program list to two kinds of reformulation before reaching “made.” The new first sentence gives each actor a verb. The second preserves their shared relation to productive knowledge, stabilization and privately organized activity. No program item or explanatory condition is removed. There is no abstract word limit or compression target; 215 words become 219.
+
+## Historical alternative — S03P-P008, not integrated
+
+### Before
+
+Alvin Hansen's contribution to American Keynesianism was to give the problem of unused resources a sustained public purpose. His wartime pamphlet *After the War—Full Employment* asked how the productive capabilities mobilized for war could support civilian prosperity after demobilization. The danger was that a fall in expenditure would leave available equipment and labor unused despite the continuing need for their products. He treated the prevention of another depression as a responsibility requiring preparation before the military emergency ended. Full employment thus connected the organization of production to a political commitment about the conditions of postwar life (Hansen, in U.S. Senate 1965, pp.2081–2082).
+
+### Repaired alternative
+
+Alvin Hansen approached the prospect of demobilization through the problem of resources that might be left unused. His wartime pamphlet *After the War—Full Employment* asked how the productive capabilities mobilized for war could support civilian prosperity after demobilization. The danger was that a fall in expenditure would leave available equipment and labor unused despite the continuing need for their products. He treated the prevention of another depression as a responsibility requiring preparation before the military emergency ended. In giving this problem a sustained public purpose, Hansen connected full employment and the organization of production to a political commitment about the conditions of postwar life (Hansen, in U.S. Senate 1965, pp.2081–2082).
+
+### Meaning and source decision
+
+The opening shifts from a statement of contribution to the prospective demobilization problem. The public-purpose proposition moves into the final sentence; it is not deleted. Three middle sentences are exact. Full employment, production and the political commitment to postwar life remain explicit. The citation remains exactly (Hansen, in U.S. Senate 1965, pp.2081–2082). The accessed version is the 1965 reprint, not an interchangeable 1942 or 1943 original. The complete five-paragraph A/B comparison is in 03_AUTHORIAL_ALTERNATIVE.md.
+
+### Preserved trial and one repair
+
+Trial: Alvin Hansen approached the prospect of demobilization through the problem of resources left unused.
+
+Repaired: Alvin Hansen approached the prospect of demobilization through the problem of resources that might be left unused.
+
+The repair protects prospective risk. The trial paragraph remains in PASS_1_ALTERNATIVE_BEFORE_REPAIR.json. Neither version was installed in the reading copy.
+
+## Retained passages
+
+| Unit | Decision | Reason |
+
+|---|---|---|
+
+| S03P-P009–P012 | Exact in both comparison versions | The expenditure program, numerical reasoning, institutional work and Samuelson connection already develop the entry. |
+
+| S02-P011 → S03P-P008 | Retained | Both the unused-resource object and Hansen’s public responsibility are already explicit. |
+
+| S03P-P017–P018 → AR-031-01 | Retained | The informational relationship and different explanatory questions are clear; Hansen’s callback supplies the comparison. |
+
+| AR-032-01–09 and acquisitions exhibit | Protected, exact | This batch does not authorize §3.2 revision. |
+
+| AR-031-04; AR-043-04; AR-044-03; AR-045-02–03; AR-05-02 | Retained after cadence review | Qualifications concern distinct attribution, causality, vintage and policy-use limits; no demonstrated cadence defect warrants another rewrite. |
+
+| Remaining body, including prior six repairs and AR-05-04 | Retained through final integration | No revision-induced seam or promise/result mismatch was found. |
+
+## Exact locator retention
+
+The abstract remains a source-free synthesis with its body support recorded sentence by sentence in CLAIM_AUDIT.json. Its inherited source records remain in REFERENCE_OVERLAY.json. The alternative retains its visible Hansen citation. S03P-P009: pp.2082–2085; P010: pp.2085–2087; P011: Nerozzi 2007, pp.5–6; P012: Backhouse 2015b, accepted manuscript, pp.14–15. Editions and page systems remain distinct. No page locator was removed for stylistic economy.
+
+## External cover note
+
+### Before
+
+> External whole-paper review, 1 November 2026. Opening alignment joined to the preserved recovered body; no installation or author acceptance is inferred. The inherited assistance disclosure and Figure 1 source-page provenance remain pending pre-submission checks. Compression and LaTeX remain on hold.
+
+### After
+
+> External whole-paper review, 2 November 2026. Integrated revision-loop candidate; the thematic Hansen entry is retained provisionally and its historical alternative is supplied separately. No installation or author acceptance is inferred. The inherited assistance disclosure and Figure 1 source-page provenance remain pending pre-submission checks. Compression and LaTeX remain on hold.
+
+This is package metadata, not article prose. It accurately identifies the date, provisional Hansen disposition and continuing holds.

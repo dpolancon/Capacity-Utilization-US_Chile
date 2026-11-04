@@ -1,0 +1,413 @@
+{
+  "title": "Critical inquiry and the investment question: §3.1",
+  "ids": [
+    "AR-031-01",
+    "AR-031-02",
+    "AR-031-03",
+    "AR-031-04",
+    "AR-031-05",
+    "AR-031-06",
+    "AR-031-07"
+  ],
+  "continuous_assessment": "Six paragraphs, including repaired AR-031-04, remain exact. One opening names productive improvements and investment outlets instead of “those two objects.” The fuller account preserves both exceptions, expenditure timing and demand, the relative-index convention, mediated source limits and the explicit non-endorsement of monopoly-capital theory. No new evidence or compression is introduced. The handoff into protected §3.2 continues through concrete reporting and estimation work.",
+  "argument_map_extension": [
+    {
+      "paragraph_id": "AR-031-01",
+      "argumentative_job": "Public employment, expenditure and private investment frame the surplus-absorption question.",
+      "incoming_dependency": {
+        "from": [
+          "Section 3 opening outside current reading copy"
+        ],
+        "object": "Hansen’s public program and Samuelson’s stabilization synthesis in the Section 3 opening"
+      },
+      "outgoing_connective_object": {
+        "to": "AR-031-02",
+        "object": "Corporate and public observations used in a distinct critical inquiry"
+      },
+      "source_support": [
+        {
+          "source_id": "hansen1965reprint",
+          "speaker": "Alvin Hansen in the Senate reprint",
+          "exact_locator": "Printed pp.2082–2085",
+          "role": "Public improvements, housing, health/services and purchasing power"
+        }
+      ],
+      "required_qualifications": [
+        "Public expenditure remains alongside private investment.",
+        "Samuelson and Baran–Sweezy are not interchangeable explanations."
+      ],
+      "prohibited_stronger_claims": [
+        "No public program reduced to private investment; no influence claim between Hansen/Samuelson and Baran–Sweezy."
+      ],
+      "source_claim_note": "Paragraph-level map of the pinned external text. Source accounts and the paper’s synthesis remain distinct; exact text is captured before editing.",
+      "author_acceptance": "not_inferred"
+    },
+    {
+      "paragraph_id": "AR-031-02",
+      "argumentative_job": "Explain Baran–Sweezy’s own combination and base-year convention.",
+      "incoming_dependency": {
+        "from": [
+          "AR-031-01"
+        ],
+        "object": "Corporate/official measurements as materials of inquiry"
+      },
+      "outgoing_connective_object": {
+        "to": "AR-031-03",
+        "object": "Why the McGraw–Hill denominator was preferred"
+      },
+      "source_support": [
+        {
+          "source_id": "baransweezy1968",
+          "speaker": "Paul Baran and Paul Sweezy",
+          "exact_locator": "Printed pp.246–247 n.25 and Table 14",
+          "role": "Combination of Fed production and McGraw–Hill capacity indexes"
+        }
+      ],
+      "required_qualifications": [
+        "1950 = 100.",
+        "83 in 1963 is not an 83 percent operating rate.",
+        "Their construction differs from the Board’s implied capacity."
+      ],
+      "prohibited_stronger_claims": [
+        "No numerical equivalence between a relative index and an operating rate."
+      ],
+      "source_claim_note": "Paragraph-level map of the pinned external text. Source accounts and the paper’s synthesis remain distinct; exact text is captured before editing.",
+      "author_acceptance": "not_inferred"
+    },
+    {
+      "paragraph_id": "AR-031-03",
+      "argumentative_job": "Explain denominator choice without mistaking a critical defense for validation.",
+      "incoming_dependency": {
+        "from": [
+          "AR-031-02"
+        ],
+        "object": "Baran–Sweezy’s constructed index"
+      },
+      "outgoing_connective_object": {
+        "to": "AR-031-04",
+        "object": "Obsolescence and the inference to expenditure"
+      },
+      "source_support": [
+        {
+          "source_id": "baransweezy1968",
+          "speaker": "Paul Baran and Paul Sweezy",
+          "exact_locator": "Printed pp.246–247 n.25",
+          "role": "Questionnaires, effectiveness beyond capital value, and seventeen materials"
+        }
+      ],
+      "required_qualifications": [
+        "Questionnaires have weaknesses.",
+        "Seventeen materials; largely engineering-based.",
+        "Similar movement is not independent validation."
+      ],
+      "prohibited_stronger_claims": [
+        "No survey superiority established and no common-release inference."
+      ],
+      "source_claim_note": "Paragraph-level map of the pinned external text. Source accounts and the paper’s synthesis remain distinct; exact text is captured before editing.",
+      "author_acceptance": "not_inferred"
+    },
+    {
+      "paragraph_id": "AR-031-04",
+      "argumentative_job": "Separate replacement opportunity from effective investment demand.",
+      "incoming_dependency": {
+        "from": [
+          "AR-031-03"
+        ],
+        "object": "Choice of denominator and technological change"
+      },
+      "outgoing_connective_object": {
+        "to": "AR-031-05",
+        "object": "Innovation qualifications and investment outlets"
+      },
+      "source_support": [
+        {
+          "source_id": "baransweezy1968",
+          "speaker": "Paul Baran and Paul Sweezy, reporting the survey authors indirectly",
+          "exact_locator": "Printed pp.95–97, especially pp.96–97 n.19",
+          "role": "Unchanged demand, timing of replacement and competing opportunities"
+        }
+      ],
+      "required_qualifications": [
+        "Demand unchanged.",
+        "Normally replace when necessary.",
+        "Other investment opportunities considered.",
+        "Survey authors’ argument remains mediated through Baran–Sweezy."
+      ],
+      "prohibited_stronger_claims": [
+        "No fresh verification of Keezer/the original survey argument; no inevitable noninvestment."
+      ],
+      "source_claim_note": "Paragraph-level map of the pinned external text. Source accounts and the paper’s synthesis remain distinct; exact text is captured before editing.",
+      "author_acceptance": "not_inferred"
+    },
+    {
+      "paragraph_id": "AR-031-05",
+      "argumentative_job": "Preserve different innovation cases and their implications for expenditure.",
+      "incoming_dependency": {
+        "from": [
+          "AR-031-04"
+        ],
+        "object": "An improvable facility versus an investment outlet"
+      },
+      "outgoing_connective_object": {
+        "to": "AR-031-06",
+        "object": "Klein’s behavioral use compared with the effective-demand inference"
+      },
+      "source_support": [
+        {
+          "source_id": "baransweezy1968",
+          "speaker": "Paul Baran and Paul Sweezy",
+          "exact_locator": "Printed pp.97–99",
+          "role": "Low-investment capacity improvements and new-product entry qualifications"
+        }
+      ],
+      "required_qualifications": [
+        "Some improvements require little new-equipment investment.",
+        "New products can induce quick entry.",
+        "Expenditure could lag, not must lag.",
+        "Timing, demand and scale remain distinct."
+      ],
+      "prohibited_stronger_claims": [
+        "No uniform innovation case and no automatic surplus-absorption outcome."
+      ],
+      "source_claim_note": "Paragraph-level map of the pinned external text. Source accounts and the paper’s synthesis remain distinct; exact text is captured before editing.",
+      "author_acceptance": "not_inferred"
+    },
+    {
+      "paragraph_id": "AR-031-06",
+      "argumentative_job": "Contrast a behavioral warrant with the inference from replacement to investment demand.",
+      "incoming_dependency": {
+        "from": [
+          "AR-031-05"
+        ],
+        "object": "Technical possibilities and conditions generating expenditure"
+      },
+      "outgoing_connective_object": {
+        "to": "AR-031-07",
+        "object": "Concrete organization of information and critical appropriation"
+      },
+      "source_support": [
+        {
+          "source_id": "klein1958",
+          "speaker": "Lawrence R. Klein",
+          "exact_locator": "Printed p.34 (PDF53)",
+          "role": "Behavioral significance of businessmen’s subjective capacity estimates"
+        },
+        {
+          "source_id": "baransweezy1968",
+          "speaker": "Paul Baran and Paul Sweezy",
+          "exact_locator": "Printed pp.95–99",
+          "role": "Backward reference to replacement-demand inquiry"
+        }
+      ],
+      "required_qualifications": [
+        "Technical accuracy/comparability remains uncertain.",
+        "Behavioral usefulness does not validate technical capacity."
+      ],
+      "prohibited_stronger_claims": [
+        "No theory equivalence or empirical validation inferred from usefulness."
+      ],
+      "source_claim_note": "Paragraph-level map of the pinned external text. Source accounts and the paper’s synthesis remain distinct; exact text is captured before editing.",
+      "author_acceptance": "not_inferred"
+    },
+    {
+      "paragraph_id": "AR-031-07",
+      "argumentative_job": "Declare critical inquiry without endorsement and hand off to institutional operations.",
+      "incoming_dependency": {
+        "from": [
+          "AR-031-06"
+        ],
+        "object": "Different analytical uses of corporate information"
+      },
+      "outgoing_connective_object": {
+        "to": "AR-032-01",
+        "object": "Firm reporting, corporate classification and Board construction developed in §3.2"
+      },
+      "source_support": [
+        {
+          "source_id": "hansen1965reprint",
+          "speaker": "Alvin Hansen in the Senate reprint",
+          "exact_locator": "Printed pp.2082–2085",
+          "role": "Backward reference to employment/purchasing-power/public expenditure"
+        },
+        {
+          "source_id": "baransweezy1968",
+          "speaker": "Paul Baran and Paul Sweezy",
+          "exact_locator": "Printed pp.95–99",
+          "role": "Replacement example as critical inquiry"
+        },
+        {
+          "source_id": "klein1973",
+          "speaker": "Douglas Greenwald",
+          "exact_locator": "Printed pp.759–760",
+          "role": "Reporting/classification callback"
+        },
+        {
+          "source_id": "board2017",
+          "speaker": "Board of Governors",
+          "exact_locator": "Unpaginated, initial manufacturing construction paragraphs",
+          "role": "Active public transformation and responsibility"
+        }
+      ],
+      "required_qualifications": [
+        "No adoption of monopoly-capital theory.",
+        "Firm decisions depend on demand and investment opportunities.",
+        "Corporate compilation differs from public estimation.",
+        "Interpretations remain contested."
+      ],
+      "prohibited_stronger_claims": [
+        "No unitary state strategy, no passive Fed adoption, no corporate provenance determining interpretation."
+      ],
+      "source_claim_note": "Paragraph-level map of the pinned external text. Source accounts and the paper’s synthesis remain distinct; exact text is captured before editing.",
+      "author_acceptance": "not_inferred"
+    }
+  ],
+  "decisions": {
+    "AR-031-01": {
+      "diagnosis": "The paragraph deliberately moves from public responsibility to a different explanation of productive possibilities. Its sustained sequence is useful; no local syntax or referencing defect requires change.",
+      "voice_traits": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "citation_decision": "Hansen’s locator stays beside his program. Samuelson and the surplus-absorption framing are established-body callbacks, not new propositions warranted by the Hansen citation.",
+      "connective_assessment": "Incoming object: Hansen’s public program and Samuelson’s stabilization synthesis in the Section 3 opening. Outgoing object: Corporate and public observations used in a distinct critical inquiry. The connection remains explicit in the unchanged sequence or the named-object repair.",
+      "checks": {
+        "causal_direction": "No public program reduced to private investment; no influence claim between Hansen/Samuelson and Baran–Sweezy.",
+        "scope": "Public employment, expenditure and private investment frame the surplus-absorption question.",
+        "quantity": "All numbers, dates, conditions and existing visible locators are unchanged.",
+        "qualification": "Public expenditure remains alongside private investment. Samuelson and Baran–Sweezy are not interchangeable explanations.",
+        "agency": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+        "attribution": "Hansen’s locator stays beside his program. Samuelson and the surplus-absorption framing are established-body callbacks, not new propositions warranted by the Hansen citation.",
+        "concept_ownership": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement."
+      }
+    },
+    "AR-031-02": {
+      "diagnosis": "The base-year explanation and division of analytical work are clear. Retain the contrast with the Board’s implied-capacity construction.",
+      "voice_traits": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "citation_decision": "Keep the full Table 14/n.25 locator at the relative-index statement. The English 1968 edition remains distinct from Spanish 1988.",
+      "connective_assessment": "Incoming object: Corporate/official measurements as materials of inquiry. Outgoing object: Why the McGraw–Hill denominator was preferred. The connection remains explicit in the unchanged sequence or the named-object repair.",
+      "checks": {
+        "causal_direction": "No numerical equivalence between a relative index and an operating rate.",
+        "scope": "Explain Baran–Sweezy’s own combination and base-year convention.",
+        "quantity": "All numbers, dates, conditions and existing visible locators are unchanged.",
+        "qualification": "1950 = 100. 83 in 1963 is not an 83 percent operating rate. Their construction differs from the Board’s implied capacity.",
+        "agency": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+        "attribution": "Keep the full Table 14/n.25 locator at the relative-index statement. The English 1968 edition remains distinct from Spanish 1988.",
+        "concept_ownership": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement."
+      }
+    },
+    "AR-031-03": {
+      "diagnosis": "The longer explanation keeps technological/organizational change, questionnaire weaknesses and the materials comparison together. Retain the explicit limit on independent validation.",
+      "voice_traits": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "citation_decision": "Keep pp.246–247 n.25 with the bounded account of their defense. No engineering-series vintage is inferred.",
+      "connective_assessment": "Incoming object: Baran–Sweezy’s constructed index. Outgoing object: Obsolescence and the inference to expenditure. The connection remains explicit in the unchanged sequence or the named-object repair.",
+      "checks": {
+        "causal_direction": "No survey superiority established and no common-release inference.",
+        "scope": "Explain denominator choice without mistaking a critical defense for validation.",
+        "quantity": "All numbers, dates, conditions and existing visible locators are unchanged.",
+        "qualification": "Questionnaires have weaknesses. Seventeen materials; largely engineering-based. Similar movement is not independent validation.",
+        "agency": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+        "attribution": "Keep pp.246–247 n.25 with the bounded account of their defense. No engineering-series vintage is inferred.",
+        "concept_ownership": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement."
+      }
+    },
+    "AR-031-04": {
+      "diagnosis": "Carry the repaired passage forward exactly. Its concession, unchanged-demand condition and mediated-source qualification already perform necessary work.",
+      "voice_traits": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "citation_decision": "Retain the exact pinpoint at the monopolist replacement example; do not move it to a broader paragraph-level citation.",
+      "connective_assessment": "Incoming object: Choice of denominator and technological change. Outgoing object: Innovation qualifications and investment outlets. The connection remains explicit in the unchanged sequence or the named-object repair.",
+      "checks": {
+        "causal_direction": "No fresh verification of Keezer/the original survey argument; no inevitable noninvestment.",
+        "scope": "Separate replacement opportunity from effective investment demand.",
+        "quantity": "All numbers, dates, conditions and existing visible locators are unchanged.",
+        "qualification": "Demand unchanged. Normally replace when necessary. Other investment opportunities considered. Survey authors’ argument remains mediated through Baran–Sweezy.",
+        "agency": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+        "attribution": "Retain the exact pinpoint at the monopolist replacement example; do not move it to a broader paragraph-level citation.",
+        "concept_ownership": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement."
+      }
+    },
+    "AR-031-05": {
+      "diagnosis": "The opening refers to “those two objects” after the replacement example. Naming productive improvements and investment outlets carries the exact relation into the innovation qualifications.",
+      "voice_traits": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "citation_decision": "Retain pp.97–99 beside the two qualifications; no citation is removed or its reach changed.",
+      "connective_assessment": "Incoming object: An improvable facility versus an investment outlet. Outgoing object: Klein’s behavioral use compared with the effective-demand inference. The connection remains explicit in the unchanged sequence or the named-object repair.",
+      "checks": {
+        "causal_direction": "No uniform innovation case and no automatic surplus-absorption outcome.",
+        "scope": "Preserve different innovation cases and their implications for expenditure.",
+        "quantity": "All numbers, dates, conditions and existing visible locators are unchanged.",
+        "qualification": "Some improvements require little new-equipment investment. New products can induce quick entry. Expenditure could lag, not must lag. Timing, demand and scale remain distinct.",
+        "agency": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+        "attribution": "Retain pp.97–99 beside the two qualifications; no citation is removed or its reach changed.",
+        "concept_ownership": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement."
+      },
+      "operation": "syntax",
+      "replacements": [
+        [
+          "Innovation could also change the relation between those two objects.",
+          "Innovation could also change the relation between productive improvements and investment outlets."
+        ]
+      ]
+    },
+    "AR-031-06": {
+      "diagnosis": "Retain the parallel comparison. Klein’s subjective-investment warrant and Baran–Sweezy’s effective-demand question remain distinct without creating pro/anti-survey camps.",
+      "voice_traits": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "citation_decision": "Keep Klein 1958 p.34 with the uncertain-accuracy/comparability sentence. Baran–Sweezy remains a callback, with exact locators in the map.",
+      "connective_assessment": "Incoming object: Technical possibilities and conditions generating expenditure. Outgoing object: Concrete organization of information and critical appropriation. The connection remains explicit in the unchanged sequence or the named-object repair.",
+      "checks": {
+        "causal_direction": "No theory equivalence or empirical validation inferred from usefulness.",
+        "scope": "Contrast a behavioral warrant with the inference from replacement to investment demand.",
+        "quantity": "All numbers, dates, conditions and existing visible locators are unchanged.",
+        "qualification": "Technical accuracy/comparability remains uncertain. Behavioral usefulness does not validate technical capacity.",
+        "agency": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+        "attribution": "Keep Klein 1958 p.34 with the uncertain-accuracy/comparability sentence. Baran–Sweezy remains a callback, with exact locators in the map.",
+        "concept_ownership": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement."
+      }
+    },
+    "AR-031-07": {
+      "diagnosis": "Retain the first-person statement and concrete sequence of reporting, compilation, estimation and critical use. Replacing them with theory labels would undo the authorial recovery.",
+      "voice_traits": [
+        "V01",
+        "V02",
+        "V05",
+        "V06"
+      ],
+      "citation_decision": "The paragraph synthesizes already developed claims and anticipates the detailed source account in §3.2. Do not add a terminal citation cluster implying a joint source proposition.",
+      "connective_assessment": "Incoming object: Different analytical uses of corporate information. Outgoing object: Firm reporting, corporate classification and Board construction developed in §3.2. The connection remains explicit in the unchanged sequence or the named-object repair.",
+      "checks": {
+        "causal_direction": "No unitary state strategy, no passive Fed adoption, no corporate provenance determining interpretation.",
+        "scope": "Declare critical inquiry without endorsement and hand off to institutional operations.",
+        "quantity": "All numbers, dates, conditions and existing visible locators are unchanged.",
+        "qualification": "No adoption of monopoly-capital theory. Firm decisions depend on demand and investment opportunities. Corporate compilation differs from public estimation. Interpretations remain contested.",
+        "agency": "The named historical and analytical actors retain the same actions; no new actor or operation is introduced.",
+        "attribution": "The paragraph synthesizes already developed claims and anticipates the detailed source account in §3.2. Do not add a terminal citation cluster implying a joint source proposition.",
+        "concept_ownership": "Source explanations remain distinct from the paper’s historical comparison. Critical inquiry does not entail endorsement."
+      }
+    }
+  }
+}

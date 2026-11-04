@@ -1,0 +1,48 @@
+# ROPE manuscript staging map
+
+The section notes are the editable prose sources during this stage; accepted S032 is the protected exception. This map and [the assembled review](ASSEMBLED_REVIEW.md) are derived views. The existing LaTeX remains the preserved publication baseline. Historical candidates and evidence notes retain their original roles. No LaTeX integration, new prose acceptance or Gate A decision follows from staging.
+
+## Current reading order and status
+
+Order is read only from `ASSEMBLY_ORDER.json`; status is read from each note’s flat properties.
+
+| Module | Section note | Text status | Reconciliation status | Paragraphs |
+|---|---|---|---|---:|
+| F00 | [Capacity Utilization and the Political Economy of Macroeconomic Measurement during American Keynesianism](sections/00_FRONT_MATTER.md) · [working notes](sections/00_FRONT_MATTER.md#working-notes) | abstract_aligned_review_pending | abstract_aligned_other_front_matter_preserved | 4 |
+| S01 | [1. Introduction](sections/01_INTRODUCTION.md) · [working notes](sections/01_INTRODUCTION.md#working-notes) | introduction_aligned_review_pending | question_endpoint_and_roadmap_aligned_review_pending | 6 |
+| S02 | [2. Pre-Keynesian Endeavors on Capacity Utilization Measurements](sections/02_ANTECEDENTS.md) · [working notes](sections/02_ANTECEDENTS.md#working-notes) | baseline_imported | recorded_pending | 6 |
+| S03P | [3. The Rise of Keynesianism with American Characteristics](sections/03_SECTION_OPENING.md) · [working notes](sections/03_SECTION_OPENING.md#working-notes) | baseline_imported | recorded_pending | 7 |
+| S031 | [3.1. Critical appropriation and the investment question](sections/03_1_FRAMING.md) · [working notes](sections/03_1_FRAMING.md#working-notes) | bounded_rewrite_review_pending | critical_appropriation_written_review_pending | 3 |
+| S032 | [3.2. Survey Infrastructure and the Institutionalization of Capacity Utilization](sections/03_2_ACCEPTED_INFRASTRUCTURE.md) · [working notes](sections/03_2_ACCEPTED_INFRASTRUCTURE.md#working-notes) | author_accepted_read_only | preserved_accepted | 8 |
+| S04 | [4. Capacity measurement and the crisis of American Keynesianism](sections/04_CRISIS.md) · [working notes](sections/04_CRISIS.md#working-notes) | draft_review_pending | s031_seam_coordinated_review_pending | 12 |
+| S05 | [5. Analytical uses and constructed continuity](sections/05_LATER_PRACTICES.md) · [working notes](sections/05_LATER_PRACTICES.md#working-notes) | draft_review_pending | s031_links_coordinated_admission_pending | 7 |
+| S06 | [6. Conclusion](sections/06_CONCLUSION.md) · [working notes](sections/06_CONCLUSION.md#working-notes) | draft_review_pending | s031_seam_coordinated_review_pending | 4 |
+
+## Where the reconciliation now lives
+
+Each section’s working notes identify the affected paragraphs, required or completed action, authority, disposition and neighboring dependency. These records are excluded from the reading copy. Import records preserve seed provenance; subsequent revision records identify changes to those imports. Earlier modules retain unresolved claims as well as already applied repairs. A complete reading sequence does not imply a completed reconciliation.
+
+The bounded critical-appropriation rewrite is recorded in [S031](sections/03_1_FRAMING.md#open-work-and-neighboring-sections), with coordinated callbacks in [S04](sections/04_CRISIS.md#working-notes) and [the conclusion](sections/06_CONCLUSION.md#working-notes), and links to [S05’s analytical and institutional cases](sections/05_LATER_PRACTICES.md#working-notes). The draft awaits author review. The [abstract](sections/00_FRONT_MATTER.md#abstract) and [introduction](sections/01_INTRODUCTION.md#working-notes) now follow the staged body through the 1995–1996 forecast discussions, with one six-section roadmap. This alignment remains review-pending; earlier body handoff notes retain their dated recommendations. Title, keywords and disclosure remain preserved for separate review. The antecedent/source repairs in [S02](sections/02_ANTECEDENTS.md#working-notes) and [S03P](sections/03_SECTION_OPENING.md#working-notes), and citation admission/normalization, remain open. No body rewrite or LaTeX integration follows automatically from these status updates.
+
+## Evidence and citation navigation
+
+- [Citation register: exact keys, editions, locators and admission](CITATION_REGISTER.md)
+- [Source registry and access history](../literature/SOURCE_REGISTRY.md)
+- [Argument hub: routines, crisis and institutional change](../literature/synthesis/CU_ROUTINES_AND_INSTITUTIONAL_CHANGE.md)
+- [Baran–Sweezy comparative assessment](../literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md)
+- [Operational routines](../literature/concepts/Operational_routines.md)
+- [Sedimentation and institutionalization](../literature/concepts/Sedimentation_and_institutionalization.md)
+- [Current reconstruction brief, vault record](../literature/_inbox/WORK_VAULT_INTAKE_2026-10-31/RECONSTRUCTION_BRIEF.md)
+- [D01–D12 documentary repairs](../outputs/cu_reinterpretation_architecture_2026-10-30_01/02_MINIMUM_DOCUMENTARY_EVIDENCE.md)
+
+## Protected material and dependencies
+
+Accepted 3.2 is stored as [an exact TeX payload](_preserved/S03_2_ACCEPTED.tex) and a checked reading mirror. Both hashes are validated before assembly. Future LaTeX return must reuse the payload directly. Its SHA-256 is `91891D8B532F6E1647A3FBFF24960C73355923F04CDBEA6A8FEF064E0AE8F7CD`.
+
+The actual active source loads [figure1.png](../manuscript/figure1.png) and [references.bib](../manuscript/references.bib). [figure2.png](../manuscript/figure2.png) remains preserved but is unreferenced in the active source; README’s dependency description is older. Existing figures and bibliography were not moved or edited. New source identities remain proposed in the register.
+
+## Regeneration and later LaTeX return
+
+Run the standard-library tool `python tools/assemble_review.py` from this folder. Use `--check` to validate without writing. It reads the ordered notes and writes only this map and the assembled review. Unsupported structures or source repairs belong in the section notes, not an edit to the generated copy.
+
+A later authorized writing pass should edit the Markdown notes, update their decisions and regenerate. After author review and citation normalization, a separately authorized LaTeX integration can return the coherent candidate to the publication format. Do not maintain two independently edited manuscript masters.

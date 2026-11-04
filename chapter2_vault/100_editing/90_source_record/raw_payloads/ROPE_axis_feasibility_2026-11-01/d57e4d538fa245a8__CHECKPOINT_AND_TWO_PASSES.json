@@ -1,0 +1,146 @@
+{
+  "checkpoint_id": "ROPE-R2-AXIS-EXPLORATION-01",
+  "date": "2026-11-01",
+  "status": "exploratory_not_adopted",
+  "return_to": {
+    "outline": "C:/Users/User/.codex/visualizations/2026/10/31/01a1903a-e9c2-7713-b355-8521e260a8bf/rope-rise-and-fall-outline.html",
+    "revision": 2,
+    "route": "crisis",
+    "route_label": "Fall as the puzzle; rise as the explanation",
+    "breadth": "full",
+    "choices": {
+      "problem": "develop"
+    }
+  },
+  "author_proposal": "Assess coloniality of power, Dennis and related literature already present in the project, and whether inflation constraints contributed to narrowing the full-employment coalition. Do not lock the direction. Stage assessment first, then return to this checkpoint for a decision.",
+  "preservation": [
+    "Accepted §3.2 entire note and payload",
+    "No manuscript rewriting",
+    "No LaTeX integration",
+    "No bibliography admission",
+    "No changes to Git state",
+    "No automatic early-section repair",
+    "No adoption of 1988–1996 episodes"
+  ],
+  "preliminary_judgment": {
+    "conceptual_axis": "Plausible as a question and bounded interpretive implication; no demonstrated coloniality-of-CU mechanism yet.",
+    "political_context": "Full-employment struggles and inflation trade-off arguments offer an in-period route to assessing the ideological stakes.",
+    "causal_claim": "The claim that CU became an inflation sentinel which broke the coalition is not established. Distinguish Phillips-curve/unemployment reasoning from CU measures, and legislative weakening from coalition destruction.",
+    "placement": "Any substantial concluding interpretation needs an argumentative premise and evidence earlier in the body. A conclusion-only new causal finding is not supported."
+  },
+  "source_findings": [
+    {
+      "key": "dennis2022",
+      "local": "Kaneesha N. B. Dennis, Full Employment and Social Justice: The Politics of the Humphrey–Hawkins Act, 2022, Penn",
+      "status": "Exact local identity not verified in targeted search; do not carry forward as authenticated.",
+      "candidate": "Michael Dennis, The Full Employment Horizon in 20th-Century America: The Movement for Economic Democracy, Bloomsbury Academic, 2021",
+      "url": "https://www.bloomsbury.com/us/full-employment-horizon-in-20thcentury-america-9781350179141/",
+      "access": "Publisher metadata and description; full book not read. Candidate identification, not proof of the author's intended source."
+    },
+    {
+      "key": "quijano2000",
+      "role": "Conceptual account of coloniality; racial and global structure requires a specific relation to the CU case.",
+      "url": "https://doi.org/10.1177/0268580900015002005",
+      "access": "Journal metadata confirmed; institutional PDF located but not fully read."
+    },
+    {
+      "key": "kvangravenkesar2023",
+      "role": "Politics of knowledge, economics pedagogy and decolonization; not evidence of a 1970s CU policy mechanism.",
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/09692290.2022.2131597",
+      "access": "Author/university records and published PDF identity located; not full close reading."
+    },
+    {
+      "key": "duttalveskesar2025",
+      "role": "Decolonizing Economics: An Introduction; conceptual companion.",
+      "finding": "Publisher identifies Carolina Alves, not the local entry's Cássio Alves, and Polity imprint. Bibliography remains unchanged.",
+      "url": "https://www.wiley.com/en-in/decolonizing-economics-an-introduction-p-9781509545483",
+      "access": "Publisher metadata/description only."
+    },
+    {
+      "key": "kvangraven2021",
+      "role": "Dependency research programme; guards against a closed national model, but does not demonstrate the article's international transmission mechanism.",
+      "url": "https://eprints.whiterose.ac.uk/162498/1/dech.12593.pdf",
+      "access": "Institutional repository abstract/identity."
+    },
+    {
+      "key": "kiely2016",
+      "role": "Technocracy and de-democratization as an interpretive resource.",
+      "url": "https://researchpublications.its.qmul.ac.uk/publications/staff/20964.html",
+      "access": "Institutional publication record and accepted-version location; not a full claim audit."
+    },
+    {
+      "key": "tyner2006",
+      "role": "Black radical political thought and spatial politics; contextual, not direct CU/full-employment-coalition evidence.",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8306.2006.00501.x",
+      "access": "Journal abstract and metadata."
+    },
+    {
+      "key": "mohandesi2017",
+      "role": "Legacy citation on radical internationalism.",
+      "access": "Local bibliography only; exact identity and claim support remain unverified."
+    },
+    {
+      "key": "goutsmedt2022_new_lead",
+      "title": "How the Phillips Curve Shaped Full Employment Policy in the 1970s: The Debates on the Humphrey-Hawkins Act",
+      "journal": "History of Political Economy 54(4):619–653",
+      "url": "https://research.dial.uclouvain.be/entities/publication/0ea76d54-7449-4489-91b5-6837bfe37df5",
+      "access": "Abstract and targeted postprint windows (PDF pp.1–3,12,18–19,32–34); not full reading.",
+      "finding": "Traces inflation/unemployment trade-off reasoning and legislative amendments, with internal disagreements and partial preservation of the employment goal. A search of extracted PDF text found no 'capacity'; this is not proof of absence, but no CU transmission has been established here.",
+      "status": "New candidate, not part of previously reconciled corpus or admitted bibliography."
+    }
+  ],
+  "passes": [
+    {
+      "id": 1,
+      "title": "Bounded axis feasibility assessment",
+      "status": "Initial scope/source triage completed; close-reading work staged",
+      "question": "What can coloniality, full-employment politics and inflation constraints add to this particular measurement history?",
+      "inputs": [
+        "Revision-2 checkpoint",
+        "Legacy conclusion and crisis paragraphs",
+        "Existing claim audits and source notes",
+        "Dennis candidate after identity resolution",
+        "Quijano, Kvangraven/Kesar and selected conceptual text",
+        "Goutsmedt 2022 and the named contemporary records needed to check a retained mechanism"
+      ],
+      "tasks": [
+        "Separate historical context, analytical lens, CU-specific mechanism and outcome claims.",
+        "Read the narrow relevant original-source windows; record editions/pages and access limits.",
+        "Test a finite chain: coalition's claim → named actor's inflation criterion → a particular measure/model → institutional judgment → observed restriction. Distinguish missing links from negative evidence.",
+        "Consider internal coalition disputes, business opposition, legislative bargaining and supply-shock interpretations; do not assume the inflation sentinel caused defeat.",
+        "Map each proposed coloniality claim to race/labor classification, global hierarchy or epistemic authority; do not substitute one for another.",
+        "Compare costs of no addition, bounded interpretive layer, and substantive in-period contextual bridge."
+      ],
+      "deliverables": [
+        "Claim/source matrix with exact locators and unresolved links",
+        "Source-identity corrections proposed externally only",
+        "Scope and narrative tradeoff assessment",
+        "Recommendation to bring back to the checkpoint"
+      ],
+      "stop_rule": "Stop after the selected sources and directly relevant cited record windows have been checked, or access limits identified. No open-ended archive, new 1990s chapter, substantive prose or new numerical claim."
+    },
+    {
+      "id": 2,
+      "title": "Return to the revision-2 checkpoint for author calibration",
+      "status": "Pending assessment and author discussion",
+      "fixed": [
+        "Fall as the puzzle; rise as the explanation is the selected exploratory route",
+        "Full breadth",
+        "Five-section historical scope",
+        "§3.2 protected"
+      ],
+      "choices": [
+        "Retain outline without this axis",
+        "Add a bounded interpretive layer, prepared earlier in the body",
+        "Add a substantive in-period contextual bridge if evidence and space justify it",
+        "Reserve as another research project"
+      ],
+      "tasks": [
+        "Show what each option changes in the argument, proportions and conclusion.",
+        "Keep the current outline available side-by-side with proposals.",
+        "Record the author's decision before drafting; no automatic implementation."
+      ],
+      "stop_rule": "Stop at a recorded decision or unresolved author question; writing requires a subsequent bounded instruction."
+    }
+  ]
+}

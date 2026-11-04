@@ -1,0 +1,44 @@
+# Markdown staging execution report
+
+31 October 2026. The authorized staging pass is complete in the actual local working tree, including its uncommitted manuscript and untracked outputs. No substantive manuscript rewriting or LaTeX integration was performed.
+
+## Open the staged paper
+
+- [Paper map and all nine section entry points](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/00_PAPER_MAP.md)
+- [Assembled reading copy](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/ASSEMBLED_REVIEW.md)
+- [Citation register](C:/ReposGitHub/ROPE_capacity_utilization/manuscript_staging/CITATION_REGISTER.md)
+- [Preservation receipt](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/execution_01/PRESERVATION_RECEIPT.json)
+
+The section notes now hold working prose and their separate reconciliation records. The map and reading copy are derived from those notes. Existing evidence notes remain evidence records, and historical candidates remain provenance. The external preparation package in this run is a delivery snapshot, not a second editing master; continue in the repository section notes.
+
+## Completed work
+
+| Component | Delivered result |
+|---|---|
+| Reading sequence | Nine modules: front matter, Sections 1–2, Section 3 opening, 3.1, protected 3.2, Sections 4–5 and conclusion as 6. Order has one JSON definition. |
+| Existing text | Imported the actual current earlier text with its footnotes, lists, captions, figure, acquisition table, source qualifications and disclosure. No source-repair wording was silently applied. |
+| External prose | Imported all three writing_01 drafts unchanged after line-ending normalization and insertion of invisible paragraph IDs. They remain review-pending. |
+| Reconciliation | 41 section-specific decision rows and 23 later-draft paragraph/source rows. Each decision identifies location, action, evidence/authority, disposition and neighboring dependency. |
+| Stable references | 59 paragraph IDs across the nine notes. Working notes are excluded from the assembled article. |
+| Citations | All 110 live keys inventoried; 41 live records linked to staged use, nine proposed additions and two unresolved literal identities recorded. English 1968 Baran–Sweezy remains distinct from Spanish 1988. Active references.bib is unchanged. |
+| Accepted 3.2 | Eight paragraphs and all seven table rows retained in a reading mirror; exact accepted TeX bytes stored separately. Both new protected files are read-only and hash-checked. |
+| Assembly | A standard-library tool regenerates only the map and review copy, checks IDs/boundaries, rejects protected changes and rebases links/figures. No tools or plugins were installed. |
+
+## What remains pending
+
+1. **Section 3.1 writing choice.** The current five-paragraph baseline is imported; revision 6's three-paragraph critical-appropriation design has not been drafted. A bounded next writing pass can develop public/private knowledge, Baran–Sweezy's hybrid construction and their replacement-demand objection. Coordinate S03P, S04-P003 and S06-P001, preserving S032 exactly.
+2. **Earlier source repairs.** D01–D09 remain attached to surviving claims: Pearce–Hoover identity, Samuelson edition chronology, Colander version, De Vroey pages, literal Keynes/TNEC references, Brookings methods/reviews, Hansen influence, the early causal bridge and the 1919 footnote. The plan's default omission/narrowing proposals are recorded, not silently executed on imported prose. D10–D12 are assigned to the benchmark illustration, verified English example and protected exhibit.
+3. **Review of new Sections 4–6.** Assess the crisis-to-judgment relationship, investment distinctions and the space earned by the 1990/FOMC comparisons. Q1, Q2 and Q5 retain their bounded checked status. Q3's precise McElhattan input snapshot and Q4's author-specific transmission remain unresolved without invalidating the narrower documented cases.
+4. **Alignment and admission.** Later align title/abstract, introduction, roadmap and endpoint; decide bibliography admission and finite metadata corrections; then perform a fresh inclusive count. No compression may silently reopen accepted 3.2.
+
+These are writing and editorial decisions for a later bounded instruction. They do not authorize research expansion, a global rewrite, source admission or Gate A adjudication.
+
+## Verification and preservation
+
+The three external drafts match their normalized seeds exactly. The earlier imports pass lexical-retention checks after excluding citation-display substitutions and structural formatting labels, complemented by direct Markdown/source inspection. Both lists, all table rows, the figure/source attribution, three footnotes and the assistance disclosure are retained. The 207 local links and anchors resolve in both section and assembled contexts. Repeated regeneration produces identical files; the guards reject changed accepted payload/mirror data and duplicate manuscript regions.
+
+All 505 pre-existing repository files and 29 external inputs are unchanged. The only repository additions are the 16 files under manuscript_staging/. All original Git status entries, staged work, index, HEAD and branch are preserved. The full status now includes the new untracked staging files; no stage, commit, push or branch operation occurred.
+
+The actual active source loads figure1.png and references.bib. Figure2.png remains preserved and unused; the older README description was recorded without editing it. The native Obsidian interface was not rendered during this pass. Verification covers actual files, Markdown content, source comparisons, links/anchors and repeatable assembly. No LaTeX compilation, journal-readiness certification, new original-source study or econometric replication is claimed.
+
+**Stopped at the authorized staging boundary. The active manuscript, bibliography, existing evidence notes, canonical controls and prior outputs remain unchanged; Gate A remains unpassed.**

@@ -1,0 +1,180 @@
+# ROPE: section-based Markdown authoring and later LaTeX assembly
+
+31 October 2026. **Recommendation and implementation specification, not an executed migration.** The accompanying launch prompt authorizes a bounded staging pass when the author invokes it. The current manuscript and accepted Section 3.2 remain unchanged.
+
+## Recommendation
+
+Adopt Markdown as the working authoring layer, with one current note for each manuscript module and a separate full-paper reading copy assembled from those notes. Place this layer in `manuscript_staging/` at the repository root, inside the existing Obsidian vault. Continue using `literature/notes`, `arguments`, `concepts` and `synthesis` for research evidence and interpretation, linking them to the relevant section notes.
+
+This refinement gives each section a place where its prose, reconciliation decisions and evidence dependencies can be reviewed together. It also preserves the research notes' independent purpose. A source note may inform several sections and should not acquire a different finding whenever one paragraph changes.
+
+During this stage, the section notes are the current editing masters. The existing LaTeX remains the preserved, compilable publication baseline. The assembled Markdown is a derived reading view, refreshed after edits. Previous candidates remain provenance. Future substantive editing should begin from the section notes rather than from a search for whichever historical candidate looks latest.
+
+Obsidian supports note properties and embeddings of notes, headings and blocks, so navigation can remain within its existing features. No new plugin is required. [Properties](https://obsidian.md/help/properties), [embedded notes](https://obsidian.md/help/embeds).
+
+## The protected exception
+
+Accepted Section 3.2 must survive its eventual return to LaTeX exactly. Retain one immutable preservation payload copied from the accepted live block, and create a readable Markdown mirror for context. The mirror is not a reopened writing assignment or a replacement acceptance record.
+
+The expected accepted block SHA-256 is:
+
+`91891D8B532F6E1647A3FBFF24960C73355923F04CDBEA6A8FEF064E0AE8F7CD`
+
+It currently matches `outputs/phase2a_r1_2026-10-30_01/SECTION_3_2.tex` and live source lines 134–174. Re-detect boundaries in the actual file rather than trusting those line numbers forever. If a mismatch appears, preserve the actual files, identify the difference and do not restore an older version automatically.
+
+Pandoc offers a possible later Markdown-to-LaTeX route, including raw TeX, but its documentation warns that conversions between formats can lose structure or formatting. The accepted subsection, its acquisition table, citations and seam must therefore be protected independently of any converter. [Pandoc conversion limits and raw TeX](https://pandoc.org/MANUAL.html#raw-tex).
+
+## Scope of the first implementation
+
+Create the staging workspace, populate it from the identified sources, incorporate the reconciliation into each module's working notes, and generate a full-paper Markdown review copy. This is consolidation and reconciliation of existing text and decisions. It does not authorize a fresh rewrite of Sections 1–3.1, new research, new claims, author acceptance, bibliography changes, LaTeX integration or Gate A adjudication.
+
+The result should make unfinished work explicit. Section 3.1 remains a baseline text plus a specified redesign task. The new Sections 4–6 remain review-pending drafts. A complete reading sequence is not a declaration that all sections are reconciled or ready for submission.
+
+## Proposed workspace
+
+```text
+ROPE_capacity_utilization/
+└── manuscript_staging/
+    ├── 00_PAPER_MAP.md                   derived navigation/status view
+    ├── ASSEMBLY_ORDER.json               sole assembly-order definition
+    ├── CITATION_REGISTER.md              citation identity and admission crosswalk
+    ├── ASSEMBLED_REVIEW.md               derived prose-only reading copy
+    ├── sections/
+    │   ├── 00_FRONT_MATTER.md
+    │   ├── 01_INTRODUCTION.md
+    │   ├── 02_ANTECEDENTS.md
+    │   ├── 03_SECTION_OPENING.md
+    │   ├── 03_1_FRAMING.md
+    │   ├── 03_2_ACCEPTED_INFRASTRUCTURE.md
+    │   ├── 04_CRISIS.md
+    │   ├── 05_LATER_PRACTICES.md
+    │   └── 06_CONCLUSION.md
+    ├── _preserved/
+    │   ├── S03_2_ACCEPTED.tex             exact protected bytes; never edit
+    │   └── BASELINE_MANIFEST.json         seed identities, boundaries and hashes
+    └── tools/
+        └── assemble_review.py            small local assembler/validator
+```
+
+Keep a run report and preservation receipt outside the repository under the next unused `execution_01` directory in this workflow folder. No pre-existing repository file needs modification to make the new folder visible in the existing vault.
+
+## Module seeds and status
+
+All paths in this table are relative to the repository unless an external package is named. Assembly IDs remain stable when headings or prose change.
+
+| ID | Module | Seed | Initial text status and reconciliation job |
+|---|---|---|---|
+| F00 | Title, author/acknowledgment metadata, abstract, keywords, JEL | Actual active LaTeX front matter | Baseline imported; retain all content, including the current assistance disclosure. Later scope/abstract alignment stays open. |
+| S01 | Introduction | Actual active Section 1 | Baseline imported; record the six-section roadmap and endpoint alignment still needed. |
+| S02 | Antecedents | Actual active Section 2 | Baseline imported; attach the relevant source/claim repairs without silently rewriting them. Preserve figure, caption and source attribution. |
+| S03P | Section 3 opening | Current Section 3 text before 3.1 | Baseline imported; identify overlap with the proposed 3.1 redesign. |
+| S031 | Section 3.1 | Current 3.1 plus revision 6's paragraph jobs | Existing prose imported; critical-appropriation redesign remains pending. Do not present the outline as an already written replacement. |
+| S032 | Section 3.2 | Exact accepted live block, checked against accepted standalone fragment | Accepted, read-only mirror; keep the acquisition table, source distinctions and seam intact. |
+| S04 | Crisis section | `writing_01/01_SECTION_4_DRAFT.md`, external package below | Draft review pending; carry M01 and source corrections, with its source-to-paragraph map. |
+| S05 | Later practices | `writing_01/02_SECTION_5_DRAFT.md` | Draft review pending; preserve distinct analytical objects, the 1990 continuity finding and the FOMC attribution limit. |
+| S06 | Conclusion | `writing_01/03_CONCLUSION_DRAFT.md` | Draft review pending; retain the historical answer and normal-utilization implication at the body's claim strength. |
+
+External package root:
+
+`C:\Users\User\OneDrive\Documents\ChatGPT\Editing_Center\ROPE_section4_reconstruction_2026-10-31`
+
+The actual current LaTeX still has five main sections, with its conclusion last. The intended staging order has six. Map by content and explicit boundaries, not by equating the current fifth section with the proposed later-practices section.
+
+The active source currently loads `figure1.png` and `references.bib`. Confirm this from the actual source: the README also mentions `figure2.png`, which exists but is not currently referenced. Preserve both files and use the active source to establish dependencies.
+
+## Section-note contract
+
+Use small, flat properties: `module_id`, `text_status`, `protection`, `seed_path`, `seed_sha256` and `reconciliation_status`. Status belongs to the note. Derived navigation must read it rather than maintain a second authoritative status table. Obsidian's property model favors simple atomic fields; keep detailed argument records in the note body.
+
+Each note contains exactly one manuscript region:
+
+```markdown
+---
+module_id: S04
+text_status: draft_review_pending
+protection: editable
+seed_path: "actual source path"
+seed_sha256: "verified digest"
+reconciliation_status: existing_decisions_recorded
+---
+<!-- manuscript:start -->
+# 4. Capacity measurement and the crisis of American Keynesianism
+
+<!-- pid:S04-P001 -->
+Manuscript prose with its actual citations.
+<!-- manuscript:end -->
+
+# Working notes
+
+## Reconciliation decisions
+## Claim and source links
+## Open work and neighboring sections
+```
+
+Paragraph IDs are invisible HTML comments used by the source map. Keep them stable, assign fresh IDs to new paragraphs and do not renumber the whole section after an edit. Use module-qualified footnote IDs when converting footnotes, so assembled notes cannot collide. IDs, properties and working notes never become article prose.
+
+For each relevant reconciliation item record: decision/issue, affected paragraph or subsection, action already taken or still required, authority/source link, status, and implication for neighboring modules. Useful dispositions are `applied_in_seed`, `recorded_pending`, `preserved_accepted`, `superseded_with_provenance` and `not_applicable`. A link alone is insufficient when the reader cannot tell what the reconciliation requires.
+
+## Ordered implementation
+
+### 1. Establish access and the baseline
+
+Use the actual checkout at `C:\ReposGitHub\ROPE_capacity_utilization`, including its uncommitted manuscript/bibliography work and untracked outputs. Do not create a clean checkout or substitute GitHub. Inspect whether `manuscript_staging/` already exists; reuse legitimate work carefully, preserve human edits and avoid creating competing staging roots.
+
+Read applicable guidance. Record all pre-existing repository hashes, HEAD, branch, index, staged changes and full status using read-only Git with optional index writes disabled. Record external input hashes. Confirm the protected subsection and currently loaded manuscript dependencies. Put this baseline outside the repository before creating staging files.
+
+### 2. Read current authority and resolve the records
+
+Read the current manuscript/bibliography, editorial/00–07, author closure records, revision 6 and the external writing package. Then consult the architecture reconciliation and whole-manuscript assessment for section-specific repairs. Keep their original status and scope qualifications.
+
+Apply later author decisions and source checks when older documents disagree. In particular: Section 4's presentation is open for the current reconstruction, accepted 3.2 stays protected, the Baran–Sweezy and 1976/1990 originals are now available, and older statements that they were missing remain historical. The old integration note and review packet are not substitutes for the later source notes. Do not rewrite the old records to make their history disappear.
+
+### 3. Build the staging notes and protect 3.2
+
+Create the nine module notes and preservation payload. Copy the three external drafts with their prose, headings, citation strings and qualifications unchanged apart from the agreed note wrapper and paragraph IDs. Verify the recovered manuscript region against each seed, documenting any line-ending normalization separately from textual change.
+
+Convert the earlier LaTeX modules into readable Markdown without substantive rewriting. Preserve paragraph order, emphasis, lists, citations and locators, footnotes, figure captions, table rows/cells, labels and cross-references. Retain ambiguous or unsupported constructs reversibly and identify them in working notes; never drop them silently. Check each imported module against its source.
+
+The 3.2 mirror requires a full content comparison, including the acquisition table and outgoing seam. Its exact TeX payload remains immutable. Future LaTeX assembly must reuse that payload directly unless the author explicitly reopens the accepted subsection.
+
+### 4. Integrate the reconciliation into the notes
+
+Attach the relevant accepted decisions, source corrections and pending work to actual paragraphs. Integrate revision 6's 4–6 claim maps, Q1–Q5 results and limits, and the writing handoff. Assign the older D01–D12 and integration repairs to their surviving claims in the earlier modules. Record scope-dependent omissions explicitly rather than opening every old lead.
+
+Keep the positive political-economic argument visible: Baran–Sweezy's critical appropriation, the organization of corporate/public information, the specified crisis relationship, investment distinctions and inherited reference levels. Preserve different theories and measurements. Do not treat Weisskopf as proof of Baran–Sweezy's explanation, a related 82% reference as adoption of McElhattan, or historical retention as demonstrated stationarity.
+
+This step records and connects unresolved writing tasks. It does not execute a new 3.1, rewrite the introduction or repair all inherited claims during migration.
+
+### 5. Create the citation crosswalk
+
+Read keys directly from the live `manuscript/references.bib`. Preserve their exact spelling and case; narrative handoff text may contain presentation spacing and is not an authoritative key list. Record current key or proposed stable ID, exact source/edition, display citation, locator, source-note link and admission status.
+
+Keep the external drafts' readable author–date citations during migration. For imported LaTeX, map citation commands and locators to readable citations with an exact key crosswalk. Do not guess missing identities or attach English 1968 Baran–Sweezy locators to the Spanish 1988 entry. New references remain proposed entries in the register; the active bibliography stays untouched. A later citation-normalization/export pass can introduce structured Markdown citations under its own release.
+
+### 6. Build the reading copy and navigation
+
+Use `ASSEMBLY_ORDER.json` as the only order definition: F00, S01, S02, S03P, S031, S032, S04, S05, S06. A small standard-library local tool should validate IDs/regions and generate the navigation/status view and prose-only review copy. It writes only the two derived Markdown files inside staging. It must not alter section notes, evidence notes, protected payloads, bibliography or LaTeX.
+
+For each ordered entry, record the stable module ID, relative note path and optional protected-payload path. Keep seed hashes and source boundaries in the baseline manifest, and current text/reconciliation status in the section note. Do not duplicate these authorities in manually maintained tables. Store the accepted mirror's initial manuscript-region hash as well as its raw TeX hash, so future assembly detects unauthorized changes to either representation.
+
+Strip wrappers, paragraph-ID comments and working notes from the reading copy. Preserve manuscript headings, citations, footnotes and figures. Put a short review-status notice before the assembled paper identifying baseline imports and review-pending modules. Do not manufacture completed reconciliation or acceptance. Include clear links from the map to each section's working notes and relevant evidence hub.
+
+Resolve links and image references from their originating section note, then rebase them for the generated file's location. The section notes live one directory deeper than the reading copy. Reference the existing figure assets without moving them, and verify both the section view and assembled view. For an external preview, use explicit resolved repository links or disclose that portability requires the existing repository assets. Do not claim a self-contained package when those assets remain external.
+
+### 7. Validate before delivery
+
+Check all nine modules exactly once in order, unique paragraph/footnote IDs, balanced manuscript boundaries, intact seed prose for 4–6, readable earlier imports, table/figure/caption retention, citation identities/locators and valid local links. Confirm that generated prose excludes editing notes. Verify that rerunning the assembler on unchanged inputs produces identical outputs. No converter/plugin installation is needed for this staging pass.
+
+Recheck every pre-existing repository file, protected 3.2, Git identity/index/staged work and external inputs. Expected repository differences are only new files under `manuscript_staging/`. Record additions separately from preserved pre-existing status. Do not claim the whole working-tree status is unchanged after adding new files.
+
+### 8. Deliver and stop
+
+Return the paper map, assembled review, section-note entry points, citation register and external run report/receipt. Report what was imported, what remains pending, access/conversion limits and the precise next writing task. Keep the live manuscript, bibliography, controls, existing notes, old outputs and Obsidian settings unchanged.
+
+If repo writes are unavailable, complete and validate the same folder as an external preview package and report that installation is incomplete. Do not bypass permissions or silently claim the vault was updated. Use one editor with a direct quality review; no new research team or simulated panel.
+
+## Subsequent workflow
+
+After staging, make substantive edits in the relevant section note, update its reconciliation/source links and regenerate the reading copy. Later approve and normalize a coherent Markdown candidate. Only then return to LaTeX in a separately authorized integration pass, checking citations, figures, formatting and the exact accepted payload. Preserve a single editable prose source during this sequence and carry any later substantive typesetting correction back to the Markdown authoring notes.
+
+This proposal supports the next writing stage. It does not declare a reconciled final manuscript, author approval of the new prose, or Gate A passage.

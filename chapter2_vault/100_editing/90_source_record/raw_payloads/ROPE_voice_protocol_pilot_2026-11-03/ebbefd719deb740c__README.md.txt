@@ -1,0 +1,3 @@
+# Authorial voice
+
+The preserved provisional seven-trait profile is in [VOICE_PROFILE.md](VOICE_PROFILE.md) and VOICE_PROFILE.json. Its source/excerpt paths are historical provenance. The current principal reference is [archived AK](../../archive/original-manuscripts/AK_workingpaper.tex); its identity remains the original hash in the profile. Profile traits are editorial guidance, not a numerical voice score. Facts and the current evidence contract govern over attractive older narrative claims.

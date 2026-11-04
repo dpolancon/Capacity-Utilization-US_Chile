@@ -1,0 +1,53 @@
+[
+  {
+    "id": "senate1978",
+    "url": "https://fraser.stlouisfed.org/files/docs/historical/senate/197805sen_fullemp.pdf",
+    "pages_total": 391,
+    "selected_pdf_pages_one_based": [
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      167,
+      168,
+      169,
+      170,
+      186,
+      187,
+      188,
+      189
+    ],
+    "sha256": "58dfa4a337324ab1a5d4aca2933593b5e9ec7baaeb00f28d25261f087afad46a"
+  },
+  {
+    "id": "act1978",
+    "url": "https://www.govinfo.gov/link/statute/92/1887",
+    "pages_total": 22,
+    "selected_pdf_pages_one_based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      17,
+      18,
+      21,
+      22
+    ],
+    "sha256": "7cb7e13503d3bcbef38c4d4a98f583a74d8a41745b095d151ed2ad974a26728a"
+  },
+  {
+    "id": "goutsmedt_local",
+    "path": "C:\\ReposGitHub\\ROPE_capacity_utilization\\literature\\Goutsmedt2022Humphrey-Hawkins.pdf",
+    "pages_total": 41,
+    "sha256": "33ab6f2660b5118b2f0d48e93697356bf80540d6e09e4085d2d47a67163b75c0"
+  }
+]

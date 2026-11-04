@@ -1,0 +1,41 @@
+{
+  "checkpoint_id": "ROPE-R2-AXIS-EXPLORATION-01",
+  "date": "2026-11-01",
+  "assessment_pass_1": "complete_with_recorded_access_limits",
+  "axis_status": "exploratory_not_adopted",
+  "return_to": {
+    "revision": 2,
+    "route": "crisis",
+    "route_label": "Fall as the puzzle; rise as the explanation",
+    "breadth": "full",
+    "article_sections": 5
+  },
+  "recommendation": "Consider a bounded 1978 contextual bridge; retain coloniality as a question, not a demonstrated CU mechanism.",
+  "author_decision": "pending",
+  "rewriting": "not_started_or_authorized_by_this_assessment",
+  "next_step": "Author calibration at revision 2 before any bounded writing instruction.",
+  "checkpoint_integrity": [
+    {
+      "path": "C:\\Users\\User\\.codex\\visualizations\\2026\\10\\31\\01a1903a-e9c2-7713-b355-8521e260a8bf\\rope-rise-and-fall-outline.html",
+      "sha256": "F115E57D5EDF02E399583358D656DBDB8290F35DE689B4C0CA0B21D1D79AD11D",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\User\\OneDrive\\Documents\\ChatGPT\\Editing_Center\\ROPE_axis_feasibility_2026-11-01\\REVISION_2_CHECKPOINT.html",
+      "sha256": "F115E57D5EDF02E399583358D656DBDB8290F35DE689B4C0CA0B21D1D79AD11D",
+      "unchanged": true
+    }
+  ],
+  "deliverables": [
+    "01_AXIS_ASSESSMENT.md",
+    "02_CLAIM_SOURCE_MAP.md",
+    "PRESERVATION_RECEIPT.json"
+  ],
+  "limitations": [
+    "Dennis chapter inaccessible; local citation identity unresolved",
+    "Selected source windows, not exhaustive archive",
+    "No demonstrated McElhattan adoption or coalition-defeat chain",
+    "No CU-specific coloniality mechanism established",
+    "No 1990s extension"
+  ]
+}

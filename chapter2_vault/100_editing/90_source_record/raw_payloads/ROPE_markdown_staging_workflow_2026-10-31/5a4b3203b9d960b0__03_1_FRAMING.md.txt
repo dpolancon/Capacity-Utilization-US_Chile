@@ -1,0 +1,74 @@
+---
+module_id: "S031"
+text_status: "bounded_rewrite_review_pending"
+protection: "editable"
+seed_path: "C:\\ReposGitHub\\ROPE_capacity_utilization\\manuscript\\AK_workingpaper.tex"
+seed_sha256: "6CD945E92626391C42B2F3FD724B9847F2909C88842D3DC818B8448F79A67848"
+reconciliation_status: "critical_appropriation_written_review_pending"
+revision_id: "S031-R01"
+---
+<!-- manuscript:start -->
+## 3.1. Critical appropriation and the investment question
+
+<a id="subsec-technocratic-corridor"></a>
+
+<!-- pid:S031-P006 -->
+Public responsibility for employment and expansion depended partly on knowledge assembled within firms. McGraw–Hill's surveys and their incorporation into Federal Reserve estimates connected managerial assessments of productive conditions to aggregate economic judgment. The division of work examined in the following subsection gave privately organized observations a recurring public form. Baran and Sweezy approached corporate and public information through the problem of surplus absorption: whether the development of productive capabilities also supplied outlets for investment under monopoly capitalism. Their critical interpretation proceeded through the selection of measurements and an examination of the investment arguments built upon them. Shared observations could sustain disagreement about the conditions of accumulation.
+
+<!-- pid:S031-P007 -->
+To trace underutilization, Baran and Sweezy combined the Federal Reserve's industrial production index with McGraw–Hill's industrial capacity index. They favored the latter's sensitivity to technological and organizational improvements in the productive effectiveness of plant and equipment, while acknowledging the weaknesses of questionnaires. Agreement between the decline in their utilization series and the Fed's largely engineering-based estimates for seventeen materials supplied a further reason for their preference (1968, pp.246–247 n.25). These were arguments for selecting and defending particular measurements. Table 14 reports the resulting utilization index with 1950 = 100; its 1963 entry of 83 expresses relative movement from that base, rather than an operating rate of 83 percent (p.247). Their combination of production and capacity indexes also differs from the Board's construction of implied capacity from industrial production and reported operating rates. Critical analysis and official estimation each involved choices about how observations would represent productive possibilities.
+
+<!-- pid:S031-P008 -->
+The investment question emerges directly in their treatment of obsolete equipment. Baran and Sweezy accepted McGraw–Hill's observations while disputing the inference that replacement requirements would generate effective demand for investment. Under unchanged demand, they argued, a monopolist could retain existing equipment until replacement became necessary, introducing improved techniques without undertaking the additional expenditure implied by an inventory of technical obsolescence (1968, pp.95–97, especially pp.96–97 n.19). Their concern was the availability of investment outlets capable of absorbing surplus. They allowed for innovations requiring little new investment and qualified their treatment of new products, making the relationship between technical change and expenditure conditional (pp.97–99). Klein supplied a different reason for attending to corporate responses: entrepreneurs' beliefs about capacity could matter for investment behavior even when their technical accuracy was uncertain (1958, p.34). The comparison locates disagreement in the economic relationship being explained. Baran and Sweezy questioned the passage from productive improvement to investment demand; Klein identified the behavioral relevance of a respondent's judgment. Examining how such observations became recurring public estimates supplies the institutional basis for following these different uses through the crisis and subsequent economic analysis.
+<!-- manuscript:end -->
+
+
+# Working notes
+
+This material is excluded from the assembled paper. S031-R01 implements the author's bounded rewrite instruction under CU-REINTERPRETATION-01. The new prose remains review-pending. Accepted S032 is unchanged; citation admission, LaTeX integration and Gate A remain open.
+
+## Reconciliation decisions
+
+| Item | Affected text | Action or remaining work | Authority / evidence | Disposition | Neighboring dependency |
+|---|---|---|---|---|---|
+| Critical appropriation redesign | S031-P006–P008 replace P001–P005 | Write the three revision-6 jobs: organization of information; selective construction and defense of a utilization measure; replacement requirements versus effective investment demand, compared with Klein's behavioral warrant. | [revision 6](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/execution_06/RECONSTRUCTION_BRIEF.md); author's bounded writing instruction | applied_review_pending | Retain the S03P handoff and accepted S032; later sections now recall this comparison. |
+| Q1 / V7 / edition identity | S031-P007/P008 | Use the English 1968 edition. Table 14 is normalized to 1950=100. Keep the authors' hybrid distinct from official implied-capacity estimation. Separate use and defense of evidence from independent validation. | [original verification](../../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md); fresh text rereading of printed pp.95–97, 246–247 during S031-R01 | applied_review_pending | English locators map to PROPOSED_BS_EN1968, never silently to Spanish baransweezy1988. |
+| Conditional investment mechanism | S031-P008 | Explain delayed replacement under unchanged demand and distinguish observed obsolescence from effective investment demand. Preserve qualifications about innovations and new products. Compare Klein's relevance-of-beliefs warrant without equating theories or demonstrating influence. | [investment argument](../../literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md); English pp.95–99; Klein 1958 p.34 | applied_review_pending | S04 keeps Weisskopf's profitability mechanism and Perry's upstream investment problem distinct. |
+| D01 / retired framing and retained distinctions | Retired S031-P001/P002/P004 | Remove duplicated Harvard/MIT pedagogy and the unsupported citation burden from this subsection. The E.5/1966 and G.17/1990 chronology remains in accepted S032-P005. Industrial production, constructed capacity and utilization are distinguished in P007; the wider benchmark comparison remains S06-P004. Potential output and full employment are not substituted for these measures. | [historical audit](../../outputs/whole_manuscript_independent_ars_review_2026-10-30_01/03_HISTORICAL_CLAIM_EVIDENCE_AUDIT.md); [accepted S032](03_2_ACCEPTED_INFRASTRUCTURE.md#subsec-survey-infrastructure) | superseded_in_this_module | Pearce–Hoover's identity problem survives in S03P; this local rewrite does not repair it. |
+| Distribution of the comparison | S031-P006–P008; S04-P003; S06-P001 | Introduce the evidence here, shorten the crisis callback and the conclusion's repeated exposition. Add reciprocal working-note links to S04–S06; leave S05's manuscript region unchanged. | [revision report](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/section31_revision_01/REVISION_REPORT.md); [writing-pass source map](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_section4_reconstruction_2026-10-31/writing_01/04_SOURCE_AND_HANDOFF.md) | applied_review_pending | No general rewriting of Sections 4–6 or altered evidentiary status. |
+
+## Claim and source links
+
+| Paragraph | Source window / basis | Claim and boundary |
+|---|---|---|
+| S031-P006 | S03P-P007; accepted S032-P002/P005/P006; Baran–Sweezy pp.91–99, 246–247 | Public/private division of informational work is the article's synthesis of documented operations. Surplus absorption is the authors' economic question. Do not attribute the article's institutional history to Baran and Sweezy. |
+| S031-P007 | English 1968 pp.246–247 n.25 and Table 14; accepted S032-P005 | Selective defense of McGraw–Hill capacity and Fed materials information; separate index normalization and official construction. Preference and comparison authenticate their reasoning, not accuracy of every observation. |
+| S031-P008 | English 1968 pp.95–99, especially pp.96–97 n.19; Klein 1958 p.34; accepted S032-P007 | Replacement timing under unchanged demand, conditional innovations, and the behavioral warrant for entrepreneurial beliefs. Keezer's argument remains mediated through Baran and Sweezy; no direct reading or blanket account of mainstream analysis is claimed. |
+
+- [Checked English edition and access history](../../literature/notes/SRC_baran_sweezy_monopoly_capital_work_verification.md)
+- [Capacity measurements and investment inferences](../../literature/arguments/CAPACITY_MEASURES_AND_INVESTMENT_INFERENCES.md)
+- [Shared data and divergent judgments](../../literature/arguments/SHARED_DATA_AND_DIVERGENT_ECONOMIC_JUDGMENTS.md)
+- [Baran–Sweezy comparative assessment](../../literature/synthesis/BARAN_SWEEZY_AND_CU_MEASUREMENT.md)
+- [Citation register](../CITATION_REGISTER.md)
+- [Paper map](../00_PAPER_MAP.md)
+
+## Open work and neighboring sections
+
+| Connection | Division of argumentative work | Status / limit |
+|---|---|---|
+| [Section 3 opening](03_SECTION_OPENING.md#working-notes), S03P-P007 → S031-P006 | The opening introduces the division of economic knowledge; S031 demonstrates critical interpretation through actual measurements and investment reasoning. | S03P unchanged. Earlier pedagogical/source repairs remain separate. |
+| S031-P008 → [accepted §3.2](03_2_ACCEPTED_INFRASTRUCTURE.md#subsec-survey-infrastructure) | The comparison motivates the account of reporting, classification and public estimation. S032-P007 gives the fuller Klein evidence. | Protected prose and exact TeX payload unchanged. |
+| [Section 4](04_CRISIS.md#working-notes), S04-P003/P006/P008/P009 | Carry the investment question into the strained Fordist configuration. Weisskopf explains a specified profitability mechanism; Perry locates input constraints and possible investment upstream. Edmonson supplies a distinct materials rationale. | Only P003 shortened. Surplus absorption, profitability, bottlenecks and behavioral relevance remain distinct; no influence or theory-equivalence claim. |
+| [Section 5](05_LATER_PRACTICES.md#working-notes), S05-P001–P003 | Compare the economic relationships imposed on measurements: price stability, unchanged inflation and profitability. Eckstein–Fromm's treatment of oligopolistic pricing prevents a blanket critical/mainstream binary. | Manuscript region unchanged. Matching rounded rates do not establish a common benchmark. |
+| Section 5, S05-P004–P007 | Follow maintenance of historical references and their use in forecast scrutiny. This is the later institutional history of reusable information. | Continuity adjustments do not establish invariant values, McElhattan-specific transmission or policy consequences. |
+| [Conclusion](06_CONCLUSION.md#working-notes), S06-P001/P004 | Answer how organization and interpretation were connected, then distinguish theoretical normal utilization from the constructed empirical objects. | P001 shortened to synthesize the comparison now developed here; P004 unchanged. |
+
+The bounded redesign is written and awaits author review. The next separate writing decision concerns the abstract/introduction's fit with the staged body and the remaining S02/S03P repairs. No further writing or integration is authorized by this record.
+
+## Import record
+
+The initial five-paragraph import came from [the actual working manuscript](../../manuscript/AK_workingpaper.tex), lines 121–133. The front-matter seed hash remains the historical hash of that exact byte region; it does not describe the current rewrite. The initial wording survives in the live TeX, the prior staging package and this pass's before-snapshot. The older anchor is retained for link compatibility.
+
+## Revision record
+
+S031-R01, 2026-10-31: P001–P005 retired; new P006–P008 assigned to the replacement argument. No retired ID is reused. Read the [revision report and source handoff](C:/Users/User/OneDrive/Documents/ChatGPT/Editing_Center/ROPE_markdown_staging_workflow_2026-10-31/section31_revision_01/REVISION_REPORT.md) for the scoped comparison, fresh reading limits and preservation results. Existing literature notes and revision-6 brief remain unchanged as evidence/design records.

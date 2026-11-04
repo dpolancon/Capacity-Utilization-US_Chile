@@ -1,0 +1,36 @@
+{
+  "governance": {
+    "schema_version": "1.0",
+    "governance_id": "FIXTURE-ONLY-NOT-PRODUCTION",
+    "source_artifact_id": "fixture-text",
+    "source_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "release_policy": "optional",
+    "decisions": [
+      {
+        "decision_id": "FICTIONAL-BOUNDED-EDIT",
+        "resolution": "ACCEPT",
+        "authorization": "ALLOWED",
+        "action": "IMPLEMENTED",
+        "approval_status": "CANDIDATE",
+        "rationale": "Isolated fixture, not a human approval or manuscript decision.",
+        "scope": {
+          "artifact_id": "fixture-text",
+          "whole_document": false,
+          "locations": [
+            {
+              "location_id": "fixture-unit",
+              "start": "<UNIT>",
+              "end": "</UNIT>"
+            }
+          ]
+        }
+      }
+    ],
+    "metadata": {
+      "fixture_only": true,
+      "author_acceptance": false
+    }
+  },
+  "baseline_text": "Protected opening.\n<UNIT>Original fixture sentence.</UNIT>\nProtected ending.\n",
+  "candidate_text": "Protected opening.\n<UNIT>Original fixture sentence.</UNIT>\nProtected ending.\n"
+}
