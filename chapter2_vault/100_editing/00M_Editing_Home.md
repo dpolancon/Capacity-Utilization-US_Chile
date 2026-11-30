@@ -7,10 +7,12 @@ depends_on:
   - chapter2_vault/06_paper_facing/00S_Chapter2_Symbology_and_Notation_Lock.md
   - chapter2_vault/100_editing/07_editing_passes/2026-11-04_pass02/01_PASS02_EXECUTION_AND_PROVENANCE_LOG.md
   - chapter2_vault/100_editing/07_editing_passes/2026-11-04_pass02/03_PARKED_TRACKS_B_C_D_BLUEPRINT.md
+  - chapter2_vault/100_editing/07_editing_passes/2026-11-04_pass03/PASS03_AUDIT_REPORT.md
+  - chapter2_vault/100_editing/09_handoffs_and_review_gates/00_HANDOFF_REGISTRY.md
 stage_scope: all_stages
 country: US_CL
-last_updated: 2026-11-04
-updated_by: ACADEMIC_PIPELINE_PASS02_TRACK_A_LOCK
+last_updated: 2026-11-30
+updated_by: SESSION_HANDOFF_PASS05_CLOSURE
 layer: editing
 role: map_of_content
 stage: documentation
@@ -25,7 +27,10 @@ This is the entry point for the documentation, forensic auditing, and modular or
 
 ## Start here (Active Control Plane & Resumption Gates)
 
-- [[100_editing/09_handoffs_and_review_gates/PARKED_WORKFLOW_GATE|Parked workflow gate (Pass 02 Resumption Point)]]
+- [[100_editing/09_handoffs_and_review_gates/00_HANDOFF_REGISTRY|Handoff registry (Canonical index of session handoffs)]]
+- [[100_editing/09_handoffs_and_review_gates/2026-11-30_session_handoff_jmp_michael_edits_roadmap|Active JMP Michael Ash compliance & travel roadmap (2026-11-30)]]
+- [[100_editing/09_handoffs_and_review_gates/2026-11-30_session_handoff_physical_capital_pass03_to_pass05|Pass 03–05 closure handoff (US physical capital & Pass 06 baseline)]]
+- [[100_editing/09_handoffs_and_review_gates/PARKED_WORKFLOW_GATE|Parked workflow gate (Pass 02 Historical Gate)]]
 - [[100_editing/07_editing_passes/2026-11-04_pass02/03_PARKED_TRACKS_B_C_D_BLUEPRINT|Parked Tracks B, C, and D precision blueprint]]
 - [[100_editing/07_editing_passes/2026-11-04_pass02/02_MANUSCRIPT_V5_DISCREPANCY_AUDIT|Manuscript v5.0 forensic discrepancy audit]]
 - [[100_editing/07_editing_passes/2026-11-04_pass02/01_PASS02_EXECUTION_AND_PROVENANCE_LOG|Pass 02 execution and SHA-256 provenance log]]

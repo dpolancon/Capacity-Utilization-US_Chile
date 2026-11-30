@@ -3,8 +3,8 @@ type: research_note
 status: active
 country: US_CL
 stage_scope: N/A
-last_updated: '2026-11-03'
-updated_by: EDITING_CENTER_VAULT_DEPLOYMENT_2026_11_03
+last_updated: '2026-11-30'
+updated_by: SESSION_HANDOFF_PASS05_CLOSURE
 depends_on: []
 blocks: []
 layer: design
@@ -51,6 +51,7 @@ generated edge ledgers at `output/artifact_routing/`. Regenerate with
 `python codes/COMMON_S00_artifact_routing_scan.py`.
 
 ### Audits, Handoffs & Data Provenance
+- **[[100_editing/09_handoffs_and_review_gates/00_HANDOFF_REGISTRY]]** — Canonical Chapter 2 editing handoff registry (latest: [[100_editing/09_handoffs_and_review_gates/2026-11-30_session_handoff_physical_capital_pass03_to_pass05]]).
 - **[[2026-08-07_data_provenance_audit_report]]** — Complete data provenance, raw NIPA/Fixed Asset intake, script contracts, LaTeX report registry, and draft mirrors.
 - **[[2026-08-05_ch2_paper_assembly_lock_consistency_ledger]]** — Governance lock reconciliation.
 
