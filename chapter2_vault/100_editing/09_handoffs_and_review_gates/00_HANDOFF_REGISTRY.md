@@ -44,4 +44,5 @@ For earlier cross-stage econometric, data-provenance, and repository-wide handof
 ## Governance & Usage
 
 - Every new editing or pipeline session ending at a checkpoint must write a dated handoff note (`YYYY-MM-DD_session_handoff_<short_topic_slug>.md`) in this directory and prepend a row to the table above.
+- For cloning and verifying the 4-repo JMP workspace on a new/travel laptop, see [[100_editing/09_handoffs_and_review_gates/2026-11-30_NEW_LAPTOP_SYNC_AND_SETUP_CHECKLIST]].
 - Cross-linked from [[100_editing/00M_Editing_Home]], [[100_editing/00_control/CURRENT_EDITING_STATE]], and [[_INDEX]].

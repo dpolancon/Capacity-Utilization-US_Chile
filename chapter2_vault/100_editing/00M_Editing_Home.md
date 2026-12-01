@@ -28,6 +28,7 @@ This is the entry point for the documentation, forensic auditing, and modular or
 ## Start here (Active Control Plane & Resumption Gates)
 
 - [[100_editing/09_handoffs_and_review_gates/00_HANDOFF_REGISTRY|Handoff registry (Canonical index of session handoffs)]]
+- [[100_editing/09_handoffs_and_review_gates/2026-11-30_NEW_LAPTOP_SYNC_AND_SETUP_CHECKLIST|New laptop sync & setup checklist (4-repo JMP workspace)]]
 - [[100_editing/09_handoffs_and_review_gates/2026-11-30_session_handoff_jmp_michael_edits_roadmap|Active JMP Michael Ash compliance & travel roadmap (2026-11-30)]]
 - [[100_editing/09_handoffs_and_review_gates/2026-11-30_session_handoff_physical_capital_pass03_to_pass05|Pass 03–05 closure handoff (US physical capital & Pass 06 baseline)]]
 - [[100_editing/09_handoffs_and_review_gates/PARKED_WORKFLOW_GATE|Parked workflow gate (Pass 02 Historical Gate)]]
